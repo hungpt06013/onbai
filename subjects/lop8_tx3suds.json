@@ -1,0 +1,490 @@
+{
+  "fullName": "TX3 SỬ Đ/S - Bài 5 LS",
+  "questions": [
+    {
+      "id": 1,
+      "type": "tf",
+      "q": "Trong các đặc điểm sau, đâu là ý đúng, đâu là ý sai khi phản ánh đúng tình hình nhà Lê đầu thế kỉ XVI?",
+      "statements": [
+        "Mâu thuẫn giữa quý tộc và nông nô ngày càng gay gắt.",
+        "Ở nhiều nơi, dân chúng nổi dậy chống lại triều đình.",
+        "Sản xuất được chú trọng, đem lại hiệu suất tương đối cao.",
+        "Đất nước bất ổn, Mạc Đăng Dung thâu tóm quyền hành."
+      ],
+      "answers": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "explain": "Đầu thế kỉ XVI, nhà Lê lâm vào khủng hoảng: các phe phái phong kiến tranh chấp quyết liệt, khởi nghĩa nông dân nổ ra ở nhiều nơi, Mạc Đăng Dung dần thâu tóm mọi quyền hành. Mâu thuẫn “quý tộc – nông nô” là của xã hội phong kiến châu Âu; sản xuất lúc này trì trệ chứ không phát triển."
+    },
+    {
+      "id": 2,
+      "type": "tf",
+      "q": "Trong các đặc điểm sau, đâu là ý đúng, đâu là ý sai khi nói về sự ra đời của nhà Mạc?",
+      "statements": [
+        "Đầu thế kỉ XVI, nhà Lê lâm vào tình trạng khủng hoảng.",
+        "Sản xuất được chú trọng, đem lại hiệu suất tương đối cao.",
+        "Mâu thuẫn giữa quý tộc và nông nô ngày càng gay gắt.",
+        "Năm 1527, Mạc Đăng Dung ép vua Lê nhường ngôi, lập ra triều Mạc."
+      ],
+      "answers": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "id": 3,
+      "type": "tf",
+      "q": "Trong các đặc điểm sau, đâu là ý đúng, đâu là ý sai khi phản ánh KHÔNG đúng tình hình nhà Lê đầu thế kỉ XVI?",
+      "statements": [
+        "Mâu thuẫn giữa quý tộc và nông nô ngày càng gay gắt.",
+        "Ở nhiều nơi, dân chúng nổi dậy chống lại triều đình.",
+        "Sản xuất được chú trọng, đem lại hiệu suất tương đối cao.",
+        "Đất nước bất ổn, Mạc Đăng Dung thâu tóm quyền hành."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "explain": "Câu hỏi tìm ý KHÔNG đúng: ý nào không đúng với nội dung được hỏi thì chọn Đúng, ý nào đúng với nội dung đó thì chọn Sai. Mâu thuẫn “quý tộc – nông nô” và “sản xuất được chú trọng” không đúng với tình hình lúc đó (chọn Đúng); dân chúng nổi dậy ở nhiều nơi và Mạc Đăng Dung thâu tóm quyền hành là đúng (chọn Sai)."
+    },
+    {
+      "id": 4,
+      "type": "tf",
+      "q": "Trong các đặc điểm sau, đâu là ý đúng, đâu là ý sai khi nói về hệ quả của cuộc xung đột Nam - Bắc triều?",
+      "statements": [
+        "Đất nước bị chia cắt trong một thời gian dài.",
+        "Thương mại và trao đổi hàng hóa phát triển mạnh mẽ.",
+        "Đời sống nhân dân rơi vào cảnh đói nghèo và li tán.",
+        "Sông Hiền Lương làm giới tuyến chia cắt 2 miền Nam Bắc."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "explain": "Xung đột Nam – Bắc triều làm đất nước bị chia cắt; làng mạc bị tàn phá, sản xuất đình trệ, trao đổi buôn bán giữa các vùng gặp nhiều khó khăn; nhân dân khốn cùng vì nạn đói, bị bắt đi lính, đi phu, nhiều gia đình li tán. Sông Hiền Lương (vĩ tuyến 17) là giới tuyến tạm thời năm 1954, không liên quan đến Bài 5."
+    },
+    {
+      "id": 5,
+      "type": "tf",
+      "q": "Trong các đặc điểm sau, đâu là ý đúng, đâu là ý sai khi nói về hậu quả nghiêm trọng của các cuộc xung đột Nam - Bắc triều và Trịnh - Nguyễn?",
+      "statements": [
+        "Kinh tế đất nước bị tàn phá trong thời gian nội chiến.",
+        "Tạo điều kiện cho thương mại phát triển.",
+        "Tạo điều kiện cho nhà Minh đem quân sang xâm lược.",
+        "Đất nước bị chia cắt, sự thống nhất lãnh thổ bị xâm phạm."
+      ],
+      "answers": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "explain": "Hai cuộc xung đột tàn phá kinh tế và chia cắt đất nước. “Tạo điều kiện cho thương mại phát triển” và “tạo điều kiện cho nhà Minh đem quân sang xâm lược” không phải là hậu quả của hai cuộc xung đột này."
+    },
+    {
+      "id": 6,
+      "type": "tf",
+      "q": "Trong các đặc điểm sau, đâu là ý đúng, đâu là ý sai khi nói về nguyên nhân dẫn đến cuộc xung đột Trịnh - Nguyễn?",
+      "statements": [
+        "Nguyễn Phúc Nguyên nắm quyền đã tỏ rõ thái độ đối lập và chấm dứt việc nộp thuế cho họ Trịnh.",
+        "Mạc Đăng Dung trao quyền lực cho họ Nguyễn.",
+        "Nhà Mạc giao toàn bộ binh quyền cho Trịnh Kiểm.",
+        "Mâu thuẫn giữa hai dòng họ Trịnh - Nguyễn ngày càng gay gắt."
+      ],
+      "answers": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "explain": "Năm 1545, Nguyễn Kim chết, con rể là Trịnh Kiểm lên thay, nắm toàn bộ binh quyền (không phải do nhà Mạc giao); từ đó mâu thuẫn hai họ Trịnh, Nguyễn ngày càng gay gắt. Nguyễn Phúc Nguyên dần cắt đứt quan hệ lệ thuộc với họ Trịnh; năm 1627, lấy cớ họ Nguyễn không chịu nộp thuế, họ Trịnh đem quân đánh vào Thuận Hóa."
+    },
+    {
+      "id": 7,
+      "type": "tf",
+      "q": "Trong các đặc điểm sau, đâu là ý đúng, đâu là ý sai khi nói về hệ quả của cuộc xung đột Trịnh - Nguyễn?",
+      "statements": [
+        "Đất nước bị chia cắt thành 2 đàng, lấy sông Gianh làm giới tuyến.",
+        "Thương mại và trao đổi hàng hóa phát triển mạnh mẽ.",
+        "Đời sống nhân dân rơi vào cảnh đói nghèo và li tán.",
+        "Sông Hiền Lương làm giới tuyến chia cắt 2 miền Nam Bắc."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "explain": "Hai bên lấy sông Gianh làm ranh giới, chia cắt đất nước thành Đàng Ngoài và Đàng Trong. Cuộc xung đột làm suy kiệt sức người, sức của, tàn phá đồng ruộng, xóm làng, giết hại nhiều người dân vô tội. Sông Hiền Lương (vĩ tuyến 17) là giới tuyến tạm thời năm 1954, không liên quan đến Bài 5."
+    },
+    {
+      "id": 8,
+      "type": "tf",
+      "q": "Trong các đặc điểm sau, đâu là ý đúng, đâu là ý sai khi phản ánh KHÔNG đúng hệ quả của cuộc xung đột Nam - Bắc triều?",
+      "statements": [
+        "Đất nước bị chia cắt trong một thời gian dài.",
+        "Thương mại và trao đổi hàng hóa phát triển mạnh mẽ.",
+        "Đời sống nhân dân rơi vào cảnh đói nghèo và li tán.",
+        "Sông Hiền Lương làm giới tuyến chia cắt 2 miền Nam Bắc."
+      ],
+      "answers": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "explain": "Câu hỏi tìm ý KHÔNG đúng: ý nào không đúng với nội dung được hỏi thì chọn Đúng, ý nào đúng với nội dung đó thì chọn Sai. “Thương mại phát triển mạnh mẽ” và “sông Hiền Lương làm giới tuyến” không phải hệ quả của xung đột Nam – Bắc triều (chọn Đúng); đất nước bị chia cắt và đời sống nhân dân đói nghèo, li tán là hệ quả thật (chọn Sai)."
+    },
+    {
+      "id": 9,
+      "type": "tf",
+      "q": "Trong các đặc điểm sau, đâu là ý đúng, đâu là ý sai khi phản ánh KHÔNG đúng nguyên nhân dẫn đến cuộc xung đột Trịnh - Nguyễn?",
+      "statements": [
+        "Nguyễn Phúc Nguyên nắm quyền đã tỏ rõ thái độ đối lập và chấm dứt việc nộp thuế cho họ Trịnh.",
+        "Mạc Đăng Dung trao quyền lực cho họ Nguyễn.",
+        "Nhà Mạc giao toàn bộ binh quyền cho Trịnh Kiểm.",
+        "Mâu thuẫn giữa hai dòng họ Trịnh - Nguyễn ngày càng gay gắt."
+      ],
+      "answers": [
+        false,
+        true,
+        true,
+        false
+      ],
+      "explain": "Câu hỏi tìm ý KHÔNG đúng: ý nào không đúng với nội dung được hỏi thì chọn Đúng, ý nào đúng với nội dung đó thì chọn Sai. “Mạc Đăng Dung trao quyền lực cho họ Nguyễn” và “nhà Mạc giao binh quyền cho Trịnh Kiểm” là sai (chọn Đúng); Nguyễn Phúc Nguyên đối lập, ngừng nộp thuế và mâu thuẫn hai họ ngày càng gay gắt là nguyên nhân thật (chọn Sai)."
+    },
+    {
+      "id": 10,
+      "type": "tf",
+      "q": "Trong các đặc điểm sau, đâu là ý đúng, đâu là ý sai khi phản ánh KHÔNG đúng về hệ quả của cuộc xung đột Trịnh - Nguyễn?",
+      "statements": [
+        "Đất nước bị chia cắt thành 2 đàng, lấy sông Gianh làm giới tuyến.",
+        "Thương mại và trao đổi hàng hóa phát triển mạnh mẽ.",
+        "Đời sống nhân dân rơi vào cảnh đói nghèo và li tán.",
+        "Sông Hiền Lương làm giới tuyến chia cắt 2 miền Nam Bắc."
+      ],
+      "answers": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "explain": "Câu hỏi tìm ý KHÔNG đúng: ý nào không đúng với nội dung được hỏi thì chọn Đúng, ý nào đúng với nội dung đó thì chọn Sai. “Thương mại phát triển mạnh mẽ” và “sông Hiền Lương làm giới tuyến” không phải hệ quả của xung đột Trịnh – Nguyễn (chọn Đúng); chia cắt đất nước theo sông Gianh và đời sống nhân dân đói nghèo, li tán là hệ quả thật (chọn Sai)."
+    },
+    {
+      "id": 11,
+      "type": "tf",
+      "q": "Trong các ý sau, đâu là ý đúng, đâu là ý sai khi nói về Mạc Đăng Dung?",
+      "statements": [
+        "Mạc Đăng Dung quê ở làng Cổ Trai (Hải Phòng), là cháu bảy đời của Trạng nguyên Mạc Đĩnh Chi.",
+        "Mạc Đăng Dung là một võ quan trong Triều Lê, từng thi đỗ Đô lực sĩ và được sung vào đội Túc vệ.",
+        "Mạc Đăng Dung tiến hành khởi nghĩa nông dân để lật đổ nhà Lê.",
+        "Năm 1527, Mạc Đăng Dung được phong là An Dương Vương."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "explain": "Mạc Đăng Dung dần thâu tóm mọi quyền hành rồi năm 1527 ép vua Lê nhường ngôi, chứ không khởi nghĩa nông dân. Năm 1527, ông được phong là An Hưng Vương."
+    },
+    {
+      "id": 12,
+      "type": "tf",
+      "q": "Trong các ý sau, đâu là ý đúng, đâu là ý sai khi nói về bối cảnh ra đời của Vương triều Mạc và Tư liệu 1 (SGK)?",
+      "statements": [
+        "Đầu thế kỉ XVI, sự tranh chấp giữa các phe phái phong kiến diễn ra ngày càng quyết liệt.",
+        "Mạc Đăng Dung đã lợi dụng xung đột giữa các phe phái để tiêu diệt các thế lực đối địch và thâu tóm mọi quyền hành.",
+        "Câu “Quân lực của Đăng Dung ngày càng nhiều, công danh ngày càng thịnh, triều đình ai cũng phục” là của Lê Quý Đôn trong Đại Việt thông sử.",
+        "Câu “Đăng Dung uy quyền ngày một lớn, lòng người đều hướng theo” cũng là của Lê Quý Đôn trong Đại Việt thông sử."
+      ],
+      "answers": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "explain": "Câu “Đăng Dung uy quyền ngày một lớn, lòng người đều hướng theo” là của Ngô Sỹ Liên trong Đại Việt sử ký toàn thư."
+    },
+    {
+      "id": 13,
+      "type": "tf",
+      "q": "Trong các ý sau, đâu là ý đúng, đâu là ý sai khi nói về Vương triều Mạc sau khi được thành lập?",
+      "statements": [
+        "Nhà Mạc đóng đô ở Thăng Long (Đông Kinh), sử gọi là Bắc triều.",
+        "Nhà Mạc thực hiện một số chính sách về chính trị, kinh tế, xã hội nhằm ổn định và phát triển đất nước.",
+        "Toàn bộ quan lại cũ của nhà Lê đều chấp nhận triều Mạc.",
+        "Trong thời gian xung đột Nam – Bắc triều, nhà Mạc chỉ quản lí được khu vực từ Thanh Hóa trở ra phía bắc."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "explain": "Một bộ phận quan lại trung thành với Triều Lê ra sức chống lại nhằm khôi phục vương triều. Nhà Mạc chỉ quản lí được khu vực từ Ninh Bình trở ra phía bắc (ý này không có nguyên văn trong SGK)."
+    },
+    {
+      "id": 14,
+      "type": "tf",
+      "q": "Trong các ý sau, đâu là ý đúng, đâu là ý sai khi nói về sự ra đời của Nam triều?",
+      "statements": [
+        "Năm 1533, Nguyễn Kim, một quan võ trong Triều Lê, vào Thanh Hóa, đưa một người con của vua Lê lên ngôi.",
+        "Nguyễn Kim lấy danh nghĩa “phù Lê diệt Mạc”.",
+        "Chính quyền do Nguyễn Kim lập ra được sử cũ gọi là Bắc triều.",
+        "Xung đột Nam – Bắc triều bùng nổ do mâu thuẫn giữa nhân dân và triều Mạc."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "explain": "Chính quyền do Nguyễn Kim lập ra được gọi là Nam triều, để phân biệt với Bắc triều của nhà Mạc ở phía bắc. Mâu thuẫn giữa Nam triều và Bắc triều dẫn đến cuộc xung đột."
+    },
+    {
+      "id": 15,
+      "type": "tf",
+      "q": "Trong các ý sau, đâu là ý đúng, đâu là ý sai khi nói về các mốc chính của cuộc xung đột Nam – Bắc triều?",
+      "statements": [
+        "Cuộc xung đột kéo dài gần 60 năm (1533 – 1592).",
+        "Năm 1592, quân Nam triều tổng phản công ra Bắc, chiếm được Thăng Long (Đông Kinh).",
+        "Sau khi mất Thăng Long, nhà Mạc chạy vào Thuận Hóa.",
+        "Năm 1592, xung đột Nam – Bắc triều chấm dứt."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "explain": "Năm 1592, nhà Mạc chạy lên Cao Bằng, không phải vào Thuận Hóa."
+    },
+    {
+      "id": 16,
+      "type": "tf",
+      "q": "Trong các ý sau, đâu là ý đúng, đâu là ý sai khi nói về các giai đoạn diễn biến của cuộc xung đột Nam – Bắc triều (Hình 5.3 SGK)?",
+      "statements": [
+        "Giai đoạn 1533 – 1570, hai bên cầm cự: quân Nam triều xây dựng căn cứ ở vùng Thanh – Nghệ, tấn công vùng Sơn Nam và trung du, đồng bằng Bắc Bộ nhưng không thay đổi được tình thế.",
+        "Giai đoạn 1570 – 1583, quân Bắc triều nhiều lần đánh vào đất Thanh – Nghệ.",
+        "Giai đoạn 1570 – 1583, chiến trường khốc liệt nhất là vùng Cao Bằng, Lạng Sơn.",
+        "Từ năm 1583, sau khi củng cố lực lượng, quân Bắc triều đánh vào Nam."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "explain": "Giai đoạn 1570 – 1583, vùng bờ biển từ Thanh Hóa đến Thuận Hóa trở thành chiến trường khốc liệt. Từ năm 1583, sau khi củng cố lực lượng, quân Nam triều đánh ra Bắc; năm 1592 chiếm được Thăng Long."
+    },
+    {
+      "id": 17,
+      "type": "tf",
+      "q": "Trong các ý sau, đâu là ý đúng, đâu là ý sai khi nói về hệ quả của cuộc xung đột Nam – Bắc triều đối với đời sống, sản xuất?",
+      "statements": [
+        "Cả vùng Thanh – Nghệ và đồng bằng Bắc Bộ đều trở thành chiến trường.",
+        "Sản xuất nông nghiệp, thủ công nghiệp bị đình trệ.",
+        "Nhân dân được miễn đi lính, đi phu để tập trung sản xuất.",
+        "Làng mạc ở các vùng có chiến sự vẫn được giữ nguyên vẹn."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "explain": "Làng mạc bị tàn phá; đời sống nhân dân khốn cùng vì nạn đói, vì bị bắt đi lính, đi phu, nhiều gia đình phải li tán."
+    },
+    {
+      "id": 18,
+      "type": "tf",
+      "q": "Trong các ý sau, đâu là ý đúng, đâu là ý sai khi nói về Trịnh Kiểm và họ Nguyễn sau năm 1545?",
+      "statements": [
+        "Năm 1545, Nguyễn Kim chết, toàn bộ binh quyền được trao cho con trai ông là Nguyễn Hoàng.",
+        "Trịnh Kiểm là người có tài thao lược, có sức khỏe hơn người, từng theo Nguyễn Kim đánh dẹp nhà Mạc.",
+        "Sau khi nắm binh quyền, Trịnh Kiểm loại bỏ dần thế lực của họ Nguyễn để tập trung quyền lực cho họ Trịnh.",
+        "Nguyễn Hoàng là con trưởng của Nguyễn Kim."
+      ],
+      "answers": [
+        false,
+        true,
+        true,
+        false
+      ],
+      "explain": "Năm 1545, Nguyễn Kim chết, con rể là Trịnh Kiểm lên thay, nắm toàn bộ binh quyền. Nguyễn Hoàng là người con thứ của Nguyễn Kim."
+    },
+    {
+      "id": 19,
+      "type": "tf",
+      "q": "Trong các ý sau, đâu là ý đúng, đâu là ý sai khi nói về quá trình dẫn đến cuộc xung đột Trịnh – Nguyễn?",
+      "statements": [
+        "Trong bối cảnh cuộc xung đột Nam – Bắc triều, Nguyễn Hoàng xin vào trấn thủ Thuận Hóa để tìm cách gây dựng sự nghiệp.",
+        "Nguyễn Phúc Nguyên là con trai của Trịnh Kiểm.",
+        "Năm 1627, lấy cớ họ Nguyễn không chịu nộp thuế, họ Trịnh đem quân đánh vào Thuận Hóa.",
+        "Nhà Mạc liên kết với họ Nguyễn để chống lại họ Trịnh, làm bùng nổ cuộc xung đột."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "explain": "Nguyễn Phúc Nguyên là con trai của Nguyễn Hoàng, lên thay khi Nguyễn Hoàng mất và dần cắt đứt quan hệ lệ thuộc với họ Trịnh. Xung đột Trịnh – Nguyễn bùng nổ do mâu thuẫn giữa hai dòng họ Trịnh, Nguyễn, không phải do nhà Mạc."
+    },
+    {
+      "id": 20,
+      "type": "tf",
+      "q": "Trong các ý sau, đâu là ý đúng, đâu là ý sai khi nói về Tư liệu 2 (SGK) và quan hệ giữa hai dòng họ Trịnh, Nguyễn?",
+      "statements": [
+        "Hai dòng họ Trịnh, Nguyễn đều mượn danh vua Lê để lấn át, tiêu diệt lẫn nhau.",
+        "Họ Trịnh bắt họ Nguyễn phải nộp thuế đều đặn và thần phục Triều đình Trung ương, trong khi thực quyền nằm trong tay họ Trịnh.",
+        "Họ Nguyễn tuyên bố chống lại vua Lê để lập ra một triều đại mới.",
+        "Cả hai chính quyền Trịnh, Nguyễn đều dùng niên hiệu vua Lê và thừa nhận quốc hiệu Đại Việt."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "explain": "Họ Nguyễn tuyên bố chống lại họ Trịnh, mong tiêu diệt họ Trịnh để khôi phục quyền lợi cho vua Lê. Ý “dùng niên hiệu vua Lê, thừa nhận quốc hiệu Đại Việt” không có nguyên văn trong SGK nhưng đúng với cả Đàng Trong và Đàng Ngoài."
+    },
+    {
+      "id": 21,
+      "type": "tf",
+      "q": "Trong các ý sau, đâu là ý đúng, đâu là ý sai khi nói về diễn biến chính của cuộc xung đột Trịnh – Nguyễn?",
+      "statements": [
+        "Trong gần nửa thế kỉ (1627 – 1672), hai bên trải qua bảy lần giao chiến, trong đó quân Trịnh có sáu lần tấn công với quy mô lớn vào khu vực phía nam sông Gianh.",
+        "Quân Nguyễn có một lần vượt sông Gianh, chiếm giữ vùng đất phía nam sông Lam (Nghệ An) mấy năm mới rút về.",
+        "Quân Trịnh yếu hơn quân Nguyễn nên không giành được thắng lợi quyết định.",
+        "Cuối cùng, quân Trịnh đánh bại hoàn toàn quân Nguyễn, thống nhất đất nước."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "explain": "Quân Trịnh mạnh hơn nhưng bất lợi vì phải điều quân đi xa, còn quân Nguyễn có hệ thống thành lũy phòng ngự kiên cố (Lũy Thầy), nên không bên nào giành được thắng lợi quyết định. Cuối cùng hai bên lấy sông Gianh làm ranh giới, chia cắt đất nước."
+    },
+    {
+      "id": 22,
+      "type": "tf",
+      "q": "Trong các ý sau, đâu là ý đúng, đâu là ý sai khi nói về Đàng Ngoài và Đàng Trong?",
+      "statements": [
+        "Ở Đàng Ngoài, Trịnh Tùng xây dựng vương phủ bên cạnh Triều đình vua Lê.",
+        "Ở Đàng Ngoài, vua Lê nắm thực quyền, chúa Trịnh chỉ có danh nghĩa.",
+        "Họ Trịnh vẫn phải dựa vào danh nghĩa vua Lê nên hình thành cục diện “vua Lê – chúa Trịnh”.",
+        "Ở Đàng Trong, con cháu họ Mạc nối nhau cầm quyền, gọi là “chúa Mạc”."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "explain": "Ở Đàng Ngoài, họ Trịnh nắm toàn quyền thống trị nhưng vẫn phải dựa vào danh nghĩa vua Lê. Ở Đàng Trong, con cháu họ Nguyễn nối nhau cầm quyền, gọi là “chúa Nguyễn”."
+    },
+    {
+      "id": 23,
+      "type": "tf",
+      "q": "Trong các ý sau, đâu là ý đúng, đâu là ý sai khi nói về hậu quả của cuộc xung đột kéo dài giữa hai tập đoàn phong kiến Trịnh, Nguyễn?",
+      "statements": [
+        "Cuộc xung đột làm suy kiệt sức người, sức của.",
+        "Đồng ruộng, xóm làng bị tàn phá, nhiều người dân vô tội bị giết hại.",
+        "Cuộc xung đột thúc đẩy sự phát triển chung của quốc gia – dân tộc.",
+        "Đàng Ngoài là vùng đất từ sông Gianh trở vào Nam."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "explain": "Cuộc xung đột làm ảnh hưởng đến sự phát triển chung của quốc gia – dân tộc. Đàng Ngoài là vùng từ sông Gianh trở ra Bắc, Đàng Trong là vùng từ sông Gianh trở vào Nam."
+    },
+    {
+      "id": 24,
+      "type": "tf",
+      "q": "Trong các ý sau, đâu là ý đúng, đâu là ý sai khi nói về thơ ca, chiến trường và việc mở rộng lãnh thổ trong thời kì xung đột?",
+      "statements": [
+        "Trong bài thơ Thương loạn, Nguyễn Bỉnh Khiêm miêu tả cảnh đồng ruộng chẳng có gì cày cấy, chiến tranh cứ nối tiếp nhau.",
+        "Câu ca dao “Khôn ngoan qua được Thanh Hà, / Dẫu rằng có cánh khó qua Lũy Thầy” nói về sự vững chắc của Lũy Thầy.",
+        "Chiến trường ác liệt của cuộc xung đột Trịnh – Nguyễn là vùng đồng bằng Bắc Bộ.",
+        "Trong thời gian xung đột Trịnh – Nguyễn, nhiều đợt di dân từ Đàng Trong ra Đàng Ngoài đã đẩy nhanh quá trình khai phá vùng đất phía Bắc."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "explain": "Trong xung đột Trịnh – Nguyễn, toàn bộ vùng Quảng Bình (nay thuộc tỉnh Quảng Trị), Hà Tĩnh trở thành chiến trường ác liệt. Nhiều đợt di dân từ Đàng Ngoài vào Đàng Trong đã đẩy nhanh quá trình khai phá vùng đất phía Nam, làm cho lãnh thổ Đại Việt được mở rộng."
+    },
+    {
+      "id": 25,
+      "type": "tf",
+      "q": "Trong các ý sau, đâu là ý đúng, đâu là ý sai khi nói về các di tích liên quan đến hai cuộc xung đột?",
+      "statements": [
+        "Di tích thành nhà Mạc (tỉnh Cao Bằng, tỉnh Lạng Sơn) gắn với cuộc xung đột Nam – Bắc triều.",
+        "Lũy Thầy còn gọi là lũy Đào Duy Từ, theo tên nhà quân sự đã chỉ huy xây dựng.",
+        "Lũy Thầy do nhà Mạc xây dựng để chống lại Nam triều.",
+        "Quảng Bình Quan thuộc hệ thống di tích thành nhà Mạc."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "explain": "Lũy Thầy (tỉnh Quảng Trị) là thành lũy kiên cố giúp chúa Nguyễn chống lại các cuộc tấn công của chúa Trịnh. Quảng Bình Quan thuộc hệ thống di tích Lũy Thầy (Hình 5.1 SGK)."
+    },
+    {
+      "id": 26,
+      "type": "tf",
+      "q": "Trong các ý sau, đâu là ý đúng, đâu là ý sai khi so sánh cuộc xung đột Nam – Bắc triều với cuộc xung đột Trịnh – Nguyễn?",
+      "statements": [
+        "Việc hình thành cục diện vua Lê – chúa Trịnh ở Đàng Ngoài và chúa Nguyễn ở Đàng Trong là hệ quả riêng của cuộc xung đột Trịnh – Nguyễn.",
+        "Vùng đất phía Nam được khai phá là hệ quả chung của cả hai cuộc xung đột.",
+        "Trao đổi buôn bán giữa các vùng gặp nhiều khó khăn chỉ xảy ra trong cuộc xung đột Trịnh – Nguyễn.",
+        "Cuộc xung đột Nam – Bắc triều (gần 60 năm) kéo dài hơn cuộc xung đột Trịnh – Nguyễn (gần nửa thế kỉ)."
+      ],
+      "answers": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "explain": "Việc khai phá vùng đất phía Nam chỉ gắn với thời kì xung đột Trịnh – Nguyễn (di dân vào Đàng Trong). Trong xung đột Nam – Bắc triều, trao đổi buôn bán giữa các vùng cũng gặp nhiều khó khăn."
+    },
+    {
+      "id": 27,
+      "type": "tf",
+      "q": "Trong các ý sau, đâu là ý đúng, đâu là ý sai khi đánh giá chung về hai cuộc xung đột Nam – Bắc triều và Trịnh – Nguyễn?",
+      "statements": [
+        "Xung đột Nam – Bắc triều là cuộc chiến giữa nhà Mạc và nhà Lê; xung đột Trịnh – Nguyễn là cuộc chiến giữa chính quyền Lê – Trịnh và họ Nguyễn.",
+        "Cả hai đều là cuộc chiến tranh giành quyền lực giữa các tập đoàn phong kiến.",
+        "Đây là những cuộc chiến tranh chống ngoại xâm, bảo vệ độc lập dân tộc.",
+        "Các cuộc xung đột này đem lại nhiều quyền lợi cho nông dân."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "explain": "Đây là các cuộc nội chiến giữa các thế lực phong kiến trong nước, không phải chống ngoại xâm. Nhân dân là những người chịu khổ cực nhất: bị bắt đi lính, đi phu, đói khổ, li tán."
+    }
+  ]
+}
