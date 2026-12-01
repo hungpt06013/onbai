@@ -173,6 +173,14 @@
     "folder": "lop8_luutru"
   },
   {
+    "id": "lop8_tx3suds",
+    "label": "TX3 SỬ Đ/S",
+    "subtitle": "Bài 5 LS",
+    "gradient": "from-fuchsia-600 to-pink-700",
+    "hoverGradient": "hover:from-fuchsia-700 hover:to-pink-800",
+    "icon": "M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+  },
+  {
     "id": "lop8_luutru",
     "type": "folder",
     "label": "LƯU TRỮ",
