@@ -184,6 +184,7 @@
     "id": "lop8_ck1tin",
     "label": "CK1 TIN",
     "subtitle": "Bài 1 – 7 Tin học",
+    "typeFilter": true,
     "gradient": "from-sky-500 to-blue-700",
     "hoverGradient": "hover:from-sky-600 hover:to-blue-800",
     "icon": "M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
@@ -192,6 +193,7 @@
     "id": "lop8_ck1congnghe",
     "label": "CK1 CÔNG NGHỆ",
     "subtitle": "Vẽ kĩ thuật, vật liệu cơ khí",
+    "typeFilter": true,
     "gradient": "from-amber-500 to-orange-700",
     "hoverGradient": "hover:from-amber-600 hover:to-orange-800",
     "icon": "M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065zM15 12a3 3 0 11-6 0 3 3 0 016 0z"
@@ -200,6 +202,7 @@
     "id": "lop8_anhrevision",
     "label": "TIẾNG ANH REVISION",
     "subtitle": "Review for the first exam",
+    "typeFilter": true,
     "gradient": "from-violet-500 to-purple-700",
     "hoverGradient": "hover:from-violet-600 hover:to-purple-800",
     "icon": "M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"
