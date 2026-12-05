@@ -163,6 +163,42 @@
       ],
       "hint": "Gợi ý cho câu điền này.",
       "explain": "Giải thích cho câu điền này. Gõ \"họng\" vẫn được tính đúng, nhưng SGK gọi là \"hầu\"."
+    },
+    {
+      "id": 12,
+      "type": "mcq",
+      "q": "12) Câu trắc nghiệm có NHIỀU đáp án cùng đúng: c là 1 mảng (đếm từ 0). Chọn 1 trong các đáp án đó là được điểm. Đáp án có thể dùng thẻ HTML như <u>gạch chân</u>.\nKhông viết giải thích kiểu \"ý A, ý B\" vì thứ tự đáp án bị xáo trộn khi làm bài.",
+      "o": [
+        "Đáp án A (đúng)",
+        "Đáp án B",
+        "Đáp án <u>C</u> (cũng đúng)",
+        "Đáp án D"
+      ],
+      "c": [0, 2]
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "q": "13) Câu điền có \"allValid\": true -> mọi đáp án trong a đều đúng NGANG NHAU (vd. tiếng Anh). Gõ đáp án phụ vẫn đúng mà không hiện \"SGK gọi là\"; nếu sai thì hiện a[0] là đáp án đúng.\nDấu nháy cong ’ được coi như dấu ' (không ảnh hưởng chấm).",
+      "a": [
+        "economize",
+        "economise"
+      ],
+      "allValid": true
+    },
+    {
+      "id": 14,
+      "type": "tf",
+      "q": "14) Câu Đúng/Sai có thể có tới 6 mệnh đề (nhãn a – f). Mỗi mệnh đề đúng được 1/6 điểm.",
+      "statements": [
+        "Mệnh đề a - Đúng.",
+        "Mệnh đề b - Sai.",
+        "Mệnh đề c - Đúng.",
+        "Mệnh đề d - Đúng.",
+        "Mệnh đề e - Sai.",
+        "Mệnh đề f - Đúng."
+      ],
+      "answers": [true, false, true, true, false, true]
     }
   ]
 }
