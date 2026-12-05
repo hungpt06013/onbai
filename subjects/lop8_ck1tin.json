@@ -1,0 +1,2417 @@
+{
+  "fullName": "CK1 Tin - Bài 1 → 7",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mcq",
+      "q": "Ý tưởng cơ bản khi Blaise Pascal sáng chế ra chiếc máy tính Pascaline là gì?",
+      "o": [
+        "Tự động hóa hoàn toàn theo chương trình.",
+        "Cơ giới hóa việc tính toán các phép tính số học.",
+        "Sử dụng bóng bán dẫn thu nhỏ kích thước.",
+        "Truyền dữ liệu không dây qua mạng."
+      ],
+      "c": 1
+    },
+    {
+      "id": 2,
+      "type": "mcq",
+      "q": "Chiếc máy tính cơ học Pascaline thực hiện được những phép tính số học nào?",
+      "o": [
+        "Phép nhân và phép chia.",
+        "Phép cộng và phép trừ.",
+        "Cả bốn phép tính cộng, trừ, nhân, chia.",
+        "Phép tính lũy thừa và khai căn."
+      ],
+      "c": 1
+    },
+    {
+      "id": 3,
+      "type": "mcq",
+      "q": "Chiếc máy tính cơ học đầu tiên của loài người có tên là gì?",
+      "o": [
+        "Pascaline.",
+        "Analytical Engine.",
+        "ENIAC.",
+        "IBM PC."
+      ],
+      "c": 0
+    },
+    {
+      "id": 4,
+      "type": "mcq",
+      "q": "Chiếc máy tính điện tử đa năng đầu tiên trên thế giới ra đời năm 1946 có tên là gì?",
+      "o": [
+        "Apple II.",
+        "ENIAC.",
+        "IBM PC.",
+        "Bull Micral."
+      ],
+      "c": 1
+    },
+    {
+      "id": 5,
+      "type": "mcq",
+      "q": "Thế hệ máy tính điện tử thứ nhất sử dụng loại linh kiện điện tử cốt lõi nào?",
+      "o": [
+        "Bóng bán dẫn.",
+        "Mạch tích hợp IC.",
+        "Đèn điện tử chân không.",
+        "Bộ vi xử lý."
+      ],
+      "c": 2
+    },
+    {
+      "id": 6,
+      "type": "mcq",
+      "q": "Thế hệ máy tính điện tử thứ hai sử dụng loại linh kiện điện tử cốt lõi nào?",
+      "o": [
+        "Đèn điện tử chân không.",
+        "Bóng bán dẫn (Transistor).",
+        "Mạch tích hợp cỡ lớn.",
+        "Bộ vi xử lý."
+      ],
+      "c": 1
+    },
+    {
+      "id": 7,
+      "type": "mcq",
+      "q": "Thế hệ máy tính điện tử thứ ba sử dụng loại linh kiện điện tử cốt lõi nào?",
+      "o": [
+        "Đèn điện tử chân không.",
+        "Bóng bán dẫn.",
+        "Mạch tích hợp (IC).",
+        "Bộ vi xử lý siêu lớn."
+      ],
+      "c": 2
+    },
+    {
+      "id": 8,
+      "type": "mcq",
+      "q": "Thế hệ máy tính điện tử thứ tư sử dụng loại linh kiện điện tử cốt lõi nào?",
+      "o": [
+        "Đèn điện tử chân không.",
+        "Bóng bán dẫn.",
+        "Mạch tích hợp cơ bản.",
+        "Mạch tích hợp cỡ rất lớn (VLSI) và bộ vi xử lý."
+      ],
+      "c": 3
+    },
+    {
+      "id": 9,
+      "type": "mcq",
+      "q": "Máy tính cá nhân (PC) bắt đầu xuất hiện và phổ biến rộng rãi từ thế hệ máy tính thứ mấy?",
+      "o": [
+        "Thế hệ thứ nhất.",
+        "Thế hệ thứ hai.",
+        "Thế hệ thứ ba.",
+        "Thế hệ thứ tư."
+      ],
+      "c": 3
+    },
+    {
+      "id": 10,
+      "type": "mcq",
+      "q": "Theo kiến trúc Von Neumann, máy tính gồm có những khối chức năng chính nào?",
+      "o": [
+        "Bộ xử lý trung tâm (CPU), bộ nhớ, thiết bị vào và thiết bị ra.",
+        "Màn hình, thân máy, chuột và bàn phím.",
+        "Bộ vi xử lý, đĩa cứng, cổng USB và nguồn điện.",
+        "Hệ điều hành, phần mềm ứng dụng, bàn phím và chuột."
+      ],
+      "c": 0
+    },
+    {
+      "id": 11,
+      "type": "mcq",
+      "q": "Nhà toán học Gottfried Leibniz đã cải tiến máy tính Pascaline bằng cách bổ sung thêm phép tính nào?",
+      "o": [
+        "Phép cộng và trừ.",
+        "Phép nhân và phép chia.",
+        "Phép lũy thừa.",
+        "Phép khai căn bậc hai."
+      ],
+      "c": 1
+    },
+    {
+      "id": 12,
+      "type": "mcq",
+      "q": "Điểm khác biệt căn bản giữa máy Pascaline của Pascal và cỗ máy Analytical Engine của Babbage là gì?",
+      "o": [
+        "Pascaline dùng điện, cỗ máy Babbage dùng hơi nước.",
+        "Pascaline chỉ cơ giới hóa phép tính, cỗ máy Babbage tự động hóa theo chương trình.",
+        "Pascaline có màn hình, cỗ máy Babbage dùng bìa đục lỗ.",
+        "Pascaline dùng vi xử lý, cỗ máy Babbage dùng bánh răng."
+      ],
+      "c": 1
+    },
+    {
+      "id": 13,
+      "type": "mcq",
+      "q": "Ưu điểm vượt trội của bóng bán dẫn (thế hệ 2) so với đèn điện tử chân không (thế hệ 1) là gì?",
+      "o": [
+        "Kích thước nhỏ hơn nhiều, tiêu thụ ít điện năng, phát nhiệt ít và tin cậy hơn.",
+        "Giá thành đắt hơn và cấu tạo cồng kềnh hơn.",
+        "Chỉ tính được phép cộng trừ đơn giản.",
+        "Tốc độ xử lý chậm hơn nhưng lưu trữ nhiều hơn."
+      ],
+      "c": 0
+    },
+    {
+      "id": 14,
+      "type": "mcq",
+      "q": "Ở thế hệ máy tính nào chưa có sự xuất hiện của máy tính cá nhân (PC)?",
+      "o": [
+        "Thế hệ thứ tư.",
+        "Thế hệ thứ năm.",
+        "Thế hệ 3 và 4.",
+        "Thế hệ thứ nhất, thứ hai và thứ ba."
+      ],
+      "c": 3
+    },
+    {
+      "id": 15,
+      "type": "mcq",
+      "q": "Vì sao ở thế hệ thứ tư máy tính cá nhân lại trở nên phổ biến trong các gia đình và trường học?",
+      "o": [
+        "Nhờ bộ vi xử lý giúp thu nhỏ kích thước và giảm mạnh giá thành sản xuất.",
+        "Nhờ được chính phủ cấp miễn phí hoàn toàn.",
+        "Do máy tính không cần dùng nguồn điện.",
+        "Do các thế hệ trước bị cấm sử dụng."
+      ],
+      "c": 0
+    },
+    {
+      "id": 16,
+      "type": "mcq",
+      "q": "Hai dòng máy tính cá nhân tiêu biểu tạo nên bước ngoặt thương mại bùng nổ ở thế hệ thứ tư là gì?",
+      "o": [
+        "ENIAC và EDVAC.",
+        "IBM 7090 và Minsk 22.",
+        "Apple II và IBM PC.",
+        "IBM System/360 và Cray-1."
+      ],
+      "c": 2
+    },
+    {
+      "id": 17,
+      "type": "mcq",
+      "q": "Đặc trưng nổi bật của máy tính điện tử thế hệ thứ năm là gì?",
+      "o": [
+        "Sử dụng đèn điện tử chân không công suất lớn.",
+        "Thực hiện tính toán thủ công bằng tay quay.",
+        "Xử lý song song, mạch siêu lớn (ULSI) và ứng dụng trí tuệ nhân tạo (AI).",
+        "Chỉ xử lý các bài toán số học đơn giản."
+      ],
+      "c": 2
+    },
+    {
+      "id": 18,
+      "type": "mcq",
+      "q": "Máy tính thu nhỏ kích thước đến mức như điện thoại thông minh mang lại ưu điểm gì lớn nhất?",
+      "o": [
+        "Tiện lợi, có tính cơ động cao, kết nối toàn cầu và hỗ trợ đa chức năng mọi lúc mọi nơi.",
+        "Thay thế hoàn toàn mọi hoạt động ăn uống của con người.",
+        "Tiêu thụ nhiều điện năng hơn máy tính bàn.",
+        "Chỉ dùng để xem giờ."
+      ],
+      "c": 0
+    },
+    {
+      "id": 19,
+      "type": "mcq",
+      "q": "Sự phát triển của các công cụ giao tiếp người - máy tính hiện đại thể hiện qua đặc điểm nào?",
+      "o": [
+        "Chỉ nhận lệnh từ bàn phím chữ thô sơ.",
+        "Bắt buộc người dùng phải đục lỗ trên bìa cứng.",
+        "Nhận dạng giọng nói, khuôn mặt và điều khiển bằng cử chỉ, màn hình cảm ứng.",
+        "Chỉ giao tiếp thông qua tín hiệu đèn báo sáng tối."
+      ],
+      "c": 2
+    },
+    {
+      "id": 20,
+      "type": "mcq",
+      "q": "Nhận định nào sau đây là ĐÚNG khi so sánh sự tiến hóa của máy tính từ xưa đến nay?",
+      "o": [
+        "Kích thước ngày càng lớn hơn, tiêu thụ nhiều điện hơn.",
+        "Kích thước ngày càng nhỏ gọn, tốc độ nhanh hơn, dung lượng lớn hơn và giá thành hợp lý hơn.",
+        "Độ tin cậy giảm dần theo thời gian, tốc độ nhanh hơn.",
+        "Càng hiện đại máy tính càng khó sử dụng hơn nhưng giá thành hợp lý hơn."
+      ],
+      "c": 1
+    },
+    {
+      "id": 21,
+      "type": "mcq",
+      "q": "Trợ lý ảo nhận diện giọng nói (như Siri, Google Assistant) được tích hợp trong điện thoại minh họa cho sự phát triển của lĩnh vực nào?",
+      "o": [
+        "Cơ giới hóa bánh răng cơ học.",
+        "Công nghệ đèn điện tử chân không.",
+        "Trí tuệ nhân tạo (AI) trong máy tính thế hệ mới.",
+        "Mạng dây dẫn cơ học."
+      ],
+      "c": 2
+    },
+    {
+      "id": 22,
+      "type": "mcq",
+      "q": "Sự thay đổi sâu sắc nhất mà máy tính đem lại cho nền kinh tế toàn cầu là gì?",
+      "o": [
+        "Loại bỏ hoàn toàn sự tồn tại của tiền mặt và hàng hóa.",
+        "Tự động hóa sản xuất, thúc đẩy thương mại điện tử và dịch vụ số xuyên biên giới.",
+        "Mọi người đều ngừng lao động để máy tính làm việc.",
+        "Đóng cửa toàn bộ các nhà máy truyền thống."
+      ],
+      "c": 1
+    },
+    {
+      "id": 23,
+      "type": "mcq",
+      "q": "Thông tin số trong môi trường số có thể được thể hiện dưới những dạng nào?",
+      "o": [
+        "Chỉ ở dạng văn bản chữ viết thuần túy.",
+        "Chỉ ở dạng âm thanh và hình ảnh.",
+        "Đa dạng gồm văn bản, hình ảnh, âm thanh, video và số liệu.",
+        "Chỉ lưu trữ được trên giấy in."
+      ],
+      "c": 2
+    },
+    {
+      "id": 24,
+      "type": "mcq",
+      "q": "Đâu là một trong những đặc điểm nổi bật của thông tin số?",
+      "o": [
+        "Rất khó sao chép và chia sẻ.",
+        "Có thể lưu trữ với dung lượng khổng lồ trên thiết bị nhỏ gọn.",
+        "Tốc độ lan truyền rất chậm chạp.",
+        "Luôn luôn biến mất hoàn toàn sau 24 giờ."
+      ],
+      "c": 1
+    },
+    {
+      "id": 25,
+      "type": "mcq",
+      "q": "Thông tin số sau khi được đăng tải công khai lên mạng xã hội có đặc điểm gì về tính tồn tại?",
+      "o": [
+        "Tự động biến mất sau 1 tuần.",
+        "Rất khó bị xóa bỏ hoàn toàn vì dấu vết số và bản lưu máy chủ.",
+        "Dễ dàng thu hồi triệt để trong vài giây.",
+        "Không ai có thể xem lại được."
+      ],
+      "c": 1
+    },
+    {
+      "id": 26,
+      "type": "mcq",
+      "q": "Nguồn lưu trữ và chia sẻ thông tin số khổng lồ, phổ biến nhất hiện nay là gì?",
+      "o": [
+        "Băng cát-xét cũ.",
+        "Đĩa mềm.",
+        "Mạng Internet và dịch vụ lưu trữ đám mây.",
+        "Thư viện sách giấy truyền thống."
+      ],
+      "c": 2
+    },
+    {
+      "id": 27,
+      "type": "mcq",
+      "q": "Thời điểm đăng tải thông tin có ý nghĩa gì khi đánh giá độ tin cậy?",
+      "o": [
+        "Để biết trang web thành lập năm nào.",
+        "Để đánh giá tính cập nhật, tránh dùng thông tin đã lỗi thời.",
+        "Không có ý nghĩa gì đối với chất lượng tin.",
+        "Để xác định tốc độ đường truyền mạng."
+      ],
+      "c": 1
+    },
+    {
+      "id": 28,
+      "type": "mcq",
+      "q": "Thông tin số có thể được nhân bản và chia sẻ với chi phí như thế nào?",
+      "o": [
+        "Cực kỳ đắt đỏ và tốn kém vật liệu.",
+        "Rất nhanh chóng và chi phí gần như bằng không.",
+        "Bắt buộc phải sao chép qua đĩa than.",
+        "Cần hàng tuần để hoàn thành một bản sao."
+      ],
+      "c": 1
+    },
+    {
+      "id": 29,
+      "type": "mcq",
+      "q": "Thiết bị nào sau đây KHÔNG PHẢI là vật mang thông tin số?",
+      "o": [
+        "Thẻ nhớ micro SD.",
+        "Ổ đĩa cứng SSD.",
+        "USB flash drive.",
+        "Bảng đá khắc chữ cổ."
+      ],
+      "c": 3
+    },
+    {
+      "id": 30,
+      "type": "mcq",
+      "q": "Khi tiếp nhận thông tin trên mạng, độ tin cậy của các nguồn thông tin là:",
+      "o": [
+        "Hoàn toàn giống nhau tuyệt đối.",
+        "Rất khác nhau, có nguồn chính xác và có nguồn sai lệch.",
+        "Nguồn nào có ảnh chụp cũng đều đúng 100%.",
+        "Nguồn nào nhiều chữ cũng đều đáng tin."
+      ],
+      "c": 1
+    },
+    {
+      "id": 31,
+      "type": "mcq",
+      "q": "Vì sao thông tin số lại có khả năng lan truyền cực nhanh trên phạm vi toàn cầu?",
+      "o": [
+        "Nhờ hạ tầng mạng Internet kết nối toàn cầu và các nền tảng truyền thông số.",
+        "Do thông tin số tự phát sóng vô tuyến không cần mạng.",
+        "Do người dùng phải gửi thư tay đến từng nơi.",
+        "Do mỗi máy tính tự in ra giấy hàng loạt."
+      ],
+      "c": 0
+    },
+    {
+      "id": 32,
+      "type": "mcq",
+      "q": "Giải thích vì sao người dùng nhấn nút ‘Xóa bài’ trên trang cá nhân nhưng thông tin vẫn có nguy cơ tồn tại?",
+      "o": [
+        "Vì nút xóa trên mạng chỉ là hình vẽ tượng trưng.",
+        "Vì bài viết có thể đã bị người khác tải về, chụp màn hình hoặc lưu trên máy chủ dịch vụ.",
+        "Vì máy tính không bao giờ xóa được dữ liệu.",
+        "Do nhà mạng bắt buộc giữ lại."
+      ],
+      "c": 1
+    },
+    {
+      "id": 33,
+      "type": "mcq",
+      "q": "Vì sao một bài viết có hàng chục nghìn lượt Thích (Like) và Chia sẻ (Share) chưa chắc đã là nguồn tin tin cậy?",
+      "o": [
+        "Lượt tương tác có thể bị thao túng bởi tài khoản ảo hoặc nội dung giật gân, sai sự thật.",
+        "Mạng xã hội chỉ cho phép chia sẻ tin sai.",
+        "Càng nhiều người đọc thì thông tin càng sai.",
+        "Vì lượt like chỉ dành cho bài viết bán hàng."
+      ],
+      "c": 0
+    },
+    {
+      "id": 34,
+      "type": "mcq",
+      "q": "Việc sử dụng thông tin không đáng tin cậy có thể dẫn đến hậu quả nghiêm trọng nào?",
+      "o": [
+        "Máy tính chạy nhanh hơn bình thường.",
+        "Đưa ra quyết định sai lầm, thiệt hại về tài chính, sức khỏe và vi phạm pháp luật.",
+        "Tự động tăng dung lượng bộ nhớ máy tính.",
+        "Không gây bất kỳ ảnh hưởng nào."
+      ],
+      "c": 1
+    },
+    {
+      "id": 35,
+      "type": "mcq",
+      "q": "Nguồn thông tin nào sau đây đáng tin cậy nhất khi cần tìm hiểu về lịch thi học kỳ của trường?",
+      "o": [
+        "Nhóm chat không chính thức của học sinh trường khác.",
+        "Thông báo chính thức trên website hoặc sổ liên lạc điện tử của nhà trường.",
+        "Lời đồn miệng ngoài cổng trường.",
+        "Trang cá nhân của một người lạ trên mạng."
+      ],
+      "c": 1
+    },
+    {
+      "id": 36,
+      "type": "mcq",
+      "q": "Khi đọc một bài viết trên mạng, điều nào sau đây là dấu hiệu của bài viết KÉM TIN CẬY?",
+      "o": [
+        "Có tên tác giả và trích dẫn nghiên cứu khoa học rõ ràng.",
+        "Tiêu đề giật gân, dùng từ ngữ khẳng định thần kỳ nhưng không có căn cứ kiểm chứng.",
+        "Đăng trên cổng thông tin có đuôi tên miền .gov.vn.",
+        "Số liệu thống kê có nguồn từ Tổng cục Thống kê."
+      ],
+      "c": 1
+    },
+    {
+      "id": 37,
+      "type": "mcq",
+      "q": "Tầm quan trọng của việc biết khai thác nguồn thông tin đáng tin cậy trong học tập là gì?",
+      "o": [
+        "Giúp tiếp thu kiến thức chuẩn xác, nâng cao kết quả học tập và rèn luyện tư duy khoa học.",
+        "Giúp làm bài tập mà không cần suy nghĩ.",
+        "Giúp chép nguyên văn bài làm của người khác mà không bị phát hiện.",
+        "Giúp hoàn thành bài nhanh mà không cần đọc nội dung."
+      ],
+      "c": 0
+    },
+    {
+      "id": 38,
+      "type": "mcq",
+      "q": "Khái niệm ‘Dấu vết số’ (Digital Footprint) trong môi trường số ám chỉ điều gì?",
+      "o": [
+        "Dấu vân tay để lại trên màn hình cảm ứng.",
+        "Lịch sử hoạt động, bài đăng và dữ liệu người dùng để lại khi tham gia môi trường mạng.",
+        "Kích thước vật lý của tệp tin lưu trên máy.",
+        "Dây cáp mạng nối vào máy tính."
+      ],
+      "c": 1
+    },
+    {
+      "id": 39,
+      "type": "mcq",
+      "q": "Một bài đăng quảng cáo loại sữa bột giúp tăng 10cm chiều cao trong 1 tuần, em nên nhận định như thế nào?",
+      "o": [
+        "Hoàn toàn tin tưởng vì có ảnh chụp sản phẩm đẹp mắt.",
+        "Hoài nghi và không tin vì đây là tuyên bố phi khoa học, thiếu kiểm chứng y tế.",
+        "Mua dùng thử ngay lập tức.",
+        "Khuyên tất cả bạn bè trong lớp cùng mua."
+      ],
+      "c": 1
+    },
+    {
+      "id": 40,
+      "type": "mcq",
+      "q": "Khi phát hiện một người quen chia sẻ tin giả về an toàn thực phẩm lên nhóm liên lạc, cách ứng xử phù hợp là gì?",
+      "o": [
+        "Mắng chửi người đó công khai trong nhóm.",
+        "Nhắn tin riêng lịch sự chỉ ra nguồn tin chính thống đính chính để bạn gỡ bài viết.",
+        "Bấm chia sẻ tiếp bài viết đó.",
+        "Báo công an bắt giữ ngay lập tức."
+      ],
+      "c": 1
+    },
+    {
+      "id": 41,
+      "type": "mcq",
+      "q": "Thao tác nào sau đây giúp học sinh lưu trữ thông tin số phục vụ học tập một cách an toàn và lâu dài?",
+      "o": [
+        "Chỉ lưu vào bộ nhớ tạm của trình duyệt web.",
+        "Phân loại theo thư mục khoa học trên máy tính và sao lưu định kỳ lên ổ đĩa đám mây.",
+        "Viết lại ra mẩu giấy nháp rồi xóa tệp trên máy.",
+        "Chụp ảnh màn hình lưu tạm trong ứng dụng chat."
+      ],
+      "c": 1
+    },
+    {
+      "id": 42,
+      "type": "mcq",
+      "q": "Nhận định nào sau đây là hành vi VĂN MINH khi sử dụng thông tin số?",
+      "o": [
+        "Tải ảnh của người khác về cắt ghép làm ảnh đại diện của mình.",
+        "Kiểm chứng tính xác thực trước khi chia sẻ và ghi rõ nguồn tác giả khi trích dẫn.",
+        "Chia sẻ lại mọi thông tin giật gân miễn là có nhiều người xem.",
+        "Tự do sao chép nội dung bài luận của bạn gửi thầy cô."
+      ],
+      "c": 1
+    },
+    {
+      "id": 43,
+      "type": "mcq",
+      "q": "Khi đăng ảnh kỷ niệm chuyến đi tham quan của lớp lên mạng, việc làm nào sau đây thể hiện trách nhiệm bảo vệ thông tin?",
+      "o": [
+        "Gắn thẻ vị trí nhà riêng của tất cả các bạn trong ảnh.",
+        "Xin phép ý kiến các bạn có mặt trong ảnh trước khi đăng công khai.",
+        "Chia sẻ công khai số điện thoại của trưởng đoàn.",
+        "Đăng tải mọi hình ảnh kể cả lúc bạn sơ ý khó coi."
+      ],
+      "c": 1
+    },
+    {
+      "id": 44,
+      "type": "mcq",
+      "q": "Để tìm kiếm CHÍNH XÁC NGUYÊN VĂN một cụm từ trên máy tìm kiếm Google, em cần đặt cụm từ đó trong cặp ký tự nào?",
+      "o": [
+        "Cặp dấu ngoặc đơn ( ).",
+        "Cặp dấu ngoặc vuông [ ].",
+        "Cặp dấu ngoặc kép \" \".",
+        "Cặp dấu nháy đơn ‘ ‘."
+      ],
+      "c": 2
+    },
+    {
+      "id": 45,
+      "type": "mcq",
+      "q": "Khi trích dẫn tài liệu tham khảo từ một trang web, thông tin nào sau đây là BẮT BUỘC phải ghi?",
+      "o": [
+        "Địa chỉ nhà của tác giả.",
+        "Tên tác giả, tên bài viết, đường dẫn URL và thời gian truy cập.",
+        "Số điện thoại của ban quản trị mạng.",
+        "Cấu hình máy tính của người đọc."
+      ],
+      "c": 1
+    },
+    {
+      "id": 46,
+      "type": "mcq",
+      "q": "Đoạn văn ngắn hiển thị ngay phía dưới tiêu đề của mỗi kết quả tìm kiếm trên Google được gọi là gì?",
+      "o": [
+        "Thanh địa chỉ.",
+        "Đoạn trích ngắn (Snippet).",
+        "Tên miền trang web.",
+        "Nhãn dữ liệu."
+      ],
+      "c": 1
+    },
+    {
+      "id": 47,
+      "type": "mcq",
+      "q": "Để tìm kiếm bài trình chiếu PowerPoint về chủ đề Năng lượng mặt trời, từ khóa tìm kiếm tối ưu là:",
+      "o": [
+        "năng lượng mặt trời ppt",
+        "\"năng lượng mặt trời\" filetype:pptx",
+        "làm bài thuyết trình năng lượng",
+        "tìm tệp slide năng lượng"
+      ],
+      "c": 1
+    },
+    {
+      "id": 48,
+      "type": "mcq",
+      "q": "Việc phân loại và lưu trữ các tệp tài liệu tìm được vào các thư mục riêng biệt theo từng môn học nhằm mục đích gì?",
+      "o": [
+        "Làm tăng dung lượng ổ cứng.",
+        "Giúp quản lý dữ liệu khoa học, dễ dàng tìm kiếm và sử dụng lại khi cần.",
+        "Khóa tệp không cho người khác xem.",
+        "Tự động xóa tệp sau khi học xong."
+      ],
+      "c": 1
+    },
+    {
+      "id": 49,
+      "type": "mcq",
+      "q": "Trong bài thuyết trình, tại sao chỉ ghi chú thích ‘Nguồn: Google’ là SAI quy định học thuật?",
+      "o": [
+        "Vì Google chỉ là cỗ máy tìm kiếm trung gian, không phải là tác giả sáng tạo ra nội dung thông tin.",
+        "Vì Google không cho phép nhắc tên trang web của họ.",
+        "Vì Google là trang web trả phí.",
+        "Vì bắt buộc phải ghi tên người tìm kiếm."
+      ],
+      "c": 0
+    },
+    {
+      "id": 50,
+      "type": "mcq",
+      "q": "Vì sao khi trích dẫn nguồn tài liệu từ Internet, chúng ta bắt buộc phải ghi rõ ‘Thời gian truy cập’?",
+      "o": [
+        "Để người đọc biết người viết thức khuya hay dậy sớm.",
+        "Vì nội dung trên các trang web có thể bị chỉnh sửa, cập nhật hoặc gỡ bỏ theo thời gian.",
+        "Để máy tính tự động đếm ngày lưu trữ tài liệu.",
+        "Vì đây là quy định của nhà cung cấp mạng."
+      ],
+      "c": 1
+    },
+    {
+      "id": 51,
+      "type": "mcq",
+      "q": "Khi tìm kiếm tài liệu học tập, các trang web có tên miền ‘.edu.vn’ thường có ưu thế gì so với các diễn đàn giải trí?",
+      "o": [
+        "Tốc độ tải về luôn nhanh gấp mười lần.",
+        "Thông tin học thuật mang tính sư phạm, có thẩm định và độ tin cậy cao.",
+        "Có nhiều trò chơi điện tử hơn.",
+        "Luôn có nhạc nền tự động phát."
+      ],
+      "c": 1
+    },
+    {
+      "id": 52,
+      "type": "mcq",
+      "q": "Việc tóm tắt thông tin từ nhiều nguồn tìm kiếm khác nhau thành một sơ đồ tư duy giúp học sinh điều gì?",
+      "o": [
+        "Hiểu sâu bản chất vấn đề, hệ thống hóa kiến thức và ghi nhớ lâu hơn.",
+        "Giảm bớt số lượng bài tập về nhà.",
+        "Tránh phải nộp bài cho thầy cô.",
+        "Tự động hoàn thành bài thi học kỳ."
+      ],
+      "c": 0
+    },
+    {
+      "id": 53,
+      "type": "mcq",
+      "q": "Thao tác ‘Bookmark’ (Đánh dấu trang) trên trình duyệt web có tác dụng gì?",
+      "o": [
+        "Khóa trang web không cho người khác truy cập.",
+        "Lưu lại địa chỉ các trang web hay và hữu ích để mở lại nhanh chóng sau này.",
+        "In trang web đó ra giấy.",
+        "Tự động gửi trang web qua email."
+      ],
+      "c": 1
+    },
+    {
+      "id": 54,
+      "type": "mcq",
+      "q": "Khi tạo trang slide cuối cùng của bài thuyết trình, bạn Tuấn chỉ ghi: ‘Nguồn: Internet’. Em sẽ góp ý bạn sửa lại như thế nào?",
+      "o": [
+        "Để nguyên vì ghi như vậy là đủ ngắn gọn.",
+        "Liệt kê cụ thể tên bài viết, tên tác giả, link bài viết và ngày truy cập thông tin.",
+        "Xóa luôn trang đó không cần ghi nguồn.",
+        "Đổi thành ‘Nguồn: Máy tính của tôi’."
+      ],
+      "c": 1
+    },
+    {
+      "id": 55,
+      "type": "mcq",
+      "q": "Để tìm kiếm định nghĩa chính xác thuật ngữ ‘Trí tuệ nhân tạo’ mà không lẫn với các tin tức sự kiện giải trí, từ khóa nào tốt nhất?",
+      "o": [
+        "tin tức mới về trí tuệ nhân tạo hôm nay",
+        "\"khái niệm trí tuệ nhân tạo\" filetype:pdf",
+        "trí tuệ nhân tạo",
+        "AI thông minh như thế nào"
+      ],
+      "c": 1
+    },
+    {
+      "id": 56,
+      "type": "mcq",
+      "q": "Trong quá trình tìm kiếm tư liệu về lịch sử địa phương, bạn Hùng thấy số liệu giữa 2 trang web khác nhau. Hùng nên làm gì?",
+      "o": [
+        "Chọn đại số liệu ở trang web đầu tiên hiện lên.",
+        "Tra cứu thêm từ các nguồn chính thống như Cổng thông tin UBND tỉnh hoặc sách Lịch sử địa phương.",
+        "Tự bịa ra một con số trung bình cộng.",
+        "Bỏ cuộc không làm bài thuyết trình nữa."
+      ],
+      "c": 1
+    },
+    {
+      "id": 57,
+      "type": "mcq",
+      "q": "Để tìm một bức ảnh phong cảnh Vịnh Hạ Long chất lượng cao làm hình nền slide bài giảng, thao tác đúng là:",
+      "o": [
+        "Tìm kiếm trên Google, chọn bừa ảnh đầu tiên kích thước nhỏ.",
+        "Vào Google Images -&gt; Công cụ (Tools) -&gt; Kích thước (Size) -&gt; Chọn ‘Lớn’ (Large).",
+        "Chụp lại màn hình video độ nét thấp.",
+        "Tải ảnh từ tin nhắn chất lượng thấp."
+      ],
+      "c": 1
+    },
+    {
+      "id": 58,
+      "type": "mcq",
+      "q": "Đánh giá rủi ro lớn nhất khi học sinh tải các tệp tài liệu trôi nổi trên các trang web chia sẻ tệp không rõ nguồn gốc:",
+      "o": [
+        "Tệp tin chỉ có chữ mà không có hình vẽ.",
+        "Máy tính có nguy cơ cao bị lây nhiễm mã độc, virus hoặc bị đánh cắp thông tin tài khoản cá nhân.",
+        "Làm chuột máy tính bị mòn nhanh hơn.",
+        "Màn hình máy tính tự động tăng độ sáng."
+      ],
+      "c": 1
+    },
+    {
+      "id": 59,
+      "type": "mcq",
+      "q": "Thông tin nào sau đây thuộc danh mục thông tin cá nhân riêng tư cần được bảo mật cẩn thận?",
+      "o": [
+        "Tên thủ đô của nước Việt Nam.",
+        "Mật khẩu tài khoản, số Căn cước công dân và tin nhắn cá nhân.",
+        "Thời khóa biểu chung của cả trường.",
+        "Danh bạ điện thoại công cộng của bệnh viện."
+      ],
+      "c": 1
+    },
+    {
+      "id": 60,
+      "type": "mcq",
+      "q": "Hành vi nào sau đây là biểu hiện vi phạm bản quyền phần mềm máy tính?",
+      "o": [
+        "Mua bản quyền sử dụng phần mềm chính hãng.",
+        "Tải và cài đặt phần mềm bẻ khóa (crack) từ các trang web lậu.",
+        "Sử dụng phần mềm nguồn mở theo giấy phép GNU/GPL.",
+        "Sử dụng phần mềm dùng thử hợp pháp do nhà phát hành cung cấp."
+      ],
+      "c": 1
+    },
+    {
+      "id": 61,
+      "type": "mcq",
+      "q": "Hành động nào sau đây là vi phạm quyền riêng tư của người khác trong môi trường số?",
+      "o": [
+        "Tự ý đọc trộm tin nhắn cá nhân trên điện thoại của bạn khi bạn đi vắng.",
+        "Gửi tin nhắn chúc mừng sinh nhật bạn.",
+        "Chia sẻ bài giảng công khai của thầy cô lên nhóm học tập.",
+        "Đọc thông báo trên bảng tin của trường."
+      ],
+      "c": 0
+    },
+    {
+      "id": 62,
+      "type": "mcq",
+      "q": "Hành vi phát trực tiếp (livestream) một bộ phim đang chiếu tại rạp chiếu phim lên mạng xã hội là hành vi gì?",
+      "o": [
+        "Chia sẻ trải nghiệm cá nhân hoàn toàn hợp pháp.",
+        "Hành vi vi phạm nghiêm trọng Luật Sở hữu trí tuệ và có thể bị xử lý hình sự.",
+        "Hành vi giúp quảng bá phim miễn phí cho rạp chiếu.",
+        "Hành động được các nhà làm phim khuyến khích."
+      ],
+      "c": 1
+    },
+    {
+      "id": 63,
+      "type": "mcq",
+      "q": "Việc tự ý chụp ảnh điểm số kém của bạn cùng bàn rồi đăng lên mạng xã hội để trêu đùa là biểu hiện:",
+      "o": [
+        "Hành vi vui vẻ bình thường giữa bạn bè.",
+        "Vi phạm quyền riêng tư cá nhân và thiếu văn hóa ứng xử trong môi trường số.",
+        "Giúp bạn có thêm động lực học tập.",
+        "Được pháp luật khuyến khích."
+      ],
+      "c": 1
+    },
+    {
+      "id": 64,
+      "type": "mcq",
+      "q": "Sản phẩm số do học sinh tự tạo ra (như bài văn, bức tranh vẽ, video ngắn) có thuộc quyền sở hữu của học sinh đó không?",
+      "o": [
+        "Có, học sinh là tác giả và có quyền tác giả đối với sản phẩm do mình sáng tạo ra.",
+        "Không, vì học sinh chưa đủ 18 tuổi.",
+        "Thuộc sở hữu của công ty sản xuất máy tính.",
+        "Thuộc sở hữu chung của toàn bộ người dùng mạng."
+      ],
+      "c": 0
+    },
+    {
+      "id": 65,
+      "type": "mcq",
+      "q": "Việc sao chép bài văn đạt giải của người khác rồi sửa tên tác giả thành tên mình được gọi là hành vi gì?",
+      "o": [
+        "Học tập tham khảo hợp pháp.",
+        "Đạo văn (xâm phạm bản quyền tác giả).",
+        "Phát triển ý tưởng khoa học.",
+        "Kỹ năng tổng hợp thông tin."
+      ],
+      "c": 1
+    },
+    {
+      "id": 66,
+      "type": "mcq",
+      "q": "Khi sử dụng máy tính công cộng ở trường hoặc thư viện, thao tác bắt buộc trước khi rời đi là gì?",
+      "o": [
+        "Tắt màn hình máy tính.",
+        "Đăng xuất hoàn toàn các tài khoản cá nhân và xóa lịch sử duyệt web nếu cần.",
+        "Để nguyên trạng thái đăng nhập cho người sau dùng tiếp.",
+        "Tháo rời chuột máy tính."
+      ],
+      "c": 1
+    },
+    {
+      "id": 67,
+      "type": "mcq",
+      "q": "Vì sao người dùng KHÔNG NÊN công khai số điện thoại, địa chỉ nhà riêng và số Căn cước công dân lên mạng xã hội?",
+      "o": [
+        "Tránh nguy cơ bị kẻ xấu lợi dụng để lừa đảo tài chính, làm phiền hoặc đánh cắp danh tính.",
+        "Vì làm vậy sẽ khiến trang cá nhân bị giảm tương tác.",
+        "Vì mạng xã hội sẽ tính thêm phí lưu trữ.",
+        "Vì máy tính sẽ tự động khóa tài khoản."
+      ],
+      "c": 0
+    },
+    {
+      "id": 68,
+      "type": "mcq",
+      "q": "Phân biệt sự khác nhau giữa ‘Trích dẫn hợp pháp có ghi nguồn’ và ‘Hành vi đạo văn’:",
+      "o": [
+        "Trích dẫn hợp pháp ghi rõ tác giả, nguồn gốc và chỉ dùng một phần nhỏ; đạo văn là sao chép nhận làm của mình.",
+        "Trích dẫn hợp pháp là sao chép toàn bộ không cần xin phép.",
+        "Đạo văn là hành vi được khuyến khích trong nghiên cứu.",
+        "Cả hai hành vi đều là vi phạm pháp luật."
+      ],
+      "c": 0
+    },
+    {
+      "id": 69,
+      "type": "mcq",
+      "q": "Tại sao hành vi chia sẻ hình ảnh chế giễu bạn bè trên mạng xã hội lại gây hậu quả nghiêm trọng hơn trêu chọc ngoài đời?",
+      "o": [
+        "Vì trên mạng thông tin lan truyền cực nhanh, diện rộng và khó xóa bỏ hoàn toàn, gây tổn thương tâm lý lâu dài cho nạn nhân.",
+        "Vì trên mạng mọi người không nhìn thấy mặt nhau.",
+        "Vì mạng xã hội có thể tự động phạt tiền học sinh.",
+        "Không có hậu quả nào nghiêm trọng."
+      ],
+      "c": 0
+    },
+    {
+      "id": 70,
+      "type": "mcq",
+      "q": "Việc tôn trọng bản quyền sản phẩm số mang lại lợi ích gì cho xã hội?",
+      "o": [
+        "Khuyến khích sự đổi mới sáng tạo, bảo vệ lợi ích chính đáng của tác giả và xây dựng xã hội số văn minh.",
+        "Giúp các công ty phần mềm độc quyền tăng giá sản phẩm.",
+        "Khiến học sinh không thể tiếp cận kiến thức mới.",
+        "Làm giảm tốc độ phát triển công nghệ."
+      ],
+      "c": 0
+    },
+    {
+      "id": 71,
+      "type": "mcq",
+      "q": "Tại sao việc cắt bỏ phần chữ ký bản quyền (Watermark) trên ảnh của nhiếp ảnh gia để sử dụng lại là vi phạm pháp luật?",
+      "o": [
+        "Vì đây là hành vi cố tình xóa bỏ thông tin quản lý quyền tác giả và mạo danh quyền sở hữu tác phẩm.",
+        "Vì làm cho bức ảnh nhẹ hơn.",
+        "Vì bức ảnh không còn đẹp mắt nữa.",
+        "Vì máy tính sẽ báo lỗi hiển thị."
+      ],
+      "c": 0
+    },
+    {
+      "id": 72,
+      "type": "mcq",
+      "q": "Nguyên tắc cốt lõi của ‘Văn hóa ứng xử trong môi trường số’ là gì?",
+      "o": [
+        "Tôn trọng người khác, bảo vệ quyền riêng tư, trung thực, lịch sự và tuân thủ các quy định pháp luật.",
+        "Tự do bình luận bất kỳ điều gì vì có tính ẩn danh.",
+        "Chỉ cần bảo vệ bản thân, không cần quan tâm đến người khác.",
+        "Cố gắng bẻ khóa các phần mềm đắt tiền chia sẻ cho mọi người."
+      ],
+      "c": 0
+    },
+    {
+      "id": 73,
+      "type": "mcq",
+      "q": "Khi tạo lập một sản phẩm số (video, bài thuyết trình, trang web), học sinh cần bảo đảm điều gì?",
+      "o": [
+        "Bảo đảm tính trung thực, có tính văn hóa, tôn trọng bản quyền tư liệu và không vi phạm pháp luật.",
+        "Càng chèn nhiều hình ảnh giật gân, câu like càng tốt.",
+        "Sử dụng càng nhiều tài liệu không rõ nguồn gốc càng tốt.",
+        "Không cần tuân thủ bất kỳ quy tắc nào."
+      ],
+      "c": 0
+    },
+    {
+      "id": 74,
+      "type": "mcq",
+      "q": "Tại sao không nên chia sẻ lại một bức ảnh có nội dung bạo lực học đường lên trang cá nhân?",
+      "o": [
+        "Vì hành động này tiếp tay lan truyền nội dung tiêu cực, làm trầm trọng thêm tổn thương cho nạn nhân và vi phạm quy chuẩn cộng đồng.",
+        "Vì làm vậy sẽ tốn dung lượng điện thoại.",
+        "Vì bạn bè sẽ không thích xem.",
+        "Vì bức ảnh sẽ tự động biến mất."
+      ],
+      "c": 0
+    },
+    {
+      "id": 75,
+      "type": "mcq",
+      "q": "Bạn cùng bàn vô tình để quên tài khoản mạng xã hội trên máy tính phòng thực hành của trường. Em nên xử lý như thế nào?",
+      "o": [
+        "Vào xem trộm tin nhắn riêng tư của bạn.",
+        "Đăng một dòng trạng thái trêu đùa lên trang cá nhân của bạn.",
+        "Nhắc bạn và nhấp nút đăng xuất tài khoản giúp bạn ngay lập tức.",
+        "Đổi mật khẩu tài khoản của bạn để trêu chọc."
+      ],
+      "c": 2
+    },
+    {
+      "id": 76,
+      "type": "mcq",
+      "q": "Bạn Hùng chụp lén cảnh bạn Nam đang ngủ gật trong lớp và định đăng lên mạng xã hội để ‘mua vui’. Em sẽ khuyên Hùng điều gì?",
+      "o": [
+        "Khuyên Hùng chỉnh sửa thêm hiệu ứng hài hước rồi hãy đăng.",
+        "Khuyên Hùng không được đăng vì hành động đó xâm phạm quyền riêng tư và có thể làm tổn thương bạn Nam.",
+        "Cổ vũ Hùng đăng ngay để kiếm nhiều like.",
+        "Xin Hùng gửi bức ảnh cho nhóm khác xem trước."
+      ],
+      "c": 1
+    },
+    {
+      "id": 77,
+      "type": "mcq",
+      "q": "Khi tham quan một di tích lịch sử có gắn biển ‘Cấm quay phim, chụp ảnh’, em thấy một du khách đang cố tình quay video, em nên làm gì?",
+      "o": [
+        "Đứng vào khung hình để cùng chụp ảnh lưu niệm.",
+        "Lịch sự nhắc nhở du khách về biển cấm hoặc báo cho nhân viên bảo vệ di tích.",
+        "Bật điện thoại của mình lên quay lại để đăng lên mạng bóc phốt.",
+        "Bỏ qua và không làm gì cả."
+      ],
+      "c": 1
+    },
+    {
+      "id": 78,
+      "type": "mcq",
+      "q": "Một bức ảnh chụp phong cảnh của em đạt giải Nhất cuộc thi ảnh cấp trường bị một trang mạng tự ý tải về đổi tên tác giả. Em có quyền gì?",
+      "o": [
+        "Yêu cầu trang mạng đó gỡ bỏ bức ảnh hoặc đính chính ghi đúng tên tác giả theo Luật Sở hữu trí tuệ.",
+        "Không có quyền làm gì vì ảnh đã đăng lên mạng.",
+        "Đăng bài chửi bới xúc phạm người quản trị trang mạng.",
+        "Bỏ qua vì coi như bức ảnh không còn là của mình."
+      ],
+      "c": 0
+    },
+    {
+      "id": 79,
+      "type": "mcq",
+      "q": "Luật An ninh mạng Việt Nam nghiêm cấm hành vi nào sau đây trên không gian mạng?",
+      "o": [
+        "Đăng tải, phát tán thông tin sai sự thật, xúc phạm nghiêm trọng danh dự, nhân phẩm của cá nhân hoặc chống phá Nhà nước.",
+        "Tìm kiếm tài liệu học tập và nghiên cứu khoa học.",
+        "Tham gia các diễn đàn trao đổi kiến thức Tin học.",
+        "Gửi email học tập cho thầy cô giáo."
+      ],
+      "c": 0
+    },
+    {
+      "id": 80,
+      "type": "mcq",
+      "q": "Phân tích tình huống: Học sinh sử dụng phần mềm AI để tạo ảnh chế khuôn mặt bạn cùng lớp ghép vào hình ảnh phản cảm rồi đăng lên nhóm kín:",
+      "o": [
+        "Đây là trò đùa vui vô hại vì chỉ chia sẻ trong nhóm kín.",
+        "Đây là hành vi vi phạm nghiêm trọng quyền riêng tư, danh dự nhân phẩm và pháp luật an ninh mạng, có thể bị xử lý kỷ luật và xử phạt hành chính.",
+        "Nhóm kín không chịu sự điều chỉnh của pháp luật.",
+        "Người bị ghép ảnh phải tự chịu trách nhiệm vì để lộ mặt."
+      ],
+      "c": 1
+    },
+    {
+      "id": 81,
+      "type": "mcq",
+      "q": "Ký hiệu phép toán nhân và phép toán chia trong phần mềm bảng tính Excel lần lượt là:",
+      "o": [
+        "Dấu x và dấu :",
+        "Dấu * và dấu /",
+        "Dấu . và dấu %",
+        "Dấu ^ và dấu \\"
+      ],
+      "c": 1
+    },
+    {
+      "id": 82,
+      "type": "mcq",
+      "q": "Theo quy tắc mặc định trong phần mềm bảng tính, dữ liệu kiểu số và dữ liệu kiểu văn bản được căn lề như thế nào trong ô tính?",
+      "o": [
+        "Cả hai kiểu đều căn lề giữa.",
+        "Dữ liệu số căn lề Phải, dữ liệu văn bản căn lề Trái.",
+        "Dữ liệu số căn lề Trái, dữ liệu văn bản căn lề Phải.",
+        "Dữ liệu số căn lề Đều hai bên."
+      ],
+      "c": 1
+    },
+    {
+      "id": 83,
+      "type": "mcq",
+      "q": "Nút lệnh nào sau đây dùng để gộp nhiều ô liền kề thành một ô duy nhất và căn dữ liệu vào chính giữa?",
+      "o": [
+        "Wrap Text.",
+        "Merge &amp; Center.",
+        "AutoSum.",
+        "Conditional Formatting."
+      ],
+      "c": 1
+    },
+    {
+      "id": 84,
+      "type": "mcq",
+      "q": "Ký hiệu đặc biệt nào xuất hiện trước tên cột và chỉ số hàng để biểu thị địa chỉ tuyệt đối trong Excel?",
+      "o": [
+        "Ký hiệu @.",
+        "Ký hiệu $.",
+        "Ký hiệu &amp;.",
+        "Ký hiệu #."
+      ],
+      "c": 1
+    },
+    {
+      "id": 85,
+      "type": "mcq",
+      "q": "Địa chỉ ô tính nào sau đây là ví dụ về địa chỉ TUYỆT ĐỐI?",
+      "o": [
+        "B5",
+        "$B5",
+        "B$5",
+        "$B$5"
+      ],
+      "c": 3
+    },
+    {
+      "id": 86,
+      "type": "mcq",
+      "q": "Địa chỉ ô tính nào sau đây là ví dụ về địa chỉ TƯƠNG ĐỐI?",
+      "o": [
+        "C4",
+        "$C$4",
+        "$C4",
+        "C$4"
+      ],
+      "c": 0
+    },
+    {
+      "id": 87,
+      "type": "mcq",
+      "q": "Phím tắt nào trên bàn phím dùng để chuyển đổi nhanh giữa các kiểu địa chỉ ô tính (tương đối, tuyệt đối, hỗn hợp) trong công thức?",
+      "o": [
+        "Phím F2.",
+        "Phím F4.",
+        "Phím F5.",
+        "Phím F12."
+      ],
+      "c": 1
+    },
+    {
+      "id": 88,
+      "type": "mcq",
+      "q": "Khi một ô tính chứa số hiển thị chuỗi ký tự ‘###’, nguyên nhân chủ yếu là do:",
+      "o": [
+        "Công thức bị nhập sai cú pháp.",
+        "Độ rộng của cột quá hẹp không đủ chỗ hiển thị toàn bộ con số.",
+        "Phần mềm bảng tính bị nhiễm virus.",
+        "Ô tính bị chia cho số 0."
+      ],
+      "c": 1
+    },
+    {
+      "id": 89,
+      "type": "mcq",
+      "q": "Địa chỉ ‘$E2’ thuộc loại địa chỉ ô tính nào sau đây?",
+      "o": [
+        "Địa chỉ tương đối.",
+        "Địa chỉ tuyệt đối.",
+        "Địa chỉ hỗn hợp.",
+        "Địa chỉ vùng tính."
+      ],
+      "c": 2
+    },
+    {
+      "id": 90,
+      "type": "mcq",
+      "q": "Lỗi ‘#DIV/0!’ trong phần mềm bảng tính Excel xuất hiện khi nào?",
+      "o": [
+        "Khi nhập sai tên hàm.",
+        "Khi công thức thực hiện phép chia cho số 0 hoặc chia cho ô tính rỗng.",
+        "Khi văn bản quá dài.",
+        "Khi xóa mất trang tính."
+      ],
+      "c": 1
+    },
+    {
+      "id": 91,
+      "type": "mcq",
+      "q": "Vì sao khi lập công thức tính toán trong bảng tính ta nên sử dụng địa chỉ ô (như ‘=B5*C5’) thay vì số cụ thể (như ‘=5000*3’)?",
+      "o": [
+        "Để bảng tính tự động cập nhật lại kết quả khi số liệu đầu vào thay đổi và cho phép sao chép công thức cho nhiều hàng khác.",
+        "Vì bảng tính không cho phép nhập số trực tiếp vào công thức.",
+        "Để bảo mật không cho người khác nhìn thấy số tiền.",
+        "Để tệp bảng tính có dung lượng nhẹ hơn."
+      ],
+      "c": 0
+    },
+    {
+      "id": 92,
+      "type": "mcq",
+      "q": "Giá trị trả về của công thức ‘=10+20/2*2’ trong phần mềm bảng tính Excel là bao nhiêu?",
+      "o": [
+        "20",
+        "30",
+        "40",
+        "15"
+      ],
+      "c": 1
+    },
+    {
+      "id": 93,
+      "type": "mcq",
+      "q": "Tại ô C1 có công thức ‘=A1+B1’. Khi sao chép công thức này xuống ô C2, công thức tại ô C2 sẽ tự động đổi thành:",
+      "o": [
+        "=A1+B1",
+        "=A2+B2",
+        "=A2+B1",
+        "=A1+B2"
+      ],
+      "c": 1
+    },
+    {
+      "id": 94,
+      "type": "mcq",
+      "q": "Tại ô C1 có công thức ‘=A1+B1’. Khi sao chép công thức này sang ô D1, công thức sẽ tự động đổi thành:",
+      "o": [
+        "=A1+B1",
+        "=A2+B2",
+        "=B1+C1",
+        "=B2+C2"
+      ],
+      "c": 2
+    },
+    {
+      "id": 95,
+      "type": "mcq",
+      "q": "Tại ô D2 có công thức ‘=$B2+C$1’. Khi sao chép công thức này sang ô E3, công thức sẽ là:",
+      "o": [
+        "=$C3+D$2",
+        "=$B3+D$1",
+        "=$B2+C$1",
+        "=$C2+C$2"
+      ],
+      "c": 1
+    },
+    {
+      "id": 96,
+      "type": "mcq",
+      "q": "Khi nhập dãy số ‘0912345678’ vào ô tính được định dạng kiểu General mặc định, kết quả hiển thị trong ô sẽ là gì?",
+      "o": [
+        "912345678",
+        "0912345678",
+        "Báo lỗi cú pháp",
+        "Hiển thị chuỗi ###"
+      ],
+      "c": 0
+    },
+    {
+      "id": 97,
+      "type": "mcq",
+      "q": "Để giữ lại chữ số 0 ở đầu khi nhập số điện thoại trong Excel, cách làm đơn giản nhất là:",
+      "o": [
+        "Nhập thêm dấu cộng ở cuối.",
+        "Gõ dấu nháy đơn (‘) ở đầu dãy số trước khi gõ số điện thoại (ví dụ: ‘0912345678).",
+        "Bôi đậm dãy số.",
+        "Tô màu đỏ cho ô tính."
+      ],
+      "c": 1
+    },
+    {
+      "id": 98,
+      "type": "mcq",
+      "q": "Trong bảng tính, sự khác biệt cốt lõi giữa địa chỉ tương đối và địa chỉ tuyệt đối xuất hiện khi nào?",
+      "o": [
+        "Khi người dùng bấm phím Enter.",
+        "Khi người dùng thực hiện thao tác sao chép công thức sang ô tính khác.",
+        "Khi người dùng in trang tính ra giấy.",
+        "Khi lưu tệp bảng tính vào máy tính."
+      ],
+      "c": 1
+    },
+    {
+      "id": 99,
+      "type": "mcq",
+      "q": "Bảng tính có cột Số lượng tại ô B5, Đơn giá tại ô C5. Công thức tính Thành tiền tại ô D5 là:",
+      "o": [
+        "B5*C5",
+        "=B5*C5",
+        ":=B5*C5",
+        "=B5:C5"
+      ],
+      "c": 1
+    },
+    {
+      "id": 100,
+      "type": "mcq",
+      "q": "Cột Thành tiền ở ô D5, ô E2 cố định chứa Thuế suất VAT là 10%. Công thức tính Tiền thuế VAT tại ô E5 để sao chép xuống E6:E10 luôn đúng là:",
+      "o": [
+        "=D5*E2",
+        "=D5*$E$2",
+        "=$D$5*E2",
+        "=D5*10"
+      ],
+      "c": 1
+    },
+    {
+      "id": 101,
+      "type": "mcq",
+      "q": "Học sinh muốn tính trung bình cộng điểm 3 môn Toán (C5), Văn (D5), Anh (E5). Công thức nào sau đây viết ĐÚNG?",
+      "o": [
+        "=C5+D5+E5/3",
+        "=(C5+D5+E5)/3",
+        "=C5+D5+E5:3",
+        "=(C5*D5*E5)/3"
+      ],
+      "c": 1
+    },
+    {
+      "id": 102,
+      "type": "mcq",
+      "q": "Tại ô C2 cố định chứa mức giảm giá 15%, cột Đơn giá ở ô D5. Công thức tính Đơn giá sau khi giảm tại ô E5 là:",
+      "o": [
+        "=D5*C2",
+        "=D5*(1-$C$2)",
+        "=D5-$C$2",
+        "=D5*(1-15)"
+      ],
+      "c": 1
+    },
+    {
+      "id": 103,
+      "type": "mcq",
+      "q": "Giả sử ô A1 có giá trị 10, ô B1 có giá trị 5. Công thức ‘=IF(A1&gt;B1, A1-B1, A1+B1)’ cho kết quả là:",
+      "o": [
+        "5",
+        "15",
+        "10",
+        "50"
+      ],
+      "c": 0
+    },
+    {
+      "id": 104,
+      "type": "mcq",
+      "q": "Để xây dựng bảng cửu chương nhân từ ô B2 đến J10 (dòng 1 chứa các số từ 2 đến 9, cột A chứa các số từ 1 đến 9), công thức tại ô B2 sao chép cho toàn bảng là:",
+      "o": [
+        "=A2*B1",
+        "=$A2*B$1",
+        "=A$2*$B1",
+        "=$A$2*$B$1"
+      ],
+      "c": 1
+    },
+    {
+      "id": 105,
+      "type": "mcq",
+      "q": "Phát hiện và sửa lỗi: Người dùng lập công thức tính phần trăm doanh thu tại ô C5 là ‘=B5/B15*100’. Khi sao chép xuống ô C6 bị lỗi ‘#DIV/0!’. Nguyên nhân và cách sửa là gì?",
+      "o": [
+        "Do số liệu cột B quá lớn, cần xóa bớt số liệu.",
+        "Do ô tổng doanh thu B15 là địa chỉ tương đối bị đổi thành B16 (ô rỗng); cách sửa là cố định ô tổng: ‘=B5/$B$15*100’.",
+        "Do Excel không cho phép chia cho số 100.",
+        "Do người dùng chưa kẻ khung bảng tính."
+      ],
+      "c": 1
+    },
+    {
+      "id": 106,
+      "type": "mcq",
+      "q": "Mục đích chính của thao tác Sắp xếp dữ liệu (Sort) trong phần mềm bảng tính là gì?",
+      "o": [
+        "Xóa bớt các dữ liệu trùng lặp trong bảng.",
+        "Hoán đổi vị trí các hàng để dữ liệu trong một hoặc nhiều cột theo thứ tự tăng dần hoặc giảm dần.",
+        "Đổi màu chữ của các ô tính theo điều kiện.",
+        "Vẽ biểu đồ đồ họa từ bảng số liệu."
+      ],
+      "c": 1
+    },
+    {
+      "id": 107,
+      "type": "mcq",
+      "q": "Nút lệnh nào sau đây dùng để sắp xếp dữ liệu theo thứ tự TĂNG DẦN?",
+      "o": [
+        "Sort A to Z.",
+        "Sort Z to A.",
+        "Filter.",
+        "Clear."
+      ],
+      "c": 0
+    },
+    {
+      "id": 108,
+      "type": "mcq",
+      "q": "Nút lệnh nào sau đây dùng để sắp xếp dữ liệu theo thứ tự GIẢM DẦN?",
+      "o": [
+        "Sort A to Z.",
+        "Sort Z to A.",
+        "Filter.",
+        "Find &amp; Select."
+      ],
+      "c": 1
+    },
+    {
+      "id": 109,
+      "type": "mcq",
+      "q": "Các lệnh Sắp xếp và Lọc dữ liệu (Sort &amp; Filter) nằm trên dải lệnh nào của phần mềm Excel?",
+      "o": [
+        "Dải lệnh Insert.",
+        "Dải lệnh Review.",
+        "Dải lệnh Data.",
+        "Dải lệnh View."
+      ],
+      "c": 2
+    },
+    {
+      "id": 110,
+      "type": "mcq",
+      "q": "Biểu tượng của nút lệnh Lọc dữ liệu (Filter) trên thanh bảng chọn có hình dạng gì?",
+      "o": [
+        "Hình chiếc kính lúp.",
+        "Hình chiếc phễu.",
+        "Hình chiếc bút chì.",
+        "Hình chiếc thước kẻ."
+      ],
+      "c": 1
+    },
+    {
+      "id": 111,
+      "type": "mcq",
+      "q": "Trong quá trình lọc dữ liệu, các hàng KHÔNG thỏa mãn điều kiện lọc sẽ bị xử lý như thế nào?",
+      "o": [
+        "Bị xóa vĩnh viễn khỏi tệp bảng tính.",
+        "Tạm thời bị ẩn đi, không bị mất dữ liệu và hiển thị lại khi hủy lọc.",
+        "Bị chuyển sang một tệp bảng tính mới.",
+        "Tự động đổi giá trị thành số 0."
+      ],
+      "c": 1
+    },
+    {
+      "id": 112,
+      "type": "mcq",
+      "q": "Để hủy bỏ hoàn toàn chế độ lọc dữ liệu và đưa bảng tính về trạng thái ban đầu, người dùng thao tác:",
+      "o": [
+        "Nhấn phím Delete trên bàn phím.",
+        "Nháy chuột lại vào nút lệnh Filter trên dải lệnh Data.",
+        "Đóng phần mềm Excel mà không lưu.",
+        "Kéo giãn chiều rộng của toàn bộ các cột."
+      ],
+      "c": 1
+    },
+    {
+      "id": 113,
+      "type": "mcq",
+      "q": "Khi sắp xếp cột chứa dữ liệu dạng văn bản (Text) theo thứ tự tăng dần (Sort A to Z), phần mềm sẽ xếp theo quy tắc nào?",
+      "o": [
+        "Xếp theo thứ tự từ A đến Z của bảng chữ cái.",
+        "Xếp theo số lượng ký tự trong từ ngắn đến dài.",
+        "Xếp theo độ đậm nhạt của chữ.",
+        "Xếp theo thứ tự ngẫu nhiên."
+      ],
+      "c": 0
+    },
+    {
+      "id": 114,
+      "type": "mcq",
+      "q": "Khi sắp xếp cột chứa dữ liệu ngày tháng theo thứ tự giảm dần (Sort Z to A), thứ tự hiển thị sẽ là:",
+      "o": [
+        "Ngày cũ nhất lên trên đầu.",
+        "Ngày mới nhất (gần hiện tại nhất) lên trên đầu.",
+        "Xếp theo ngày sinh nhật của người dùng.",
+        "Xếp theo bảng chữ cái tên tháng."
+      ],
+      "c": 1
+    },
+    {
+      "id": 115,
+      "type": "mcq",
+      "q": "Thao tác đầu tiên để sắp xếp một cột dữ liệu trong bảng tính là gì?",
+      "o": [
+        "Nhấp chuột chọn một ô tính bất kỳ trong cột cần sắp xếp.",
+        "Quét chọn riêng cột đó và xóa đi.",
+        "Gõ dấu bằng vào ô đầu tiên.",
+        "Chọn dải lệnh Insert."
+      ],
+      "c": 0
+    },
+    {
+      "id": 116,
+      "type": "mcq",
+      "q": "Dữ liệu trong phần mềm bảng tính có thể được sắp xếp theo mấy tiêu chí (tiêu chuẩn)?",
+      "o": [
+        "Chỉ duy nhất 1 tiêu chí.",
+        "Tối đa 2 tiêu chí.",
+        "Một tiêu chí hoặc nhiều tiêu chí (Custom Sort).",
+        "Bắt buộc phải sắp xếp toàn bộ các cột."
+      ],
+      "c": 2
+    },
+    {
+      "id": 117,
+      "type": "mcq",
+      "q": "Nút ‘Select All’ trong danh sách tùy chọn của nút lọc dùng để làm gì?",
+      "o": [
+        "Chọn hoặc bỏ chọn nhanh toàn bộ các giá trị trong cột.",
+        "Xóa toàn bộ dữ liệu trong bảng tính.",
+        "Đổi phông chữ cho toàn bảng.",
+        "In toàn bộ trang tính ra giấy."
+      ],
+      "c": 0
+    },
+    {
+      "id": 118,
+      "type": "mcq",
+      "q": "Phân biệt điểm khác nhau căn bản về bản chất giữa thao tác Sắp xếp dữ liệu và Lọc dữ liệu:",
+      "o": [
+        "Sắp xếp thay đổi vị trí thứ tự các hàng; Lọc giữ nguyên thứ tự nhưng chỉ hiển thị các hàng thỏa mãn điều kiện.",
+        "Sắp xếp làm mất dữ liệu; Lọc không làm mất dữ liệu.",
+        "Sắp xếp chỉ áp dụng cho số; Lọc chỉ áp dụng cho chữ.",
+        "Cả hai thao tác có kết quả hoàn toàn giống nhau."
+      ],
+      "c": 0
+    },
+    {
+      "id": 119,
+      "type": "mcq",
+      "q": "Tại sao khi sắp xếp dữ liệu theo 1 cột, người dùng CHỈ CẦN chọn 1 ô trong cột đó mà KHÔNG ĐƯỢC quét chọn riêng cột đó?",
+      "o": [
+        "Để phần mềm tự động nhận diện cả bảng và hoán đổi toàn bộ các hàng tương ứng, tránh làm lệch khớp dữ liệu giữa các cột.",
+        "Vì quét chọn riêng cột sẽ làm máy tính bị đơ.",
+        "Vì phần mềm không cho phép chọn nhiều ô.",
+        "Vì chọn 1 ô thì máy tính sắp xếp nhanh hơn."
+      ],
+      "c": 0
+    },
+    {
+      "id": 120,
+      "type": "mcq",
+      "q": "Cột ‘Điểm trung bình’ của lớp đang sắp xếp lộn xộn. Nếu chọn lệnh ‘Sort Z to A’ cho cột này thì kết quả là:",
+      "o": [
+        "Học sinh có điểm trung bình cao nhất đứng đầu danh sách, thấp nhất đứng cuối danh sách.",
+        "Học sinh có điểm trung bình thấp nhất đứng đầu danh sách.",
+        "Danh sách được sắp theo thứ tự bảng chữ cái tên học sinh.",
+        "Các học sinh có điểm bằng nhau bị xóa đi."
+      ],
+      "c": 0
+    },
+    {
+      "id": 121,
+      "type": "mcq",
+      "q": "Trong tính năng sắp xếp nhiều mức (Custom Sort), vai trò của tiêu chí thứ hai (Then by) là gì?",
+      "o": [
+        "Được dùng để phân định thứ tự ưu tiên khi có từ hai hàng trở lên có giá trị trùng nhau ở tiêu chí thứ nhất (Sort by).",
+        "Thay thế hoàn toàn cho tiêu chí thứ nhất.",
+        "Bắt buộc phải sắp xếp ngược chiều với tiêu chí thứ nhất.",
+        "Chỉ áp dụng cho các hàng có giá trị bằng 0."
+      ],
+      "c": 0
+    },
+    {
+      "id": 122,
+      "type": "mcq",
+      "q": "Khi thực hiện lọc đồng thời trên 2 cột (cột Lớp lọc ‘8A1’ VÀ cột Xếp loại lọc ‘Tốt’), bảng tính sẽ hiển thị những học sinh nào?",
+      "o": [
+        "Chỉ những học sinh vừa thuộc lớp 8A1 VÀ vừa có xếp loại Tốt.",
+        "Tất cả học sinh lớp 8A1 và tất cả học sinh xếp loại Tốt của toàn trường.",
+        "Chỉ những học sinh không thuộc lớp 8A1.",
+        "Bảng tính sẽ bị trống hoàn toàn."
+      ],
+      "c": 0
+    },
+    {
+      "id": 123,
+      "type": "mcq",
+      "q": "Khái niệm ‘Lọc dữ liệu’ mang lại tiện ích lớn nhất nào trong quản lý cơ sở dữ liệu lớn?",
+      "o": [
+        "Giúp tìm kiếm, trích xuất và xem nhanh các thông tin cần thiết mà không bị phân tâm bởi lượng lớn dữ liệu khác.",
+        "Tự động sửa các lỗi chính tả trong bảng.",
+        "Làm tăng gấp đôi dung lượng bộ nhớ máy tính.",
+        "Tự động tính tổng cho toàn bộ các cột."
+      ],
+      "c": 0
+    },
+    {
+      "id": 124,
+      "type": "mcq",
+      "q": "Sau khi lọc danh sách học sinh giỏi, cô giáo copy các hàng hiển thị dán sang một trang tính mới. Dữ liệu các bạn bị ẩn có bị copy theo không?",
+      "o": [
+        "Có, toàn bộ dữ liệu bị ẩn đều bị copy sang trang mới.",
+        "Không, phần mềm Excel mặc định chỉ sao chép các hàng đang hiển thị thỏa mãn bộ lọc.",
+        "Dữ liệu bị biến thành các ô rỗng.",
+        "Trang tính mới báo lỗi #VALUE!."
+      ],
+      "c": 1
+    },
+    {
+      "id": 125,
+      "type": "mcq",
+      "q": "Để tìm ra danh sách 3 bạn học sinh có điểm tổng kết cao nhất lớp trong bảng điểm, quy trình thao tác nhanh nhất là:",
+      "o": [
+        "Dùng mắt dò từng hàng từ trên xuống dưới.",
+        "Chọn một ô trong cột Điểm tổng kết -&gt; chọn Data -&gt; nháy nút ‘Sort Z to A’ (giảm dần) -&gt; xem 3 hàng đầu tiên.",
+        "Chọn lệnh Sort A to Z rồi xem 3 hàng cuối cùng.",
+        "Xóa bớt các bạn có điểm thấp đi."
+      ],
+      "c": 1
+    },
+    {
+      "id": 126,
+      "type": "mcq",
+      "q": "Thư viện trường có bảng theo dõi sách. Thủ thư muốn lọc ra những cuốn sách thuộc thể loại ‘Khoa học’ có năm xuất bản từ năm 2024 trở lại đây. Cần làm gì?",
+      "o": [
+        "Sắp xếp cột Năm xuất bản từ A đến Z.",
+        "Bật Filter -&gt; tại cột Thể loại tích chọn ‘Khoa học’ -&gt; tại cột Năm xuất bản dùng Number Filters chọn ‘Greater Than or Equal To 2024’.",
+        "Xóa hết các cuốn sách xuất bản trước năm 2024.",
+        "Chỉ cần đổi màu chữ cho các cuốn sách Khoa học."
+      ],
+      "c": 1
+    },
+    {
+      "id": 127,
+      "type": "mcq",
+      "q": "Khi phát hiện trong danh sách lớp có nhiều bạn cùng tên ‘Anh’ nhưng khác họ đệm, để xếp danh sách chuẩn theo vần bảng chữ cái Tên rồi đến Họ đệm, thao tác đúng là:",
+      "o": [
+        "Dùng Custom Sort: Sort by cột ‘Tên’ (A to Z) -&gt; Then by cột ‘Họ đệm’ (A to Z).",
+        "Chỉ sắp xếp riêng cột Họ đệm.",
+        "Đổi tên tất cả các bạn thành tên khác.",
+        "Sắp xếp cột Số thứ tự tăng dần."
+      ],
+      "c": 0
+    },
+    {
+      "id": 128,
+      "type": "mcq",
+      "q": "Khi đang bật chế độ lọc, bảng tính hiển thị 5 hàng. Bạn Nam chọn 5 hàng đó rồi nhấn Delete. Sau đó Nam tắt Filter thì các hàng khác có bị xóa không?",
+      "o": [
+        "Bị xóa toàn bộ vì lệnh Delete xóa cả bảng.",
+        "Không bị xóa, các hàng bị ẩn trước đó vẫn còn nguyên vẹn trong trang tính.",
+        "Dữ liệu bị chuyển sang tệp Word.",
+        "Phần mềm Excel tự động đóng lại."
+      ],
+      "c": 1
+    },
+    {
+      "id": 129,
+      "type": "mcq",
+      "q": "Phân tích tình huống: Ban chỉ huy Liên đội cần trích xuất danh sách các đội viên xuất sắc (Điểm hạnh kiểm &gt;= 90 VÀ không vi phạm nội quy) từ cơ sở dữ liệu toàn trường 1000 học sinh:",
+      "o": [
+        "Kích hoạt tính năng Filter, thiết lập điều kiện lọc số trên cột Điểm hạnh kiểm (&gt;=90) và lọc văn bản trên cột Vi phạm (chọn ‘Không’), sau đó sao chép kết quả sang trang tính báo cáo.",
+        "In toàn bộ 1000 học sinh ra giấy rồi dùng bút dạ quang tô màu thủ công.",
+        "Sắp xếp toàn trường theo thứ tự bảng chữ cái tên học sinh.",
+        "Tự gõ lại danh sách từng em bằng trí nhớ."
+      ],
+      "c": 0
+    },
+    {
+      "id": 130,
+      "type": "mcq",
+      "q": "Khi làm việc với bảng dữ liệu có các ô tính bị gộp hàng (‘Merge cells’), tính năng Sort và Filter sẽ phản hồi như thế nào?",
+      "o": [
+        "Hoạt động bình thường mượt mà không có thông báo gì.",
+        "Phần mềm Excel sẽ báo lỗi không cho phép sắp xếp hoặc lọc đối với vùng dữ liệu chứa các ô bị gộp không đồng nhất kích thước.",
+        "Tự động tách tất cả các ô bị gộp ra.",
+        "Tự động xóa các ô bị gộp."
+      ],
+      "c": 1
+    },
+    {
+      "id": 131,
+      "type": "mcq",
+      "q": "Mục đích chính của việc trực quan hóa dữ liệu bằng biểu đồ trong phần mềm bảng tính là gì?",
+      "o": [
+        "Làm tăng kích thước dung lượng của tệp bảng tính.",
+        "Giúp người xem dễ quan sát, dễ so sánh và nhanh chóng nhận ra xu hướng biến động của dữ liệu.",
+        "Khóa tệp bảng tính để bảo vệ bản quyền.",
+        "Tự động tính toán các phép toán nâng cao mà không cần công thức."
+      ],
+      "c": 1
+    },
+    {
+      "id": 132,
+      "type": "mcq",
+      "q": "Dạng biểu đồ nào sau đây thích hợp nhất để SO SÁNH dữ liệu giữa các đối tượng khác nhau (ví dụ: so sánh sĩ số học sinh các lớp khối 8)?",
+      "o": [
+        "Biểu đồ cột (Column Chart).",
+        "Biểu đồ hình quạt tròn (Pie Chart).",
+        "Biểu đồ đoạn thẳng (Line Chart).",
+        "Biểu đồ phân tán (Scatter Chart)."
+      ],
+      "c": 0
+    },
+    {
+      "id": 133,
+      "type": "mcq",
+      "q": "Dạng biểu đồ nào thích hợp nhất để quan sát XU HƯỚNG TĂNG GIẢM của dữ liệu theo tiến trình thời gian (ví dụ: nhiệt độ các tháng trong năm)?",
+      "o": [
+        "Biểu đồ hình quạt tròn (Pie Chart).",
+        "Biểu đồ đoạn thẳng (Line Chart).",
+        "Biểu đồ thanh ngang.",
+        "Biểu đồ dạng vòng (Doughnut)."
+      ],
+      "c": 1
+    },
+    {
+      "id": 134,
+      "type": "mcq",
+      "q": "Dạng biểu đồ nào sau đây thích hợp nhất để mô tả TỈ LỆ PHẦN TRĂM, CƠ CẤU của từng phần so với tổng thể 100%?",
+      "o": [
+        "Biểu đồ đoạn thẳng (Line Chart).",
+        "Biểu đồ hình quạt tròn (Pie Chart).",
+        "Biểu đồ cột chồng.",
+        "Biểu đồ radar."
+      ],
+      "c": 1
+    },
+    {
+      "id": 135,
+      "type": "mcq",
+      "q": "Thành phần nào trên biểu đồ có chức năng giải thích ý nghĩa của các màu sắc hoặc ký hiệu đại diện cho từng chuỗi dữ liệu?",
+      "o": [
+        "Tiêu đề biểu đồ (Chart Title).",
+        "Vùng chú giải (Legend).",
+        "Trục tọa độ (Axis).",
+        "Nhãn dữ liệu (Data Labels)."
+      ],
+      "c": 1
+    },
+    {
+      "id": 136,
+      "type": "mcq",
+      "q": "Nút lệnh ‘Change Chart Type’ trong phần mềm Excel dùng để thực hiện thao tác nào?",
+      "o": [
+        "Xóa bỏ hoàn toàn biểu đồ khỏi trang tính.",
+        "Thay đổi dạng biểu đồ đang hiển thị sang một dạng biểu đồ khác.",
+        "Đổi màu chữ của bảng số liệu gốc.",
+        "Đổi tên tệp bảng tính."
+      ],
+      "c": 1
+    },
+    {
+      "id": 137,
+      "type": "mcq",
+      "q": "Thành phần văn bản nêu tên tóm tắt nội dung chính của toàn bộ bức biểu đồ được gọi là gì?",
+      "o": [
+        "Tiêu đề biểu đồ (Chart Title).",
+        "Nhãn dữ liệu.",
+        "Chú giải.",
+        "Tiêu đề trục hoành."
+      ],
+      "c": 0
+    },
+    {
+      "id": 138,
+      "type": "mcq",
+      "q": "Biểu đồ thanh ngang (Bar Chart) có cấu tạo tương tự dạng biểu đồ nào sau đây?",
+      "o": [
+        "Biểu đồ cột (Column Chart) xoay ngang.",
+        "Biểu đồ hình quạt tròn.",
+        "Biểu đồ đoạn thẳng.",
+        "Biểu đồ tán xạ."
+      ],
+      "c": 0
+    },
+    {
+      "id": 139,
+      "type": "mcq",
+      "q": "Biểu tượng của biểu đồ cột trên thanh công cụ Excel thường có hình dạng gì?",
+      "o": [
+        "Hình tròn có các múi màu sắc.",
+        "Các cột hình chữ nhật thẳng đứng có chiều cao khác nhau.",
+        "Đường zích-zắc gấp khúc.",
+        "Chiếc phễu lọc."
+      ],
+      "c": 1
+    },
+    {
+      "id": 140,
+      "type": "mcq",
+      "q": "Khi muốn di chuyển biểu đồ sang một vị trí khác trên trang tính, em thao tác như thế nào?",
+      "o": [
+        "Nhấp giữ chuột trái vào vùng trống của biểu đồ rồi kéo thả sang vị trí mới.",
+        "Nhấn phím cách Spacebar liên tục.",
+        "Phải xóa biểu đồ cũ đi và vẽ lại ở ô mới.",
+        "Dùng lệnh Sort trên dải lệnh Data."
+      ],
+      "c": 0
+    },
+    {
+      "id": 141,
+      "type": "mcq",
+      "q": "Vì sao KHÔNG NÊN sử dụng biểu đồ hình quạt tròn để thể hiện nhiệt độ trung bình của 30 ngày trong tháng?",
+      "o": [
+        "Vì biểu đồ tròn không phù hợp để quan sát xu hướng biến động liên tục và 30 múi sẽ gây rối mắt.",
+        "Vì nhiệt độ không thể biểu diễn dưới dạng số.",
+        "Vì biểu đồ tròn chỉ vẽ được tối đa 2 ngày.",
+        "Vì phần mềm Excel sẽ báo lỗi cú pháp."
+      ],
+      "c": 0
+    },
+    {
+      "id": 142,
+      "type": "mcq",
+      "q": "Khi các số liệu trong bảng tính gốc bị thay đổi hoặc chỉnh sửa, biểu đồ đã vẽ trước đó sẽ như thế nào?",
+      "o": [
+        "Giữ nguyên hình ảnh cũ và không thay đổi gì.",
+        "Tự động cập nhật ngay lập tức theo các số liệu mới của bảng tính gốc.",
+        "Bị xóa mất hoàn toàn khỏi trang tính.",
+        "Báo lỗi xung đột dữ liệu."
+      ],
+      "c": 1
+    },
+    {
+      "id": 143,
+      "type": "mcq",
+      "q": "Điều gì sẽ xảy ra nếu người dùng quên không quét chọn dòng tiêu đề khi chọn dữ liệu tạo biểu đồ cột?",
+      "o": [
+        "Phần mềm Excel sẽ tự động đặt tên cho các chuỗi chú giải là các tên mặc định vô nghĩa như Series 1, Series 2...",
+        "Biểu đồ không vẽ được và phần mềm tự động đóng lại.",
+        "Toàn bộ số liệu trong bảng tính bị xóa.",
+        "Máy tính báo lỗi #DIV/0!."
+      ],
+      "c": 0
+    },
+    {
+      "id": 144,
+      "type": "mcq",
+      "q": "Khi nào chúng ta nên sử dụng biểu đồ đoạn thẳng thay vì biểu đồ cột?",
+      "o": [
+        "Khi dữ liệu có tính chất liên tục biến đổi theo thời gian và mục tiêu chính là quan sát tốc độ tăng trưởng, xu hướng phát triển.",
+        "Khi chỉ có duy nhất 1 số liệu duy nhất.",
+        "Khi dữ liệu là các danh mục không có thứ tự thời gian.",
+        "Khi muốn tính tổng chi tiêu."
+      ],
+      "c": 0
+    },
+    {
+      "id": 145,
+      "type": "mcq",
+      "q": "So sánh khả năng truyền đạt thông tin giữa bảng số liệu thô và biểu đồ trực quan:",
+      "o": [
+        "Biểu đồ giúp não bộ con người tiếp nhận và so sánh thông tin nhanh chóng hơn rất nhiều so với việc đọc từng con số trên bảng thô.",
+        "Bảng số liệu thô luôn trực quan và dễ hiểu hơn biểu đồ.",
+        "Biểu đồ chỉ dành cho trẻ em xem hình ảnh.",
+        "Cả hai cách có tốc độ truyền đạt hoàn toàn như nhau."
+      ],
+      "c": 0
+    },
+    {
+      "id": 146,
+      "type": "mcq",
+      "q": "Cho bài toán so sánh lượng mưa trung bình của 12 tháng tại TP. Hồ Chí Minh qua các năm. Dạng biểu đồ nào sau đây biểu diễn hiệu quả nhất?",
+      "o": [
+        "Biểu đồ hình quạt tròn.",
+        "Biểu đồ cột hoặc biểu đồ đoạn thẳng.",
+        "Biểu đồ tán xạ bong bóng.",
+        "Biểu đồ hình nến."
+      ],
+      "c": 1
+    },
+    {
+      "id": 147,
+      "type": "mcq",
+      "q": "Bạn An muốn vẽ biểu đồ thể hiện thị phần thuê bao của 4 nhà mạng viễn thông lớn tại Việt Nam. An nên chọn dạng biểu đồ nào?",
+      "o": [
+        "Biểu đồ đoạn thẳng.",
+        "Biểu đồ hình quạt tròn (Pie Chart).",
+        "Biểu đồ thanh ngang so sánh.",
+        "Biểu đồ phân tán."
+      ],
+      "c": 1
+    },
+    {
+      "id": 148,
+      "type": "mcq",
+      "q": "Để thay đổi tiêu đề mặc định ‘Chart Title’ thành ‘KẾT QUẢ KHẢO SÁT TIN HỌC KHỐI 8’, em thực hiện thao tác nào?",
+      "o": [
+        "Nhấp đúp chuột vào khung chữ ‘Chart Title’ trên biểu đồ và nhập nội dung tiêu đề mới.",
+        "Gõ nội dung mới vào một ô tính bất kỳ ngoài bảng.",
+        "Chọn nút Filter trên dải lệnh Data.",
+        "Đổi tên tệp Excel."
+      ],
+      "c": 0
+    },
+    {
+      "id": 149,
+      "type": "mcq",
+      "q": "Trong nghiên cứu khoa học và phân tích dữ liệu lớn, việc trực quan hóa dữ liệu (Data Visualization) đóng vai trò quyết định nào?",
+      "o": [
+        "Giúp các nhà khoa học và nhà quản lý nhanh chóng phát hiện các mẫu quy luật ẩn sâu, nhận diện ngoại lệ bất thường và truyền đạt quyết định chiến lược hiệu quả.",
+        "Thay thế hoàn toàn mọi thao tác thu thập dữ liệu thực địa.",
+        "Tự động hoàn thành các văn bản hành chính không cần người đọc.",
+        "Khóa các dữ liệu số để không ai can thiệp được."
+      ],
+      "c": 0
+    },
+    {
+      "id": 150,
+      "type": "mcq",
+      "q": "Khi thuyết trình báo cáo dự án học tập, tiêu chí để đánh giá một biểu đồ được trình bày ĐẠT CHUẨN XUẤT SẮC là gì?",
+      "o": [
+        "Chọn đúng dạng biểu đồ phù hợp mục tiêu, số liệu chuẩn xác, đầy đủ tiêu đề - chú giải - nhãn dữ liệu, màu sắc trang nhã hài hòa và làm nổi bật thông điệp then chốt.",
+        "Càng chèn nhiều hiệu ứng 3D phức tạp và xoay nghiêng nhiều góc độ càng tốt.",
+        "Càng dùng nhiều màu sắc lòe loẹt và chữ nhỏ càng tốt.",
+        "Không cần có tiêu đề để người xem tự đoán."
+      ],
+      "c": 0
+    },
+    {
+      "id": 151,
+      "type": "tf",
+      "q": "Đọc đoạn tư liệu sau về sự ra đời của các cỗ máy tính cơ học:\n“Năm 1642, nhà bác học Pháp Blaise Pascal đã phát minh ra máy tính cơ học Pascaline sử dụng hệ thống bánh răng ăn khớp để thực hiện phép tính cộng và trừ nhằm hỗ trợ công việc tính thuế của cha mình. Gần hai thế kỷ sau, năm 1833, Charles Babbage (nhà toán học người Anh) đã thiết kế cỗ máy Analytical Engine với cơ cấu lưu trữ dữ liệu, bộ xử lý cơ khí và nhập dữ liệu qua bìa đục lỗ.”\nDựa vào đoạn tư liệu và kiến thức đã học, hãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Máy tính Pascaline của Blaise Pascal hoạt động hoàn toàn bằng nguồn điện lưới 220V.",
+        "Ý tưởng cơ giới hóa công việc tính toán bằng bánh răng của Pascaline đã thay thế một phần tính nhẩm của trí óc con người.",
+        "Cỗ máy Analytical Engine của Charles Babbage là cỗ máy tính đa năng có thiết kế mang tính tự động hóa theo chương trình.",
+        "Bìa đục lỗ là phương tiện được Charles Babbage sử dụng để đưa dữ liệu nhập vào cỗ máy Analytical Engine."
+      ],
+      "answers": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 152,
+      "type": "tf",
+      "q": "Đọc đoạn thông tin sau về các thế hệ máy tính điện tử:\n“Lịch sử phát triển của máy tính điện tử từ giữa thế kỷ XX đến nay được chia thành 5 thế hệ chính, gắn liền với những cuộc cách mạng đột phá về linh kiện điện tử cốt lõi từ đèn điện tử chân không, bóng bán dẫn, mạch tích hợp đến các bộ vi xử lý siêu lớn và trí tuệ nhân tạo.”\nHãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Máy tính điện tử thế hệ thứ nhất sử dụng linh kiện cốt lõi là đèn điện tử chân không nên có kích thước khổng lồ và tỏa nhiệt rất lớn.",
+        "Máy tính ENIAC ra đời năm 1946 là đại diện tiêu biểu của máy tính điện tử thế hệ thứ hai.",
+        "Linh kiện cốt lõi của thế hệ thứ tư là mạch tích hợp cỡ rất lớn (VLSI) dẫn tới sự ra đời của bộ vi xử lý và máy tính cá nhân (PC).",
+        "Máy tính thế hệ thứ năm hướng tới các hệ thống thông minh có khả năng nhận dạng tiếng nói, hình ảnh và ứng dụng trí tuệ nhân tạo."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 153,
+      "type": "tf",
+      "q": "Đọc đoạn tư liệu sau về kiến trúc máy tính Von Neumann:\n“Năm 1945, nhà toán học John von Neumann đã công bố bản thiết kế kiến trúc máy tính kinh điển dựa trên nguyên lý ‘Chương trình được lưu trữ’. Theo kiến trúc này, máy tính gồm 4 khối chức năng chính: Bộ xử lý trung tâm (CPU), Bộ nhớ, Thiết bị vào và Thiết bị ra. Đến nay, hầu hết các máy tính hiện đại vẫn được chế tạo dựa trên cấu trúc nền tảng này.”\nDựa vào đoạn tư liệu và kiến thức đã học, hãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Nguyên lý ‘Chương trình được lưu trữ’ quy định dữ liệu và chương trình điều khiển được nạp vào bộ nhớ trong dưới dạng mã nhị phân.",
+        "Theo kiến trúc Von Neumann, bộ nhớ máy tính chỉ có chức năng nhận dữ liệu trực tiếp từ người dùng mà không thể lưu trữ kết quả trung gian.",
+        "Bàn phím, chuột và máy quét hình ảnh là các ví dụ điển hình của thiết bị vào (Input Devices).",
+        "Máy in và loa âm thanh là các thiết bị đóng vai trò đưa thông tin kết quả từ máy tính ra bên ngoài (Output Devices)."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 154,
+      "type": "tf",
+      "q": "Đọc đoạn thông tin sau về lịch sử máy tính tại Việt Nam và sự phát triển của máy tính cá nhân:\n“Năm 1968, chiếc máy tính điện tử thế hệ thứ hai Minsk 22 được đưa về phục vụ tính toán kinh tế và quốc phòng tại Việt Nam. Đến năm 1973, kỹ sư người Pháp gốc Việt Trương Trọng Thi cùng các đồng sự đã chế tạo ra Bull Micral – chiếc máy vi tính thương mại đầu tiên sử dụng bộ vi xử lý 8 bit.”\nDựa vào đoạn thông tin và kiến thức đã học, hãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Chiếc máy tính điện tử Minsk 22 xuất hiện ở Việt Nam năm 1968 sử dụng linh kiện đèn điện tử chân không.",
+        "Kỹ sư Trương Trọng Thi là người có đóng góp tiên phong trong việc chế tạo ra chiếc máy vi tính đầu tiên dùng bộ vi xử lý trên thế giới.",
+        "Sự ra đời của các máy tính cá nhân như Apple II và IBM PC đã giúp máy tính chuyển từ phòng thí nghiệm đắt đỏ thành thiết bị phổ biến trên bàn làm việc của mỗi cá nhân.",
+        "Kích thước máy tính điện tử qua 5 thế hệ ngày càng cồng kềnh hơn do tích hợp thêm nhiều tính năng thông minh phức tạp."
+      ],
+      "answers": [
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 155,
+      "type": "tf",
+      "q": "Cho bối cảnh thảo luận về sự phát triển của máy tính và trí tuệ nhân tạo trong xã hội đương đại:\n“Sự tiến hóa của máy tính đã làm thay đổi căn bản mọi mặt của đời sống con người: từ việc gửi thư tay chuyển sang thư điện tử tức thời, từ phẫu thuật thủ công chuyển sang phẫu thuật nội soi có robot hỗ trợ, từ lớp học truyền thống chuyển sang học liệu số trực tuyến kết hợp trợ lý AI.”\nHãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Sự phát triển của máy tính và Internet đã giúp xóa bỏ rào cản địa lý trong việc tiếp cận và trao đổi tri thức của nhân loại.",
+        "Hệ thống camera trí tuệ nhân tạo (AI) nhận diện biển số xe vi phạm giao thông đóng vai trò vừa là thiết bị vào vừa phân tích xử lý dữ liệu tự động.",
+        "Vì máy tính thế hệ thứ 5 có trí tuệ nhân tạo nên con người không cần học tập tư duy tính toán hay lập trình nữa.",
+        "Mặc dù máy tính xử lý phép tính nhanh hơn hàng tỷ lần con người, con người vẫn giữ vai trò chủ thể quyết định các vấn đề đạo đức, công lý và nhân văn."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "id": 156,
+      "type": "tf",
+      "q": "Đọc đoạn thông tin sau về cỗ máy tính của Charles Babbage:\n“Năm 1833, nhà toán học người Anh Charles Babbage đã thiết kế cỗ máy Analytical Engine (Máy phân tích đa năng). Cỗ máy được thiết kế để tự động hóa công việc tính toán theo chương trình, bao gồm các bộ phận: bộ nhớ để lưu trữ dữ liệu và kết quả; bộ xử lý cơ khí để thực hiện phép toán; cùng cơ chế đọc dữ liệu vào và xuất kết quả ra bên ngoài.”\nHãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Cỗ máy Analytical Engine của Charles Babbage có thiết kế tương tự kiến trúc máy tính hiện đại với đầy đủ các khối: bộ nhớ, bộ xử lý, thiết bị vào và thiết bị ra.",
+        "Cỗ máy Analytical Engine hoạt động hoàn toàn bằng nguồn điện lưới xoay chiều và sử dụng linh kiện bóng bán dẫn.",
+        "Thiết kế của Charles Babbage đánh dấu bước chuyển biến quan trọng từ cơ giới hóa việc tính toán sang tự động hóa tính toán theo chương trình.",
+        "Charles Babbage đã tự tay chế tạo thành công hoàn chỉnh cỗ máy Analytical Engine và cài đặt thuật toán của Ada Lovelace vào năm 1835."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 157,
+      "type": "tf",
+      "q": "Đọc đoạn tư liệu sau về thông tin trong môi trường số:\n“Thông tin số được lưu trữ dưới dạng các dãy bit trên các thiết bị nhớ số. Với sự bùng nổ của mạng máy tính toàn cầu, thông tin số có khả năng nhân bản tức thời, dung lượng lưu trữ ngày càng lớn với chi phí rẻ và có thể lan tỏa đến hàng triệu người dùng chỉ trong vài giây.”\nDựa vào đoạn tư liệu và kiến thức đã học, hãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Thông tin số chỉ có thể tồn tại dưới dạng chữ viết văn bản thuần túy, không thể số hóa được âm thanh và video.",
+        "Nhờ công nghệ số hóa, một chiếc thẻ nhớ kích thước nhỏ hơn đầu ngón tay có thể lưu trữ được hàng chục nghìn cuốn sách điện tử.",
+        "Tốc độ lan truyền của thông tin số phụ thuộc hoàn toàn vào tốc độ in ấn của các nhà xuất bản sách truyền thống.",
+        "Thông tin số sau khi được tạo lập và công bố hợp pháp vẫn là đối tượng được bảo hộ quyền tác giả theo Luật Sở hữu trí tuệ."
+      ],
+      "answers": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "id": 158,
+      "type": "tf",
+      "q": "Đọc đoạn thông tin sau về các tiêu chí thẩm định thông tin số:\n“Không gian mạng là một kho tài nguyên tri thức vô tận nhưng cũng tiềm ẩn vô số thông tin sai lệch, tin giả và bài viết có mục đích xấu. Do đó, kỹ năng thẩm định độ tin cậy của thông tin trước khi sử dụng và chia sẻ là năng lực cốt lõi của công dân số.”\nHãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Mọi thông tin xuất hiện trên trang đầu tiên của kết quả tìm kiếm Google đều là thông tin chính xác và đáng tin cậy 100%.",
+        "Một bài viết có hàng chục nghìn lượt thích (Like) và chia sẻ (Share) trên mạng xã hội không đồng nghĩa với việc thông tin đó hoàn toàn xác thực.",
+        "Trang web có đuôi tên miền ‘.gov.vn’ là trang thông tin điện tử của cơ quan nhà nước Việt Nam, có độ xác thực và tin cậy cao.",
+        "Thời gian đăng tải thông tin là một tiêu chí quan trọng để đánh giá độ tin cậy của các số liệu kinh tế - xã hội."
+      ],
+      "answers": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 159,
+      "type": "tf",
+      "q": "Cho tình huống phân tích về tính chất ‘khó xóa bỏ hoàn toàn’ của thông tin số:\n“Một học sinh đăng tải một hình ảnh chế nhạo bạn học lên trang cá nhân mạng xã hội. Sau 15 phút, nhận thấy hành vi không đúng, học sinh này đã bấm nút ‘Xóa bài viết’. Tuy nhiên, bức ảnh đó vẫn bị chia sẻ rộng rãi trong trường.”\nDựa vào tình huống trên, hãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Hành động bấm nút xóa bài viết đã đảm bảo tiêu hủy vĩnh viễn và triệt để bức ảnh khỏi toàn bộ hệ thống Internet toàn cầu.",
+        "Trong 15 phút tồn tại, người khác đã có thể kịp chụp ảnh màn hình hoặc tải hình ảnh về máy điện thoại của họ để lưu trữ.",
+        "Nhà cung cấp dịch vụ mạng xã hội có thể vẫn lưu trữ vết tích bài viết và nhật ký dữ liệu trên hệ thống máy chủ sao lưu.",
+        "Học sinh cần suy nghĩ thấu đáo và có trách nhiệm trước khi nhấn nút đăng tải bất kỳ nội dung nào lên mạng Internet."
+      ],
+      "answers": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 160,
+      "type": "tf",
+      "q": "Cho tình huống thực tế về an toàn thông tin số:\n“Bà Hoa nhận được một tin nhắn từ số điện thoại lạ có đường link: ‘www.nhan-qua-tri-an-khach-hang-2026.xyz’ thông báo bà trúng thưởng một chiếc xe máy SH và yêu cầu bà đăng nhập tài khoản ngân hàng để nộp lệ phí nhận thưởng 2 triệu đồng.”\nHãy đánh giá tính Đúng/Sai của các nhận định xử lý sau:",
+      "statements": [
+        "Đây là một hình thức lừa đảo trên không gian mạng nhằm chiếm đoạt tài khoản và tiền của người dùng.",
+        "Bà Hoa nên bấm ngay vào đường link lạ và nhập đầy đủ tên đăng nhập cùng mật khẩu ngân hàng để kịp nhận quà khuyến mãi.",
+        "Đuôi tên miền lạ ‘.xyz’ và yêu cầu chuyển tiền lệ phí để nhận thưởng là những dấu hiệu cảnh báo lừa đảo điển hình.",
+        "Người dùng khi gặp các tin nhắn lừa đảo này cần trình báo với cơ quan chức năng hoặc cảnh báo cho người thân trong gia đình phòng tránh."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 161,
+      "type": "tf",
+      "q": "Đọc đoạn nhận định sau về đạo đức công dân số trong kỷ nguyên công nghệ số và AI:\n“Công nghệ trí tuệ nhân tạo tạo sinh ngày nay cho phép tạo ra hình ảnh, văn bản và video giả mạo rất tinh vi. Việc tạo ra hoặc chia sẻ các sản phẩm số giả mạo gây xúc phạm nhân phẩm người khác không chỉ vi phạm chuẩn mực đạo đức mà còn bị xử lý nghiêm minh theo quy định pháp luật.”\nHãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Sử dụng phần mềm AI ghép mặt bạn bè vào các hình ảnh phản cảm rồi đăng lên mạng chỉ là trò đùa vô hại, không vi phạm pháp luật.",
+        "Hành vi chia sẻ thông tin sai sự thật, xúc phạm danh dự người khác trên mạng xã hội có thể bị xử phạt hành chính hoặc truy cứu trách nhiệm hình sự.",
+        "Quy trình thẩm định thông tin gồm 3 bước: Xác minh danh tính tác giả -&gt; Đối chiếu chéo với báo chí chính thống -&gt; Đánh giá mục đích bài viết.",
+        "Công dân số có văn hóa là người luôn chủ động kiểm chứng thông tin và kiên quyết không lan truyền các tin tức độc hại, chưa được kiểm chứng."
+      ],
+      "answers": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 162,
+      "type": "tf",
+      "q": "Đọc đoạn hướng dẫn sau về kỹ thuật tìm kiếm thông tin trên Internet:\n“Máy tìm kiếm hỗ trợ người dùng định vị thông tin nhanh chóng thông qua hệ thống từ khóa. Để nâng cao hiệu quả tìm kiếm, người dùng có thể sử dụng các toán tử tìm kiếm đặc biệt như dấu ngoặc kép, toán tử loại trừ hoặc tìm theo định dạng tệp chuyên biệt.”\nHãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Google là máy tìm kiếm duy nhất hiện nay tồn tại trên mạng Internet toàn cầu.",
+        "Đặt cụm từ tìm kiếm trong cặp dấu ngoặc kép \"...\" giúp kết quả tìm kiếm bắt buộc chứa chính xác cụm từ đó.",
+        "Cú pháp ‘filetype:pdf’ giúp người dùng lọc và chỉ tải về các tệp tài liệu có định dạng PDF.",
+        "Khi tìm kiếm thông tin, nhập càng nhiều từ ngữ cảm thán và câu hỏi dài dòng thì kết quả trả về càng chính xác."
+      ],
+      "answers": [
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 163,
+      "type": "tf",
+      "q": "Cho bối cảnh về việc đánh giá kết quả tra cứu trên máy tìm kiếm:\n“Sau khi gõ từ khóa, máy tìm kiếm trả về hàng triệu kết quả chỉ trong chưa đầy một giây. Mỗi kết quả bao gồm dòng tiêu đề trang web, đường dẫn liên kết (URL) và đoạn trích dẫn tóm tắt nội dung (snippet).”\nDựa vào bối cảnh trên, hãy đánh giá tính Đúng/Sai của các nhận định sau:",
+      "statements": [
+        "Người dùng nên đọc kỹ đoạn trích tóm tắt (snippet) và kiểm tra địa chỉ trang web trước khi bấm chuột truy cập.",
+        "Các trang web xuất hiện kèm chữ ‘Được tài trợ’ (Sponsored/Ad) ở đầu trang luôn là nguồn tin khoa học khách quan nhất.",
+        "Việc kiểm tra tên tác giả và ngày xuất bản của bài viết giúp loại bỏ những tài liệu có số liệu cũ đã lỗi thời.",
+        "Học sinh có thể sử dụng trực tiếp các số liệu từ một trang blog cá nhân không rõ danh tính để làm báo cáo khoa học mà không cần đối chiếu lại."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 164,
+      "type": "tf",
+      "q": "Đọc đoạn tư liệu sau về kỹ năng biên tập thông tin và trình bày bài trình chiếu:\n“Mục đích của bài trình chiếu là hỗ trợ người thuyết trình truyền đạt thông điệp trực quan và ấn tượng. Do đó, việc biên tập chắt lọc nội dung từ các tài liệu tìm kiếm được là khâu then chốt quyết định chất lượng của bài thuyết trình.”\nHãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Việc biên tập nội dung đòi hỏi người soạn phải phân loại, chọn lọc thông tin quan trọng nhất từ các tài liệu tìm kiếm được để phục vụ mục tiêu của bài thuyết trình.",
+        "Một bài trình chiếu xuất sắc là bài trình chiếu sao chép toàn bộ văn bản của bài báo gốc với phông chữ thật nhỏ để chứa được nhiều chữ nhất.",
+        "Nên kết hợp các sơ đồ tư duy, biểu đồ số liệu và hình ảnh minh họa chất lượng cao để tăng tính trực quan cho bài thuyết trình.",
+        "Màu chữ và màu nền của trang slide cần có độ tương phản tốt (ví dụ: chữ tối trên nền sáng hoặc chữ sáng trên nền tối) để người xem dễ đọc."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 165,
+      "type": "tf",
+      "q": "Cho tình huống thực tế về việc trích dẫn tài liệu trong nghiên cứu học tập:\n“Bạn Lan hoàn thành một bài thuyết trình về ‘Biến đổi khí hậu tại Đồng bằng sông Cửu Long’ có sử dụng số liệu từ bài báo của Viện Khoa học Khí tượng Thủy văn đăng ngày 15/01/2026 trên trang web ‘www.kttv.gov.vn’.”\nDựa vào tình huống trên, hãy đánh giá tính Đúng/Sai của các nhận định sau:",
+      "statements": [
+        "Lan chỉ cần ghi ở slide cuối cùng dòng chữ ‘Nguồn: Google’ là đã đảm bảo đúng quy chuẩn trích dẫn khoa học.",
+        "Cách ghi trích dẫn đầy đủ chuẩn mực bao gồm: Tên tác giả/cơ quan, tên bài viết, đường dẫn liên kết URL đầy đủ và thời gian truy cập tài liệu.",
+        "Việc trích dẫn nguồn rõ ràng thể hiện sự tôn trọng quyền tác giả và nâng cao tính tin cậy của bài thuyết trình.",
+        "Nếu Lan diễn đạt lại các số liệu bằng lời văn của mình thì Lan không cần phải ghi nguồn trích dẫn của Viện Khí tượng nữa."
+      ],
+      "answers": [
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 166,
+      "type": "tf",
+      "q": "Cho bối cảnh phân tích về đạo đức và bản quyền sử dụng hình ảnh số:\n“Khi tải hình ảnh từ Internet để làm video tham gia cuộc thi cấp trường phát sóng công khai trên YouTube, một nhóm học sinh băn khoăn về vấn đề bản quyền tác giả của các bức ảnh tải về.”\nHãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Mọi hình ảnh tìm thấy trên Google Images đều là tài nguyên công cộng miễn phí và được phép sử dụng cho mọi mục đích thương mại.",
+        "Hình ảnh có ký hiệu giấy phép Creative Commons (CC) cho phép người dùng sử dụng hợp pháp khi tuân thủ các điều kiện ghi công tác giả.",
+        "Sử dụng phần mềm cắt bỏ phần chữ ký bản quyền (watermark) của nhiếp ảnh gia để sử dụng ảnh là hành vi vi phạm nghiêm trọng luật sở hữu trí tuệ.",
+        "Nhóm học sinh có thể tự vẽ tranh minh họa hoặc tự chụp ảnh thực tế để đảm bảo quyền tác giả sở hữu 100% cho sản phẩm của nhóm mình."
+      ],
+      "answers": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 167,
+      "type": "tf",
+      "q": "Đọc đoạn quy định sau về bảo vệ quyền riêng tư trong môi trường số:\n“Quyền bí mật đời tư, bí mật cá nhân là quyền bất khả xâm phạm được Hiến pháp và pháp luật bảo vệ. Trong môi trường số, thông tin cá nhân bao gồm số CCCD, tài khoản, mật khẩu, hình ảnh riêng tư và dữ liệu định vị cần được bảo vệ cẩn trọng.”\nHãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Thông tin cá nhân bao gồm mật khẩu tài khoản và lịch sử tin nhắn riêng tư của mỗi cá nhân là bất khả xâm phạm.",
+        "Học sinh có quyền tự do đọc trộm tin nhắn điện thoại của bạn bè khi bạn không để ý.",
+        "Đặt mật khẩu mạnh kết hợp chữ hoa, chữ thường, chữ số và ký tự đặc biệt giúp nâng cao tính bảo mật cho tài khoản cá nhân.",
+        "Việc chia sẻ công khai số điện thoại và địa chỉ nhà riêng của bạn bè lên mạng xã hội khi chưa được bạn đồng ý là hành vi vi phạm quyền riêng tư."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 168,
+      "type": "tf",
+      "q": "Đọc đoạn tư liệu sau về quyền tác giả đối với sản phẩm số:\n“Bản quyền tác giả (Copyright) tự động phát sinh kể từ khi tác phẩm được sáng tạo và thể hiện dưới một hình thức vật chất nhất định. Việc sử dụng, sao chép hoặc phân phối các tác phẩm số như phần mềm, phim ảnh, âm nhạc phải tuân thủ nghiêm ngặt các quy định về quyền tác giả.”\nHãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Mọi sản phẩm phần mềm máy tính có trả phí đều có thể được tự do bẻ khóa (crack) để dùng miễn phí mà không vi phạm pháp luật.",
+        "Ký hiệu chữ © kèm theo tên tác giả và năm xuất bản là biểu tượng khẳng định quyền tác giả của sản phẩm.",
+        "Việc mua một chiếc đĩa phim bản quyền chỉ cho phép người mua quyền xem cá nhân, không bao gồm quyền chiếu thương mại cho hàng nghìn người cùng xem.",
+        "Sử dụng phần mềm không bản quyền (phần mềm crack) tiềm ẩn nguy cơ cao bị lây nhiễm mã độc đánh cắp dữ liệu máy tính."
+      ],
+      "answers": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 169,
+      "type": "tf",
+      "q": "Cho bối cảnh về văn hóa ứng xử và tuân thủ nội quy nơi công cộng:\n“Công nghệ số cho phép người dùng dễ dàng ghi âm, chụp ảnh và phát trực tiếp (livestream) mọi lúc mọi nơi. Tuy nhiên, việc thực hiện các hành vi này tại những nơi có quy định cấm hoặc trong các tình huống nhạy cảm là hành vi vi phạm pháp luật và biểu hiện thiếu văn hóa.”\nHãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Người dùng được phép sử dụng điện thoại để quay phim và phát trực tiếp trong phòng thi tuyển sinh.",
+        "Tại các khu vực bảo vệ nghiêm ngặt có biển ‘Cấm quay phim, chụp ảnh’, hành vi cố tình chụp ảnh là vi phạm pháp luật.",
+        "Livestream một bộ phim chiếu rạp lên mạng xã hội là hành vi xâm phạm nghiêm trọng quyền tác giả và quyền liên quan của nhà sản xuất phim.",
+        "Tôn trọng nội quy nơi công cộng và bảo vệ không gian riêng tư của người khác là nét đẹp văn hóa của công dân số."
+      ],
+      "answers": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 170,
+      "type": "tf",
+      "q": "Cho tình huống thực tế xảy ra tại một trường học:\n“Một nhóm học sinh lập một trang mạng xã hội ẩn danh để đăng các bức ảnh chụp lén bạn bè trong lớp lúc ngủ gật hoặc lúc sơ ý, kèm theo những lời bình luận chế giễu ngoại hình cay độc khiến nhiều bạn bị suy sụp tinh thần.”\nDựa vào tình huống trên, hãy đánh giá tính Đúng/Sai của các nhận định sau:",
+      "statements": [
+        "Hành vi của nhóm học sinh trên là biểu hiện điển hình của hành vi bắt nạt qua mạng và vi phạm chuẩn mực đạo đức.",
+        "Hành vi chụp ảnh lén và phát tán hình ảnh riêng tư nhằm bôi nhọ người khác có thể bị xử lý kỷ luật nghiêm khắc theo nội quy nhà trường và pháp luật.",
+        "Các nạn nhân nên giữ im lặng chịu đựng một mình và tuyệt đối không được báo cho thầy cô giáo hay cha mẹ biết.",
+        "Học sinh khi phát hiện các trang mạng xã hội bạo lực này cần có trách nhiệm báo cáo trang và thông báo cho nhà trường để kịp thời xử lý."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "id": 171,
+      "type": "tf",
+      "q": "Đọc đoạn trích sau về trách nhiệm pháp lý của công dân trên không gian mạng:\n“Luật An ninh mạng nghiêm cấm việc sử dụng không gian mạng để đăng tải thông tin sai sự thật gây hoang mang trong nhân dân, xúc phạm danh dự, uy tín của cơ quan, tổ chức, danh dự, nhân phẩm của cá nhân. Mọi hành vi vi phạm đều phải chịu trách nhiệm pháp lý tương xứng.”\nHãy đánh giá tính Đúng/Sai của các nhận định sau:",
+      "statements": [
+        "Việc sử dụng tài khoản mạng xã hội ảo (nặc danh) sẽ giúp người dùng hoàn toàn tránh được mọi sự truy cứu trách nhiệm của cơ quan công an khi phạm tội.",
+        "Người tham gia chia sẻ, bình luận ủng hộ các bài viết vu khống, bôi nhọ người khác cũng có thể bị xem xét trách nhiệm liên đới theo luật định.",
+        "Tôn trọng bản quyền, bảo vệ quyền riêng tư cá nhân và ứng xử văn minh trên mạng là nghĩa vụ bắt buộc của mỗi học sinh khi tham gia môi trường số.",
+        "Khi tạo ra các sản phẩm học tập số, học sinh được phép tự do lấy ảnh riêng tư của người khác làm hình minh họa mà không cần xin phép."
+      ],
+      "answers": [
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 172,
+      "type": "tf",
+      "q": "Đọc đoạn hướng dẫn sau về quy tắc nhập liệu và công thức trong bảng tính:\n“Phần mềm bảng tính điện tử tự động nhận biết kiểu dữ liệu khi người dùng nhập vào ô tính. Để điều khiển bảng tính thực hiện tính toán tự động, người dùng nhập công thức mở đầu bằng dấu bằng (=) kèm theo các toán tử số học chuẩn xác.”\nHãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Dữ liệu kiểu số (ví dụ: 125000) khi nhập vào ô tính mặc định sẽ được căn thẳng lề phải của ô.",
+        "Khi nhập công thức tính toán, nếu người dùng không gõ dấu bằng (=) ở đầu thì phần mềm sẽ coi nội dung đó là dữ liệu văn bản và không tính toán.",
+        "Ký hiệu phép toán nhân trong Excel là kí tự ‘x’.",
+        "Nút lệnh ‘Merge &amp; Center’ cho phép gộp các ô tính được chọn thành một ô duy nhất và căn giữa dữ liệu."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "id": 173,
+      "type": "tf",
+      "q": "Cho tình huống phân tích về vai trò của địa chỉ ô tính:\n“Tại ô A1 có số lượng là 5, ô B1 có đơn giá là 10000. Bạn An nhập công thức tại ô C1 là ‘=5*10000’. Bạn Bình nhập công thức tại ô C1 là ‘=A1*B1’. Sau đó, giáo viên yêu cầu đổi số lượng ở ô A1 thành 8.”\nDựa vào tình huống trên, hãy đánh giá tính Đúng/Sai của các nhận định sau:",
+      "statements": [
+        "Sau khi đổi số lượng ở ô A1 thành 8, kết quả ở ô C1 theo cách tính của bạn An vẫn giữ nguyên là 50000.",
+        "Sau khi đổi số lượng ở ô A1 thành 8, kết quả ở ô C1 theo cách tính của bạn Bình sẽ tự động cập nhật chính xác thành 80000.",
+        "Cách nhập công thức của bạn An được khuyến khích sử dụng hơn vì ngắn gọn và không cần nhớ tên ô tính.",
+        "Sử dụng địa chỉ ô tính trong công thức là bản chất cốt lõi giúp bảng tính điện tử tự động hóa việc tính toán khi số liệu thay đổi."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "id": 174,
+      "type": "tf",
+      "q": "Đọc đoạn tư liệu sau về các dạng địa chỉ ô tính trong phần mềm bảng tính:\n“Trong phần mềm bảng tính, địa chỉ ô tính được phân thành 3 loại: địa chỉ tương đối, địa chỉ tuyệt đối và địa chỉ hỗn hợp. Sự khác biệt cốt lõi giữa các loại địa chỉ này thể hiện rõ nhất khi người dùng thực hiện thao tác sao chép công thức sang vị trí khác.”\nHãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Địa chỉ tương đối (ví dụ: A1, B5) sẽ tự động thay đổi tên cột và chỉ số hàng tương ứng theo quy luật tịnh tiến khi sao chép công thức.",
+        "Địa chỉ tuyệt đối có ký hiệu dấu đô la ($) đặt trước cả tên cột và chỉ số hàng (ví dụ: ‘$A$1’).",
+        "Khi sao chép công thức chứa địa chỉ tuyệt đối ‘$C$2’ sang bất kỳ ô tính nào khác thì địa chỉ ‘$C$2’ vẫn được giữ nguyên không đổi.",
+        "Địa chỉ hỗn hợp ‘A$1’ sẽ cố định tên cột A và cho phép chỉ số hàng 1 tự do thay đổi khi sao chép công thức sang hàng khác."
+      ],
+      "answers": [
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 175,
+      "type": "tf",
+      "q": "Cho bảng tính tiền công lao động có cấu trúc như sau: Ô C2 cố định chứa mức Lương cơ bản một ngày công là 200000 đồng. Cột C (từ C5 đến C10) chứa Số ngày công làm việc của từng công nhân. Cột D cần tính Tiền lương cơ bản = Số ngày công x Mức lương cơ bản một ngày.\nHãy đánh giá tính Đúng/Sai của các nhận định công thức sau:",
+      "statements": [
+        "Công thức tại ô D5 nhập là ‘=C5*C2’ khi sao chép xuống ô D6 sẽ thành ‘=C6*C3’ dẫn đến kết quả tính toán bị sai lệch.",
+        "Để sao chép công thức từ D5 xuống D6:D10 luôn đúng, công thức tại ô D5 phải sử dụng địa chỉ tuyệt đối cho ô lương ngày: ‘=C5*$C$2’.",
+        "Người dùng có thể nhấn phím F4 khi con trỏ đang ở vị trí ‘C2’ để chuyển nhanh thành địa chỉ tuyệt đối ‘$C$2’.",
+        "Nếu cột D xuất hiện lỗi hiển thị ‘###’, người dùng phải xóa toàn bộ công thức vừa lập vì máy tính báo lỗi cú pháp sai."
+      ],
+      "answers": [
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 176,
+      "type": "tf",
+      "q": "Cho tình huống xử lý lỗi công thức trong bảng tính kế toán:\n“Một nhân viên lập bảng thanh toán tiền thưởng Tết cho nhân viên. Cột E chứa Doanh số bán hàng. Mức thưởng được tính bằng 5% Doanh số (mức 5% ghi tại ô B2). Nhân viên nhập công thức tại ô F5 là ‘=E5*B2%’ rồi sao chép xuống dưới, kết quả nhận được hiển thị lỗi ‘#VALUE!’ hoặc ra số 0.”\nHãy đánh giá tính Đúng/Sai của các nhận định sau:",
+      "statements": [
+        "Lỗi sai thứ nhất là nếu ô B2 đã định dạng hiển thị là 5% thì trong công thức không được gõ thêm ký hiệu ‘%’ thành ‘B2%’ nữa.",
+        "Lỗi sai thứ hai là nhân viên quên không cố định địa chỉ ô B2 bằng địa chỉ tuyệt đối ‘$B$2’ khi sao chép công thức xuống các hàng dưới.",
+        "Công thức chuẩn xác nhất cần nhập tại ô F5 là ‘=E5*$B$2’ (với ô B2 chứa giá trị 5%).",
+        "Phần mềm bảng tính sẽ tự động sửa mọi lỗi logic công thức toán học mà người dùng không cần phải kiểm tra lại."
+      ],
+      "answers": [
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 177,
+      "type": "tf",
+      "q": "Đọc đoạn hướng dẫn sau về thao tác sắp xếp dữ liệu trong bảng tính:\n“Sắp xếp dữ liệu là việc hoán đổi vị trí các hàng để giá trị trong các cột được sắp xếp theo trật tự logic tăng dần hoặc giảm dần. Việc sắp xếp giúp người dùng dễ dàng theo dõi, thống kê và so sánh số liệu.”\nHãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Lệnh ‘Sort A to Z’ dùng để sắp xếp dữ liệu văn bản theo thứ tự bảng chữ cái hoặc số theo thứ tự tăng dần.",
+        "Khi sắp xếp dữ liệu, toàn bộ các thông tin của các cột khác trên cùng một hàng sẽ di chuyển đồng bộ theo.",
+        "Các nút lệnh sắp xếp dữ liệu nhanh nằm trên dải lệnh View của thanh công cụ.",
+        "Lệnh ‘Sort Z to A’ sẽ sắp xếp cột điểm số từ mức điểm cao nhất xuống mức điểm thấp nhất."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "id": 178,
+      "type": "tf",
+      "q": "Đọc đoạn tư liệu sau về tính năng lọc dữ liệu (Filter):\n“Lọc dữ liệu là một công cụ mạnh mẽ cho phép người dùng chỉ trích xuất và hiển thị các hàng thỏa mãn các tiêu chí nhất định trong bảng dữ liệu lớn. Các hàng không thỏa mãn tiêu chí sẽ tạm thời không xuất hiện trên màn hình.”\nDựa vào tư liệu trên, hãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Thao tác lọc dữ liệu sẽ xóa vĩnh viễn các hàng không thỏa mãn tiêu chuẩn ra khỏi bảng tính.",
+        "Dấu hiệu nhận biết chế độ lọc đang bật là xuất hiện các nút mũi tên tam giác trỏ xuống tại các ô tiêu đề cột.",
+        "Người dùng có thể thiết lập nhiều điều kiện lọc đồng thời trên nhiều cột khác nhau trong cùng một bảng tính.",
+        "Sau khi lọc, các chỉ số hàng hiển thị ở mép trái màn hình sẽ chuyển sang màu xanh dương và có thể không liên tục."
+      ],
+      "answers": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 179,
+      "type": "tf",
+      "q": "Cho bối cảnh phân tích sự khác nhau giữa hai tính năng Sort và Filter:\n“Một giáo viên chủ nhiệm có bảng điểm tổng kết lớp gồm 45 học sinh. Giáo viên muốn tìm ra danh sách các bạn đạt danh hiệu Học sinh Giỏi và xếp thứ tự từ bạn điểm cao nhất đến bạn điểm thấp nhất.”\nHãy đánh giá tính Đúng/Sai của các nhận định thao tác sau:",
+      "statements": [
+        "Chỉ dùng một lệnh Sort A to Z là giáo viên có thể vừa ẩn học sinh trung bình vừa xếp thứ hạng học sinh giỏi.",
+        "Quy trình chuẩn là: Bật Filter để lọc ra những học sinh có Xếp loại là ‘Tốt’ -&gt; Sau đó sử dụng Sort Z to A trên cột Điểm trung bình để xếp thứ hạng từ cao xuống thấp.",
+        "Sắp xếp dữ liệu làm thay đổi vị trí các hàng; còn lọc dữ liệu làm ẩn đi các hàng không thỏa mãn điều kiện.",
+        "Khi hủy bỏ chế độ lọc (bấm nút Clear hoặc tắt Filter), dữ liệu của toàn bộ 45 học sinh ban đầu sẽ hiển thị lại đầy đủ."
+      ],
+      "answers": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 180,
+      "type": "tf",
+      "q": "Cho tình huống thực tế về quản lý kho hàng:\n“Bảng theo dõi tồn kho gồm các cột: Mã hàng, Tên hàng, Số lượng tồn, Đơn giá, Thành tiền. Nhân viên kho muốn sắp xếp số lượng hàng tồn từ nhiều nhất đến ít nhất để ưu tiên xuất kho.”\nHãy đánh giá tính Đúng/Sai của các nhận định xử lý sau:",
+      "statements": [
+        "Nhân viên chỉ cần đặt con trỏ chuột vào một ô bất kỳ trong cột ‘Số lượng tồn’ rồi nhấp chọn lệnh Sort Z to A.",
+        "Nếu nhân viên quét chọn riêng cột ‘Số lượng tồn’ rồi thực hiện sắp xếp mà không mở rộng vùng chọn thì số lượng tồn kho sẽ bị gán nhầm sang mặt hàng khác.",
+        "Để lọc ra các mặt hàng có số lượng tồn kho lớn hơn 100, nhân viên chọn Number Filters -&gt; Greater Than -&gt; Nhập 100.",
+        "Không thể lọc được các mặt hàng có tên bắt đầu bằng chữ cái ‘T’."
+      ],
+      "answers": [
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 181,
+      "type": "tf",
+      "q": "Đọc đoạn nhận định sau về các kỹ thuật nâng cao khi quản trị dữ liệu bảng tính:\n“Trong các hệ thống dữ liệu phức tạp, việc sắp xếp nhiều tiêu chí (Multi-level sort) và bảo toàn tính toàn vẹn của dữ liệu trong quá trình lọc - xóa là kỹ năng tối quan trọng của chuyên viên xử lý số liệu.”\nHãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Trong hộp thoại Custom Sort, người dùng có thể thêm nhiều mức sắp xếp bằng nút lệnh ‘Add Level’.",
+        "Dữ liệu kiểu ngày tháng trong Excel có thể sắp xếp từ ngày gần nhất đến ngày xa nhất bằng tùy chọn ‘Newest to Oldest’.",
+        "Khi một bảng tính đang lọc hiển thị 5 hàng, nếu người dùng chọn toàn bộ bảng tính bằng tổ hợp phím Ctrl + A rồi bấm phím Delete thì toàn bộ dữ liệu gốc (kể cả các hàng bị ẩn) đều bị xóa sạch.",
+        "Để đảm bảo an toàn dữ liệu, người dùng nên tạo một bản sao lưu (Backup copy) bảng tính trước khi thực hiện các thao tác sắp xếp và xóa lọc phức tạp."
+      ],
+      "answers": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 182,
+      "type": "tf",
+      "q": "Đọc đoạn tư liệu sau về vai trò của biểu đồ trong tin học văn phòng:\n“Biểu đồ là sự biểu diễn dữ liệu bằng hình ảnh đồ họa. Thông qua màu sắc, hình khối và đường nét, biểu đồ giúp cô đọng lượng thông tin lớn, giúp người xem dễ dàng nắm bắt các điểm nhấn quan trọng và nhận định tình hình nhanh chóng.”\nHãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Biểu đồ cột (Column Chart) là dạng biểu đồ tối ưu nhất để so sánh số liệu giữa các đối tượng độc lập.",
+        "Biểu đồ hình tròn (Pie Chart) thường được sử dụng hiệu quả nhất để thể hiện diễn biến nhiệt độ liên tục trong 365 ngày của năm.",
+        "Người dùng có thể chèn biểu đồ vào trang tính Excel thông qua nhóm lệnh Charts trên dải lệnh Insert.",
+        "Thành phần ‘Vùng chú giải’ (Legend) trên biểu đồ giúp người xem biết được ý nghĩa của các màu sắc đại diện cho các chuỗi dữ liệu khác nhau."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 183,
+      "type": "tf",
+      "q": "Cho bối cảnh về kỹ thuật thao tác tạo và cập nhật biểu đồ trong Excel:\n“Khi tạo biểu đồ từ bảng số liệu, việc xác định chính xác phạm vi vùng dữ liệu cần vẽ là yếu tố quyết định tính đầy đủ của các thành phần thông tin trên biểu đồ. Ngoài ra, biểu đồ có mối liên kết động chặt chẽ với bảng số liệu nguồn.”\nHãy đánh giá tính Đúng/Sai của các nhận định sau:",
+      "statements": [
+        "Khi quét chọn vùng dữ liệu để vẽ biểu đồ, người dùng nên chọn cả ô tiêu đề cột và tiêu đề hàng để biểu đồ có đầy đủ thông tin chú giải.",
+        "Khi số liệu trong bảng tính nguồn bị chỉnh sửa, biểu đồ đã tạo sẽ tự động cập nhật ngay lập tức theo số liệu mới mà không cần vẽ lại.",
+        "Nút lệnh ‘Switch Row/Column’ cho phép người dùng hoán đổi nhanh dữ liệu giữa các hàng và các cột được biểu diễn trên biểu đồ.",
+        "Nếu biểu đồ đã được tạo thành công, người dùng không thể đổi sang dạng biểu đồ khác được nữa mà bắt buộc phải xóa đi vẽ lại."
+      ],
+      "answers": [
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 184,
+      "type": "tf",
+      "q": "Đọc đoạn hướng dẫn sau về nguyên tắc lựa chọn dạng biểu đồ:\n“Mỗi dạng biểu đồ được thiết kế để phục vụ một mục đích truyền tải thông tin chuyên biệt. Việc lựa chọn sai dạng biểu đồ có thể làm sai lệch thông điệp hoặc gây khó khăn cho việc tiếp nhận thông tin của người xem.”\nHãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Để biểu diễn tỉ lệ phần trăm các loại cây trồng trong cơ cấu nông nghiệp của một địa phương, biểu đồ hình tròn là lựa chọn tối ưu nhất.",
+        "Để theo dõi tốc độ tăng trưởng kinh tế (GDP) của Việt Nam qua các năm từ 2015 đến 2025, biểu đồ đường (Line Chart) là phù hợp nhất.",
+        "Để so sánh sản lượng lúa của 5 tỉnh Đồng bằng sông Cửu Long, biểu đồ hình tròn là lựa chọn duy nhất và tốt hơn biểu đồ cột.",
+        "Biểu đồ thanh ngang (Bar Chart) thường được ưu tiên sử dụng khi tên các danh mục đối tượng so sánh quá dài, giúp chữ không bị nghiêng."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "id": 185,
+      "type": "tf",
+      "q": "Cho tình huống xử lý lỗi thực hành tạo biểu đồ:\n“Bạn Nam tạo một biểu đồ cột so sánh số lượng học sinh giỏi của 4 tổ. Bảng số liệu của Nam gồm 4 hàng tổ và 1 hàng Tổng cộng ở cuối. Nam đã quét chọn toàn bộ bảng bao gồm cả hàng Tổng cộng để vẽ biểu đồ.”\nDựa vào tình huống trên, hãy đánh giá tính Đúng/Sai của các nhận định sau:",
+      "statements": [
+        "Biểu đồ của Nam sẽ xuất hiện một cột ‘Tổng cộng’ có chiều cao vượt trội, làm cho các cột của 4 tổ còn lại bị thu nhỏ lùn xuống gây mất thẩm mỹ.",
+        "Hành động quét chọn cả hàng ‘Tổng cộng’ khi vẽ biểu đồ so sánh các thành phần là thao tác đúng quy chuẩn và được khuyến khích.",
+        "Để khắc phục lỗi trên, Nam chỉ cần chọn lại vùng dữ liệu vẽ biểu đồ, loại trừ hàng Tổng cộng ra khỏi vùng chọn.",
+        "Để hiển thị số lượng học sinh cụ thể trên đỉnh mỗi cột điểm, Nam có thể kích hoạt tính năng ‘Data Labels’ trong Chart Elements."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 186,
+      "type": "tf",
+      "q": "Đọc đoạn nhận định sau về tính trung thực và đạo đức trong trực quan hóa dữ liệu:\n“Biểu đồ là một công cụ truyền thông trực quan mạnh mẽ. Tuy nhiên, nếu người thiết kế cố tình thay đổi thang đo hoặc cắt ngắn trục tọa độ (Truncated graph) thì có thể làm lệch đi nhận thức của người xem về bản chất thực tế của số liệu.”\nHãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Việc bắt đầu trục giá trị Y từ một con số rất lớn thay vì số 0 có thể phóng đại mức độ chênh lệch thực tế giữa các đối tượng trên biểu đồ cột.",
+        "Người thuyết trình chuyên nghiệp cần trung thực trong việc lựa chọn thang đo và cung cấp đầy đủ ngữ cảnh của số liệu khi trình bày biểu đồ.",
+        "Một biểu đồ tốt chỉ cần có màu sắc rực rỡ và hình ảnh 3D phức tạp, không cần quan tâm đến tính chính xác và rõ ràng của các nhãn số liệu.",
+        "Thêm tiêu đề rõ ràng (Chart Title) và ghi rõ đơn vị tính trên các trục tọa độ giúp nâng cao tính tin cậy và giá trị khoa học của biểu đồ."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        true
+      ]
+    }
+  ]
+}

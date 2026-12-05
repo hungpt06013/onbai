@@ -1261,13 +1261,21 @@ body.dark .apply-btn:hover { background-color: #475569 !important; }
         type: 'mcq',
         q: question.q,
         o: sh.map(x => x.t),
-        c: sh.findIndex(x => x.idx === question.c),
+        c: Array.isArray(question.c)
+          ? question.c.map(ci => sh.findIndex(x => x.idx === ci))
+          : sh.findIndex(x => x.idx === question.c),
         hint: question.hint || null,
         explain: question.explain || null,
         table: question.table || null,
         img: question.img || null
       };
       return newQ;
+    }
+
+    // c là 1 số (1 đáp án đúng) hoặc mảng số (nhiều đáp án cùng đúng, chọn 1 trong số đó là được)
+    function mcqIsCorrect(q, oi) {
+      if (oi === null || oi === undefined) return false;
+      return Array.isArray(q.c) ? q.c.includes(oi) : oi === q.c;
     }
 
     // Preload ảnh của câu kế tiếp để không bị chờ khi chuyển câu
@@ -1285,7 +1293,7 @@ body.dark .apply-btn:hover { background-color: #475569 !important; }
     }
 
     // ===== TF GRID HELPERS (shared by full mode + random mode) =====
-    const TF_LABELS = ['a', 'b', 'c', 'd'];
+    const TF_LABELS = ['a', 'b', 'c', 'd', 'e', 'f'];
 
     function buildTFGrid(q, qi, userAnswersArr, onChangeCallback) {
       const grid = document.createElement('div');
@@ -1432,7 +1440,7 @@ body.dark .apply-btn:hover { background-color: #475569 !important; }
     // và vị trí đặt dấu thanh trong mỗi chữ (tụy = tuỵ, hóa = hoá)
     function normalizeTextAnswer(s) {
       return String(s == null ? '' : s).normalize('NFD').toLowerCase()
-        .replace(/[.,;:!?"'()]/g, ' ')
+        .replace(/[.,;:!?"'()‘’“”]/g, ' ')
         .split(/\s+/).filter(Boolean)
         .map(w => w.replace(VN_TONE_MARKS, '') + (w.match(VN_TONE_MARKS) || []).join(''))
         .join(' ');
@@ -1508,7 +1516,8 @@ body.dark .apply-btn:hover { background-color: #475569 !important; }
       }
       wrap.appendChild(row);
       // Sai/bỏ trống → hiện đáp án; đúng nhưng ghi khác SGK → nhắc tên gọi trong SGK
-      if (idx !== 0 && q.a && q.a.length) {
+      // (trừ câu có "allValid": true, vd. tiếng Anh: mọi đáp án trong a đều đúng như nhau)
+      if ((idx < 0 || (idx > 0 && !q.allValid)) && q.a && q.a.length) {
         const note = document.createElement('div');
         note.className = 'text-sm ' + (idx > 0 ? 'text-green-700' : 'text-gray-700');
         note.innerHTML = (idx > 0 ? 'SGK gọi là: ' : 'Đáp án đúng: ') + `<strong>${escapeHtml(q.a[0])}</strong>`;
@@ -1834,8 +1843,8 @@ body.dark .apply-btn:hover { background-color: #475569 !important; }
               q.o.forEach((opt, oi) => {
                 const div = document.createElement('div');
                 div.className = 'w-full text-left p-3 rounded-lg border-2 transition-all mb-1 flex items-center justify-between';
-                if (oi === q.c) {
-                  if (userAnswers[qi] === q.c) {
+                if (mcqIsCorrect(q, oi)) {
+                  if (userAnswers[qi] === oi) {
                     div.classList.add('border-green-500','bg-green-50');
                     div.innerHTML = `<span class="font-medium text-gray-800">${opt}</span><span class="text-green-700 font-semibold">✓ ĐÚNG</span>`;
                   } else {
@@ -2072,10 +2081,10 @@ body.dark .apply-btn:hover { background-color: #475569 !important; }
               qObj.o.forEach((opt, idx2) => {
                 const div = document.createElement('div');
                 div.className = 'w-full text-left p-4 rounded-lg border-2 transition-all mb-1 flex items-center justify-between';
-                if (idx2 === qObj.c) {
+                if (mcqIsCorrect(qObj, idx2)) {
                   div.classList.add('border-green-500','bg-green-50');
                   div.innerHTML = `<span class="font-medium text-gray-800">${opt}</span><span class="text-green-700 font-semibold">✓ ĐÚNG</span>`;
-                } else if (entry.userAnswer === idx2 && idx2 !== qObj.c) {
+                } else if (entry.userAnswer === idx2) {
                   div.classList.add('border-red-500','bg-red-50');
                   div.innerHTML = `<span class="font-medium text-gray-800">${opt}</span><span class="text-red-700 font-semibold">✗ SAI</span>`;
                 } else {
@@ -2134,10 +2143,10 @@ body.dark .apply-btn:hover { background-color: #475569 !important; }
               qObj.o.forEach((opt, idx2) => {
                 const div = document.createElement('div');
                 div.className = 'w-full text-left p-4 rounded-lg border-2 transition-all mb-1 flex items-center justify-between';
-                if (idx2 === qObj.c) {
+                if (mcqIsCorrect(qObj, idx2)) {
                   div.classList.add('border-green-500','bg-green-50');
                   div.innerHTML = `<span class="font-medium text-gray-800">${opt}</span><span class="text-green-700 font-semibold">✓ ĐÚNG</span>`;
-                } else if (userAnswers[0] === idx2 && idx2 !== qObj.c) {
+                } else if (userAnswers[0] === idx2) {
                   div.classList.add('border-red-500','bg-red-50');
                   div.innerHTML = `<span class="font-medium text-gray-800">${opt}</span><span class="text-red-700 font-semibold">✗ SAI</span>`;
                 } else {
@@ -2306,7 +2315,7 @@ body.dark .apply-btn:hover { background-color: #475569 !important; }
           if (q.type === 'mcq') {
             const ans = userAnswers[qi];
             if (ans === null) { return; }
-            btn.classList.add(ans === q.c ? 'correct' : 'wrong');
+            btn.classList.add(mcqIsCorrect(q, ans) ? 'correct' : 'wrong');
           } else if (q.type === 'text') {
             if (!hasAnswer(userAnswers[qi])) return;
             btn.classList.add(textAnswerMatch(q, userAnswers[qi]) >= 0 ? 'correct' : 'wrong');
@@ -2380,7 +2389,7 @@ body.dark .apply-btn:hover { background-color: #475569 !important; }
           if (hintsUsed[i]) return; // skip hinted questions
           if (q.type === 'mcq') {
             totalPossible += 1;
-            if (userAnswers[i] === q.c) totalPoints += 1;
+            if (mcqIsCorrect(q, userAnswers[i])) totalPoints += 1;
           } else if (q.type === 'text') {
             totalPossible += 1;
             if (textAnswerMatch(q, userAnswers[i]) >= 0) totalPoints += 1;
@@ -2439,8 +2448,8 @@ body.dark .apply-btn:hover { background-color: #475569 !important; }
             q.o.forEach((opt, oi) => {
               const div = document.createElement('div');
               div.className = 'w-full text-left p-3 rounded-lg border-2 transition-all mb-1 flex items-center justify-between';
-              if (oi === q.c) {
-                if (userAnswers[qi] === q.c) {
+              if (mcqIsCorrect(q, oi)) {
+                if (userAnswers[qi] === oi) {
                   div.classList.add('border-green-500','bg-green-50');
                   div.innerHTML = `<span class="font-medium text-gray-800">${opt}</span><span class="text-green-700 font-semibold">✓ ĐÚNG</span>`;
                 } else {
@@ -2498,7 +2507,7 @@ body.dark .apply-btn:hover { background-color: #475569 !important; }
 
         const q = shuffledQuestions[0];
         if (q.type === 'mcq' || q.type === 'text') {
-          const isCorrect = q.type === 'mcq' ? userAnswers[0] === q.c : textAnswerMatch(q, userAnswers[0]) >= 0;
+          const isCorrect = q.type === 'mcq' ? mcqIsCorrect(q, userAnswers[0]) : textAnswerMatch(q, userAnswers[0]) >= 0;
           score = isCorrect ? 1 : 0;
           randomModeStats.totalAnswered++;
           if (isCorrect && !randomHintUsed) randomModeStats.totalCorrect++;

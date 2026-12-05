@@ -1,0 +1,1419 @@
+{
+  "fullName": "Tiếng Anh - Review for the first exam",
+  "questions": [
+    {
+      "id": 1,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nMany ethnic minority groups live peacefully in the ______ regions of northern Viet Nam. (MOUNTAIN)",
+      "a": [
+        "mountainous"
+      ],
+      "allValid": true,
+      "explain": "Trước danh từ \"regions\" cần tính từ: mountainous (thuộc miền núi)."
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nAlthough the Kinh people make up the majority, the government always supports ethnic ______ to preserve their languages. (MINOR)",
+      "a": [
+        "minorities"
+      ],
+      "allValid": true,
+      "explain": "ethnic minorities = các dân tộc thiểu số (danh từ số nhiều, đối lập với \"the majority\")."
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nHa Giang is blessed with breathtaking ______ scenery that attracts thousands of adventure seekers every year. (NATURE)",
+      "a": [
+        "natural"
+      ],
+      "allValid": true,
+      "explain": "Trước danh từ \"scenery\" cần tính từ: natural scenery = cảnh quan thiên nhiên."
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nUsing solar panels is not only eco-friendly but also very ______ for households in the long run. (ECONOMY)",
+      "a": [
+        "economical"
+      ],
+      "allValid": true,
+      "explain": "Sau \"very\" cần tính từ; economical = tiết kiệm (tiền bạc). Economic = thuộc về kinh tế, không hợp nghĩa."
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nDuring Tet, Vietnamese people ______ wear Ao Dai when visiting temples and pagodas. (TRADITION)",
+      "a": [
+        "traditionally"
+      ],
+      "allValid": true,
+      "explain": "Bổ nghĩa cho động từ \"wear\" cần trạng từ: traditionally (theo truyền thống)."
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nIt is ______ for guests to bring a small gift when invited to a local family’s dinner. (CUSTOM)",
+      "a": [
+        "customary"
+      ],
+      "allValid": true,
+      "explain": "It is + tính từ + for sb to do sth: customary = theo phong tục, thông lệ."
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nThe communal house is adorned with intricate wooden carvings and ______ patterns. (ORNAMENT)",
+      "a": [
+        "ornamental"
+      ],
+      "allValid": true,
+      "explain": "Trước danh từ \"patterns\" cần tính từ: ornamental = để trang trí."
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nPeach blossoms and kumquat trees are widely used as ______ plants during the Lunar New Year. (DECORATE)",
+      "a": [
+        "decorative"
+      ],
+      "allValid": true,
+      "explain": "Trước danh từ \"plants\" cần tính từ: decorative plants = cây cảnh trang trí."
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nThe annual village festival plays an important role in the ______ life of the local community. (SPIRIT)",
+      "a": [
+        "spiritual"
+      ],
+      "allValid": true,
+      "explain": "Trước danh từ \"life\" cần tính từ: spiritual life = đời sống tinh thần."
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nOn ______ occasions, the village elders dress in formal traditional robes and lead the procession. (CEREMONY)",
+      "a": [
+        "ceremonial",
+        "ceremonious"
+      ],
+      "allValid": true,
+      "explain": "Trước danh từ \"occasions\" cần tính từ: ceremonial occasions = những dịp lễ nghi (ceremonious cũng được chấp nhận)."
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nVillagers prepare trays of sticky rice, fruits, and flowers as an ______ to their ancestors. (OFFER)",
+      "a": [
+        "offering"
+      ],
+      "allValid": true,
+      "explain": "Sau mạo từ \"an\" cần danh từ: an offering = lễ vật dâng cúng."
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nThe streets of Hoi An look extremely ______ at night with thousands of colorful silk lanterns. (FESTIVAL)",
+      "a": [
+        "festive"
+      ],
+      "allValid": true,
+      "explain": "look + tính từ: festive = rộn ràng, không khí lễ hội."
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nEvery ______ on stage captivated the audience with their graceful traditional dance. (PERFORM)",
+      "a": [
+        "performer"
+      ],
+      "allValid": true,
+      "explain": "Sau \"Every\" cần danh từ đếm được số ít chỉ người: performer = người biểu diễn."
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nRegular outdoor activities and team sports help teenagers ______ both their physical health and teamwork skills. (STRONG)",
+      "a": [
+        "strengthen"
+      ],
+      "allValid": true,
+      "explain": "help sb + động từ nguyên mẫu: strengthen = củng cố, làm mạnh thêm."
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nShe has a ______ tendency to check her social media notifications every few minutes while studying. (HABIT)",
+      "a": [
+        "habitual"
+      ],
+      "allValid": true,
+      "explain": "Trước danh từ \"tendency\" cần tính từ: habitual = thành thói quen."
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nRegular ______ of ancient stilt houses is essential to protect them from harsh weather conditions. (MAINTAIN)",
+      "a": [
+        "maintenance"
+      ],
+      "allValid": true,
+      "explain": "Sau tính từ \"Regular\" và trước \"of\" cần danh từ: maintenance = sự bảo trì, tu sửa."
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nAll the students listened ______ to the artisan explaining the history of traditional brocade weaving. (ATTEND)",
+      "a": [
+        "attentively"
+      ],
+      "allValid": true,
+      "explain": "Bổ nghĩa cho động từ \"listened\" cần trạng từ: attentively = chăm chú."
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nRapid ______ advancements have transformed how teenagers communicate and learn in the modern world. (TECHNOLOGY)",
+      "a": [
+        "technological"
+      ],
+      "allValid": true,
+      "explain": "Trước danh từ \"advancements\" cần tính từ: technological = thuộc về công nghệ."
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nIf we want to save money for our summer field trip, we need to ______ on unnecessary snacks. (ECONOMICAL)",
+      "a": [
+        "economize",
+        "economise"
+      ],
+      "allValid": true,
+      "explain": "need to + động từ nguyên mẫu: economize (on sth) = tiết kiệm, cắt giảm (economise là cách viết Anh – Anh)."
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nThe website allows learners to ______ their study schedules according to their personal pace. (CUSTOM)",
+      "a": [
+        "customize",
+        "customise"
+      ],
+      "allValid": true,
+      "explain": "allow sb to + động từ: customize = điều chỉnh theo ý mình (customise là cách viết Anh – Anh)."
+    },
+    {
+      "id": 21,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nThe living room was ______ arranged with fresh flowers and calligraphy scrolls for the New Year. (DECORATION)",
+      "a": [
+        "decoratively"
+      ],
+      "allValid": true,
+      "explain": "Bổ nghĩa cho động từ (phân từ) \"arranged\" cần trạng từ: decoratively."
+    },
+    {
+      "id": 22,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nReading books and practicing mindfulness help students feel ______ calm before important exams. (SPIRIT)",
+      "a": [
+        "spiritually"
+      ],
+      "allValid": true,
+      "explain": "Bổ nghĩa cho tính từ \"calm\" cần trạng từ: spiritually calm = bình an về tinh thần."
+    },
+    {
+      "id": 23,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nThe traditional gong ______ by the Central Highlands artists left a deep impression on foreign visitors. (PERFORM)",
+      "a": [
+        "performance",
+        "performances"
+      ],
+      "allValid": true,
+      "explain": "Chủ ngữ của \"left\" là danh từ: the gong performance = màn trình diễn cồng chiêng (số nhiều performances cũng đúng)."
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nPeople are more likely to act ______ than to break away from a familiar daily routine. (HABIT)",
+      "a": [
+        "habitually"
+      ],
+      "allValid": true,
+      "explain": "Bổ nghĩa cho động từ \"act\" cần trạng từ: habitually = theo thói quen."
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nDespite modern influences, the villagers have successfully ______ their unique cultural identity for centuries. (MAINTENANCE)",
+      "a": [
+        "maintained"
+      ],
+      "allValid": true,
+      "explain": "Thì hiện tại hoàn thành have + V3: maintained = duy trì, giữ gìn."
+    },
+    {
+      "id": 26,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nAs a skilled ______, he created an interactive app to help young people learn ethnic folk songs. (TECHNOLOGY)",
+      "a": [
+        "technologist"
+      ],
+      "allValid": true,
+      "explain": "Sau \"a skilled\" cần danh từ chỉ người: technologist = chuyên gia công nghệ."
+    },
+    {
+      "id": 27,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nGood ______ in class is required if students want to achieve high scores in the final assessment. (ATTEND)",
+      "a": [
+        "attendance",
+        "attention"
+      ],
+      "allValid": true,
+      "explain": "Sau tính từ \"Good\" cần danh từ: attendance = sự chuyên cần, đi học đầy đủ (attention = sự chú ý cũng được chấp nhận)."
+    },
+    {
+      "id": 28,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nIt feels quite ______ to talk to a screen all day instead of having face-to-face conversations. (NATURALLY)",
+      "a": [
+        "unnatural"
+      ],
+      "allValid": true,
+      "explain": "feel + tính từ, nghĩa phủ định (nói chuyện với màn hình cả ngày thay vì gặp mặt): unnatural = không tự nhiên."
+    },
+    {
+      "id": 29,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nModern electric vehicles are designed to operate much more ______ than old petrol cars. (ECONOMY)",
+      "a": [
+        "economically"
+      ],
+      "allValid": true,
+      "explain": "So sánh hơn của trạng từ bổ nghĩa cho \"operate\": more economically = tiết kiệm hơn."
+    },
+    {
+      "id": 30,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nOur school organized a ______ arts competition to celebrate Vietnamese Teachers’ Day. (PERFORMER)",
+      "a": [
+        "performing"
+      ],
+      "allValid": true,
+      "explain": "performing arts = nghệ thuật biểu diễn (cụm danh từ cố định)."
+    },
+    {
+      "id": 31,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nThe festival was ______ decorated with banners, flags, and traditional musical instruments. (FESTIVE)",
+      "a": [
+        "festively"
+      ],
+      "allValid": true,
+      "explain": "Bổ nghĩa cho \"decorated\" cần trạng từ: festively = rực rỡ không khí lễ hội."
+    },
+    {
+      "id": 32,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nThe museum displays various ______ artifacts used in ancient royal rituals. (CEREMONY)",
+      "a": [
+        "ceremonial"
+      ],
+      "allValid": true,
+      "explain": "Trước danh từ \"artifacts\" cần tính từ: ceremonial artifacts = đồ vật dùng trong nghi lễ."
+    },
+    {
+      "id": 33,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nOnly a ______ percentage of young people in the village still know how to weave traditional fabric by hand. (MAJORITY)",
+      "a": [
+        "minor"
+      ],
+      "allValid": true,
+      "explain": "\"Only\" cho thấy tỉ lệ nhỏ → cần tính từ trái nghĩa với major: minor = nhỏ, ít."
+    },
+    {
+      "id": 34,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nShe decided to study ______ at university because she is fascinated by global trade and finance. (ECONOMICAL)",
+      "a": [
+        "economics"
+      ],
+      "allValid": true,
+      "explain": "study + danh từ chỉ môn học: economics = kinh tế học."
+    },
+    {
+      "id": 35,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nThe flight ______ politely reminded all passengers to fasten their seatbelts before takeoff. (ATTEND)",
+      "a": [
+        "attendant"
+      ],
+      "allValid": true,
+      "explain": "flight attendant = tiếp viên hàng không."
+    },
+    {
+      "id": 36,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nTeenagers today are ______ aware of the impact of peer pressure on their mental well-being. (STRONG)",
+      "a": [
+        "strongly"
+      ],
+      "allValid": true,
+      "explain": "Bổ nghĩa cho tính từ \"aware\" cần trạng từ: strongly."
+    },
+    {
+      "id": 37,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nThe ancient temple is well-______ by the local authorities and attracts many cultural researchers. (MAINTAIN)",
+      "a": [
+        "maintained"
+      ],
+      "allValid": true,
+      "explain": "Bị động: is well-maintained = được bảo tồn, giữ gìn tốt."
+    },
+    {
+      "id": 38,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nAnimals in the wild behave ______ when they are kept inside small cages. (NATURE)",
+      "a": [
+        "unnaturally"
+      ],
+      "allValid": true,
+      "explain": "Bổ nghĩa cho \"behave\" cần trạng từ; bị nhốt trong lồng nhỏ thì cư xử KHÔNG tự nhiên → unnaturally."
+    },
+    {
+      "id": 39,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nThe craftsman spent weeks ______ the wooden statue with delicate silver inlays. (ORNAMENT)",
+      "a": [
+        "ornamenting"
+      ],
+      "allValid": true,
+      "explain": "spend + thời gian + V-ing: ornamenting = trang trí."
+    },
+    {
+      "id": 40,
+      "type": "text",
+      "q": "Give the correct form of the word in brackets:\nBecause of the economic downturn, the country is facing several ______ challenges. (ECONOMICS)",
+      "a": [
+        "economic"
+      ],
+      "allValid": true,
+      "explain": "Trước danh từ \"challenges\" cần tính từ: economic challenges = thách thức về kinh tế."
+    },
+    {
+      "id": 41,
+      "type": "mcq",
+      "q": "My brother detests ______ up early on Sunday mornings; he prefers staying in bed until noon.",
+      "o": [
+        "get",
+        "to get",
+        "getting",
+        "got"
+      ],
+      "c": 2,
+      "explain": "detest + V-ing (ghét làm gì)."
+    },
+    {
+      "id": 42,
+      "type": "mcq",
+      "q": "Since my family moved to this peaceful village, we ______ much healthier and happier.",
+      "o": [
+        "feel",
+        "felt",
+        "have felt",
+        "are feeling"
+      ],
+      "c": 2,
+      "explain": "Since + mốc quá khứ (S + V2) → mệnh đề chính dùng hiện tại hoàn thành: have felt."
+    },
+    {
+      "id": 43,
+      "type": "mcq",
+      "q": "Unless teenagers ______ their time wisely, they will easily suffer from exam stress.",
+      "o": [
+        "manage",
+        "managed",
+        "will manage",
+        "don’t manage"
+      ],
+      "c": 0,
+      "explain": "Câu điều kiện loại 1: Unless (= If … not) + hiện tại đơn, không dùng thêm \"not\"."
+    },
+    {
+      "id": 44,
+      "type": "mcq",
+      "q": "Farmers in the Mekong Delta harvest rice ______ than they did twenty years ago thanks to modern machines.",
+      "o": [
+        "more efficient",
+        "more efficiently",
+        "most efficiently",
+        "as efficiently"
+      ],
+      "c": 1,
+      "explain": "Bổ nghĩa cho động từ \"harvest\" + \"than\" → so sánh hơn của trạng từ: more efficiently."
+    },
+    {
+      "id": 45,
+      "type": "mcq",
+      "q": "Cities offer more job opportunities and modern facilities; ______, they are often noisier and more polluted.",
+      "o": [
+        "therefore",
+        "otherwise",
+        "however",
+        "moreover"
+      ],
+      "c": 2,
+      "explain": "Hai vế trái ngược (ưu điểm – nhược điểm) → however (tuy nhiên)."
+    },
+    {
+      "id": 46,
+      "type": "mcq",
+      "q": "How ______ luggage are you allowed to carry on the flight to Ha Noi?",
+      "o": [
+        "many",
+        "much",
+        "few",
+        "a lot"
+      ],
+      "c": 1,
+      "explain": "\"luggage\" là danh từ không đếm được → How much."
+    },
+    {
+      "id": 47,
+      "type": "mcq",
+      "q": "______ ethnic group has a larger population in Viet Nam, the Tay or the Thai?",
+      "o": [
+        "What",
+        "Who",
+        "Which",
+        "Whose"
+      ],
+      "c": 2,
+      "explain": "Hỏi lựa chọn giữa các đối tượng cho sẵn (the Tay or the Thai) → Which."
+    },
+    {
+      "id": 48,
+      "type": "mcq",
+      "q": "We visited ______ unique stilt house of ______ Ede people during our trip to Dak Lak last summer.",
+      "o": [
+        "a / the",
+        "an / the",
+        "the / a",
+        "a / Ø"
+      ],
+      "c": 0,
+      "explain": "\"unique\" bắt đầu bằng âm /j/ → a unique; tên dân tộc dùng the: the Ede people."
+    },
+    {
+      "id": 49,
+      "type": "mcq",
+      "q": "Do you fancy ______ to the folk music concert with our class this Saturday evening?",
+      "o": [
+        "go",
+        "to go",
+        "going",
+        "went"
+      ],
+      "c": 2,
+      "explain": "fancy + V-ing (thích, muốn làm gì)."
+    },
+    {
+      "id": 50,
+      "type": "mcq",
+      "q": "The last time our school ______ a cultural exchange festival was two years ago.",
+      "o": [
+        "organizes",
+        "organized",
+        "has organized",
+        "will organize"
+      ],
+      "c": 1,
+      "explain": "The last time + S + V2 (quá khứ đơn) + was …"
+    },
+    {
+      "id": 51,
+      "type": "mcq",
+      "q": "You should bring a warm coat when visiting Sa Pa in winter; ______, you might catch a cold.",
+      "o": [
+        "otherwise",
+        "therefore",
+        "although",
+        "because"
+      ],
+      "c": 0,
+      "explain": "otherwise = nếu không thì (nếu không mang áo ấm thì có thể bị cảm)."
+    },
+    {
+      "id": 52,
+      "type": "mcq",
+      "q": "In the past, people in rural areas didn’t travel as ______ as they do today.",
+      "o": [
+        "convenient",
+        "conveniently",
+        "more conveniently",
+        "convenience"
+      ],
+      "c": 1,
+      "explain": "So sánh bằng as + trạng từ + as, bổ nghĩa cho \"travel\": as conveniently as."
+    },
+    {
+      "id": 53,
+      "type": "mcq",
+      "q": "There is very ______ information about this remote ethnic tribe on the Internet.",
+      "o": [
+        "few",
+        "a few",
+        "little",
+        "many"
+      ],
+      "c": 2,
+      "explain": "\"information\" không đếm được, nghĩa \"rất ít\" → very little."
+    },
+    {
+      "id": 54,
+      "type": "mcq",
+      "q": "Teenagers often face heavy peer ______ from their friends to follow expensive fashion trends.",
+      "o": [
+        "forum",
+        "pressure",
+        "expectation",
+        "connection"
+      ],
+      "c": 1,
+      "explain": "peer pressure = áp lực từ bạn bè đồng trang lứa."
+    },
+    {
+      "id": 55,
+      "type": "mcq",
+      "q": "If it ______ heavily tomorrow, the outdoor martial arts performance will be cancelled.",
+      "o": [
+        "rains",
+        "will rain",
+        "rained",
+        "is raining"
+      ],
+      "c": 0,
+      "explain": "Câu điều kiện loại 1: If + hiện tại đơn, S + will + V."
+    },
+    {
+      "id": 56,
+      "type": "mcq",
+      "q": "Remember to log ______ to your school account before uploading your English presentation.",
+      "o": [
+        "in",
+        "on",
+        "at",
+        "up"
+      ],
+      "c": [
+        0,
+        1
+      ],
+      "explain": "log in to và log on to đều có nghĩa là đăng nhập (câu 87 cũng dùng \"log on to\") → chọn \"in\" hoặc \"on\" đều đúng."
+    },
+    {
+      "id": 57,
+      "type": "mcq",
+      "q": "People in the countryside are generally ______ than those living in crowded metropolises.",
+      "o": [
+        "hospitable",
+        "more hospitable",
+        "most hospitable",
+        "hospitably"
+      ],
+      "c": 1,
+      "explain": "Có \"than\" → so sánh hơn của tính từ dài: more hospitable."
+    },
+    {
+      "id": 58,
+      "type": "mcq",
+      "q": "______ do the H’Mong people celebrate their traditional New Year? – Usually in late November or early December.",
+      "o": [
+        "Where",
+        "Why",
+        "When",
+        "How often"
+      ],
+      "c": 2,
+      "explain": "Câu trả lời là thời gian (late November or early December) → When."
+    },
+    {
+      "id": 59,
+      "type": "mcq",
+      "q": "She enjoys ______ online stores in her free time, though she rarely buys anything.",
+      "o": [
+        "browsing",
+        "uploading",
+        "connecting",
+        "training"
+      ],
+      "c": 0,
+      "explain": "browse online stores = dạo xem các cửa hàng trực tuyến."
+    },
+    {
+      "id": 60,
+      "type": "mcq",
+      "q": "______ communal house is the spiritual heart of a village in the Central Highlands.",
+      "o": [
+        "A",
+        "An",
+        "The",
+        "Ø"
+      ],
+      "c": 2,
+      "explain": "The communal house (nhà rông) – nói về một loại công trình đặc trưng, đã xác định → the."
+    },
+    {
+      "id": 61,
+      "type": "mcq",
+      "q": "My parents have high ______ of me, which sometimes makes me feel anxious before tests.",
+      "o": [
+        "expectations",
+        "notifications",
+        "ornaments",
+        "offerings"
+      ],
+      "c": 0,
+      "explain": "have high expectations of sb = kì vọng cao vào ai."
+    },
+    {
+      "id": 62,
+      "type": "mcq",
+      "q": "We ______ each other since we graduated from primary school three years ago.",
+      "o": [
+        "didn’t see",
+        "haven’t seen",
+        "don’t see",
+        "won’t see"
+      ],
+      "c": 1,
+      "explain": "since + mốc quá khứ → hiện tại hoàn thành: haven’t seen."
+    },
+    {
+      "id": 63,
+      "type": "mcq",
+      "q": "______ the weather was cold and foggy, hundreds of tourists still gathered to watch the sunrise on the mountain peak.",
+      "o": [
+        "Because",
+        "Although",
+        "Therefore",
+        "However"
+      ],
+      "c": 1,
+      "explain": "Hai vế tương phản, đứng đầu mệnh đề → Although + S + V."
+    },
+    {
+      "id": 64,
+      "type": "mcq",
+      "q": "In Viet Nam, ______ is a traditional custom for children to wish their grandparents longevity at Tet.",
+      "o": [
+        "it",
+        "this",
+        "there",
+        "that"
+      ],
+      "c": 0,
+      "explain": "Cấu trúc It is + N/adj + for sb to do sth (\"it\" là chủ ngữ giả)."
+    },
+    {
+      "id": 65,
+      "type": "mcq",
+      "q": "Can you give me ______ advice on how to balance schoolwork and leisure activities?",
+      "o": [
+        "an",
+        "some",
+        "many",
+        "a few"
+      ],
+      "c": 1,
+      "explain": "\"advice\" không đếm được → some advice."
+    },
+    {
+      "id": 66,
+      "type": "mcq",
+      "q": "The Tay people live mainly in ______ areas in the north of Viet Nam.",
+      "o": [
+        "coastal",
+        "mountainous",
+        "urban",
+        "desert"
+      ],
+      "c": 1,
+      "explain": "Người Tày sống chủ yếu ở vùng núi phía Bắc → mountainous areas."
+    },
+    {
+      "id": 67,
+      "type": "mcq",
+      "q": "Lan: “What a lovely handmade bamboo basket you’ve given me!” – Mai: “______.”",
+      "o": [
+        "Yes, you’re right",
+        "I’m glad you like it",
+        "That’s a good idea",
+        "No problem at all"
+      ],
+      "c": 1,
+      "explain": "Đáp lại lời khen món quà: I’m glad you like it (Mình vui vì bạn thích nó)."
+    },
+    {
+      "id": 68,
+      "type": "mcq",
+      "q": "Older artisans always try to ______ on their traditional weaving techniques to younger generations.",
+      "o": [
+        "pass",
+        "put",
+        "take",
+        "turn"
+      ],
+      "c": 0,
+      "explain": "pass on sth to sb = truyền lại cái gì cho ai."
+    },
+    {
+      "id": 69,
+      "type": "mcq",
+      "q": "Playing musical instruments helps teenagers ______ stress after stressful school hours.",
+      "o": [
+        "increase",
+        "reduce",
+        "suffer",
+        "cause"
+      ],
+      "c": 1,
+      "explain": "reduce stress = giảm căng thẳng."
+    },
+    {
+      "id": 70,
+      "type": "mcq",
+      "q": "You shouldn't spend too much time ______ video games if you want to stay healthy.",
+      "o": [
+        "play",
+        "to play",
+        "playing",
+        "played"
+      ],
+      "c": 2,
+      "explain": "spend + thời gian + V-ing."
+    },
+    {
+      "id": 71,
+      "type": "text",
+      "q": "Rewrite the sentence so that it means almost the same:\nThe last time my family visited our hometown was two years ago.\n→ My family hasn’t ...\n(Gõ cả câu hoặc chỉ phần còn thiếu đều được.)",
+      "a": [
+        "My family hasn't visited our hometown for two years.",
+        "My family hasn't visited our hometown for 2 years",
+        "My family hasn't visited our hometown in two years",
+        "My family hasn't visited our hometown in 2 years",
+        "My family has not visited our hometown for two years",
+        "My family has not visited our hometown for 2 years",
+        "My family has not visited our hometown in two years",
+        "My family has not visited our hometown in 2 years",
+        "My family hasn't visited our hometown for the past two years",
+        "My family hasn't visited our hometown for the past 2 years",
+        "My family hasn't visited our hometown for the last two years",
+        "My family hasn't visited our hometown for the last 2 years",
+        "My family has not visited our hometown for the past two years",
+        "My family has not visited our hometown for the past 2 years",
+        "My family has not visited our hometown for the last two years",
+        "My family has not visited our hometown for the last 2 years",
+        "visited our hometown for two years",
+        "visited our hometown for 2 years",
+        "visited our hometown in two years",
+        "visited our hometown in 2 years",
+        "visited our hometown for the past two years",
+        "visited our hometown for the past 2 years",
+        "visited our hometown for the last two years",
+        "visited our hometown for the last 2 years"
+      ],
+      "allValid": true,
+      "explain": "The last time + S + V2 + was + khoảng thời gian + ago → S + haven’t/hasn’t + V3 + for + khoảng thời gian."
+    },
+    {
+      "id": 72,
+      "type": "text",
+      "q": "Rewrite the sentence so that it means almost the same:\nStudy harder, or you won’t pass the upcoming entrance exam.\n→ If you ...\n(Gõ cả câu hoặc chỉ phần còn thiếu đều được.)",
+      "a": [
+        "If you don't study harder, you won't pass the upcoming entrance exam.",
+        "If you don't study harder, you will not pass the upcoming entrance exam",
+        "If you do not study harder, you won't pass the upcoming entrance exam",
+        "If you do not study harder, you will not pass the upcoming entrance exam",
+        "If you study harder, you will pass the upcoming entrance exam",
+        "If you study harder, you'll pass the upcoming entrance exam",
+        "don t study harder you won t pass the upcoming entrance exam",
+        "don t study harder you will not pass the upcoming entrance exam",
+        "do not study harder you won t pass the upcoming entrance exam",
+        "do not study harder you will not pass the upcoming entrance exam",
+        "study harder you will pass the upcoming entrance exam",
+        "study harder you ll pass the upcoming entrance exam"
+      ],
+      "allValid": true,
+      "explain": "Câu mệnh lệnh + or + S + will … → If you don’t + V, S + won’t … (cách viết khẳng định \"If you study harder, you will pass…\" cũng được chấp nhận)."
+    },
+    {
+      "id": 73,
+      "type": "text",
+      "q": "Rewrite the sentence so that it means almost the same:\nA sports car runs faster than a normal family car.\n→ A normal family car doesn’t ...\n(Gõ cả câu hoặc chỉ phần còn thiếu đều được.)",
+      "a": [
+        "A normal family car doesn't run as fast as a sports car.",
+        "A normal family car doesn't run as fast as a sports car does",
+        "A normal family car doesn't run so fast as a sports car",
+        "A normal family car doesn't run so fast as a sports car does",
+        "A normal family car does not run as fast as a sports car",
+        "A normal family car does not run as fast as a sports car does",
+        "A normal family car does not run so fast as a sports car",
+        "A normal family car does not run so fast as a sports car does",
+        "run as fast as a sports car",
+        "run as fast as a sports car does",
+        "run so fast as a sports car",
+        "run so fast as a sports car does"
+      ],
+      "allValid": true,
+      "explain": "S1 + V + adv-er + than + S2 → S2 + doesn’t + V + as + adv + as + S1."
+    },
+    {
+      "id": 74,
+      "type": "text",
+      "q": "Rewrite the sentence so that it means almost the same:\nMy brother stopped playing online games to focus on his studies. (Use “up”)\n→ My brother gave ...\n(Gõ cả câu hoặc chỉ phần còn thiếu đều được.)",
+      "a": [
+        "My brother gave up playing online games to focus on his studies.",
+        "My brother gave up playing online games in order to focus on his studies",
+        "My brother gave up playing online games so as to focus on his studies",
+        "up playing online games to focus on his studies",
+        "up playing online games in order to focus on his studies",
+        "up playing online games so as to focus on his studies"
+      ],
+      "allValid": true,
+      "explain": "stop + V-ing = give up + V-ing (từ bỏ)."
+    },
+    {
+      "id": 75,
+      "type": "text",
+      "q": "Rewrite the sentence so that it means almost the same:\nAlthough the terraced fields were far away, many tourists still travelled there to take photos.\n→ The terraced fields were far away; ...\n(Gõ cả câu hoặc chỉ phần còn thiếu đều được.)",
+      "a": [
+        "The terraced fields were far away; however, many tourists still travelled there to take photos.",
+        "The terraced fields were far away; however, many tourists still traveled there to take photos",
+        "The terraced fields were far away; however, many tourists travelled there to take photos",
+        "The terraced fields were far away; however, many tourists traveled there to take photos",
+        "The terraced fields were far away; nevertheless, many tourists still travelled there to take photos",
+        "The terraced fields were far away; nevertheless, many tourists still traveled there to take photos",
+        "The terraced fields were far away; nevertheless, many tourists travelled there to take photos",
+        "The terraced fields were far away; nevertheless, many tourists traveled there to take photos",
+        "The terraced fields were far away; nonetheless, many tourists still travelled there to take photos",
+        "The terraced fields were far away; nonetheless, many tourists still traveled there to take photos",
+        "The terraced fields were far away; nonetheless, many tourists travelled there to take photos",
+        "The terraced fields were far away; nonetheless, many tourists traveled there to take photos",
+        "however many tourists still travelled there to take photos",
+        "however many tourists still traveled there to take photos",
+        "however many tourists travelled there to take photos",
+        "however many tourists traveled there to take photos",
+        "nevertheless many tourists still travelled there to take photos",
+        "nevertheless many tourists still traveled there to take photos",
+        "nevertheless many tourists travelled there to take photos",
+        "nevertheless many tourists traveled there to take photos",
+        "nonetheless many tourists still travelled there to take photos",
+        "nonetheless many tourists still traveled there to take photos",
+        "nonetheless many tourists travelled there to take photos",
+        "nonetheless many tourists traveled there to take photos"
+      ],
+      "allValid": true,
+      "explain": "Although + mệnh đề 1, mệnh đề 2 → Mệnh đề 1; however, mệnh đề 2 (nevertheless / nonetheless cũng được)."
+    },
+    {
+      "id": 76,
+      "type": "text",
+      "q": "Rewrite the sentence so that it means almost the same:\nWe started learning about Vietnamese ethnic cultures three months ago.\n→ We have ...\n(Gõ cả câu hoặc chỉ phần còn thiếu đều được.)",
+      "a": [
+        "We have learned about Vietnamese ethnic cultures for three months.",
+        "We have learned about Vietnamese ethnic cultures for 3 months",
+        "We have learnt about Vietnamese ethnic cultures for three months",
+        "We have learnt about Vietnamese ethnic cultures for 3 months",
+        "We have been learning about Vietnamese ethnic cultures for three months",
+        "We have been learning about Vietnamese ethnic cultures for 3 months",
+        "We've learned about Vietnamese ethnic cultures for three months",
+        "We've learned about Vietnamese ethnic cultures for 3 months",
+        "We've learnt about Vietnamese ethnic cultures for three months",
+        "We've learnt about Vietnamese ethnic cultures for 3 months",
+        "We've been learning about Vietnamese ethnic cultures for three months",
+        "We've been learning about Vietnamese ethnic cultures for 3 months",
+        "learned about vietnamese ethnic cultures for three months",
+        "learned about vietnamese ethnic cultures for 3 months",
+        "learnt about vietnamese ethnic cultures for three months",
+        "learnt about vietnamese ethnic cultures for 3 months",
+        "been learning about vietnamese ethnic cultures for three months",
+        "been learning about vietnamese ethnic cultures for 3 months"
+      ],
+      "allValid": true,
+      "explain": "S + started + V-ing + khoảng thời gian + ago → S + have + V3 / have been + V-ing + for + khoảng thời gian."
+    },
+    {
+      "id": 77,
+      "type": "text",
+      "q": "Rewrite the sentence so that it means almost the same:\nUnless we preserve our traditional customs, they will disappear in the future.\n→ If we ...\n(Gõ cả câu hoặc chỉ phần còn thiếu đều được.)",
+      "a": [
+        "If we don't preserve our traditional customs, they will disappear in the future.",
+        "If we don't preserve our traditional customs, they'll disappear in the future",
+        "If we do not preserve our traditional customs, they will disappear in the future",
+        "If we do not preserve our traditional customs, they'll disappear in the future",
+        "don t preserve our traditional customs they will disappear in the future",
+        "don t preserve our traditional customs they ll disappear in the future",
+        "do not preserve our traditional customs they will disappear in the future",
+        "do not preserve our traditional customs they ll disappear in the future"
+      ],
+      "allValid": true,
+      "explain": "Unless = If … not."
+    },
+    {
+      "id": 78,
+      "type": "text",
+      "q": "Rewrite the sentence so that it means almost the same:\nLan speaks English more fluently than any other student in her club.\n→ No student in Lan’s club ...\n(Gõ cả câu hoặc chỉ phần còn thiếu đều được.)",
+      "a": [
+        "No student in Lan's club speaks English as fluently as Lan.",
+        "No student in Lan's club speaks English as fluently as Lan does",
+        "No student in Lan's club speaks English as fluently as she does",
+        "No student in Lan's club speaks English as fluently as her",
+        "No student in Lan's club speaks English so fluently as Lan",
+        "No student in Lan's club speaks English so fluently as Lan does",
+        "No student in Lan's club speaks English so fluently as she does",
+        "No student in Lan's club speaks English so fluently as her",
+        "No student in Lan's club speaks English more fluently than Lan",
+        "No student in Lan's club speaks English more fluently than Lan does",
+        "No student in Lan's club speaks English more fluently than she does",
+        "No student in Lan's club speaks English more fluently than her",
+        "speaks english as fluently as lan",
+        "speaks english as fluently as lan does",
+        "speaks english as fluently as she does",
+        "speaks english as fluently as her",
+        "speaks english so fluently as lan",
+        "speaks english so fluently as lan does",
+        "speaks english so fluently as she does",
+        "speaks english so fluently as her",
+        "speaks english more fluently than lan",
+        "speaks english more fluently than lan does",
+        "speaks english more fluently than she does",
+        "speaks english more fluently than her"
+      ],
+      "allValid": true,
+      "explain": "S + V + adv-er + than any other + N → No + N + V + as + adv + as + S."
+    },
+    {
+      "id": 79,
+      "type": "text",
+      "q": "Rewrite the sentence so that it means almost the same:\nTeenagers should manage their time effectively, or they will feel stressed before exams. (Use “otherwise”)\n→ Teenagers ...\n(Gõ cả câu hoặc chỉ phần còn thiếu đều được.)",
+      "a": [
+        "Teenagers should manage their time effectively; otherwise, they will feel stressed before exams.",
+        "Teenagers should manage their time effectively; otherwise, they'll feel stressed before exams",
+        "should manage their time effectively otherwise they will feel stressed before exams",
+        "should manage their time effectively otherwise they ll feel stressed before exams"
+      ],
+      "allValid": true,
+      "explain": "or (nếu không thì) = ; otherwise,"
+    },
+    {
+      "id": 80,
+      "type": "text",
+      "q": "Rewrite the sentence so that it means almost the same:\nIt takes artisans three weeks to weave a traditional brocade dress.\n→ Artisans spend ...\n(Gõ cả câu hoặc chỉ phần còn thiếu đều được.)",
+      "a": [
+        "Artisans spend three weeks weaving a traditional brocade dress.",
+        "Artisans spend 3 weeks weaving a traditional brocade dress",
+        "three weeks weaving a traditional brocade dress",
+        "3 weeks weaving a traditional brocade dress"
+      ],
+      "allValid": true,
+      "explain": "It takes sb + thời gian + to V → S + spend(s) + thời gian + V-ing."
+    },
+    {
+      "id": 81,
+      "type": "text",
+      "q": "Rewrite the sentence so that it means almost the same:\nMy sister likes doing DIY projects better than watching TV in her free time. (Use “prefers”)\n→ My sister ...\n(Gõ cả câu hoặc chỉ phần còn thiếu đều được.)",
+      "a": [
+        "My sister prefers doing DIY projects to watching TV in her free time.",
+        "My sister prefers to do DIY projects rather than watch TV in her free time",
+        "My sister prefers to do DIY projects rather than watching TV in her free time",
+        "prefers doing diy projects to watching tv in her free time",
+        "prefers to do diy projects rather than watch tv in her free time",
+        "prefers to do diy projects rather than watching tv in her free time"
+      ],
+      "allValid": true,
+      "explain": "like A better than B → prefer + V-ing + to + V-ing (hoặc prefer to V rather than V)."
+    },
+    {
+      "id": 82,
+      "type": "text",
+      "q": "Rewrite the sentence so that it means almost the same:\nWhen did you start joining the school’s English speaking club?\n→ How long ...\n(Gõ cả câu hoặc chỉ phần còn thiếu đều được.)",
+      "a": [
+        "How long have you joined the school's English speaking club?",
+        "How long have you joined the school's English-speaking club",
+        "How long have you been joining the school's English speaking club",
+        "How long have you been joining the school's English-speaking club",
+        "How long have you been in the school's English speaking club",
+        "How long have you been in the school's English-speaking club",
+        "How long have you been a member of the school's English speaking club",
+        "How long have you been a member of the school's English-speaking club",
+        "How long is it since you joined the school's English speaking club",
+        "How long is it since you joined the school's English-speaking club",
+        "How long is it since you started joining the school's English speaking club",
+        "How long is it since you started joining the school's English-speaking club",
+        "How long is it since you first joined the school's English speaking club",
+        "How long is it since you first joined the school's English-speaking club",
+        "How long has it been since you joined the school's English speaking club",
+        "How long has it been since you joined the school's English-speaking club",
+        "How long has it been since you started joining the school's English speaking club",
+        "How long has it been since you started joining the school's English-speaking club",
+        "How long has it been since you first joined the school's English speaking club",
+        "How long has it been since you first joined the school's English-speaking club",
+        "have you joined the school s english speaking club",
+        "have you joined the school s english-speaking club",
+        "have you been joining the school s english speaking club",
+        "have you been joining the school s english-speaking club",
+        "have you been in the school s english speaking club",
+        "have you been in the school s english-speaking club",
+        "have you been a member of the school s english speaking club",
+        "have you been a member of the school s english-speaking club",
+        "is it since you joined the school s english speaking club",
+        "is it since you joined the school s english-speaking club",
+        "is it since you started joining the school s english speaking club",
+        "is it since you started joining the school s english-speaking club",
+        "is it since you first joined the school s english speaking club",
+        "is it since you first joined the school s english-speaking club",
+        "has it been since you joined the school s english speaking club",
+        "has it been since you joined the school s english-speaking club",
+        "has it been since you started joining the school s english speaking club",
+        "has it been since you started joining the school s english-speaking club",
+        "has it been since you first joined the school s english speaking club",
+        "has it been since you first joined the school s english-speaking club"
+      ],
+      "allValid": true,
+      "explain": "When did you start + V-ing …? → How long have you + V3 …? Cách nói tự nhiên hơn: How long have you been a member of / been in the school’s English speaking club? (đều được chấp nhận)."
+    },
+    {
+      "id": 83,
+      "type": "text",
+      "q": "Rewrite the sentence so that it means almost the same:\nPeople in the city don’t live as peacefully as people in the countryside.\n→ People in the countryside ...\n(Gõ cả câu hoặc chỉ phần còn thiếu đều được.)",
+      "a": [
+        "People in the countryside live more peacefully than people in the city.",
+        "People in the countryside live more peacefully than those in the city",
+        "People in the countryside live more peacefully than people in the city do",
+        "People in the countryside live more peacefully than those in the city do",
+        "People in the countryside live more peacefully than city people",
+        "People in the countryside live more peacefully than city dwellers",
+        "live more peacefully than people in the city",
+        "live more peacefully than those in the city",
+        "live more peacefully than people in the city do",
+        "live more peacefully than those in the city do",
+        "live more peacefully than city people",
+        "live more peacefully than city dwellers"
+      ],
+      "allValid": true,
+      "explain": "S1 + don’t + V + as + adv + as + S2 → S2 + V + more + adv + than + S1."
+    },
+    {
+      "id": 84,
+      "type": "text",
+      "q": "Rewrite the sentence so that it means almost the same:\nBecause the heavy rain flooded the mountain road, the festival was delayed.\n→ The heavy rain flooded the mountain road, ...\n(Gõ cả câu hoặc chỉ phần còn thiếu đều được.)",
+      "a": [
+        "The heavy rain flooded the mountain road, so the festival was delayed.",
+        "The heavy rain flooded the mountain road, and so the festival was delayed",
+        "The heavy rain flooded the mountain road, therefore the festival was delayed",
+        "The heavy rain flooded the mountain road, and therefore the festival was delayed",
+        "The heavy rain flooded the mountain road, as a result the festival was delayed",
+        "The heavy rain flooded the mountain road, and as a result the festival was delayed",
+        "The heavy rain flooded the mountain road, consequently the festival was delayed",
+        "The heavy rain flooded the mountain road, thus the festival was delayed",
+        "The heavy rain flooded the mountain road, which delayed the festival",
+        "so the festival was delayed",
+        "and so the festival was delayed",
+        "therefore the festival was delayed",
+        "and therefore the festival was delayed",
+        "as a result the festival was delayed",
+        "and as a result the festival was delayed",
+        "consequently the festival was delayed",
+        "thus the festival was delayed",
+        "which delayed the festival"
+      ],
+      "allValid": true,
+      "explain": "Because + nguyên nhân, kết quả → Nguyên nhân, so + kết quả (therefore / as a result / consequently cũng được)."
+    },
+    {
+      "id": 85,
+      "type": "text",
+      "q": "Rewrite the sentence so that it means almost the same:\nYou shouldn’t stay up too late scrolling through social media. (Use “advisable”)\n→ It is not ...\n(Gõ cả câu hoặc chỉ phần còn thiếu đều được.)",
+      "a": [
+        "It is not advisable for you to stay up too late scrolling through social media.",
+        "It is not advisable to stay up too late scrolling through social media",
+        "It's not advisable for you to stay up too late scrolling through social media",
+        "It's not advisable to stay up too late scrolling through social media",
+        "It isn't advisable for you to stay up too late scrolling through social media",
+        "It isn't advisable to stay up too late scrolling through social media",
+        "advisable for you to stay up too late scrolling through social media",
+        "advisable to stay up too late scrolling through social media"
+      ],
+      "allValid": true,
+      "explain": "You shouldn’t + V → It is not advisable (for you) to + V."
+    },
+    {
+      "id": 86,
+      "type": "text",
+      "q": "Rewrite the sentence so that it means almost the same:\nThis is the first time I have ever attended a gong festival in the Central Highlands.\n→ I have never ...\n(Gõ cả câu hoặc chỉ phần còn thiếu đều được.)",
+      "a": [
+        "I have never attended a gong festival in the Central Highlands before.",
+        "I have never attended a gong festival in the Central Highlands",
+        "I have never been to a gong festival in the Central Highlands before",
+        "I have never been to a gong festival in the Central Highlands",
+        "I've never attended a gong festival in the Central Highlands before",
+        "I've never attended a gong festival in the Central Highlands",
+        "I've never been to a gong festival in the Central Highlands before",
+        "I've never been to a gong festival in the Central Highlands",
+        "attended a gong festival in the central highlands before",
+        "attended a gong festival in the central highlands",
+        "been to a gong festival in the central highlands before",
+        "been to a gong festival in the central highlands"
+      ],
+      "allValid": true,
+      "explain": "This is the first time + S + have ever + V3 → S + have never + V3 + before."
+    },
+    {
+      "id": 87,
+      "type": "text",
+      "q": "Rewrite the sentence so that it means almost the same:\nIf he doesn’t log on to the platform before 8 a.m., he will miss the online quiz.\n→ Unless ...\n(Gõ cả câu hoặc chỉ phần còn thiếu đều được.)",
+      "a": [
+        "Unless he logs on to the platform before 8 a.m., he will miss the online quiz.",
+        "Unless he logs on to the platform before 8 a.m. he'll miss the online quiz",
+        "Unless he logs on to the platform before 8 am he will miss the online quiz",
+        "Unless he logs on to the platform before 8 am he'll miss the online quiz",
+        "Unless he logs on to the platform before 8am he will miss the online quiz",
+        "Unless he logs on to the platform before 8am he'll miss the online quiz",
+        "Unless he logs onto the platform before 8 a.m. he will miss the online quiz",
+        "Unless he logs onto the platform before 8 a.m. he'll miss the online quiz",
+        "Unless he logs onto the platform before 8 am he will miss the online quiz",
+        "Unless he logs onto the platform before 8 am he'll miss the online quiz",
+        "Unless he logs onto the platform before 8am he will miss the online quiz",
+        "Unless he logs onto the platform before 8am he'll miss the online quiz",
+        "Unless he logs in to the platform before 8 a.m. he will miss the online quiz",
+        "Unless he logs in to the platform before 8 a.m. he'll miss the online quiz",
+        "Unless he logs in to the platform before 8 am he will miss the online quiz",
+        "Unless he logs in to the platform before 8 am he'll miss the online quiz",
+        "Unless he logs in to the platform before 8am he will miss the online quiz",
+        "Unless he logs in to the platform before 8am he'll miss the online quiz",
+        "Unless he logs into the platform before 8 a.m. he will miss the online quiz",
+        "Unless he logs into the platform before 8 a.m. he'll miss the online quiz",
+        "Unless he logs into the platform before 8 am he will miss the online quiz",
+        "Unless he logs into the platform before 8 am he'll miss the online quiz",
+        "Unless he logs into the platform before 8am he will miss the online quiz",
+        "Unless he logs into the platform before 8am he'll miss the online quiz",
+        "he logs on to the platform before 8 a m he will miss the online quiz",
+        "he logs on to the platform before 8 a m he ll miss the online quiz",
+        "he logs on to the platform before 8 am he will miss the online quiz",
+        "he logs on to the platform before 8 am he ll miss the online quiz",
+        "he logs on to the platform before 8am he will miss the online quiz",
+        "he logs on to the platform before 8am he ll miss the online quiz",
+        "he logs onto the platform before 8 a m he will miss the online quiz",
+        "he logs onto the platform before 8 a m he ll miss the online quiz",
+        "he logs onto the platform before 8 am he will miss the online quiz",
+        "he logs onto the platform before 8 am he ll miss the online quiz",
+        "he logs onto the platform before 8am he will miss the online quiz",
+        "he logs onto the platform before 8am he ll miss the online quiz",
+        "he logs in to the platform before 8 a m he will miss the online quiz",
+        "he logs in to the platform before 8 a m he ll miss the online quiz",
+        "he logs in to the platform before 8 am he will miss the online quiz",
+        "he logs in to the platform before 8 am he ll miss the online quiz",
+        "he logs in to the platform before 8am he will miss the online quiz",
+        "he logs in to the platform before 8am he ll miss the online quiz",
+        "he logs into the platform before 8 a m he will miss the online quiz",
+        "he logs into the platform before 8 a m he ll miss the online quiz",
+        "he logs into the platform before 8 am he will miss the online quiz",
+        "he logs into the platform before 8 am he ll miss the online quiz",
+        "he logs into the platform before 8am he will miss the online quiz",
+        "he logs into the platform before 8am he ll miss the online quiz"
+      ],
+      "allValid": true,
+      "explain": "If … not = Unless (động từ sau Unless ở dạng khẳng định: he logs on)."
+    },
+    {
+      "id": 88,
+      "type": "text",
+      "q": "Rewrite the sentence so that it means almost the same:\nLiving in a small village is less convenient than living in a big city.\n→ Living in a big city ...\n(Gõ cả câu hoặc chỉ phần còn thiếu đều được.)",
+      "a": [
+        "Living in a big city is more convenient than living in a small village.",
+        "Living in a big city is more convenient than in a small village",
+        "Living in a big city is more convenient than living in a small village is",
+        "is more convenient than living in a small village",
+        "is more convenient than in a small village",
+        "is more convenient than living in a small village is"
+      ],
+      "allValid": true,
+      "explain": "A is less + adj + than B → B is more + adj + than A."
+    },
+    {
+      "id": 89,
+      "type": "text",
+      "q": "Rewrite the sentence so that it means almost the same:\nWhy don’t we visit the Museum of Ethnology this weekend?\n→ How about ...\n(Gõ cả câu hoặc chỉ phần còn thiếu đều được.)",
+      "a": [
+        "How about visiting the Museum of Ethnology this weekend?",
+        "What about visiting the Museum of Ethnology this weekend",
+        "How about we visit the Museum of Ethnology this weekend",
+        "visiting the museum of ethnology this weekend",
+        "we visit the museum of ethnology this weekend"
+      ],
+      "allValid": true,
+      "explain": "Why don’t we + V? → How about + V-ing?"
+    },
+    {
+      "id": 90,
+      "type": "text",
+      "q": "Rewrite the sentence so that it means almost the same:\nShe hasn’t written a letter to her pen pal since last summer.\n→ The last time ...\n(Gõ cả câu hoặc chỉ phần còn thiếu đều được.)",
+      "a": [
+        "The last time she wrote a letter to her pen pal was last summer.",
+        "The last time she wrote a letter to her pen-pal was last summer",
+        "The last time she wrote a letter to her penpal was last summer",
+        "The last time she wrote to her pen pal was last summer",
+        "The last time she wrote to her pen-pal was last summer",
+        "The last time she wrote to her penpal was last summer",
+        "she wrote a letter to her pen pal was last summer",
+        "she wrote a letter to her pen-pal was last summer",
+        "she wrote a letter to her penpal was last summer",
+        "she wrote to her pen pal was last summer",
+        "she wrote to her pen-pal was last summer",
+        "she wrote to her penpal was last summer"
+      ],
+      "allValid": true,
+      "explain": "S + haven’t/hasn’t + V3 + since + mốc → The last time + S + V2 + was + mốc."
+    },
+    {
+      "id": 91,
+      "type": "mcq",
+      "q": "Choose the word whose underlined part is pronounced differently from that of the others:",
+      "o": [
+        "decorat<u>ed</u>",
+        "maintain<u>ed</u>",
+        "offer<u>ed</u>",
+        "perform<u>ed</u>"
+      ],
+      "c": 0,
+      "explain": "decorated đọc /ɪd/ (tận cùng âm /t/); maintained, offered, performed đọc /d/."
+    },
+    {
+      "id": 92,
+      "type": "mcq",
+      "q": "Choose the word whose underlined part is pronounced differently from that of the others:",
+      "o": [
+        "c<u>u</u>stom",
+        "c<u>u</u>lture",
+        "comm<u>u</u>nal",
+        "m<u>u</u>lti-ethnic"
+      ],
+      "c": 2,
+      "explain": "custom, culture, multi-ethnic đọc /ʌ/; communal đọc /juː/ (/kəˈmjuːnl/) hoặc /jʊ/."
+    },
+    {
+      "id": 93,
+      "type": "mcq",
+      "q": "Choose the word whose underlined part is pronounced differently from that of the others:",
+      "o": [
+        "pre<u>ss</u>ure",
+        "a<u>ss</u>ist",
+        "di<u>ss</u>olve",
+        "pa<u>ss</u>age"
+      ],
+      "c": [
+        0,
+        2
+      ],
+      "explain": "pressure /ˈpreʃə/ đọc /ʃ/; dissolve /dɪˈzɒlv/ đọc /z/; assist, passage đọc /s/. Cả pressure và dissolve đều khác assist, passage nên chọn pressure hoặc dissolve đều đúng."
+    },
+    {
+      "id": 94,
+      "type": "mcq",
+      "q": "Choose the word whose underlined part is pronounced differently from that of the others:",
+      "o": [
+        "m<u>i</u>nority",
+        "sp<u>i</u>ritual",
+        "fest<u>i</u>val",
+        "hab<u>i</u>tual"
+      ],
+      "c": 0,
+      "explain": "minority đọc /aɪ/ (/maɪˈnɒrəti/); spiritual, festival, habitual đọc /ɪ/."
+    },
+    {
+      "id": 95,
+      "type": "mcq",
+      "q": "Choose the word whose underlined part is pronounced differently from that of the others:",
+      "o": [
+        "ch<u>o</u>ice",
+        "n<u>o</u>ise",
+        "j<u>o</u>in",
+        "ch<u>o</u>ir"
+      ],
+      "c": 3,
+      "explain": "choice, noise, join: \"oi\" đọc /ɔɪ/; choir /ˈkwaɪə/: \"oi\" đọc /waɪ/."
+    },
+    {
+      "id": 96,
+      "type": "mcq",
+      "q": "Choose the word that has a different stress pattern from that of the others:",
+      "o": [
+        "ornament",
+        "ceremony",
+        "performance",
+        "festival"
+      ],
+      "c": 2,
+      "explain": "performance /pəˈfɔːməns/ nhấn âm 2; ornament, ceremony, festival nhấn âm 1."
+    },
+    {
+      "id": 97,
+      "type": "mcq",
+      "q": "Choose the word that has a different stress pattern from that of the others:",
+      "o": [
+        "technological",
+        "economical",
+        "traditional",
+        "ceremonial"
+      ],
+      "c": 2,
+      "explain": "traditional /trəˈdɪʃənl/ nhấn âm 2; technological, economical, ceremonial nhấn âm 3."
+    },
+    {
+      "id": 98,
+      "type": "mcq",
+      "q": "Choose the word that has a different stress pattern from that of the others:",
+      "o": [
+        "maintain",
+        "attend",
+        "strengthen",
+        "perform"
+      ],
+      "c": 2,
+      "explain": "strengthen /ˈstreŋθn/ nhấn âm 1; maintain, attend, perform nhấn âm 2."
+    },
+    {
+      "id": 99,
+      "type": "mcq",
+      "q": "Choose the word that has a different stress pattern from that of the others:",
+      "o": [
+        "minority",
+        "majority",
+        "connectivity",
+        "longevity"
+      ],
+      "c": 2,
+      "explain": "connectivity /ˌkɒnekˈtɪvəti/ nhấn âm 3; minority, majority, longevity nhấn âm 2."
+    },
+    {
+      "id": 100,
+      "type": "mcq",
+      "q": "Choose the word that has a different stress pattern from that of the others:",
+      "o": [
+        "spiritual",
+        "customary",
+        "habitual",
+        "mountainous"
+      ],
+      "c": 2,
+      "explain": "habitual /həˈbɪtʃuəl/ nhấn âm 2; spiritual, customary, mountainous nhấn âm 1."
+    }
+  ]
+}

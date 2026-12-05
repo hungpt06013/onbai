@@ -1,0 +1,481 @@
+{
+  "fullName": "CK1 Công nghệ - Ôn tập kiểm tra",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mcq",
+      "q": "Khổ giấy A1 có kích thước là:",
+      "o": [
+        "1189 × 841 mm",
+        "841 × 594 mm",
+        "594 × 420 mm",
+        "420 × 297 mm"
+      ],
+      "c": 1,
+      "explain": "Các khổ giấy chính: A0 = 1189 × 841 mm, A1 = 841 × 594 mm, A2 = 594 × 420 mm, A3 = 420 × 297 mm, A4 = 297 × 210 mm."
+    },
+    {
+      "id": 2,
+      "type": "mcq",
+      "q": "Một viên gạch có kích thước bề mặt là 200 mm và 100 mm. Trên bản vẽ kích thước tương ứng là 20 mm và 10 mm. Tỉ lệ sử dụng ở đây là:",
+      "o": [
+        "1 : 10",
+        "1 : 100",
+        "1 : 1",
+        "10 : 1"
+      ],
+      "c": 0,
+      "explain": "Tỉ lệ = kích thước trên bản vẽ : kích thước thật = 20 : 200 = 1 : 10 (tỉ lệ thu nhỏ)."
+    },
+    {
+      "id": 3,
+      "type": "mcq",
+      "q": "Trên bản vẽ kĩ thuật, nét liền mảnh được sử dụng để vẽ",
+      "o": [
+        "Đường bao thấy, cạnh thấy",
+        "Đường bao khuất, cạnh khuất",
+        "Đường kích thước, đường gióng",
+        "Đường tâm, đường trục đối xứng"
+      ],
+      "c": 2,
+      "explain": "Nét liền mảnh: đường kích thước, đường gióng (và đường gạch gạch trên mặt cắt). Nét liền đậm: đường bao thấy, cạnh thấy. Nét đứt mảnh: đường bao khuất, cạnh khuất. Nét gạch dài chấm mảnh: đường tâm, đường trục đối xứng."
+    },
+    {
+      "id": 4,
+      "type": "mcq",
+      "q": "Phát biểu nào sau đây là đúng:",
+      "o": [
+        "Đường kích thước được vẽ bằng nét đứt mảnh thường có mũi tên 2 đầu",
+        "Đường kích thước vẽ bằng nét liền mảnh thường có mũi tên 2 đầu",
+        "Đường kích thước vẽ bằng nét liền đậm thường có mũi tên 2 đầu",
+        "Đường kích thước vẽ bằng nét gạch dài chấm mảnh thường có mũi tên 2 đầu"
+      ],
+      "c": 1,
+      "explain": "Đường kích thước vẽ bằng nét liền mảnh, song song với phần tử được ghi kích thước, hai đầu có mũi tên."
+    },
+    {
+      "id": 5,
+      "type": "mcq",
+      "q": "Từ 1 tờ giấy A0 có thể chia được tối đa bao nhiêu tờ giấy A4?",
+      "o": [
+        "4",
+        "8",
+        "16",
+        "32"
+      ],
+      "c": 2,
+      "explain": "Mỗi lần chia đôi được khổ nhỏ hơn kế tiếp: A0 = 2 tờ A1 = 4 tờ A2 = 8 tờ A3 = 16 tờ A4."
+    },
+    {
+      "id": 6,
+      "type": "mcq",
+      "q": "Khung bản vẽ được quy định trong TCVN 7285:2003 có:",
+      "o": [
+        "Chiều rộng lề bên trái là 20 mm, các lề khác 10 mm",
+        "Chiều rộng lề bên trái là 20 cm, các lề khác 10 cm",
+        "Chiều rộng lề bên phải là 20 mm, các lề khác 10 mm",
+        "Chiều rộng lề bên phải là 20 cm, các lề khác 10 cm"
+      ],
+      "c": 0,
+      "explain": "Khung bản vẽ cách mép trái tờ giấy 20 mm (để đóng ghim), các mép còn lại 10 mm."
+    },
+    {
+      "id": 7,
+      "type": "mcq",
+      "q": "Khung tên của bản vẽ quy định trong TCVN 3821-83 để ghi các nội dung về quản lí bản vẽ được đặt tại vị trí:",
+      "o": [
+        "Góc phải phía dưới bản vẽ",
+        "Góc trái phía dưới bản vẽ",
+        "Góc phải phía trên bản vẽ",
+        "Góc trái phía trên bản vẽ"
+      ],
+      "c": 0,
+      "explain": "Khung tên luôn đặt ở góc phải, phía dưới bản vẽ."
+    },
+    {
+      "id": 8,
+      "type": "mcq",
+      "q": "Phát biểu nào sau đây sai về khối đa diện?",
+      "o": [
+        "Hình hộp chữ nhật được bao bởi 2 mặt đáy là 2 hình chữ nhật bằng nhau và 4 mặt bên là các hình chữ nhật",
+        "Hình lăng trụ đều được bao bởi hai mặt đáy là 2 đa giác đều bằng nhau và các mặt bên là hình chữ nhật bằng nhau",
+        "Hình chóp đều được bao bởi mặt đáy là một đa giác đều và các mặt bên là các tam giác cân bằng nhau có chung đỉnh",
+        "Hình trụ được bao bởi một hình chữ nhật uốn cong và đáy là 2 hình tròn."
+      ],
+      "c": 3,
+      "explain": "Hình trụ là khối tròn xoay (tạo thành khi quay hình chữ nhật quanh một cạnh), không phải khối đa diện. Ba ý còn lại mô tả đúng các khối đa diện."
+    },
+    {
+      "id": 9,
+      "type": "mcq",
+      "q": "Phát biểu nào sau đây đúng khi nói về hình chiếu vuông góc:",
+      "o": [
+        "Hình chiếu đứng là hình chiếu vuông góc của vật thể theo hướng chiếu từ sau lên mặt phẳng hình chiếu",
+        "Hình chiếu bằng là hình chiếu có các tia chiếu song song chiếu 1 mặt của vật thể lên mặt phẳng bên dưới vật thể",
+        "Hình chiếu cạnh là hình chiếu vuông góc của vật thể theo hướng chiếu từ phải lên mặt phẳng bên trái vật thể",
+        "Trong phương pháp chiếu góc thứ nhất, ba hình chiếu vuông góc sẽ cùng nằm trên 1 mặt phẳng"
+      ],
+      "c": 3,
+      "explain": "Sau khi chiếu, mặt phẳng hình chiếu bằng được xoay xuống dưới và mặt phẳng hình chiếu cạnh được xoay sang phải để ba hình chiếu cùng nằm trên một mặt phẳng (mặt phẳng bản vẽ). Hình chiếu đứng có hướng chiếu từ trước tới; hình chiếu cạnh có hướng chiếu từ trái sang, lên mặt phẳng bên phải vật thể; hình chiếu bằng có hướng chiếu từ trên xuống với tia chiếu vuông góc (không chỉ song song) với mặt phẳng hình chiếu."
+    },
+    {
+      "id": 10,
+      "type": "mcq",
+      "q": "Bước đầu tiên khi vẽ hình chiếu vuông góc của vật thể là:",
+      "o": [
+        "Phân tích vật thể thành các khối đơn giản",
+        "Chọn hướng chiếu",
+        "Vẽ các hình chiếu các bộ phận của vật thể bằng nét liền mảnh",
+        "Hoàn thiện các nét vẽ và ghi kích thước"
+      ],
+      "c": 0,
+      "explain": "Trình tự: (1) Phân tích vật thể thành các khối đơn giản → (2) Chọn hướng chiếu → (3) Vẽ các hình chiếu các bộ phận bằng nét liền mảnh → (4) Hoàn thiện các nét vẽ và ghi kích thước."
+    },
+    {
+      "id": 11,
+      "type": "mcq",
+      "q": "Trình tự đọc của bản vẽ chi tiết là:",
+      "o": [
+        "Khung tên, hình biểu diễn, yêu cầu kĩ thuật, kích thước",
+        "Khung tên, hình biểu diễn, kích thước, yêu cầu kĩ thuật",
+        "Khung tên, yêu cầu kĩ thuật, hình biểu diễn, kích thước",
+        "Hình biểu diễn, kích thước, yêu cầu kĩ thuật, khung tên"
+      ],
+      "c": 1,
+      "explain": "Đọc bản vẽ chi tiết theo trình tự: khung tên → hình biểu diễn → kích thước → yêu cầu kĩ thuật."
+    },
+    {
+      "id": 12,
+      "type": "mcq",
+      "q": "Thể hiện tên chi tiết, số lượng, vật liệu chi tiết là nội dung nào của bản vẽ lắp:",
+      "o": [
+        "Hình biểu diễn",
+        "Yêu cầu kĩ thuật",
+        "Bảng kê",
+        "Khung tên"
+      ],
+      "c": 2,
+      "explain": "Bảng kê của bản vẽ lắp ghi số thứ tự, tên gọi chi tiết, số lượng và vật liệu của từng chi tiết."
+    },
+    {
+      "id": 13,
+      "type": "mcq",
+      "q": "Mặt cắt trong bản vẽ nhà thể hiện điều gì?",
+      "o": [
+        "Là hình cắt có mặt phẳng cắt song song với mặt phẳng hình chiếu đứng hoặc mặt phẳng hình chiếu cạnh, nhằm biểu diễn các bộ phận và kích thước của ngôi nhà theo chiều cao",
+        "Là mặt phẳng cắt song song với mặt phẳng hình chiếu đứng hoặc mặt phẳng hình chiếu cạnh, nhằm biểu diễn các bộ phận và kích thước của ngôi nhà theo chiều cao",
+        "Là hình cắt có mặt phẳng cắt song song với mặt phẳng hình chiếu đứng hoặc mặt phẳng hình chiếu cạnh, nhằm biểu diễn các bộ phận và kích thước của ngôi nhà theo chiều ngang",
+        "Là mặt phẳng cắt song song với mặt phẳng hình chiếu đứng hoặc mặt phẳng hình chiếu cạnh, nhằm biểu diễn các bộ phận và kích thước của ngôi nhà theo chiều ngang"
+      ],
+      "c": 0,
+      "explain": "Mặt cắt là HÌNH CẮT (không phải mặt phẳng cắt) có mặt phẳng cắt song song với mặt phẳng hình chiếu đứng hoặc cạnh, biểu diễn các bộ phận và kích thước ngôi nhà theo CHIỀU CAO."
+    },
+    {
+      "id": 14,
+      "type": "mcq",
+      "q": "Chiều dài của khổ giấy A0 có kích thước gấp mấy lần so với chiều rộng của khổ giấy A1?",
+      "o": [
+        "1/2",
+        "2",
+        "3",
+        "4"
+      ],
+      "c": 1,
+      "explain": "Chiều dài A0 = 1189 mm, chiều rộng A1 = 594 mm → 1189 : 594 ≈ 2 lần."
+    },
+    {
+      "id": 15,
+      "type": "mcq",
+      "q": "Loại nét vẽ nào được chọn làm cơ sở để xác định chiều rộng của các loại nét vẽ còn lại trên bản vẽ?",
+      "o": [
+        "Nét liền đậm",
+        "Nét liền mảnh",
+        "Nét đứt mảnh",
+        "Nét gạch dài chấm mảnh"
+      ],
+      "c": 0,
+      "explain": "Chiều rộng nét liền đậm (thường 0,5 mm) được chọn trước; các nét mảnh lấy bằng khoảng một nửa (0,25 mm)."
+    },
+    {
+      "id": 16,
+      "type": "mcq",
+      "q": "Đường gióng kích thước trên bản vẽ kĩ thuật có đặc điểm như thế nào?",
+      "o": [
+        "Cắt qua đường kích thước",
+        "Vuông góc với đường kích thước",
+        "Song song với đường kích thước",
+        "Đầu đường gióng kích thước có mũi tên"
+      ],
+      "c": 1,
+      "explain": "Đường gióng vẽ bằng nét liền mảnh, vuông góc với đường kích thước và vượt quá đường kích thước khoảng 2–4 mm. Mũi tên nằm ở đầu đường kích thước, không phải đường gióng."
+    },
+    {
+      "id": 17,
+      "type": "tf",
+      "q": "Em hãy chọn Đ (đúng) hoặc S (sai) cho mỗi đặc điểm sau của đường kích thước của đường tròn:",
+      "statements": [
+        "Đường kích thước đi qua tâm đường tròn",
+        "Đường kích thước vẽ bằng nét gạch chấm mảnh",
+        "Đường kích thước vượt đường tròn 1–4 mm",
+        "Đường kích thước có mũi tên chạm vào đường tròn",
+        "Đường kích thước vuông góc với đường tròn"
+      ],
+      "answers": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "explain": "Ghi kích thước đường kính: đường kích thước vẽ bằng nét liền mảnh, đi qua tâm, hai mũi tên chạm vào đường tròn, trước chữ số ghi kí hiệu Ø. Nét gạch chấm mảnh là đường tâm; \"vượt quá 2–4 mm\" và \"vuông góc với đường kích thước\" là đặc điểm của đường gióng."
+    },
+    {
+      "id": 18,
+      "type": "tf",
+      "q": "Em hãy chọn Đ (đúng) hoặc S (sai) cho mỗi công việc sau: công việc đó có cần sử dụng bản vẽ kĩ thuật không?",
+      "statements": [
+        "Thiết kế các chi tiết của sản phẩm",
+        "Tính toán chi phí bảo hành sản phẩm",
+        "Kiểm tra kích thước của chi tiết máy",
+        "Lắp ráp sản phẩm",
+        "Phân phối sản phẩm",
+        "Chế tạo chi tiết máy"
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        true,
+        false,
+        true
+      ],
+      "explain": "Bản vẽ kĩ thuật dùng trong thiết kế, chế tạo, kiểm tra, lắp ráp, sử dụng và sửa chữa sản phẩm. Tính chi phí bảo hành và phân phối sản phẩm là công việc kinh doanh, không cần bản vẽ kĩ thuật."
+    },
+    {
+      "id": 19,
+      "type": "tf",
+      "q": "Em hãy chọn Đ (đúng) hoặc S (sai) cho mỗi cách ghi chữ số kích thước trên bản vẽ sau:",
+      "statements": [
+        "Chữ số kích thước được ghi trên đường kích thước",
+        "Chữ số kích thước được ghi dưới đường kích thước",
+        "Chữ số kích thước được ghi bên phải đường kích thước",
+        "Chữ số kích thước song song với đường kích thước",
+        "Chữ số kích thước được ghi bên trái đường kích thước",
+        "Chữ số kích thước được ghi cùng chiều với đường kích thước"
+      ],
+      "answers": [
+        true,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "explain": "Chữ số kích thước chỉ trị số thật, ghi song song (cùng chiều) với đường kích thước: ở phía trên với đường kích thước nằm ngang, ở bên trái với đường kích thước thẳng đứng. Không ghi phía dưới hay bên phải."
+    },
+    {
+      "id": 20,
+      "type": "mcq",
+      "q": "Hình nhận được trên mặt phẳng sau khi ta chiếu vật thể lên mặt phẳng đó gọi là gì?",
+      "o": [
+        "Hình chiếu của mặt phẳng",
+        "Hình chiếu của vật thể",
+        "Hình chiếu của tia chiếu",
+        "Hình chiếu của tâm chiếu"
+      ],
+      "c": 1,
+      "explain": "Hình nhận được trên mặt phẳng khi chiếu vật thể lên mặt phẳng đó gọi là hình chiếu của vật thể."
+    },
+    {
+      "id": 21,
+      "type": "tf",
+      "q": "Em hãy chọn Đ (đúng) hoặc S (sai) cho mỗi đặc điểm sau của phương pháp chiếu góc thứ nhất:",
+      "statements": [
+        "Vật thể chiếu ở giữa người quan sát và mặt phẳng hình chiếu",
+        "Hình chiếu bằng có hướng chiếu từ trên xuống",
+        "Hình chiếu đứng có hướng chiếu từ trước tới",
+        "Hình chiếu đứng ở bên trái hình chiếu bằng",
+        "Hình chiếu cạnh ở bên phải hình chiếu đứng",
+        "Hình chiếu cạnh có hướng chiếu từ phải sang"
+      ],
+      "answers": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "explain": "Chiếu góc thứ nhất: vật thể nằm giữa người quan sát và mặt phẳng hình chiếu. Hình chiếu đứng: từ trước tới; hình chiếu bằng: từ trên xuống, đặt DƯỚI hình chiếu đứng; hình chiếu cạnh: từ TRÁI sang, đặt bên phải hình chiếu đứng."
+    },
+    {
+      "id": 22,
+      "type": "mcq",
+      "q": "Hình chiếu đứng của lăng trụ tam giác đều là hình gì?",
+      "o": [
+        "Hình tam giác đều",
+        "Hình tam giác cân",
+        "Hình chữ nhật",
+        "Hình vuông"
+      ],
+      "c": 2,
+      "explain": "Lăng trụ tam giác đều đặt đáy song song với mặt phẳng hình chiếu bằng: hình chiếu đứng và hình chiếu cạnh là hình chữ nhật, hình chiếu bằng là tam giác đều."
+    },
+    {
+      "id": 23,
+      "type": "mcq",
+      "q": "Khi quay hình chữ nhật 1 vòng quanh 1 cạnh cố định, ta được:",
+      "o": [
+        "Hình trụ",
+        "Hình nón",
+        "Hình cầu",
+        "Hình chóp"
+      ],
+      "c": 0,
+      "explain": "Quay hình chữ nhật quanh một cạnh → hình trụ; quay tam giác vuông quanh một cạnh góc vuông → hình nón; quay nửa hình tròn quanh đường kính → hình cầu."
+    },
+    {
+      "id": 24,
+      "type": "mcq",
+      "q": "Các sản phẩm được chế tạo từ kim loại đen có đặc điểm gì?",
+      "o": [
+        "Mềm, có độ đàn hồi cao",
+        "Nhẹ, không thấm nước",
+        "Cứng, chắc, dễ rỉ sét",
+        "Khó bị oxy hóa, dẫn nhiệt"
+      ],
+      "c": 2,
+      "explain": "Kim loại đen (gang, thép) có thành phần chính là sắt nên cứng, chắc, bền nhưng dễ bị oxy hóa (rỉ sét)."
+    },
+    {
+      "id": 25,
+      "type": "mcq",
+      "q": "Hãy cho biết lõi dây điện được làm từ vật liệu kim loại nào?",
+      "o": [
+        "Thép",
+        "Gang",
+        "Đồng",
+        "Nhôm"
+      ],
+      "c": 2,
+      "explain": "Đồng dẫn điện rất tốt, mềm, dễ kéo sợi nên thường dùng làm lõi dây điện."
+    },
+    {
+      "id": 26,
+      "type": "mcq",
+      "q": "Ứng dụng của đồng và hợp kim đồng là?",
+      "o": [
+        "Làm chi tiết máy, máy công nghiệp, nông nghiệp, trong xây dựng, cầu đường,… các vật dụng trong gia đình như khóa cửa, đinh vít,…",
+        "Làm vỏ máy như vỏ động cơ, vỏ máy công nghiệp,… các vật dụng gia đình như nồi cơm,…",
+        "Làm dây dẫn điện, chi tiết máy như bạc trượt, các chi tiết gia dụng như vòng đệm, vòi nước, các chi tiết tiếp xúc trong đồ điện,…",
+        "Làm dây dẫn điện, chi tiết máy như vỏ máy công nghiệp, vật gia dụng như khung cửa, tủ,…"
+      ],
+      "c": 2,
+      "explain": "Đồng và hợp kim đồng: dây dẫn điện, bạc trượt, vòng đệm, vòi nước, chi tiết tiếp xúc trong đồ điện. Làm chi tiết máy, khóa cửa, đinh vít là ứng dụng của thép; làm vỏ máy, nồi cơm là ứng dụng của nhôm."
+    },
+    {
+      "id": 27,
+      "type": "mcq",
+      "q": "Gang là gì?",
+      "o": [
+        "Là kim loại đen có tỉ lệ carbon trong vật liệu ≤ 2,14%",
+        "Là kim loại đen có tỉ lệ carbon trong vật liệu &gt; 2,14%",
+        "Là kim loại màu có tỉ lệ carbon trong vật liệu ≤ 2,14%",
+        "Là kim loại màu có tỉ lệ carbon trong vật liệu &gt; 2,14%"
+      ],
+      "c": 1,
+      "explain": "Gang và thép đều là kim loại đen (hợp kim sắt – carbon): thép có tỉ lệ carbon ≤ 2,14%, gang có tỉ lệ carbon &gt; 2,14%."
+    },
+    {
+      "id": 28,
+      "type": "mcq",
+      "q": "Nên chọn loại vật liệu nào để chế tạo những chi tiết chịu lực tốt như khung xe máy?",
+      "o": [
+        "Chất dẻo",
+        "Kim loại màu",
+        "Kim loại đen",
+        "Hợp kim"
+      ],
+      "c": 2,
+      "explain": "Khung xe máy làm bằng thép (kim loại đen) vì cứng, chắc, chịu lực tốt."
+    },
+    {
+      "id": 29,
+      "type": "mcq",
+      "q": "Tỉ lệ carbon càng cao thì vật liệu càng",
+      "o": [
+        "Cứng và giòn",
+        "Mềm và dẻo",
+        "Cứng và dẻo",
+        "Mềm và giòn"
+      ],
+      "c": 0,
+      "explain": "Tỉ lệ carbon càng cao thì vật liệu càng cứng và giòn (vì thế gang giòn hơn thép)."
+    },
+    {
+      "id": 30,
+      "type": "mcq",
+      "q": "Vật liệu cơ khí có mấy tính chất cơ bản?",
+      "o": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "c": 2,
+      "explain": "4 tính chất cơ bản: tính chất cơ học, tính chất vật lí, tính chất hóa học và tính chất công nghệ."
+    },
+    {
+      "id": 31,
+      "type": "mcq",
+      "q": "Vật liệu gang có đặc điểm gì?",
+      "o": [
+        "Thường có màu trắng sáng, cứng, dẻo, dễ gia công, dễ bị oxy hóa. Khi bị oxy hóa sẽ chuyển sang màu nâu.",
+        "Thường có màu xám, cứng, giòn, không thể dát mỏng, chịu mài mòn.",
+        "Có màu vàng hoặc đỏ, mềm dễ kéo dài, dễ dát mỏng, có tính chống mài mòn cao, tính dẫn điện dẫn nhiệt tốt, ít bị oxy hóa trong môi trường.",
+        "Thường có màu trắng sáng, nhẹ, dễ kéo dài, tính dẫn điện dẫn nhiệt tốt, ít bị oxy hóa trong cuộc sống."
+      ],
+      "c": 1,
+      "explain": "Gang: màu xám, cứng, giòn, không dát mỏng được, chịu mài mòn. Màu trắng sáng, dẻo, dễ gia công, rỉ màu nâu là thép; màu vàng/đỏ, dễ dát mỏng là đồng; trắng sáng, nhẹ là nhôm."
+    },
+    {
+      "id": 32,
+      "type": "mcq",
+      "q": "Đâu không phải tính chất kim loại màu?",
+      "o": [
+        "Khả năng chống ăn mòn thấp",
+        "Đa số có tính dẫn nhiệt",
+        "Dẫn điện tốt",
+        "Có tính chống mài mòn"
+      ],
+      "c": 0,
+      "explain": "Kim loại màu (đồng, nhôm,…) dẫn điện, dẫn nhiệt tốt, ít bị oxy hóa nên khả năng chống ăn mòn CAO chứ không thấp."
+    },
+    {
+      "id": 33,
+      "type": "mcq",
+      "q": "Săm xe đạp được chế tạo từ loại vật liệu nào?",
+      "o": [
+        "Kim loại đen",
+        "Chất dẻo nhiệt",
+        "Chất dẻo nhiệt rắn",
+        "Cao su"
+      ],
+      "c": 3,
+      "explain": "Săm, lốp xe làm bằng cao su vì cao su dẻo, đàn hồi tốt, không thấm nước, không thấm khí."
+    },
+    {
+      "id": 34,
+      "type": "mcq",
+      "q": "Thép không gỉ có tên gọi khác là:",
+      "o": [
+        "Inox",
+        "Gang",
+        "Compozit",
+        "Kim loại màu"
+      ],
+      "c": 0,
+      "explain": "Thép không gỉ (inox) là thép hợp kim có thêm crom, niken nên khó bị rỉ."
+    }
+  ]
+}
