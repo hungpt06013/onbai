@@ -275,6 +275,25 @@ body.dark .tf-btn { border-color:#4b5563; background:#1e2535; color:#94a3b8; }
 }
 body.dark .tf-btn.tf-btn-active { background:#1d4ed8; color:#bfdbfe; }
 
+/* Chọn dạng câu để học (màn chọn chế độ) */
+.type-filter-btn {
+  display:inline-flex; align-items:center; gap:6px;
+  padding:8px 14px; border-radius:9999px;
+  border:2px solid #d1d5db; background:white; color:#374151;
+  font-size:14px; font-weight:700; cursor:pointer; transition:all 0.15s;
+}
+.type-filter-btn:hover { border-color:#3b82f6; color:#1d4ed8; }
+.type-filter-btn.active { background:#2563eb; border-color:#2563eb; color:white; }
+.type-filter-count {
+  font-size:11px; font-weight:800; padding:1px 7px; border-radius:9999px;
+  background:#e5e7eb; color:#4b5563;
+}
+.type-filter-btn.active .type-filter-count { background:rgba(255,255,255,0.25); color:white; }
+body.dark .type-filter-btn { background:#1e2535; border-color:#4b5563; color:#cbd5e1; }
+body.dark .type-filter-btn:hover { border-color:#3b82f6; color:#93c5fd; }
+body.dark .type-filter-btn.active { background:#1d4ed8; border-color:#1d4ed8; color:white; }
+body.dark .type-filter-count { background:#374151; color:#cbd5e1; }
+
 /* Review cells */
 .tf-review-cell {
   padding:12px; border-radius:12px; border:2px solid #e5e7eb;
@@ -519,6 +538,10 @@ body.dark .apply-btn:hover { background-color: #475569 !important; }
         </div>
 
         <div class="p-8">
+          <div id="typeFilterBar" class="hidden mb-6">
+            <p class="text-sm font-semibold text-gray-500 text-center mb-3">Chọn dạng câu hỏi muốn học</p>
+            <div id="typeFilterBtns" class="flex flex-wrap justify-center gap-2"></div>
+          </div>
           <div class="grid md:grid-cols-2 gap-4">
             <button id="startFull" class="group relative overflow-hidden bg-gradient-to-br from-blue-600 to-blue-700 text-white p-6 rounded-xl hover:from-blue-700 hover:to-blue-800 transition-all transform hover:scale-[1.02] shadow-lg">
               <div class="relative z-10">
@@ -1065,6 +1088,8 @@ body.dark .apply-btn:hover { background-color: #475569 !important; }
       setCurrentFolder(subjectFolder(subjectKey));
       currentSubject = subjectKey;
       const d = subjectData[subjectKey];
+      questionTypeFilter = 'all';
+      renderTypeFilterBar();
       const totalQuestions = d.questions.length;
       subjectTitle.textContent = d.fullName;
       fullModeDesc.textContent = `Chọn từ 1 đến ${totalQuestions} câu hỏi`;
@@ -1079,6 +1104,55 @@ body.dark .apply-btn:hover { background-color: #475569 !important; }
     }
     let currentSubject = null;
     let quizMode = null;
+
+    // ===== HỌC THEO DẠNG CÂU =====
+    // Môn có "typeFilter": true trong index.json (và có từ 2 dạng câu trở lên) hiện thanh chọn
+    // "Tất cả / Học trắc nghiệm / Học đúng sai / Học điền" phía trên 2 nút chế độ.
+    const TYPE_FILTER_LABELS = { mcq: 'Học trắc nghiệm', tf: 'Học đúng sai', text: 'Học điền' };
+    let questionTypeFilter = 'all'; // 'all' | 'mcq' | 'tf' | 'text'
+
+    // Danh sách câu đang học (đã lọc theo dạng câu)
+    function activeQuestions() {
+      const all = subjectData[currentSubject].questions;
+      return questionTypeFilter === 'all' ? all : all.filter(q => q.type === questionTypeFilter);
+    }
+
+    function renderTypeFilterBar() {
+      const bar = document.getElementById('typeFilterBar');
+      const btns = document.getElementById('typeFilterBtns');
+      const entry = subjectsIndex.find(s => s.id === currentSubject);
+      const all = (subjectData[currentSubject] && subjectData[currentSubject].questions) || [];
+      const types = ['mcq', 'tf', 'text'].filter(t => all.some(q => q.type === t));
+      if (!entry || !entry.typeFilter || types.length < 2) {
+        questionTypeFilter = 'all';
+        bar.classList.add('hidden');
+        btns.innerHTML = '';
+        return;
+      }
+      if (questionTypeFilter !== 'all' && !types.includes(questionTypeFilter)) questionTypeFilter = 'all';
+      const opts = [['all', 'Tất cả', all.length]]
+        .concat(types.map(t => [t, TYPE_FILTER_LABELS[t], all.filter(q => q.type === t).length]));
+      btns.innerHTML = opts.map(([key, label, n]) =>
+        `<button type="button" data-type="${key}" class="type-filter-btn${key === questionTypeFilter ? ' active' : ''}">${label}<span class="type-filter-count">${n}</span></button>`
+      ).join('');
+      btns.querySelectorAll('button').forEach(b => b.addEventListener('click', () => setQuestionTypeFilter(b.dataset.type)));
+      bar.classList.remove('hidden');
+    }
+
+    function setQuestionTypeFilter(type) {
+      if (type === questionTypeFilter) return;
+      questionTypeFilter = type;
+      // Hàng đợi câu ngẫu nhiên giữ chỉ số theo danh sách cũ → làm lại từ đầu
+      randomQueue = []; randomQueuePos = 0; randomHistory = []; randomHistoryPos = null;
+      randomModeStats = { totalAnswered: 0, totalCorrect: 0 };
+      renderTypeFilterBar();
+      const totalQuestions = activeQuestions().length;
+      fullModeDesc.textContent = `Chọn từ 1 đến ${totalQuestions} câu hỏi`;
+      const customInput = document.getElementById('customQuestionCount');
+      customInput.max = totalQuestions;
+      customInput.value = Math.min(10, totalQuestions);
+      lastValidQuestionCount = Math.min(10, totalQuestions);
+    }
     let quizStarted = false;
     let quizCompleted = false;
     let shuffledQuestions = [];
@@ -1533,6 +1607,7 @@ body.dark .apply-btn:hover { background-color: #475569 !important; }
       if (!quizStarted || !currentSubject) return;
       const state = {
         currentSubject,
+        questionTypeFilter,
         quizMode,
         quizStarted,
         quizCompleted,
@@ -1576,6 +1651,8 @@ body.dark .apply-btn:hover { background-color: #475569 !important; }
 
         // Phục hồi tất cả biến
         currentSubject = state.currentSubject;
+        questionTypeFilter = state.questionTypeFilter || 'all';
+        renderTypeFilterBar();
         quizMode = state.quizMode;
         quizStarted = state.quizStarted;
         quizCompleted = state.quizCompleted;
@@ -1595,7 +1672,7 @@ body.dark .apply-btn:hover { background-color: #475569 !important; }
 
         // Cập nhật subject UI
         subjectTitle.textContent = subjectData[currentSubject].fullName;
-        const totalQ = subjectData[currentSubject].questions.length;
+        const totalQ = activeQuestions().length;
         fullModeDesc.textContent = `Chọn từ 1 đến ${totalQ} câu hỏi`;
         const customInput = document.getElementById('customQuestionCount');
         customInput.max = totalQ;
@@ -1632,7 +1709,7 @@ body.dark .apply-btn:hover { background-color: #475569 !important; }
 
     // initialize quiz
     function initializeQuiz(mode = 'full', customCount = null) {
-      const allQ = subjectData[currentSubject].questions;
+      const allQ = activeQuestions();
       if (mode === 'random' && randomQueue.length === 0) {
         // Fresh start: reset history và queue
         randomHistory = [];
@@ -2234,9 +2311,9 @@ body.dark .apply-btn:hover { background-color: #475569 !important; }
           const nextPos = randomQueuePos; // randomQueuePos đã tăng sau khi lấy câu hiện tại
           if (nextPos < randomQueue.length) {
             const nextIdx = randomQueue[nextPos];
-            const d = subjectData[currentSubject];
-            if (d && d.questions[nextIdx] && d.questions[nextIdx].img) {
-              const srcs = Array.isArray(d.questions[nextIdx].img) ? d.questions[nextIdx].img : [d.questions[nextIdx].img];
+            const nq = currentSubject && subjectData[currentSubject] ? activeQuestions()[nextIdx] : null;
+            if (nq && nq.img) {
+              const srcs = Array.isArray(nq.img) ? nq.img : [nq.img];
               srcs.forEach(src => { const p = new Image(); p.src = src; });
             }
           }
@@ -2768,7 +2845,7 @@ btnRestart.addEventListener('click', () => {
     startFullBtn.addEventListener('click', () => {
       // Khi click vào nút "Bài Test Tùy Chỉnh", chuyển sang màn quiz với input số câu
       const customInput = document.getElementById('customQuestionCount');
-      const totalQuestions = subjectData[currentSubject].questions.length;
+      const totalQuestions = activeQuestions().length;
       customInput.max = totalQuestions;
       customInput.value = Math.min(10, totalQuestions);
       initializeQuiz('full', parseInt(customInput.value));
@@ -2783,7 +2860,7 @@ btnRestart.addEventListener('click', () => {
       }
       const customInput = document.getElementById('customQuestionCount');
       const newCount = parseInt(customInput.value);
-      const totalQuestions = subjectData[currentSubject].questions.length;
+      const totalQuestions = activeQuestions().length;
       
       // Validate
       if (newCount < 1 || newCount > totalQuestions) {
