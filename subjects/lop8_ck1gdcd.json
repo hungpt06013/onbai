@@ -1,0 +1,621 @@
+{
+  "fullName": "CK1 GDCD - Đề cương ôn tập cuối học kì 1",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mcq",
+      "q": "Truyền thống dân tộc là những giá trị có đặc trưng như thế nào của mỗi quốc gia dân tộc?",
+      "o": [
+        "Tốt đẹp.",
+        "Hủ tục.",
+        "Lạc hậu.",
+        "Xấu xa."
+      ],
+      "c": 0
+    },
+    {
+      "id": 2,
+      "type": "mcq",
+      "q": "Truyền thống tốt đẹp của dân tộc Việt Nam là những giá trị tinh thần hình thành trong quá trình lịch sử lâu dài của dân tộc, được truyền từ",
+      "o": [
+        "thế hệ này sang thế hệ khác.",
+        "đất nước này sang đất nước khác.",
+        "vùng miền này sang vùng miền khác.",
+        "địa phương này sang địa phương khác."
+      ],
+      "c": 0
+    },
+    {
+      "id": 3,
+      "type": "mcq",
+      "q": "Đối với sự phát triển của con người, truyền thống dân tộc góp phần vào quá trình",
+      "o": [
+        "phát triển của mỗi cá nhân.",
+        "hội nhập của đất nước.",
+        "duy trì hạnh phúc gia đình.",
+        "thúc đẩy kinh tế - xã hội."
+      ],
+      "c": 0
+    },
+    {
+      "id": 4,
+      "type": "mcq",
+      "q": "Việc làm nào dưới đây không kế thừa, phát huy truyền thông tốt đẹp của dân tộc?",
+      "o": [
+        "Tự hào về những giá trị truyền tốt đẹp của dân tộc.",
+        "Gìn giữ truyền thống tốt đẹp cùng những hủ tục lạc hậu.",
+        "Trân trọng những giá trị truyền thống tốt đẹp của dân tộc.",
+        "Học tập, thực hành theo những chuẩn giá trị truyền thống."
+      ],
+      "c": 1
+    },
+    {
+      "id": 5,
+      "type": "mcq",
+      "q": "Việc các thế hệ trẻ chỉ quan tâm đến nhạc nước ngoài như: Nhạc Hàn Quốc, nhạc Anh, nhạc Trung…và bài trừ thậm chí ghét bỏ các loại nhạc truyền thống của dân tộc như: hát cải lương, hát xoan, hát quan họ là chưa thực hiện đúng nội dung nào dưới đây?",
+      "o": [
+        "Tôn trọng sự đa dạng của các dân tộc.",
+        "Thể hiện thị hiếu tầm thường của giới trẻ.",
+        "Đó là lối sống thiếu văn hóa và đạo đức.",
+        "Biết phân biệt giá trị văn hóa giữa các dân tộc"
+      ],
+      "c": 0
+    },
+    {
+      "id": 6,
+      "type": "mcq",
+      "q": "Việc làm nào dưới đây góp phần kế thừa và phát huy những truyền thống của dân tộc?",
+      "o": [
+        "Tích cực tham gia các hoạt động đền ơn đáp nghĩa.",
+        "Gây rối an ninh trật tự tại khu dân cư.",
+        "Tuyên truyền chống phá nhà nước.",
+        "Cổ vũ và duy trì các hủ tục lạc hậu"
+      ],
+      "c": 0
+    },
+    {
+      "id": 7,
+      "type": "mcq",
+      "q": "Để kế thừa, phát huy truyền thống tốt đẹp của dân tộc, học sinh không được làm việc nào dưới đây?",
+      "o": [
+        "Đoàn kết với các bạn.",
+        "Chăm chỉ học tập.",
+        "Lễ phép với thây, cô giáo.",
+        "Gây gổ đánh nhau."
+      ],
+      "c": 3
+    },
+    {
+      "id": 8,
+      "type": "mcq",
+      "q": "Đối với mỗi cá nhân, việc kế thừa và phát huy truyền thống dân tộc giúp ta",
+      "o": [
+        "không ngừng hoàn thiện và phát triển.",
+        "nhận được nhiều tiền bạc từ mọi người.",
+        "nhận được nhiều đơn hàng từ mọi người.",
+        "có thêm địa vị để thăng tiến trong công việc."
+      ],
+      "c": 0
+    },
+    {
+      "id": 9,
+      "type": "mcq",
+      "q": "Hành động nào sau đây thể hiện tính kế thừa và phát huy truyền thống tốt đẹp của dân tộc?",
+      "o": [
+        "Coi thường các làng nghề truyền thống.",
+        "Phá hoại các di tích lịch sử - văn hóa.",
+        "Quảng bá với du khách về di sản văn hóa.",
+        "Chê bai các phong tục tập quán."
+      ],
+      "c": 2
+    },
+    {
+      "id": 10,
+      "type": "mcq",
+      "q": "Cách ứng xử nào dưới đây không góp phần vào việc giữ gìn và phát huy truyền thống tốt đẹp của dân tộc ta?",
+      "o": [
+        "Đoàn kết, chia sẻ giúp đỡ lẫn nhau.",
+        "Kính trọng, lễ phép với thầy, cô giáo.",
+        "Thực hiện nghĩa vụ quân sự khi đến tuôi.",
+        "Viết, vẽ, khắc tên mình lên di tích lịch sử."
+      ],
+      "c": 3
+    },
+    {
+      "id": 11,
+      "type": "mcq",
+      "q": "Hành vi nào sau đây không kế thừa và phát huy truyền thống tốt đẹp của dân tộc?",
+      "o": [
+        "Tuyền truyền di sản văn hóa của địa phương.",
+        "Giúp đỡ người gặp khó khăn và hoạn nạn.",
+        "Xuyên tạc các lễ hội truyền thống địa phương.",
+        "Sưu tầm nét văn hóa của các vùng miền."
+      ],
+      "c": 2
+    },
+    {
+      "id": 12,
+      "type": "mcq",
+      "q": "Tôn trọng sự đa dạng của các dân tộc thể hiện ở việc chúng ta tiếp thu những đặc trưng nào của các dân tộc?",
+      "o": [
+        "Giá trị tốt đẹp.",
+        "Mọi hệ giá trị.",
+        "Hủ tục lạc hậu.",
+        "Phong tục lỗi thời."
+      ],
+      "c": 0
+    },
+    {
+      "id": 13,
+      "type": "mcq",
+      "q": "Tôn trọng sự đa dạng của các dân tộc và các nền văn hóa trên thế giới là tôn trọng",
+      "o": [
+        "tính cách của các dân tộc.",
+        "tư tưởng bá quyền của dân tộc.",
+        "giá trị đồng tiền của dân tộc.",
+        "dân số của mỗi dân tộc."
+      ],
+      "c": 0
+    },
+    {
+      "id": 14,
+      "type": "mcq",
+      "q": "Bên cạnh việc tôn trọng sự đa dạng của các dân tộc, chúng ta cần phế phán hành vi nào dưới đây?",
+      "o": [
+        "Kỳ thị giữa các dân tộc.",
+        "Học hỏi giữa các dân tộc.",
+        "Giao lưu giữa các dân tộc.",
+        "Học tập giữa các dân tộc."
+      ],
+      "c": 0
+    },
+    {
+      "id": 15,
+      "type": "mcq",
+      "q": "Việc làm nào dưới đây thể hiện tôn trọng sự đa dạng của các dân tộc?",
+      "o": [
+        "Kỳ thị dân tộc các quốc gia chậm phát triền",
+        "Học hỏi giá trị tốt đẹp từ các dân tộc khác nhau.",
+        "Tiếp thu mọi giá trị của các dân tộc trên thế giới.",
+        "Từ chối học hỏi giá trị tốt đẹp từ các dân tộc."
+      ],
+      "c": 1
+    },
+    {
+      "id": 16,
+      "type": "mcq",
+      "q": "Việc làm nào dưới đây của công dân thể hiện sựtôn trọng và học hỏi các dân tộc khác?",
+      "o": [
+        "Chỉ dùng hàng nước ngoài không dùng hàng Việt Nam.",
+        "Bắt chước phong cách ăn mặc hở hang của các ngôi sao trên thế giới.",
+        "Không xem phim của Việt Nam, chỉ xem phim hành động của nước ngoài.",
+        "Học hỏi giá trị nhân văn của thế giới trong việc đối xử với động vật."
+      ],
+      "c": 3
+    },
+    {
+      "id": 17,
+      "type": "mcq",
+      "q": "Tôn trọng chủ quyền, lợi ích và nền văn hóa của các dân tộc, luôn tìm hiểu, tiếp thu những điều tốt đẹp trong nền kinh tế, văn hóa, xã hội của các dân tộc, đồng thời thể hiện lòng tự hào dân tộc chính đáng của mình là biểu hiện của",
+      "o": [
+        "bá chủ các dân tộc khác trên thế giới.",
+        "tôn trọng và học hỏi các dân tộc khác.",
+        "lợi dụng dân tộc để làm giàu bản thân.",
+        "giúp đỡ các dân tộc nhằm vụ lợi."
+      ],
+      "c": 1
+    },
+    {
+      "id": 18,
+      "type": "mcq",
+      "q": "Trong quá trình học hỏi các dân tộc khác để phát triển bản thân mình, mỗi công dân cần phải tránh quan điểm nào dưới đây?",
+      "o": [
+        "Học hỏi tất cả mọi nội dung.",
+        "Học hỏi những mặt tích cực.",
+        "Học hỏi nhưng có chọn lọc.",
+        "Vừa học hỏi vừa tiếp thu."
+      ],
+      "c": 0
+    },
+    {
+      "id": 19,
+      "type": "mcq",
+      "q": "Quá trình lao động chăm chỉ, chịu khó làm việc một cách thường xuyên, phấn đấu hết mình vì công việc là lao động",
+      "o": [
+        "cần cù.",
+        "sáng tạo.",
+        "hết mình.",
+        "hiệu quả."
+      ],
+      "c": 0
+    },
+    {
+      "id": 20,
+      "type": "mcq",
+      "q": "Một trong những biểu hiện của lao động sáng tạo là luôn luôn",
+      "o": [
+        "suy nghĩ, tìm tòi.",
+        "lười biếng, ỷ nại.",
+        "ỷ nại, dựa dẫm.",
+        "dựa dẫm, lười nhác."
+      ],
+      "c": 0
+    },
+    {
+      "id": 21,
+      "type": "mcq",
+      "q": "Một cá nhân lao động sáng tạo thì trong công việc họ luôn luôn có xu hướng",
+      "o": [
+        "chờ đợi kết quả người khác.",
+        "tìm tòi, cải tiến phương pháp.",
+        "sao chép kết quả người khác.",
+        "hưởng lợi từ việc làm của bạn"
+      ],
+      "c": 1
+    },
+    {
+      "id": 22,
+      "type": "mcq",
+      "q": "Người cần cù trong lao động sẽ luôn được mọi người",
+      "o": [
+        "ghen ghét và căm thù.",
+        "yêu quý và tôn trọng.",
+        "xa lánh và hắt hủi.",
+        "tìm cách hãm hại."
+      ],
+      "c": 1
+    },
+    {
+      "id": 23,
+      "type": "mcq",
+      "q": "Một trong những biểu hiện lao động sáng tạo là",
+      "o": [
+        "làm bài tập kiểu đối phó.",
+        "dựa vào bạn bè để chép bài.",
+        "cải tiến phương pháp học tập.",
+        "làm qua loa đại khái cho xong."
+      ],
+      "c": 2
+    },
+    {
+      "id": 24,
+      "type": "mcq",
+      "q": "Một trong những ý nghĩa to lớn của lao động cần cù, sáng tạo mang lại là làm cho người lao động",
+      "o": [
+        "không ngừng hoàn thiện kỹ năng.",
+        "ngày càng trở nên lười biếng.",
+        "ngày càng bị mọi người căm ghét.",
+        "bị suy giảm kết quả lao động."
+      ],
+      "c": 0
+    },
+    {
+      "id": 25,
+      "type": "mcq",
+      "q": "Trong quá trình lao động, người lao động luôn luôn suy nghĩ, cải tiến để tìm tòi cái mới, tìm ra cách giải quyết tối ưu nhằm không ngừng nâng cao chất lượng, hiệu quả lao động được gọi",
+      "o": [
+        "lao động tự giác.",
+        "lao động sáng tạo",
+        "lao động tự phát.",
+        "lao động ép buộc."
+      ],
+      "c": 1
+    },
+    {
+      "id": 26,
+      "type": "mcq",
+      "q": "Lao động sáng tạo không mang lại ý nghĩa nào dưới đây?",
+      "o": [
+        "Không ngừng hoàn thiện kỹ năng.",
+        "Được bổ sung kiến thức mới.",
+        "Kết quả công việc ngày càng tăng.",
+        "Hiệu quả công việc bị suy giảm."
+      ],
+      "c": 3
+    },
+    {
+      "id": 27,
+      "type": "mcq",
+      "q": "Trong quá trình lao động, việc người lao động làm việc một cách máy móc không suy nghĩ suy nghĩ, cải tiến để tìm tòi cái mới, tìm ra cách giải quyết tối ưu nhằm nâng cao chất lượng, hiệu quả lao động là không biết lao động",
+      "o": [
+        "tự giác.",
+        "sáng tạo.",
+        "tự phát.",
+        "ép buộc."
+      ],
+      "c": 1
+    },
+    {
+      "id": 28,
+      "type": "mcq",
+      "q": "Những điều được cho là đúng đắn, phù hợp với đạo lý và lợi ích chung của xã hội được gọi là",
+      "o": [
+        "khiêm tốn.",
+        "lẽ phải.",
+        "công bằng.",
+        "trung thực"
+      ],
+      "c": 1
+    },
+    {
+      "id": 29,
+      "type": "mcq",
+      "q": "Bảo vệ lẽ phải góp phần đẩy lùi",
+      "o": [
+        "cái đúng.",
+        "cái sai.",
+        "sự thật.",
+        "chính nghĩa"
+      ],
+      "c": 1
+    },
+    {
+      "id": 30,
+      "type": "mcq",
+      "q": "Nội dung nào dưới đây thể hiện ý nghĩa của việc tôn trọng lẽ phải?",
+      "o": [
+        "Giúp mọi người có cách ứng xử phù hợp.",
+        "Làm các mối quan hệ xã hội càng phức tạp.",
+        "Góp phần gia tăng tội phạm và bạo lực.",
+        "Hạn chế việc giao tiếp ngoài xã hội."
+      ],
+      "c": 0
+    },
+    {
+      "id": 31,
+      "type": "mcq",
+      "q": "Công nhận ủng hộ, tuân theo và bảo vệ những điều đúng đắn; biết điều chỉnh suy nghĩ, hành vi của mình theo hướng tích cực; không chấp nhận và làm những việc sai trái được gọi là",
+      "o": [
+        "tôn trọng lẽ phải.",
+        "hoàn thiện bản thân.",
+        "tự nhận thức bản thân.",
+        "lao động cần cù, sáng tạo"
+      ],
+      "c": 0
+    },
+    {
+      "id": 32,
+      "type": "mcq",
+      "q": "Việc bảo vệ lẽ phải sẽ góp phần củng cố niềm tin của con người vào cộng đồng và",
+      "o": [
+        "tôn giáo.",
+        "pháp luật.",
+        "tội phạm.",
+        "may rủi."
+      ],
+      "c": 1
+    },
+    {
+      "id": 33,
+      "type": "mcq",
+      "q": "Toàn bộ các điều kiện tự nhiên, nhân tạo bao quanh con người, có tác động đến đời sống, sự tồn tại, phát triển của con người và thiên nhiên là nội dung của khái niệm",
+      "o": [
+        "tài nguyên thiên nhiên.",
+        "môi trường thiên nhiên.",
+        "tự nhiên.",
+        "môi trường."
+      ],
+      "c": 3
+    },
+    {
+      "id": 34,
+      "type": "mcq",
+      "q": "Việc làm nào sau đây thể hiện trách nhiệm của công dân trong việc bảo vệ tài nguyên và môi trường?",
+      "o": [
+        "Sử dụng nhiên liệu tái tạo.",
+        "Kế hoạch phản biện xã hội.",
+        "Hưởng trợ cấp thất nghiệp.",
+        "Xả thải chưa qua xử lý."
+      ],
+      "c": 0
+    },
+    {
+      "id": 35,
+      "type": "mcq",
+      "q": "Việc làm nào sau đây thể hiện trách nhiệm của công dân trong việc thực hiện chính sách tài nguyên và bảo vệ môi trường?",
+      "o": [
+        "Hạn chế rác thải nhựa.",
+        "Cải tiến kĩ thuật sản xuất.",
+        "Xây dựng thiết chế văn hóa.",
+        "Đảo mật thông tin nội bộ."
+      ],
+      "c": 0
+    },
+    {
+      "id": 36,
+      "type": "mcq",
+      "q": "Việc làm nào sau đây của công dân là góp phần thực hiện chính sách tài nguyên và bảo vệ môi trường?",
+      "o": [
+        "Đào cây cổ thụ trong rừng để làm cảnh.",
+        "Chặt đào rừng để về chơi tết.",
+        "Sử dụng nhiều túi ni lông.",
+        "Hưởng ứng chương trình Giờ trái đất."
+      ],
+      "c": 3
+    },
+    {
+      "id": 37,
+      "type": "mcq",
+      "q": "Những của cải có sẵn trong tự nhiên mà con người có thể khai thác, chế biến, sử dụng phục vụ cuộc sống của con người được gọi là nội dung của khái niệm",
+      "o": [
+        "tài nguyên thiên nhiên.",
+        "môi trường thiên nhiên.",
+        "tự nhiên.",
+        "môi trường."
+      ],
+      "c": 0
+    },
+    {
+      "id": 38,
+      "type": "mcq",
+      "q": "Biện pháp nào dưới đây góp phần thực hiện tốt mục tiêu bảo vệ tài nguyên và môi trường?",
+      "o": [
+        "Tăng cường nhập khẩu phế liệu.",
+        "Mở rộng các bãi chôn lấp trực tiếp.",
+        "Đẩy mạnh khai thác tài nguyên rừng.",
+        "Mở rộng trồng rừng đầu nguồn."
+      ],
+      "c": 3
+    },
+    {
+      "id": 39,
+      "type": "mcq",
+      "q": "Cách xử lí rác nào sau đây có thể giảm thiểu gây ô nhiễm môi trường?",
+      "o": [
+        "Phân loại và tái chế.",
+        "Đổ tập trung vào bãi rác",
+        "Đốt và xả khí lên cao",
+        "Chôn trực tiếp xuống đất."
+      ],
+      "c": 0
+    },
+    {
+      "id": 40,
+      "type": "mcq",
+      "q": "Việc làm nào sau đây của công dân là góp phần thực hiện chính sách tài nguyên và bảo vệ môi trường?",
+      "o": [
+        "Đổ hóa chất xuống lòng sông.",
+        "Tái chế rác thải sinh hoạt.",
+        "Săn bắt động vật quý hiếm.",
+        "Xả rác không đúng quy định."
+      ],
+      "c": 1
+    },
+    {
+      "id": 41,
+      "type": "tf",
+      "q": "Đọc đoạn thông tin tình huống sau:\nĐể chuẩn bị cho kì thi cuối học kì I, giáo viên lớp 8E yêu cầu học sinh làm đề ôn tập và chuẩn bị trước đáp án cho các câu hỏi trong bộ đề soạn sẵn. Thấy vậy, Hoài nói với các bạn cùng bàn chia nhau mỗi bạn làm một môn sau đó tổng hợp lại nộp cho giáo viên, làm như vậy vừa nhanh mà bạn nào cũng có sản phẩm nộp. Đồng tình với Hoài, Hoa bổ sung thêm ý kiến là chúng ta lấy trong sách giải các bài đã có sẵn để đỡ mất thời gian tập văn nghệ cho dịp cuối năm. Thấy vậy, Lan kịch liệt phản đối cho rằng đó là làm đối phó không hiệu quả.\nDựa vào kiến thức đã học, hãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Chia nhau mỗi bạn làm một bài tập rồi gộp lại như ý kiến của bạn Hoài không phải là ý tưởng sáng tạo.",
+        "Ý tưởng của bạn Hoa thể hiện sự học tập tích cực, sáng tạo.",
+        "Bạn Lan phản đối ý tưởng của bạn Hoài và Hoa là đã thể hiện việc bảo vệ lẽ phải.",
+        "Việc xác định mỗi bạn làm một bài sau đó tổng hợp lại để nộp cho giáo viên là thể hiện việc xác định mục tiêu cá nhân."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 42,
+      "type": "tf",
+      "q": "Đọc đoạn thông tin tình huống sau:\nTrường trung học cơ sở X tổ chức buổi “Trồng cây gây rừng” cho học sinh lớp 8 vào sáng Chủ nhật, do Đoàn trường tổ chức. Lớp 8A đặt mục tiêu mỗi bạn sẽ trồng và chăm sóc tối thiểu từ 3 cây trở lên vì vậy đa số các bạn học sinh rất hào hứng tham gia. Tuy nhiên, các bạn C, D, H không muốn tham gia hoạt động này nên đã báo ốm. Các bạn cho rằng trồng cây gây rừng là trách nhiệm của người lớn, không phải của học sinh trung học cơ sở.\nDựa vào kiến thức đã học, hãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Hoạt động trồng cây, gây rừng là biện pháp để bảo vệ tài nguyên và môi trường.",
+        "Mỗi thành viên trong lớp đặt mục tiêu trồng và chăm sóc tối thiểu từ 3 cây trở lên là chưa phù hợp với việc xác định mục tiêu cá nhân.",
+        "Việc các bạn học sinh hào hứng tham gia phong trào trồng cây là vừa thể hiện ý thức lao động tự giác, tích cực vừa thể hiện ý thức bảo vệ tài nguyên và môi trường.",
+        "Các bạn C, D, H cho rằng trồng cây không phải là việc làm của học sinh chính là bảo vệ lẽ phải."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 43,
+      "type": "tf",
+      "q": "Đọc đoạn thông tin tình huống sau:\nBạn A thành lập nhóm để tham gia cuộc thi do nhà trường tổ chức vào dịp 22/12. Trong buổi họp nhóm, A đưa ra kế hoạch dự thi với nội dung tìm hiểu biểu hiện về truyền thống kiên cường chống giặc ngoại xâm, G lên tiếng phản đối vì cho rằng trong thời đại 4.0 hiện nay, không nên khơi gợi lại những truyền thống đã xưa cũ, nên tìm một truyền thống nào hợp thời hơn, một số bạn trong nhóm đã đồng tình với G và đưa ra quan điểm là tìm hiểu về xu hướng trang phục các dân tộc trên thế giới thì bị bạn A phản đối cho rằng chúng ta nên tìm hiểu các truyền thống của dân tộc mình, tìm hiểu các dân tộc khác trên thế giới không có giá trị mà lại mất nhiều thời gian.\nDựa vào kiến thức đã học, hãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Kiên cường chống giặc ngoại xâm là truyền thống tốt đẹp của dân tộc ta.",
+        "Bạn G phản đối kế hoạch của bạn A chính là thể hiện quan điểm bảo vệ lẽ phải.",
+        "Ý kiến của bạn A cho rằng chỉ nên tìm hiểu truyền thống của dân tộc mình là chưa tôn trọng sự đa dạng của các dân tộc.",
+        "Bạn G và bạn A đều đã biết xác định mục tiêu cá nhân."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 44,
+      "type": "tf",
+      "q": "Đọc đoạn thông tin tình huống sau:\nChị H là nhân viên bán hàng của một công ty mỹ phẩm lớn. Để đạt được mục tiêu bán 1000 sản phẩm mỗi tháng, chị H đã nỗ lực không ngừng giới thiệu sản phẩm đến khách hàng qua nhiều kênh thông tin khác nhau như nhắn tin bằng các ứng dụng mạng xã hội, gửi thư điện tử, gọi điện thoại,... bất kể ngày đêm. Đặc biệt để khách hàng tin tưởng, khi giới thiệu chị thường phóng đại công dụng của sản phẩm cũng như ít đề cập đến một số tác dụng phụ khi sử dụng sản phẩm của mình.\nDựa vào kiến thức đã học, hãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Chị H xác định mục tiêu cá nhân là bán 1000 sản phẩm mỗi tháng.",
+        "Nỗ lực giới thiệu sản phẩm tới khách hàng qua các ứng dụng khác nhau bất kể ngày đêm là thể hiện thái độ lao động cần cù.",
+        "Chị H khi giới thiệu sản phẩm thường ít đề cập đến tác dụng phụ là đã tôn trọng lẽ phải.",
+        "Mục tiêu cá nhân mà chị H xác định là loại mục tiêu không xác định thời hạn."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 45,
+      "type": "tf",
+      "q": "Đọc đoạn thông tin tình huống sau:\nBạn V là học sinh lớp 8A rất năng nổ trong học tập. Dù học trực tiếp hay trực tuyến, bạn V vẫn tham gia đầy đủ, nghiêm túc. Với khả năng học tiếng Anh tốt, vì vậy khi được mời tham gia học tiếng anh trực tuyến dưới hình thức “lớp học không biên giới” với các bạn trên toàn thế giới, V đã tích cực tham gia. Qua hoạt động này, V không chỉ nâng cao năng lực ngoại ngữ cho bản thân mà còn biết thêm về văn hóa ẩm thực và trang phục của nhiều dân tộc trên thế giới. Trong giờ sinh hoạt ngoại khóa của lớp 8A, V đã trực tiếp thuyết trình về ý nghĩa trang phục của một số dân tộc trên thế giới, tuy nhiên nhiều bạn trong lớp lại có thái độ thờ ơ cũng như đánh giá V là “sính ngoại”.\nDựa vào kiến thức đã học, hãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Năng nổ trong học tập là một biểu hiện của cần cù sáng tạo.",
+        "Bạn V học tập một cách nghiêm túc là thể hiện phẩm chất cần cù.",
+        "Việc tích cực tìm hiểu về trang phục của các dân tộc khác trên thế giới là không thể hiện lòng tự hào dân tộc.",
+        "Trong giờ ngoại khóa, V chọn hình thức giới thiệu về trang phục các nước khác trên thế giới cho cả lớp nghe là không phù hợp."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 46,
+      "type": "tf",
+      "q": "Đọc đoạn thông tin tình huống sau:\nTại trường Quốc tế X, hằng năm, vào ngày 10 tháng 3 âm lịch, thầy và trò nhà trường lại háo hức tham gia các hoạt động Lễ Giỗ Tổ Hùng Vương như: dâng hương để tưởng nhớ các Vua Hùng đã có công dựng nước, tham gia các trò chơi dân gian,... Qua đó, học sinh biết trân trọng, tự hào về nguồn cội và có thêm động lực để cố gắng học tập tốt, góp phần xây dựng đất nước. Đặc biệt khi tham gia sự kiện này, nhiều bạn đã dùng điện thoại ghi lại sau đó chia sẻ và giới thiệu với các bạn ở các nước khác cũng đang học tập tại trường khiến các bạn rất thích thú và chủ động tìm hiểu thêm về văn hóa của Việt Nam.\nDựa vào kiến thức đã học, hãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Tổ chức Lễ Giỗ Tổ Hùng Vương là thể hiện truyền thống uống nước nhớ nguồn của dân tộc Việt Nam.",
+        "Học sinh tích cực tham gia Lễ Giỗ Tổ Hùng Vương vừa thể hiện trách nhiệm với truyền thống dân tộc vừa thể hiện thái độ học tập cần cù, tích cực.",
+        "Các bạn học sinh ghi lại và giới thiệu với các bạn nước khác về Lễ Giỗ tổ Hùng Vương là việc làm cần phê phán.",
+        "Học sinh các quốc gia khác tích cực tìm hiểu về văn hóa Việt Nam là biểu hiện của tôn trọng sự đa dạng của các dân tộc."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "id": 47,
+      "type": "tf",
+      "q": "Đọc đoạn thông tin tình huống sau:\nBạn N rất yêu thích Hoá học. Hằng ngày, mỗi khi rửa bát, bạn luôn suy nghĩ làm thế nào để tạo ra một loại nước rửa bát có nguồn gốc từ thiên nhiên. Bạn đã không ngừng tìm tòi, thử nghiệm chế tạo nước rửa bát từ những rác thải sinh hoạt có nguồn gốc thực vật như: vỏ hoa quả, gốc rau, củ quả. Qua quá trình nghiên cứu, bạn đã chế tạo thành công nước rửa bát từ vỏ bưởi. Đây là loại chất tẩy rửa an toàn, lành tính, không gây ô nhiễm môi trường.\nDựa vào kiến thức đã học, hãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Bạn N yêu thích Hóa học là biểu hiện của đức tính cần cù.",
+        "Bạn N là người có nhiều sáng tạo trong học tập.",
+        "Nhờ cần cù, sáng tạo bạn Nam đã đạt được kết quả đó là chế tạo thành công nước rửa bát.",
+        "Nhiệm vụ chính của học sinh là học tập, việc nghiên cứu chế tạo các sản phẩm mới là điều không cần thiết."
+      ],
+      "answers": [
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 48,
+      "type": "tf",
+      "q": "Đọc đoạn thông tin tình huống sau:\nGần đây, bạn M thấy cô L (em gái của bố) đang tìm hiểu các trại hè ở nước ngoài để cho con trai 10 tuổi tham dự. M suy nghĩ, cô L làm gì nhiều tiền, con của cô mới 10 tuổi sao lại cứ phải ra nước ngoài, ở ngay trong nước cũng có trại hè quốc tế. Nghe M tâm sự, Hùng giải thích, tham gia trại hè quốc tế không chỉ để trau dồi vốn tiếng Anh, làm quen với bạn mới, thích nghi với môi trường mới, mà quan trọng hơn là được tìm hiểu nền văn hoá của đất nước khác, thấy được sự văn minh, tiến bộ và có cơ hội giao lưu nhiều hơn. Chỉ ra nước ngoài mới có thể làm được điều này.\nDựa vào kiến thức đã học, hãy đánh giá tính Đúng/Sai của các mệnh đề sau:",
+      "statements": [
+        "Việc cho con theo học các trại hè quốc tế là xa rời với truyền thống văn hóa của dân tộc.",
+        "Bạn M có thái độ không tôn trọng sự đa dạng văn hóa của các dân tộc.",
+        "Tích cực trau dồi tiếng Anh cũng là góp phần thể hiện sự tôn trọng văn hóa của các dân tộc.",
+        "Chỉ có ra nước ngoài mới được gọi là tôn trọng sự đa dạng của các dân tộc."
+      ],
+      "answers": [
+        false,
+        true,
+        true,
+        false
+      ]
+    }
+  ]
+}
