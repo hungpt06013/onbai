@@ -11,6 +11,21 @@ const BUG_OPT_BAD = [/không phải/i, /cả hai/i, /cả (ba|bốn)/i, /đều 
 const BUG_CTX = /(hình|bảng|biểu đồ|sơ đồ|đồ thị|tư liệu|đoạn (trích|văn|tư)|bản đồ|lược đồ|bức tranh|ảnh)\s*(sau|bên|dưới|trên|vẽ|minh họa|trong)|(hình ảnh|bảng|biểu đồ|sơ đồ|đồ thị|lược đồ)\b/i;
 const BUG_BLANK = /\.{3,}|…+|_{3,}|\(\s*\d+\s*\)/g;
 
+// Dòng có tính toán: có số cùng đơn vị đo/đại lượng (gam, mol, %, N, Pa, cm ...). Năm tháng lịch sử không bị tính.
+const BUG_UNIT = /(\d\s*(gam|g|kg|mol|ml|mL|l|lít|cm|mm|m|km|N|Pa|J|W|V|A|Ω|°C|%|amu|M)\b|\d\s*%|\d\s*(cm|m|km)[²³2-3]|N\/m|kg\/m|g\/mol|g\/cm)/;
+function bugIsCalcText(s) {
+  const t = String(s).replace(/<[^>]+>/g, '');
+  return /\d/.test(t) && BUG_UNIT.test(t);
+}
+// Số giây cho một hồ sơ. mode: relaxed ×2 | normal ×1 | hard ×0,8 (free xử lý ở game: không có đồng hồ)
+function bugDossierSeconds(lines, lv, mode) {
+  const base = 30 + 5 * (lines.length - 3) + (lv.boss ? 15 : 0);
+  let read = 8 + (lv.boss ? 15 : 0);
+  lines.forEach(l => { read += 4 + l.text.replace(/<[^>]+>/g, '').length / 15 + (l.calc ? 20 : 0); });
+  const mul = { relaxed: 2, normal: 1, hard: 0.8 }[mode] || 1;
+  return Math.min(240, Math.max(15, Math.round(Math.max(base, read) * mul)));
+}
+
 function bugStripOpt(s) { return String(s).replace(/\s+/g, ' ').trim(); }
 
 // Trả về lý do loại (string) hoặc null nếu đủ điều kiện làm nguồn A.
@@ -29,8 +44,7 @@ function bugMcqExcludeReason(q) {
   if (/stress|pronunc|underlined|different from|odd one|phát âm|trọng âm/i.test(qq)) return 'câu ngữ âm/trọng âm (không hợp dạng nhận định)';
   const blanks = (qq.match(BUG_BLANK) || []).length;
   if (blanks > 1) return 'nhiều chỗ trống';
-  if (/\d/.test(qq) && /(tính|bao nhiêu|cho biết|một (vật|ô|xe|bình)|khối lượng|áp suất|thể tích)/i.test(qq)) return 'bài tính toán';
-  if (qq.length > 220) return 'câu hỏi quá dài';
+  if (qq.length > (bugIsCalcText(qq) ? 300 : 220)) return 'câu hỏi quá dài';
   if (q.o.some(o => String(o).length > 140)) return 'đáp án quá dài';
   const norm = q.o.map(o => bugStripOpt(o).toLowerCase().replace(/[.;]$/, ''));
   if (new Set(norm).size < norm.length) return 'đáp án trùng nhau';
@@ -144,9 +158,9 @@ function bugMakeDossier(pool, rng, opts) {
     for (const c of bugCands) { if (nb >= nBugs) break; if (tryAdd(c, 'bug')) nb++; }
     for (const c of okCands) { if (no >= nOk) break; if (tryAdd(c, 'ok')) no++; }
     if (nb < nBugs || no < nOk) continue;
-    chosen.forEach(l => { l.len = l.text.length; });
+    chosen.forEach(l => { l.len = l.text.length; l.calc = bugIsCalcText(l.text); });
     const lens = chosen.map(l => l.len);
-    if (Math.max(...lens) / Math.max(1, Math.min(...lens)) > 1.8) continue;   // độ dài gần nhau
+    if (Math.max(...lens) / Math.max(1, Math.min(...lens)) > (chosen.some(l => l.calc) ? 2.4 : 1.8)) continue;   // độ dài gần nhau
     return { lines: shuffle(chosen), subjectId: pool.subjectId };
   }
   return null;
@@ -208,4 +222,4 @@ if (require.main === module) {
   });
   console.log('  Phân bố vị trí dòng lỗi (tổng):', JSON.stringify(gpos));
 }
-module.exports = { bugBuildPool, bugMakeDossier, bugComposeLine, bugMcqExcludeReason, bugTfContext };
+module.exports = { bugDossierSeconds, bugIsCalcText, bugBuildPool, bugMakeDossier, bugComposeLine, bugMcqExcludeReason, bugTfContext };

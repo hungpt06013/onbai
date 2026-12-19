@@ -920,6 +920,15 @@ body.dark .bug-root { --b-bg:#1e2535; --b-fg:#e2e8f0; --b-sub:#94a3b8; --b-line:
 .bug-ranks { display:grid; grid-template-columns:repeat(2,1fr); gap:6px; margin:10px 0; font-size:12.5px; }
 .bug-rank-chip { background:var(--b-soft); border:1px solid var(--b-line); border-radius:10px; padding:6px 8px; }
 .bug-rank-chip.me { border-color:var(--b-accent); box-shadow:0 0 0 2px var(--b-accent) inset; font-weight:700; }
+.bug-modes { display:grid; grid-template-columns:repeat(2,1fr); gap:8px; margin:12px 0 6px; }
+.bug-mode { min-height:52px; border:2px solid var(--b-line); background:var(--b-soft); color:var(--b-fg); border-radius:12px; font-weight:800; font-size:14px; padding:6px 8px; cursor:pointer; line-height:1.25; }
+.bug-mode small { display:block; font-weight:600; font-size:11.5px; color:var(--b-sub); }
+.bug-mode.on { border-color:var(--b-accent); box-shadow:0 0 0 2px var(--b-accent) inset; background:var(--b-bg); }
+.bug-modedesc { font-size:13px; color:var(--b-sub); text-align:center; margin-bottom:6px; min-height:34px; }
+.bug-itemhelp { margin:4px 0 2px 20px; font-size:13px; line-height:1.55; color:var(--b-sub); }
+.bug-noitems { width:100%; margin:6px 0 4px; min-height:44px; font-size:14px; }
+.bug-noitems.on { border-color:var(--b-accent); box-shadow:0 0 0 2px var(--b-accent) inset; }
+.bug-itemcap { font-size:12px; color:var(--b-sub); text-align:center; line-height:1.4; }
 .bug-high { font-size:13.5px; color:var(--b-sub); text-align:center; margin:6px 0 12px; }
 .bug-row { display:flex; gap:10px; flex-wrap:wrap; align-items:stretch; }
 .bug-row > * { flex:1 1 140px; }
@@ -1023,12 +1032,19 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
           <p class="bug-lead">Bạn là <b>Kiểm duyệt viên</b> của Cục Kiểm Duyệt Kiến Thức. Hacker đã chèn lỗi vào các hồ sơ: tìm dòng sai, đóng dấu <b>SAI</b>, rồi chọn cách sửa đúng.</p>
           <ul class="bug-rules">
             <li>❤️ 3 tim. Đóng dấu nhầm, bỏ sót lỗi hoặc hết giờ mất 1 tim.</li>
-            <li>⏱️ 30 giây cho hồ sơ 3 dòng, thêm 5 giây cho mỗi dòng tăng thêm.</li>
+            <li>⏱️ Thời gian tự tính theo độ dài hồ sơ, dòng có tính toán được cộng thêm giờ. Chọn độ khó bên dưới.</li>
             <li>🔥 Đúng liên tiếp để nhân điểm x2, x3 … tối đa x5.</li>
             <li>👹 10 hồ sơ mỗi ván, hồ sơ cuối là BOSS có 2 lỗi.</li>
-            <li>🧰 Vật phẩm mỗi ván: 🔍 Kính lúp ×2, ❄️ Đóng băng ×1, 💡 Gợi ý ×1. Dùng vật phẩm thì hồ sơ đó không có thưởng thời gian.</li>
+            <li>🧰 <b>Vật phẩm</b> (mỗi ván có số lần dùng giới hạn):
+              <div class="bug-itemhelp"><b>🔍 Kính lúp ×2</b>: làm mờ 1 dòng chắc chắn ĐÚNG để bạn đỡ phải xét.<br>
+              <b>❄️ Đóng băng ×1</b>: dừng đồng hồ 10 giây (không dùng được ở chế độ không giới hạn giờ).<br>
+              <b>💡 Gợi ý ×1</b>: hiện chủ đề của dòng bị lỗi (không chỉ thẳng dòng nào).</div></li>
+            <li>⚡ <b>Thưởng tốc độ</b> là ĐIỂM cộng thêm (tối đa 40), tính theo phần trăm thời gian còn lại khi bạn làm xong hồ sơ, <u>không phải</u> cộng thêm giây cho hồ sơ sau. Làm càng nhanh càng nhiều điểm; dùng vật phẩm thì hồ sơ đó không có thưởng tốc độ. Điểm hồ sơ = (100 mỗi lỗi + 50 mỗi lần sửa đúng + thưởng tốc độ) × combo.</li>
           </ul>
           <div id="bugIntroNote" class="bug-note hidden"></div>
+          <div class="bug-modes" id="bugModes"></div>
+          <div id="bugModeDesc" class="bug-modedesc"></div>
+          <button id="bugNoItemsBtn" class="bug-btn bug-btn-ghost bug-noitems" type="button">🧰 Không dùng vật phẩm: TẮT</button>
           <div class="bug-ranks" id="bugIntroRanks"></div>
           <div id="bugIntroHigh" class="bug-high"></div>
           <div class="bug-row">
@@ -1064,10 +1080,13 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
         <div id="bugResultBox" class="bug-resultbox hidden"></div>
         <div id="bugFlash" class="bug-flash"></div>
         <div id="bugActions" class="bug-actions">
-          <div class="bug-items">
-            <button id="bugItemLens" class="bug-item" type="button">🔍<span id="bugItemLensN">2</span></button>
-            <button id="bugItemFreeze" class="bug-item" type="button">❄️<span id="bugItemFreezeN">1</span></button>
-            <button id="bugItemHint" class="bug-item" type="button">💡<span id="bugItemHintN">1</span></button>
+          <div id="bugItemsWrap">
+            <div class="bug-items">
+              <button id="bugItemLens" class="bug-item" type="button" title="Kính lúp: làm mờ 1 dòng chắc chắn đúng">🔍<span id="bugItemLensN">2</span></button>
+              <button id="bugItemFreeze" class="bug-item" type="button" title="Đóng băng: dừng đồng hồ 10 giây">❄️<span id="bugItemFreezeN">1</span></button>
+              <button id="bugItemHint" class="bug-item" type="button" title="Gợi ý: hiện chủ đề của dòng lỗi">💡<span id="bugItemHintN">1</span></button>
+            </div>
+            <div class="bug-itemcap">🔍 Loại 1 dòng chắc chắn đúng · ❄️ Dừng giờ 10 giây · 💡 Hiện chủ đề dòng lỗi</div>
           </div>
           <div class="bug-row">
             <button id="bugCleanBtn" class="bug-btn bug-btn-ghost hidden" type="button">HỒ SƠ SẠCH</button>
@@ -4196,6 +4215,21 @@ const BUG_OPT_BAD = [/không phải/i, /cả hai/i, /cả (ba|bốn)/i, /đều 
 const BUG_CTX = /(hình|bảng|biểu đồ|sơ đồ|đồ thị|tư liệu|đoạn (trích|văn|tư)|bản đồ|lược đồ|bức tranh|ảnh)\s*(sau|bên|dưới|trên|vẽ|minh họa|trong)|(hình ảnh|bảng|biểu đồ|sơ đồ|đồ thị|lược đồ)\b/i;
 const BUG_BLANK = /\.{3,}|…+|_{3,}|\(\s*\d+\s*\)/g;
 
+// Dòng có tính toán: có số cùng đơn vị đo/đại lượng (gam, mol, %, N, Pa, cm ...). Năm tháng lịch sử không bị tính.
+const BUG_UNIT = /(\d\s*(gam|g|kg|mol|ml|mL|l|lít|cm|mm|m|km|N|Pa|J|W|V|A|Ω|°C|%|amu|M)\b|\d\s*%|\d\s*(cm|m|km)[²³2-3]|N\/m|kg\/m|g\/mol|g\/cm)/;
+function bugIsCalcText(s) {
+  const t = String(s).replace(/<[^>]+>/g, '');
+  return /\d/.test(t) && BUG_UNIT.test(t);
+}
+// Số giây cho một hồ sơ. mode: relaxed ×2 | normal ×1 | hard ×0,8 (free xử lý ở game: không có đồng hồ)
+function bugDossierSeconds(lines, lv, mode) {
+  const base = 30 + 5 * (lines.length - 3) + (lv.boss ? 15 : 0);
+  let read = 8 + (lv.boss ? 15 : 0);
+  lines.forEach(l => { read += 4 + l.text.replace(/<[^>]+>/g, '').length / 15 + (l.calc ? 20 : 0); });
+  const mul = { relaxed: 2, normal: 1, hard: 0.8 }[mode] || 1;
+  return Math.min(240, Math.max(15, Math.round(Math.max(base, read) * mul)));
+}
+
 function bugStripOpt(s) { return String(s).replace(/\s+/g, ' ').trim(); }
 
 // Trả về lý do loại (string) hoặc null nếu đủ điều kiện làm nguồn A.
@@ -4214,8 +4248,7 @@ function bugMcqExcludeReason(q) {
   if (/stress|pronunc|underlined|different from|odd one|phát âm|trọng âm/i.test(qq)) return 'câu ngữ âm/trọng âm (không hợp dạng nhận định)';
   const blanks = (qq.match(BUG_BLANK) || []).length;
   if (blanks > 1) return 'nhiều chỗ trống';
-  if (/\d/.test(qq) && /(tính|bao nhiêu|cho biết|một (vật|ô|xe|bình)|khối lượng|áp suất|thể tích)/i.test(qq)) return 'bài tính toán';
-  if (qq.length > 220) return 'câu hỏi quá dài';
+  if (qq.length > (bugIsCalcText(qq) ? 300 : 220)) return 'câu hỏi quá dài';
   if (q.o.some(o => String(o).length > 140)) return 'đáp án quá dài';
   const norm = q.o.map(o => bugStripOpt(o).toLowerCase().replace(/[.;]$/, ''));
   if (new Set(norm).size < norm.length) return 'đáp án trùng nhau';
@@ -4329,9 +4362,9 @@ function bugMakeDossier(pool, rng, opts) {
     for (const c of bugCands) { if (nb >= nBugs) break; if (tryAdd(c, 'bug')) nb++; }
     for (const c of okCands) { if (no >= nOk) break; if (tryAdd(c, 'ok')) no++; }
     if (nb < nBugs || no < nOk) continue;
-    chosen.forEach(l => { l.len = l.text.length; });
+    chosen.forEach(l => { l.len = l.text.length; l.calc = bugIsCalcText(l.text); });
     const lens = chosen.map(l => l.len);
-    if (Math.max(...lens) / Math.max(1, Math.min(...lens)) > 1.8) continue;   // độ dài gần nhau
+    if (Math.max(...lens) / Math.max(1, Math.min(...lens)) > (chosen.some(l => l.calc) ? 2.4 : 1.8)) continue;   // độ dài gần nhau
     return { lines: shuffle(chosen), subjectId: pool.subjectId };
   }
   return null;
@@ -4344,7 +4377,15 @@ const BUG_RANKS = [
   { name: 'Huyền thoại', score: 5000, acc: 90, icon: '👑' }
 ];
 const BUG_TOTAL = 10;
-const BUG_LS = { sound: 'bugSound', weak: 'bugWeak', recent: 'bugRecent_', high: 'bugHigh_' };
+const BUG_MODES = [
+  { id: 'relaxed', name: '🐢 Thư thả', sub: 'Giờ ×2', desc: 'Thời gian gấp đôi, hợp với câu tính toán. Thưởng thời gian giảm một nửa.' },
+  { id: 'normal', name: '⏱️ Thường', sub: 'Giờ ×1', desc: 'Thời gian tính theo độ dài hồ sơ, dòng tính toán được cộng thêm giờ.' },
+  { id: 'hard', name: '🔥 Thử thách', sub: 'Giờ ×0,8 · thưởng ×1,5', desc: 'Ít thời gian hơn, thưởng thời gian nhiều hơn.' },
+  { id: 'free', name: '♾️ Không giới hạn', sub: 'Không đồng hồ', desc: 'Không có đồng hồ, không thưởng thời gian, combo tối đa x3, không dùng được ❄️.' }
+];
+let bugMode = 'normal';
+let bugNoItems = false;
+const BUG_LS = { noItems: 'bugNoItems', mode: 'bugMode_', sound: 'bugSound', weak: 'bugWeak', recent: 'bugRecent_', high: 'bugHigh_' };
 
 const $b = id => document.getElementById(id);
 let bugActive = false, bugClosing = false;
@@ -4389,6 +4430,7 @@ function bugToggleSound() {
 
 // ---------- Màn hình ----------
 function bugShow(which) {
+  $b('bugPlayCard').style.visibility = '';     // hộp thoại tạm dừng từng ẩn thẻ này; luôn trả về bình thường
   ['bugIntroScreen', 'bugPlayScreen', 'bugResultScreen'].forEach(id => $b(id).classList.toggle('hidden', id !== which));
   window.scrollTo(0, 0);
 }
@@ -4400,9 +4442,26 @@ function bugRankFor(score, acc) {
 function bugRanksHtml(cur) {
   return BUG_RANKS.map(r => `<div class="bug-rank-chip${cur && cur.name === r.name ? ' me' : ''}">${r.icon} <b>${r.name}</b><br>từ ${r.score} điểm${r.acc ? ' · chính xác ≥ ' + r.acc + '%' : ''}</div>`).join('');
 }
-function bugHighText(sid) {
-  const h = bugLsGet(BUG_LS.high + sid, null);
-  return h ? `🏅 Điểm cao nhất môn này: <b>${h.score}</b> (${h.rank})` : 'Chưa có điểm cao nhất cho môn này.';
+function bugHighKey(sid, mode, noItems) { return BUG_LS.high + sid + (mode && mode !== 'normal' ? '_' + mode : '') + (noItems ? '_noitem' : ''); }
+function bugModeInfo(id) { return BUG_MODES.find(m => m.id === id) || BUG_MODES[1]; }
+function bugHighText(sid, mode, noItems) {
+  const h = bugLsGet(bugHighKey(sid, mode, noItems), null);
+  const nm = bugModeInfo(mode).name + (noItems ? ' · không vật phẩm' : '');
+  return h ? `🏅 Điểm cao nhất (${nm}): <b>${h.score}</b> (${h.rank})` : `Chưa có điểm cao nhất ở mức ${nm}.`;
+}
+function bugDefaultMode(sid) { return /(ly|hoa)\d*$/.test(sid) ? 'relaxed' : 'normal'; }
+function bugRenderModes() {
+  const box = $b('bugModes'); box.innerHTML = '';
+  BUG_MODES.forEach(m => {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'bug-mode' + (m.id === bugMode ? ' on' : '');
+    b.innerHTML = `${m.name}<small>${m.sub}</small>`;
+    b.addEventListener('click', () => { bugMode = m.id; bugLsSet(BUG_LS.mode + bugSubjectId, bugMode); bugRenderModes(); });
+    box.appendChild(b);
+  });
+  $b('bugModeDesc').textContent = bugModeInfo(bugMode).desc;
+  $b('bugNoItemsBtn').classList.toggle('on', bugNoItems);
+  $b('bugNoItemsBtn').textContent = bugNoItems ? '🚫 Không dùng vật phẩm: BẬT' : '🧰 Không dùng vật phẩm: TẮT';
+  $b('bugIntroHigh').innerHTML = bugHighText(bugSubjectId, bugMode, bugNoItems);
 }
 
 // ---------- Mở / đóng game, tích hợp route ----------
@@ -4415,6 +4474,14 @@ function bugBuildPoolForSubject() {
   bugPool = bugBuildPool(bugSubjectId, qs);
 }
 window.bugOpen = function (subjectId) {
+  try { bugOpenInner(subjectId); }
+  catch (e) {
+    console.error('Săn Bug: lỗi khi mở game', e);
+    bugActive = false; $b('bugRoot').classList.add('hidden'); $b('lop7Root').classList.remove('hidden');
+    alert('Không mở được game Săn Bug. Bạn thử tải lại trang nhé.');
+  }
+};
+function bugOpenInner(subjectId) {
   bugSubjectId = subjectId;
   bugBuildPoolForSubject();
   bugActive = true; bugClosing = false; S = null;
@@ -4424,7 +4491,10 @@ window.bugOpen = function (subjectId) {
   const usable = bugPool.mcq.length + bugPool.tf.length;
   $b('bugIntroSubject').textContent = bugSubjectName();
   $b('bugIntroRanks').innerHTML = bugRanksHtml(null);
-  $b('bugIntroHigh').innerHTML = bugHighText(bugSubjectId);
+  bugMode = bugLsGet(BUG_LS.mode + bugSubjectId, null);
+  if (!BUG_MODES.some(m => m.id === bugMode)) bugMode = bugDefaultMode(bugSubjectId);
+  bugNoItems = bugLsGet(BUG_LS.noItems, false) === true;
+  bugRenderModes();
   const note = $b('bugIntroNote');
   const canBug = bugPool.mcq.length + bugPool.tf.filter(t => !t.truth).length;
   const canOk = bugPool.mcq.length + bugPool.tf.filter(t => t.truth).length;
@@ -4438,19 +4508,22 @@ window.bugOpen = function (subjectId) {
   } else note.classList.add('hidden');
   $b('bugStartBtn').disabled = tooFew;
   bugRenderSound();
+  document.body.style.opacity = '1';
   bugShow('bugIntroScreen');
-};
+}
 function bugCloseUi() {
   bugStopTimer();
   bugActive = false; bugClosing = false;
   $b('bugRoot').classList.add('hidden');
   $b('bugModal').classList.add('hidden');
+  $b('bugPlayCard').style.visibility = '';
   S = null;
 }
 // Đóng game và quay về menu chọn chế độ (modeScreen)
 function bugExitToMenu() {
   bugStopTimer();
   $b('bugModal').classList.add('hidden');
+  $b('bugPlayCard').style.visibility = '';
   if (window.history.state && window.history.state.bug) {
     bugClosing = true;
     window.history.back();       // popstate → renderRoute → bugOnRoute dọn dẹp
@@ -4505,7 +4578,8 @@ function bugNewGame() {
     idx: -1, hearts: 3, score: 0, streak: 0, maxStreak: 0, played: 0, good: 0, caught: 0,
     items: { lens: 2, freeze: 1, hint: 1 }, miss: [], missKeys: new Set(),
     phase: 'idle', paused: false, d: null, time: 0, total: 1, freeze: 0, usedItem: false,
-    sel: -1, elim: new Set(), found: 0, pending: 0, failed: false, fixDone: 0, curBug: null, modalMode: null
+    sel: -1, elim: new Set(), found: 0, pending: 0, failed: false, fixDone: 0, curBug: null, modalMode: null,
+    mode: bugMode, free: bugMode === 'free', cap: bugMode === 'free' ? 3 : 5, noItems: bugNoItems
   };
   S.weak = bugLsGet(BUG_LS.weak, {});
   bugRenderHud();
@@ -4531,7 +4605,7 @@ function bugNextDossier() {
   S.d = d;
   S.nBugs = d.lines.filter(l => l.bug).length;
   S.isClean = S.nBugs === 0;
-  S.total = 30 + 5 * (d.lines.length - 3) + (d.lv.boss ? 15 : 0);
+  S.total = S.free ? 1 : bugDossierSeconds(d.lines, d.lv, S.mode);
   S.time = S.total; S.freeze = 0; S.usedItem = false;
   S.sel = -1; S.elim = new Set(); S.found = 0; S.pending = 0; S.failed = false; S.curBug = null; S.fixOk = 0;
   S.stamped = new Set(); S.hintShown = false; S.phase = 'pick'; S.paused = false;
@@ -4546,7 +4620,7 @@ function bugNextDossier() {
 function bugRenderHud() {
   $b('bugHearts').innerHTML = [0, 1, 2].map(i => `<span class="${i < S.hearts ? '' : 'bug-heart-lost'}">❤️</span>`).join('');
   $b('bugScore').textContent = S.score;
-  const m = Math.min(5, Math.max(1, S.streak));
+  const m = Math.min(S.cap, Math.max(1, S.streak));
   const c = $b('bugCombo'); c.textContent = 'x' + m; c.classList.toggle('hot', m >= 3);
   $b('bugItemLensN').textContent = S.items.lens;
   $b('bugItemFreezeN').textContent = S.items.freeze;
@@ -4561,11 +4635,14 @@ function bugRenderDossier() {
   $b('bugHintBox').classList.add('hidden');
   $b('bugFixBox').classList.add('hidden');
   $b('bugResultBox').classList.add('hidden');
+  $b('bugItemsWrap').classList.toggle('hidden', S.noItems);
   $b('bugLines').classList.remove('hidden');
   $b('bugNextBtn').classList.add('hidden');
   $b('bugStampBtn').classList.remove('hidden');
   $b('bugCleanBtn').classList.toggle('hidden', S.idx < 3);
-  $b('bugPrompt').textContent = d.lv.boss ? 'Hồ sơ có 2 dòng bị chèn lỗi. Chạm vào từng dòng nghi sai.' : (S.idx >= 3 ? 'Chạm dòng nghi bị lỗi rồi đóng dấu SAI, hoặc báo hồ sơ sạch.' : 'Chạm dòng nghi bị lỗi rồi đóng dấu SAI.');
+  const nCalc = d.lines.filter(l => l.calc).length;
+  $b('bugPrompt').textContent = (d.lv.boss ? 'Hồ sơ có 2 dòng bị chèn lỗi. Chạm vào từng dòng nghi sai.' : (S.idx >= 3 ? 'Chạm dòng nghi bị lỗi rồi đóng dấu SAI, hoặc báo hồ sơ sạch.' : 'Chạm dòng nghi bị lỗi rồi đóng dấu SAI.'))
+    + (nCalc && !S.free ? ' 🧮 Có ' + nCalc + ' dòng tính toán nên đã được cộng thêm giờ.' : '');
   bugRenderHud();
   bugRenderLines();
   bugRenderActions();
@@ -4598,12 +4675,13 @@ function bugRenderActions() {
   $b('bugStampBtn').disabled = !(pick && S.sel >= 0);
   $b('bugCleanBtn').disabled = !pick;
   $b('bugItemLens').disabled = !(pick && S.items.lens > 0 && bugLensCandidates().length > 0);
-  $b('bugItemFreeze').disabled = !((pick || S.phase === 'fix') && S.items.freeze > 0 && S.freeze <= 0);
+  $b('bugItemFreeze').disabled = !((pick || S.phase === 'fix') && S.items.freeze > 0 && S.freeze <= 0 && !S.free);
   $b('bugItemHint').disabled = !(pick && S.items.hint > 0 && !S.isClean && !S.hintShown);
   $b('bugItemHint').title = S.isClean ? 'Hồ sơ này không có gợi ý' : '';
 }
 function bugUpdateTime() {
   const f = $b('bugTimeFill');
+  if (S.free) { f.style.width = '100%'; f.classList.remove('mid', 'low'); f.classList.add('frozen'); $b('bugTimeText').textContent = '♾️ Không giới hạn giờ'; return; }
   const pct = Math.max(0, Math.min(1, S.time / S.total));
   f.style.width = (pct * 100) + '%';
   f.classList.remove('mid', 'low', 'frozen');
@@ -4624,7 +4702,7 @@ function bugStartTimer() {
   bugStopTimer(); bugLast = performance.now();
   bugTick = setInterval(() => {
     const now = performance.now(), dt = (now - bugLast) / 1000; bugLast = now;
-    if (!S || S.paused || (S.phase !== 'pick' && S.phase !== 'fix')) return;
+    if (!S || S.paused || S.free || (S.phase !== 'pick' && S.phase !== 'fix')) return;
     if (S.freeze > 0) { S.freeze = Math.max(0, S.freeze - dt); if (S.freeze === 0) bugRenderActions(); bugUpdateTime(); return; }
     const before = Math.ceil(S.time);
     S.time -= dt;
@@ -4635,7 +4713,7 @@ function bugStartTimer() {
 }
 function bugStopTimer() { if (bugTick) { clearInterval(bugTick); bugTick = null; } }
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden && bugActive && S && (S.phase === 'pick' || S.phase === 'fix') && !S.paused) bugOpenModal('pause');
+  if (document.hidden && bugActive && S && !S.free && (S.phase === 'pick' || S.phase === 'fix') && !S.paused) bugOpenModal('pause');
 });
 
 // ---------- Thao tác ----------
@@ -4648,7 +4726,7 @@ function bugLensCandidates() {
   return S.d.lines.map((l, i) => ({ l, i })).filter(x => !x.l.bug && !S.elim.has(x.i) && !S.stamped.has(x.i)).map(x => x.i);
 }
 function bugUseLens() {
-  if (!S || S.phase !== 'pick' || S.items.lens <= 0) return;
+  if (!S || S.noItems || S.phase !== 'pick' || S.items.lens <= 0) return;
   const c = bugLensCandidates(); if (!c.length) return;
   const i = c[Math.floor(Math.random() * c.length)];
   S.elim.add(i); S.items.lens--; S.usedItem = true;
@@ -4656,12 +4734,12 @@ function bugUseLens() {
   bugRenderHud(); bugRenderLines(); bugRenderActions(); bugFlashText('🔍 Loại 1 dòng đúng', '#0ea5e9');
 }
 function bugUseFreeze() {
-  if (!S || !(S.phase === 'pick' || S.phase === 'fix') || S.items.freeze <= 0 || S.freeze > 0) return;
+  if (!S || S.noItems || !(S.phase === 'pick' || S.phase === 'fix') || S.items.freeze <= 0 || S.freeze > 0) return;
   S.freeze = 10; S.items.freeze--; S.usedItem = true;
   bugRenderHud(); bugRenderActions(); bugUpdateTime(); bugFlashText('❄️ Đóng băng 10s', '#0ea5e9');
 }
 function bugUseHint() {
-  if (!S || S.phase !== 'pick' || S.items.hint <= 0 || S.isClean || S.hintShown) return;
+  if (!S || S.noItems || S.phase !== 'pick' || S.items.hint <= 0 || S.isClean || S.hintShown) return;
   const target = S.d.lines.find((l, i) => l.bug && !S.stamped.has(i));
   if (!target) return;
   S.hintShown = true; S.items.hint--; S.usedItem = true;
@@ -4761,10 +4839,12 @@ function bugEndDossier(cleanOk, timedOut) {
   const success = !S.failed && allBugsFound && !timedOut;
   let gained = 0, mult = 1, bonus = 0;
   if (cleanOk) { S.pending += 100; }
+  const basePts = S.pending;
   if (success) {
     S.streak++; S.maxStreak = Math.max(S.maxStreak, S.streak);
-    mult = Math.min(5, S.streak);
-    bonus = S.usedItem ? 0 : Math.max(0, Math.floor(S.time));
+    mult = Math.min(S.cap, S.streak);
+    const bm = { relaxed: 0.5, normal: 1, hard: 1.5, free: 0 }[S.mode];
+    bonus = S.usedItem || S.free ? 0 : Math.round(Math.min(40, Math.floor(40 * S.time / S.total)) * bm);
     gained = (S.pending + bonus) * mult;
     S.good++;
     bugSfx.ok();
@@ -4780,8 +4860,10 @@ function bugEndDossier(cleanOk, timedOut) {
   const rb = $b('bugResultBox');
   let html;
   if (success) {
-    html = `<div class="bug-verdict" style="color:var(--b-okb)">✔ Chính xác! +${gained} điểm${mult > 1 ? ' (x' + mult + ')' : ''}</div>` +
-      (S.isClean ? 'Hồ sơ này sạch, không có lỗi nào.' : (bonus ? `Thưởng thời gian: +${bonus} (trước khi nhân combo).` : (S.usedItem ? 'Có dùng vật phẩm nên không có thưởng thời gian.' : '')));
+    html = `<div class="bug-verdict" style="color:var(--b-okb)">✔ Chính xác! +${gained} điểm</div>` +
+      `Điểm hồ sơ: ${basePts}${bonus ? ' + ⚡ thưởng tốc độ ' + bonus : ''}${mult > 1 ? ' × combo x' + mult : ''} = <b>${gained}</b>.<br>` +
+      (S.isClean ? 'Hồ sơ này sạch, không có lỗi nào. ' : '') +
+      (bonus ? '' : (S.free ? 'Chế độ không giới hạn giờ nên không có thưởng tốc độ.' : (S.usedItem ? 'Bạn đã dùng vật phẩm nên hồ sơ này không có thưởng tốc độ.' : (S.mode === 'relaxed' ? 'Hết giờ sát nút nên thưởng tốc độ = 0.' : 'Thưởng tốc độ = 0 vì còn rất ít thời gian.'))));
   } else {
     html = `<div class="bug-verdict" style="color:var(--b-badb)">✘ ${timedOut ? 'Hết giờ' : (S.nBugs && S.found < S.nBugs ? 'Chưa đúng' : 'Chưa trọn vẹn')}${gained ? ' · +' + gained + ' điểm cho phần đã đúng' : ''}</div>Dòng đỏ là dòng bị chèn lỗi, kèm nội dung đúng bên dưới.`;
   }
@@ -4811,16 +4893,17 @@ function bugFinish(lost, noData) {
   S.phase = 'over';
   const acc = S.played ? Math.round(S.good * 100 / S.played) : 0;
   const rank = bugRankFor(S.score, acc);
-  const prev = bugLsGet(BUG_LS.high + bugSubjectId, null);
+  const hk = bugHighKey(bugSubjectId, S.mode, S.noItems);
+  const prev = bugLsGet(hk, null);
   let newHigh = false;
-  if (S.score > 0 && (!prev || S.score > prev.score)) { bugLsSet(BUG_LS.high + bugSubjectId, { score: S.score, rank: rank.name, acc }); newHigh = true; }
+  if (S.score > 0 && (!prev || S.score > prev.score)) { bugLsSet(hk, { score: S.score, rank: rank.name, acc }); newHigh = true; }
   $b('bugResIcon').textContent = lost ? '💔' : (rank.icon || '🏆');
   $b('bugResTitle').textContent = lost ? 'Hết tim! Ván kết thúc' : (noData ? 'Hết hồ sơ phù hợp' : 'Hoàn thành 10 hồ sơ!');
-  $b('bugResSubject').textContent = bugSubjectName();
+  $b('bugResSubject').textContent = bugSubjectName() + ' · ' + bugModeInfo(S.mode).name + (S.noItems ? ' · không vật phẩm' : '');
   $b('bugResScore').textContent = S.score;
   $b('bugResAcc').textContent = acc + '%';
   $b('bugResRank').textContent = rank.name;
-  $b('bugResHigh').innerHTML = newHigh ? '🎉 <b>Điểm cao mới</b> cho môn này!' : bugHighText(bugSubjectId);
+  $b('bugResHigh').innerHTML = newHigh ? '🎉 <b>Điểm cao mới</b> ở mức ' + bugModeInfo(S.mode).name + (S.noItems ? ' · không vật phẩm' : '') + '!' : bugHighText(bugSubjectId, S.mode, S.noItems);
   $b('bugResRanks').innerHTML = bugRanksHtml(rank);
   const list = $b('bugMissList');
   if (!S.miss.length) list.innerHTML = '<div class="bug-miss">Tuyệt vời! Không có bug nào bị bỏ sót trong ván này. 🎉</div>';
@@ -4856,6 +4939,7 @@ $b('startBug').addEventListener('click', () => {
   window.bugOpen(currentSubject);
 });
 $b('bugIntroBack').addEventListener('click', bugExitToMenu);
+$b('bugNoItemsBtn').addEventListener('click', () => { bugNoItems = !bugNoItems; bugLsSet(BUG_LS.noItems, bugNoItems); bugRenderModes(); });
 $b('bugStartBtn').addEventListener('click', () => { bugBuildPoolForSubject(); bugNewGame(); });
 $b('bugAgainBtn').addEventListener('click', () => { bugBuildPoolForSubject(); bugNewGame(); });
 $b('bugMenuBtn').addEventListener('click', bugExitToMenu);
