@@ -929,6 +929,21 @@ body.dark .bug-root { --b-bg:#1e2535; --b-fg:#e2e8f0; --b-sub:#94a3b8; --b-line:
 .bug-noitems { width:100%; margin:6px 0 4px; min-height:44px; font-size:14px; }
 .bug-noitems.on { border-color:var(--b-accent); box-shadow:0 0 0 2px var(--b-accent) inset; }
 .bug-itemcap { font-size:12px; color:var(--b-sub); text-align:center; line-height:1.4; }
+.bug-line.long { font-size:14px; line-height:1.38; }
+.bug-line.xlong { font-size:13.5px; line-height:1.35; }
+.bug-media { display:block; margin-top:8px; }
+.bug-media-item { display:block; position:relative; margin:6px auto 0; width:fit-content; max-width:100%; }
+.bug-media img { display:block; max-width:100%; height:auto; max-height:clamp(140px, 32vh, 300px); object-fit:contain; margin:0 auto; border-radius:8px; background:#fff; border:1px solid var(--b-line); }
+@media (min-width:768px) { .bug-media img { max-height:340px; } }
+.bug-zoom { position:absolute; right:6px; top:6px; width:32px; height:32px; border-radius:8px; background:rgba(0,0,0,.6); color:#fff; font-size:16px; display:flex; align-items:center; justify-content:center; cursor:zoom-in; }
+.bug-tbl-wrap { display:block; max-width:100%; overflow-x:auto; margin:6px 0 0; -webkit-overflow-scrolling:touch; }
+.bug-tbl { border-collapse:collapse; font-size:12.5px; line-height:1.3; }
+.bug-tbl th, .bug-tbl td { border:1px solid var(--b-line); padding:3px 7px; text-align:left; vertical-align:top; }
+.bug-tbl th { background:var(--b-soft); }
+.bug-imgerr { display:block; padding:10px; font-size:12.5px; color:var(--b-sub); text-align:center; border:1px dashed var(--b-line); border-radius:8px; }
+.bug-lightbox { position:fixed; inset:0; background:rgba(0,0,0,.88); z-index:10001; display:flex; align-items:center; justify-content:center; padding:10px; cursor:zoom-out; }
+.bug-lightbox img { max-width:96vw; max-height:92vh; object-fit:contain; background:#fff; border-radius:8px; }
+.bug-fixopt.sel { background:var(--b-sel); border-color:var(--b-selb); }
 .bug-high { font-size:13.5px; color:var(--b-sub); text-align:center; margin:6px 0 12px; }
 .bug-row { display:flex; gap:10px; flex-wrap:wrap; align-items:stretch; }
 .bug-row > * { flex:1 1 140px; }
@@ -1039,6 +1054,7 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
               <div class="bug-itemhelp"><b>🔍 Kính lúp ×2</b>: làm mờ 1 dòng chắc chắn ĐÚNG để bạn đỡ phải xét.<br>
               <b>❄️ Đóng băng ×1</b>: dừng đồng hồ 10 giây (không dùng được ở chế độ không giới hạn giờ).<br>
               <b>💡 Gợi ý ×1</b>: hiện 1 dòng sai.</div></li>
+            <li>✍️ Chọn dòng nghi sai hay chọn cách sửa đều chưa được tính cho tới khi bạn bấm nút <b>ĐÓNG DẤU SAI</b> / <b>XÁC NHẬN SỬA</b>, nên bạn có thể đổi ý trước đó. Hồ sơ có hình hoặc bảng thì bấm 🔍 trên hình để xem lớn.</li>
             <li>⚡ <b>Thưởng tốc độ</b> là ĐIỂM cộng thêm (tối đa 40), tính theo phần trăm thời gian còn lại khi bạn làm xong hồ sơ, <u>không phải</u> cộng thêm giây cho hồ sơ sau. Làm càng nhanh càng nhiều điểm; dùng vật phẩm thì hồ sơ đó không có thưởng tốc độ. Điểm hồ sơ = (100 mỗi lỗi + 50 mỗi lần sửa đúng + thưởng tốc độ) × combo.</li>
           </ul>
           <div id="bugIntroNote" class="bug-note hidden"></div>
@@ -1090,6 +1106,7 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
           </div>
           <div class="bug-row">
             <button id="bugCleanBtn" class="bug-btn bug-btn-ghost hidden" type="button">HỒ SƠ SẠCH</button>
+            <button id="bugFixConfirmBtn" class="bug-btn bug-btn-main hidden" type="button" disabled>XÁC NHẬN SỬA</button>
             <button id="bugStampBtn" class="bug-btn bug-btn-stamp" type="button" disabled>ĐÓNG DẤU SAI</button>
             <button id="bugNextBtn" class="bug-btn bug-btn-main hidden" type="button">Hồ sơ tiếp theo →</button>
           </div>
@@ -1122,6 +1139,8 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
         </div>
       </div>
     </div>
+
+    <div id="bugLightbox" class="bug-lightbox hidden"><img id="bugLightboxImg" alt="Hình phóng to"></div>
 
     <!-- Hộp thoại tạm dừng / thoát -->
     <div id="bugModal" class="bug-modal hidden">
@@ -4225,35 +4244,75 @@ function bugIsCalcText(s) {
 function bugDossierSeconds(lines, lv, mode) {
   const base = 30 + 5 * (lines.length - 3) + (lv.boss ? 15 : 0);
   let read = 8 + (lv.boss ? 15 : 0);
-  lines.forEach(l => { read += 4 + l.text.replace(/<[^>]+>/g, '').length / 15 + (l.calc ? 20 : 0); });
+  lines.forEach(l => { read += 4 + l.text.replace(/<[^>]+>/g, '').length / 15 + (l.calc ? 20 : 0) + (l.media ? 12 : 0); });
   const mul = { relaxed: 2, normal: 1, hard: 0.8 }[mode] || 1;
   return Math.min(240, Math.max(15, Math.round(Math.max(base, read) * mul)));
 }
 
 function bugStripOpt(s) { return String(s).replace(/\s+/g, ' ').trim(); }
 
-// Trả về lý do loại (string) hoặc null nếu đủ điều kiện làm nguồn A.
-function bugMcqExcludeReason(q) {
-  if (!Array.isArray(q.o) || !(q.c >= 0 && q.c < q.o.length)) return 'dữ liệu lỗi (c ngoài phạm vi)';
-  if (q.img) return 'có img';
-  if (q.table) return 'có table';
-  if (q.o.length < 4) return 'ít hơn 4 đáp án';
-  const qq = String(q.q || '');
-  if (qq.replace(/\s/g, '').length < 22 || /^(câu|phát biểu|nhận định|ý kiến|nội dung) nào\b/i.test(qq.trim())) return 'câu hỏi quá chung / không có nội dung';
-  if (BUG_NEG.some(r => r.test(qq))) return 'có chữ phủ định';
-  if (q.o.some(o => BUG_OPT_BAD.some(r => r.test(o)))) return 'đáp án kiểu "Cả/Tất cả/Không có"';
-  if (BUG_CTX.test(qq)) return 'tham chiếu hình/bảng/tư liệu';
-  if (/\?./s.test(qq.replace(/\?\s*$/, ''))) return 'câu hỏi nhiều phần (có chữ sau dấu ?)';
-  if (/(ghép|nối|chọn (phương án|đáp án|câu|phát biểu))/i.test(qq)) return 'dạng lệnh (chọn/ghép/nối)';
-  if (/stress|pronunc|underlined|different from|odd one|phát âm|trọng âm/i.test(qq)) return 'câu ngữ âm/trọng âm (không hợp dạng nhận định)';
-  const blanks = (qq.match(BUG_BLANK) || []).length;
-  if (blanks > 1) return 'nhiều chỗ trống';
-  if (qq.length > (bugIsCalcText(qq) ? 300 : 220)) return 'câu hỏi quá dài';
-  if (q.o.some(o => String(o).length > 140)) return 'đáp án quá dài';
-  const norm = q.o.map(o => bugStripOpt(o).toLowerCase().replace(/[.;]$/, ''));
-  if (new Set(norm).size < norm.length) return 'đáp án trùng nhau';
-  return null;
+// Chủ đề trích từ câu dẫn: "... khi nói về X", "... về X" (cắt ở dấu phẩy, hai chấm, hỏi).
+function bugStemTopic(stem) {
+  const flat = String(stem || '').replace(/\s+/g, ' ').replace(/\([^)]*\)/g, '').trim();
+  const m = flat.match(/(?:khi nói về|nói về|liên quan đến|\bvề) ([^,:?]+)/i);
+  if (!m) return null;
+  const t = m[1].trim();
+  return t.length > 3 && !/đúng|sai|nhận định|ý sau|sau đây|phát biểu/i.test(t) ? t : null;
 }
+const BUG_WRONG_STEM = /(?<![\p{L}])(sai(?!\s+(số|lệch|khác|lầm))|không đúng|không chính xác|chưa đúng|chưa chính xác)(?![\p{L}])/giu;
+const BUG_OTHER_NEG = [/\bKHÔNG\b/, /(?<![\p{L}])không(?![\p{L}])(?!\s+(khí|gian|bào|trung))/iu, /ngoại trừ/i, /(?<![\p{L}])trừ(?![\p{L}])/iu];
+const BUG_GENERIC = /^\s*(chọn\s+)?(câu|phát biểu|nhận định|ý kiến|nội dung|thông tin|ý|kết luận)\s+nào\b/i;
+const bugWords = s => String(s).trim().split(/\s+/).length;
+
+// Phân loại một câu mcq: { why } nếu loại, hoặc { kind:'normal'|'standalone'|'neg', q2 | items }.
+//  normal     : ghép "câu hỏi + đáp án" thành nhận định
+//  standalone : câu dẫn chung chung ("Nhận định nào sau đây đúng?") → dùng chính đáp án làm dòng
+//  neg        : câu dẫn "đâu là ý SAI" → đáp án đúng là câu sai, các đáp án còn lại là câu đúng
+function bugClassifyMcq(q) {
+  if (!Array.isArray(q.o) || !(q.c >= 0 && q.c < q.o.length)) return { why: 'dữ liệu lỗi (c ngoài phạm vi)' };
+  if (q.o.length < 3) return { why: 'ít hơn 3 đáp án' };
+  const media = (q.img || q.table) ? { img: q.img || null, table: q.table || null } : null;
+  const qq = String(q.q || '');
+  const correct = q.o[q.c];
+  if (BUG_OPT_BAD.some(r => r.test(correct))) return { why: 'đáp án đúng kiểu "Cả/Tất cả/Không có"' };
+  // Bỏ các đáp án kiểu "Cả A và B / Tất cả / Không có đáp án" khỏi nhóm đáp án sai
+  const keep = []; let ci = -1;
+  q.o.forEach((o, i) => { if (i === q.c) { ci = keep.length; keep.push(o); } else if (!BUG_OPT_BAD.some(r => r.test(o))) keep.push(o); });
+  if (keep.length < 3) return { why: 'bỏ đáp án "Cả/Tất cả" thì còn < 3 phương án' };
+  const norm = keep.map(o => bugStripOpt(o).toLowerCase().replace(/[.;]$/, ''));
+  if (new Set(norm).size < norm.length) return { why: 'đáp án trùng nhau' };
+  if (qq.replace(/\s/g, '').length < 3) return { why: 'câu hỏi trống' };
+  // Ngữ cảnh ngoài
+  if (media) { if (/(đoạn (trích|văn)|tư liệu|đoạn thông tin)/i.test(qq)) return { why: 'cần đoạn tư liệu (chưa hỗ trợ)' }; }
+  else if (BUG_CTX.test(qq)) return { why: 'tham chiếu hình/bảng/tư liệu không có' };
+  if (/\?./s.test(qq.replace(/\?\s*$/, ''))) return { why: 'câu hỏi nhiều phần (có chữ sau dấu ?)' };
+  if (/(ghép|nối|chọn (phương án|đáp án|câu|phát biểu))/i.test(qq) && !BUG_GENERIC.test(qq)) return { why: 'dạng lệnh (chọn/ghép/nối)' };
+  if (/stress|pronunc|underlined|different from|odd one|phát âm|trọng âm/i.test(qq)) return { why: 'câu ngữ âm/trọng âm (không hợp dạng nhận định)' };
+  if ((qq.match(BUG_BLANK) || []).length > 1) return { why: 'nhiều chỗ trống' };
+  const L = o => String(o).length;
+  if (qq.length > 380) return { why: 'câu hỏi quá dài' };
+  if (keep.some(o => L(o) > 220)) return { why: 'đáp án quá dài' };
+  const full = keep.every(o => bugWords(o) >= 5 && /^[\p{Lu}\d"“(]/u.test(String(o).trim()));   // câu hoàn chỉnh: ≥5 từ, bắt đầu bằng chữ hoa
+  // Phủ định
+  const hasWrong = new RegExp(BUG_WRONG_STEM.source, 'iu').test(qq);
+  const rest = qq.replace(BUG_WRONG_STEM, ' ');
+  if (BUG_OTHER_NEG.some(r => r.test(rest))) return { why: 'phủ định kiểu loại trừ (không/trừ/ngoại trừ)' };
+  if (hasWrong) {
+    if (!full) return { why: 'câu "chọn ý sai" nhưng đáp án không phải câu hoàn chỉnh' };
+    const topic = bugStemTopic(qq);
+    return { kind: 'neg', items: keep.map((o, i) => ({ truth: i !== ci, text: bugStripOpt(o) })), topic, media, qid: q.id,
+      explain: 'Đề gốc hỏi: «' + qq.replace(/\s+/g, ' ').trim() + '». Đây là nhận định sai.' };
+  }
+  // Câu dẫn chung chung
+  const stripped = qq.replace(/\s+/g, ' ').trim();
+  if (BUG_GENERIC.test(stripped) || stripped.replace(/\s/g, '').length < 22) {
+    if (!full) return { why: 'câu hỏi quá chung / không có nội dung' };
+    return { kind: 'standalone', q2: { id: q.id, q: qq, o: keep, c: ci, standalone: true, topic: bugStemTopic(qq), media } };
+  }
+  return { kind: 'normal', q2: { id: q.id, q: qq, o: keep, c: ci, media } };
+}
+// Lý do loại (hoặc null) — giữ lại cho script thống kê
+function bugMcqExcludeReason(q) { const r = bugClassifyMcq(q); return r.why || null; }
 
 // Ghép câu hỏi + một đáp án thành một nhận định.
 function bugComposeLine(qText, optionText) {
@@ -4293,8 +4352,11 @@ function bugBuildPool(subjectId, questions) {
   const seenTf = new Set();
   questions.forEach(q => {
     if (q.type === 'mcq') {
-      const why = bugMcqExcludeReason(q);
-      if (why) excluded[why] = (excluded[why] || 0) + 1; else mcq.push(q);
+      const r = bugClassifyMcq(q);
+      if (r.why) excluded[r.why] = (excluded[r.why] || 0) + 1;
+      else if (r.kind === 'neg') {
+        r.items.forEach((it, i) => tf.push({ sid: subjectId, qid: r.qid + '#n' + i, truth: it.truth, text: it.text, topic: r.topic, explain: r.explain, media: r.media, src: 'neg' }));
+      } else { r.q2.src = r.kind; mcq.push(r.q2); }
     } else if (q.type === 'tf') {
       const ctx = bugTfContext(q.q);
       if (!ctx.ok) { excluded[ctx.why] = (excluded[ctx.why] || 0) + q.statements.length; return; }
@@ -4310,9 +4372,13 @@ function bugBuildPool(subjectId, questions) {
       excluded['type: text (chưa dùng)'] = (excluded['type: text (chưa dùng)'] || 0) + 1;
     }
   });
-  return { subjectId, mcq, tf, excluded };
+  return { subjectId, mcq, tf, excluded, kinds: { standalone: mcq.filter(x => x.src === 'standalone').length, neg: tf.filter(x => x.src === 'neg').length } };
 }
 
+function bugLineText(q, opt) {
+  if (q.standalone) { const o = bugStripOpt(opt); return q.topic ? 'Về ' + q.topic + ': ' + o : o; }
+  return bugComposeLine(q.q, opt);
+}
 function bugTfLineText(item) {
   return item.topic ? 'Về ' + item.topic + ': ' + item.text : item.text;
 }
@@ -4335,14 +4401,14 @@ function bugMakeDossier(pool, rng, opts) {
   const build = (c, role) => {
     if (c.kind === 'mcq') {
       const correct = c.q.o[c.q.c];
-      const hint = 'Chủ đề: «' + String(c.q.q).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').replace(/^(điền[^\n:]*:|chọn[^\n:]*:)/i, '').trim().split(' ').slice(0, 4).join(' ') + '…»';
-      if (role === 'ok') return { key: c.key, kind: 'mcq', bug: false, text: bugComposeLine(c.q.q, correct), hint };
+      const hint = c.q.standalone ? 'Chủ đề: ' + (c.q.topic || opts.subjectName || 'môn đang chơi') : 'Chủ đề: «' + String(c.q.q).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').replace(/^(điền[^\n:]*:|chọn[^\n:]*:)/i, '').trim().split(' ').slice(0, 4).join(' ') + '…»';
+      if (role === 'ok') return { key: c.key, kind: 'mcq', bug: false, text: bugLineText(c.q, correct), hint, media: c.q.media || null };
       const wrongIdx = c.q.o.map((_, k) => k).filter(k => k !== c.q.c);
       const k = wrongIdx[Math.floor(rng() * wrongIdx.length)];
-      return { key: c.key, kind: 'mcq', bug: true, text: bugComposeLine(c.q.q, c.q.o[k]), fixText: bugComposeLine(c.q.q, correct),
+      return { key: c.key, kind: 'mcq', bug: true, text: bugLineText(c.q, c.q.o[k]), fixText: bugLineText(c.q, correct), media: c.q.media || null,
         correctAnswer: correct, wrongAnswer: c.q.o[k], fixOptions: shuffle(c.q.o), hint };
     }
-    return { key: c.key, kind: 'tf', bug: role === 'bug', text: bugTfLineText(c.t), explain: c.t.explain,
+    return { key: c.key, kind: 'tf', bug: role === 'bug', text: bugTfLineText(c.t), explain: c.t.explain, media: c.t.media || null,
       hint: c.t.topic ? 'Chủ đề: ' + c.t.topic : 'Chủ đề: ' + (opts.subjectName || 'môn đang chơi') };
   };
   for (let attempt = 0; attempt < 120; attempt++) {
@@ -4364,7 +4430,8 @@ function bugMakeDossier(pool, rng, opts) {
     if (nb < nBugs || no < nOk) continue;
     chosen.forEach(l => { l.len = l.text.length; l.calc = bugIsCalcText(l.text); });
     const lens = chosen.map(l => l.len);
-    if (Math.max(...lens) / Math.max(1, Math.min(...lens)) > (chosen.some(l => l.calc) ? 2.4 : 1.8)) continue;   // độ dài gần nhau
+    const ratio = Math.max(...lens) > 200 ? 3.2 : (chosen.some(l => l.calc) ? 2.4 : 1.8);
+    if (Math.max(...lens) / Math.max(1, Math.min(...lens)) > ratio) continue;   // độ dài gần nhau
     return { lines: shuffle(chosen), subjectId: pool.subjectId };
   }
   return null;
@@ -4430,6 +4497,7 @@ function bugToggleSound() {
 
 // ---------- Màn hình ----------
 function bugShow(which) {
+  $b('bugLightbox').classList.add('hidden');
   $b('bugPlayCard').style.visibility = '';     // hộp thoại tạm dừng từng ẩn thẻ này; luôn trả về bình thường
   ['bugIntroScreen', 'bugPlayScreen', 'bugResultScreen'].forEach(id => $b(id).classList.toggle('hidden', id !== which));
   window.scrollTo(0, 0);
@@ -4638,6 +4706,7 @@ function bugRenderDossier() {
   $b('bugItemsWrap').classList.toggle('hidden', S.noItems);
   $b('bugLines').classList.remove('hidden');
   $b('bugNextBtn').classList.add('hidden');
+  $b('bugFixConfirmBtn').classList.add('hidden');
   $b('bugStampBtn').classList.remove('hidden');
   $b('bugCleanBtn').classList.toggle('hidden', S.idx < 3);
   const nCalc = d.lines.filter(l => l.calc).length;
@@ -4648,12 +4717,38 @@ function bugRenderDossier() {
   bugRenderActions();
   bugUpdateTime();
 }
+function bugMediaEl(media) {
+  const wrap = document.createElement('span'); wrap.className = 'bug-media';
+  if (!media) return wrap;
+  if (media.img) {
+    (Array.isArray(media.img) ? media.img : [media.img]).forEach(src => {
+      const box = document.createElement('span'); box.className = 'bug-media-item';
+      const im = document.createElement('img'); im.alt = 'Hình minh họa'; im.decoding = 'async'; im.loading = 'eager'; im.referrerPolicy = 'no-referrer';
+      im.onerror = () => { box.innerHTML = '<span class="bug-imgerr">Không tải được hình. Kiểm tra mạng rồi thử lại.</span>'; };
+      im.src = src; box.appendChild(im);
+      const z = document.createElement('span'); z.className = 'bug-zoom'; z.textContent = '🔍'; z.setAttribute('role', 'button'); z.setAttribute('aria-label', 'Xem hình lớn');
+      z.addEventListener('click', e => { e.stopPropagation(); e.preventDefault(); $b('bugLightboxImg').src = src; $b('bugLightbox').classList.remove('hidden'); });
+      box.appendChild(z); wrap.appendChild(box);
+    });
+  }
+  if (media.table) {
+    const tw = document.createElement('span'); tw.className = 'bug-tbl-wrap';
+    const t = document.createElement('table'); t.className = 'bug-tbl';
+    const hd = media.table.headers || [];
+    if (hd.length) { const tr = document.createElement('tr'); hd.forEach(x => { const th = document.createElement('th'); th.innerHTML = x; tr.appendChild(th); }); t.appendChild(tr); }
+    (media.table.rows || []).forEach(r => { const tr = document.createElement('tr'); r.forEach(x => { const td = document.createElement('td'); td.innerHTML = x; tr.appendChild(td); }); t.appendChild(tr); });
+    tw.appendChild(t); wrap.appendChild(tw);
+  }
+  return wrap;
+}
 function bugRenderLines(reveal) {
   const box = $b('bugLines'); box.innerHTML = '';
   S.d.lines.forEach((l, i) => {
     const b = document.createElement('button');
     b.type = 'button'; b.className = 'bug-line'; b.dataset.i = i;
+    const tl = l.text.length; if (tl > 300) b.classList.add('xlong'); else if (tl > 170) b.classList.add('long');
     b.innerHTML = `<span class="bug-num">${i + 1}</span><span class="bug-txt">${l.text}</span>`;
+    if (l.media) b.appendChild(bugMediaEl(l.media));
     if (reveal) {
       b.disabled = true;
       b.classList.add(l.bug ? 'rv-bad' : 'rv-ok');
@@ -4783,16 +4878,33 @@ function bugStartFix(line) {
   let html = line.text; const at = html.indexOf(w);
   if (at >= 0 && w.length > 0) html = html.slice(0, at) + '<mark>' + w + '</mark>' + html.slice(at + w.length);
   $b('bugFixLine').innerHTML = html;
+  if (line.media) $b('bugFixLine').appendChild(bugMediaEl(line.media));
   const box = $b('bugFixOpts'); box.innerHTML = '';
   line.fixOptions.forEach(o => {
     const b = document.createElement('button'); b.type = 'button'; b.className = 'bug-fixopt'; b.innerHTML = o;
     b._ok = (o === line.correctAnswer);
-    b.addEventListener('click', () => bugPickFix(b, b._ok));
+    b.addEventListener('click', () => bugSelectFix(b));
     box.appendChild(b);
   });
   $b('bugFixBox').classList.remove('hidden');
   $b('bugStampBtn').classList.add('hidden'); $b('bugCleanBtn').classList.add('hidden');
+  S.fixSel = null;
+  const cf = $b('bugFixConfirmBtn'); cf.classList.remove('hidden'); cf.disabled = true;
+  $b('bugPrompt').textContent = 'Bắt đúng rồi! Chạm để chọn cách sửa (đổi ý được), rồi bấm XÁC NHẬN SỬA.';
   bugRenderActions();
+}
+function bugSelectFix(btn) {
+  if (!S || S.phase !== 'fix') return;
+  S.fixSel = S.fixSel === btn ? null : btn;
+  [...$b('bugFixOpts').children].forEach(b => b.classList.toggle('sel', b === S.fixSel));
+  $b('bugFixConfirmBtn').disabled = !S.fixSel;
+}
+function bugConfirmFix() {
+  if (!S || S.phase !== 'fix' || !S.fixSel) return;
+  const b = S.fixSel; S.fixSel = null;
+  $b('bugFixConfirmBtn').classList.add('hidden');
+  b.classList.remove('sel');
+  bugPickFix(b, b._ok);
 }
 function bugPickFix(btn, ok) {
   if (!S || S.phase !== 'fix') return;
@@ -4807,6 +4919,7 @@ function bugPickFix(btn, ok) {
 function bugAfterBug(line, fixOk) {
   if (!S || S.phase === 'over') return;
   $b('bugFixBox').classList.add('hidden'); $b('bugLines').classList.remove('hidden');
+  $b('bugFixConfirmBtn').classList.add('hidden');
   $b('bugStampBtn').classList.remove('hidden'); $b('bugCleanBtn').classList.toggle('hidden', S.idx < 3);
   if (S.found >= S.nBugs) { bugEndDossier(); return; }
   S.phase = 'pick'; S.curBug = null;
@@ -4827,6 +4940,7 @@ function bugTimeout() {
   if (S.phase === 'fix' && S.curBug) bugNoteMiss('fix', S.curBug);
   bugLoseHeart(); bugFlashText('⏰ Hết giờ!', '#ef4444');
   $b('bugFixBox').classList.add('hidden'); $b('bugLines').classList.remove('hidden');
+  $b('bugFixConfirmBtn').classList.add('hidden');
   bugEndDossier(false, true);
 }
 
@@ -4939,6 +5053,8 @@ $b('startBug').addEventListener('click', () => {
   window.bugOpen(currentSubject);
 });
 $b('bugIntroBack').addEventListener('click', bugExitToMenu);
+$b('bugLightbox').addEventListener('click', () => $b('bugLightbox').classList.add('hidden'));
+$b('bugFixConfirmBtn').addEventListener('click', bugConfirmFix);
 $b('bugNoItemsBtn').addEventListener('click', () => { bugNoItems = !bugNoItems; bugLsSet(BUG_LS.noItems, bugNoItems); bugRenderModes(); });
 $b('bugStartBtn').addEventListener('click', () => { bugBuildPoolForSubject(); bugNewGame(); });
 $b('bugAgainBtn').addEventListener('click', () => { bugBuildPoolForSubject(); bugNewGame(); });
@@ -4958,6 +5074,7 @@ $b('bugItemHint').addEventListener('click', bugUseHint);
 
 // Debug từ console: bugDebug() in thống kê nguồn của môn đang mở, bugDebug(true) in thêm 5 hồ sơ mẫu
 window.bugDebugState = function () { return S; };   // chỉ để kiểm thử từ console
+window.bugDebugRender = function () { bugRenderLines(); };
 window.bugDebug = function (sample) {
   if (!bugPool) { console.warn('Hãy mở game từ một môn trước.'); return; }
   console.log('mcq đủ điều kiện:', bugPool.mcq.length, '| dòng tf:', bugPool.tf.length, '| bị loại:', bugPool.excluded);

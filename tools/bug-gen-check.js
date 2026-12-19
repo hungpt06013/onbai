@@ -21,35 +21,75 @@ function bugIsCalcText(s) {
 function bugDossierSeconds(lines, lv, mode) {
   const base = 30 + 5 * (lines.length - 3) + (lv.boss ? 15 : 0);
   let read = 8 + (lv.boss ? 15 : 0);
-  lines.forEach(l => { read += 4 + l.text.replace(/<[^>]+>/g, '').length / 15 + (l.calc ? 20 : 0); });
+  lines.forEach(l => { read += 4 + l.text.replace(/<[^>]+>/g, '').length / 15 + (l.calc ? 20 : 0) + (l.media ? 12 : 0); });
   const mul = { relaxed: 2, normal: 1, hard: 0.8 }[mode] || 1;
   return Math.min(240, Math.max(15, Math.round(Math.max(base, read) * mul)));
 }
 
 function bugStripOpt(s) { return String(s).replace(/\s+/g, ' ').trim(); }
 
-// Trả về lý do loại (string) hoặc null nếu đủ điều kiện làm nguồn A.
-function bugMcqExcludeReason(q) {
-  if (!Array.isArray(q.o) || !(q.c >= 0 && q.c < q.o.length)) return 'dữ liệu lỗi (c ngoài phạm vi)';
-  if (q.img) return 'có img';
-  if (q.table) return 'có table';
-  if (q.o.length < 4) return 'ít hơn 4 đáp án';
-  const qq = String(q.q || '');
-  if (qq.replace(/\s/g, '').length < 22 || /^(câu|phát biểu|nhận định|ý kiến|nội dung) nào\b/i.test(qq.trim())) return 'câu hỏi quá chung / không có nội dung';
-  if (BUG_NEG.some(r => r.test(qq))) return 'có chữ phủ định';
-  if (q.o.some(o => BUG_OPT_BAD.some(r => r.test(o)))) return 'đáp án kiểu "Cả/Tất cả/Không có"';
-  if (BUG_CTX.test(qq)) return 'tham chiếu hình/bảng/tư liệu';
-  if (/\?./s.test(qq.replace(/\?\s*$/, ''))) return 'câu hỏi nhiều phần (có chữ sau dấu ?)';
-  if (/(ghép|nối|chọn (phương án|đáp án|câu|phát biểu))/i.test(qq)) return 'dạng lệnh (chọn/ghép/nối)';
-  if (/stress|pronunc|underlined|different from|odd one|phát âm|trọng âm/i.test(qq)) return 'câu ngữ âm/trọng âm (không hợp dạng nhận định)';
-  const blanks = (qq.match(BUG_BLANK) || []).length;
-  if (blanks > 1) return 'nhiều chỗ trống';
-  if (qq.length > (bugIsCalcText(qq) ? 300 : 220)) return 'câu hỏi quá dài';
-  if (q.o.some(o => String(o).length > 140)) return 'đáp án quá dài';
-  const norm = q.o.map(o => bugStripOpt(o).toLowerCase().replace(/[.;]$/, ''));
-  if (new Set(norm).size < norm.length) return 'đáp án trùng nhau';
-  return null;
+// Chủ đề trích từ câu dẫn: "... khi nói về X", "... về X" (cắt ở dấu phẩy, hai chấm, hỏi).
+function bugStemTopic(stem) {
+  const flat = String(stem || '').replace(/\s+/g, ' ').replace(/\([^)]*\)/g, '').trim();
+  const m = flat.match(/(?:khi nói về|nói về|liên quan đến|\bvề) ([^,:?]+)/i);
+  if (!m) return null;
+  const t = m[1].trim();
+  return t.length > 3 && !/đúng|sai|nhận định|ý sau|sau đây|phát biểu/i.test(t) ? t : null;
 }
+const BUG_WRONG_STEM = /(?<![\p{L}])(sai(?!\s+(số|lệch|khác|lầm))|không đúng|không chính xác|chưa đúng|chưa chính xác)(?![\p{L}])/giu;
+const BUG_OTHER_NEG = [/\bKHÔNG\b/, /(?<![\p{L}])không(?![\p{L}])(?!\s+(khí|gian|bào|trung))/iu, /ngoại trừ/i, /(?<![\p{L}])trừ(?![\p{L}])/iu];
+const BUG_GENERIC = /^\s*(chọn\s+)?(câu|phát biểu|nhận định|ý kiến|nội dung|thông tin|ý|kết luận)\s+nào\b/i;
+const bugWords = s => String(s).trim().split(/\s+/).length;
+
+// Phân loại một câu mcq: { why } nếu loại, hoặc { kind:'normal'|'standalone'|'neg', q2 | items }.
+//  normal     : ghép "câu hỏi + đáp án" thành nhận định
+//  standalone : câu dẫn chung chung ("Nhận định nào sau đây đúng?") → dùng chính đáp án làm dòng
+//  neg        : câu dẫn "đâu là ý SAI" → đáp án đúng là câu sai, các đáp án còn lại là câu đúng
+function bugClassifyMcq(q) {
+  if (!Array.isArray(q.o) || !(q.c >= 0 && q.c < q.o.length)) return { why: 'dữ liệu lỗi (c ngoài phạm vi)' };
+  if (q.o.length < 3) return { why: 'ít hơn 3 đáp án' };
+  const media = (q.img || q.table) ? { img: q.img || null, table: q.table || null } : null;
+  const qq = String(q.q || '');
+  const correct = q.o[q.c];
+  if (BUG_OPT_BAD.some(r => r.test(correct))) return { why: 'đáp án đúng kiểu "Cả/Tất cả/Không có"' };
+  // Bỏ các đáp án kiểu "Cả A và B / Tất cả / Không có đáp án" khỏi nhóm đáp án sai
+  const keep = []; let ci = -1;
+  q.o.forEach((o, i) => { if (i === q.c) { ci = keep.length; keep.push(o); } else if (!BUG_OPT_BAD.some(r => r.test(o))) keep.push(o); });
+  if (keep.length < 3) return { why: 'bỏ đáp án "Cả/Tất cả" thì còn < 3 phương án' };
+  const norm = keep.map(o => bugStripOpt(o).toLowerCase().replace(/[.;]$/, ''));
+  if (new Set(norm).size < norm.length) return { why: 'đáp án trùng nhau' };
+  if (qq.replace(/\s/g, '').length < 3) return { why: 'câu hỏi trống' };
+  // Ngữ cảnh ngoài
+  if (media) { if (/(đoạn (trích|văn)|tư liệu|đoạn thông tin)/i.test(qq)) return { why: 'cần đoạn tư liệu (chưa hỗ trợ)' }; }
+  else if (BUG_CTX.test(qq)) return { why: 'tham chiếu hình/bảng/tư liệu không có' };
+  if (/\?./s.test(qq.replace(/\?\s*$/, ''))) return { why: 'câu hỏi nhiều phần (có chữ sau dấu ?)' };
+  if (/(ghép|nối|chọn (phương án|đáp án|câu|phát biểu))/i.test(qq) && !BUG_GENERIC.test(qq)) return { why: 'dạng lệnh (chọn/ghép/nối)' };
+  if (/stress|pronunc|underlined|different from|odd one|phát âm|trọng âm/i.test(qq)) return { why: 'câu ngữ âm/trọng âm (không hợp dạng nhận định)' };
+  if ((qq.match(BUG_BLANK) || []).length > 1) return { why: 'nhiều chỗ trống' };
+  const L = o => String(o).length;
+  if (qq.length > 380) return { why: 'câu hỏi quá dài' };
+  if (keep.some(o => L(o) > 220)) return { why: 'đáp án quá dài' };
+  const full = keep.every(o => bugWords(o) >= 5 && /^[\p{Lu}\d"“(]/u.test(String(o).trim()));   // câu hoàn chỉnh: ≥5 từ, bắt đầu bằng chữ hoa
+  // Phủ định
+  const hasWrong = new RegExp(BUG_WRONG_STEM.source, 'iu').test(qq);
+  const rest = qq.replace(BUG_WRONG_STEM, ' ');
+  if (BUG_OTHER_NEG.some(r => r.test(rest))) return { why: 'phủ định kiểu loại trừ (không/trừ/ngoại trừ)' };
+  if (hasWrong) {
+    if (!full) return { why: 'câu "chọn ý sai" nhưng đáp án không phải câu hoàn chỉnh' };
+    const topic = bugStemTopic(qq);
+    return { kind: 'neg', items: keep.map((o, i) => ({ truth: i !== ci, text: bugStripOpt(o) })), topic, media, qid: q.id,
+      explain: 'Đề gốc hỏi: «' + qq.replace(/\s+/g, ' ').trim() + '». Đây là nhận định sai.' };
+  }
+  // Câu dẫn chung chung
+  const stripped = qq.replace(/\s+/g, ' ').trim();
+  if (BUG_GENERIC.test(stripped) || stripped.replace(/\s/g, '').length < 22) {
+    if (!full) return { why: 'câu hỏi quá chung / không có nội dung' };
+    return { kind: 'standalone', q2: { id: q.id, q: qq, o: keep, c: ci, standalone: true, topic: bugStemTopic(qq), media } };
+  }
+  return { kind: 'normal', q2: { id: q.id, q: qq, o: keep, c: ci, media } };
+}
+// Lý do loại (hoặc null) — giữ lại cho script thống kê
+function bugMcqExcludeReason(q) { const r = bugClassifyMcq(q); return r.why || null; }
 
 // Ghép câu hỏi + một đáp án thành một nhận định.
 function bugComposeLine(qText, optionText) {
@@ -89,8 +129,11 @@ function bugBuildPool(subjectId, questions) {
   const seenTf = new Set();
   questions.forEach(q => {
     if (q.type === 'mcq') {
-      const why = bugMcqExcludeReason(q);
-      if (why) excluded[why] = (excluded[why] || 0) + 1; else mcq.push(q);
+      const r = bugClassifyMcq(q);
+      if (r.why) excluded[r.why] = (excluded[r.why] || 0) + 1;
+      else if (r.kind === 'neg') {
+        r.items.forEach((it, i) => tf.push({ sid: subjectId, qid: r.qid + '#n' + i, truth: it.truth, text: it.text, topic: r.topic, explain: r.explain, media: r.media, src: 'neg' }));
+      } else { r.q2.src = r.kind; mcq.push(r.q2); }
     } else if (q.type === 'tf') {
       const ctx = bugTfContext(q.q);
       if (!ctx.ok) { excluded[ctx.why] = (excluded[ctx.why] || 0) + q.statements.length; return; }
@@ -106,9 +149,13 @@ function bugBuildPool(subjectId, questions) {
       excluded['type: text (chưa dùng)'] = (excluded['type: text (chưa dùng)'] || 0) + 1;
     }
   });
-  return { subjectId, mcq, tf, excluded };
+  return { subjectId, mcq, tf, excluded, kinds: { standalone: mcq.filter(x => x.src === 'standalone').length, neg: tf.filter(x => x.src === 'neg').length } };
 }
 
+function bugLineText(q, opt) {
+  if (q.standalone) { const o = bugStripOpt(opt); return q.topic ? 'Về ' + q.topic + ': ' + o : o; }
+  return bugComposeLine(q.q, opt);
+}
 function bugTfLineText(item) {
   return item.topic ? 'Về ' + item.topic + ': ' + item.text : item.text;
 }
@@ -131,14 +178,14 @@ function bugMakeDossier(pool, rng, opts) {
   const build = (c, role) => {
     if (c.kind === 'mcq') {
       const correct = c.q.o[c.q.c];
-      const hint = 'Chủ đề: «' + String(c.q.q).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').replace(/^(điền[^\n:]*:|chọn[^\n:]*:)/i, '').trim().split(' ').slice(0, 4).join(' ') + '…»';
-      if (role === 'ok') return { key: c.key, kind: 'mcq', bug: false, text: bugComposeLine(c.q.q, correct), hint };
+      const hint = c.q.standalone ? 'Chủ đề: ' + (c.q.topic || opts.subjectName || 'môn đang chơi') : 'Chủ đề: «' + String(c.q.q).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').replace(/^(điền[^\n:]*:|chọn[^\n:]*:)/i, '').trim().split(' ').slice(0, 4).join(' ') + '…»';
+      if (role === 'ok') return { key: c.key, kind: 'mcq', bug: false, text: bugLineText(c.q, correct), hint, media: c.q.media || null };
       const wrongIdx = c.q.o.map((_, k) => k).filter(k => k !== c.q.c);
       const k = wrongIdx[Math.floor(rng() * wrongIdx.length)];
-      return { key: c.key, kind: 'mcq', bug: true, text: bugComposeLine(c.q.q, c.q.o[k]), fixText: bugComposeLine(c.q.q, correct),
+      return { key: c.key, kind: 'mcq', bug: true, text: bugLineText(c.q, c.q.o[k]), fixText: bugLineText(c.q, correct), media: c.q.media || null,
         correctAnswer: correct, wrongAnswer: c.q.o[k], fixOptions: shuffle(c.q.o), hint };
     }
-    return { key: c.key, kind: 'tf', bug: role === 'bug', text: bugTfLineText(c.t), explain: c.t.explain,
+    return { key: c.key, kind: 'tf', bug: role === 'bug', text: bugTfLineText(c.t), explain: c.t.explain, media: c.t.media || null,
       hint: c.t.topic ? 'Chủ đề: ' + c.t.topic : 'Chủ đề: ' + (opts.subjectName || 'môn đang chơi') };
   };
   for (let attempt = 0; attempt < 120; attempt++) {
@@ -160,7 +207,8 @@ function bugMakeDossier(pool, rng, opts) {
     if (nb < nBugs || no < nOk) continue;
     chosen.forEach(l => { l.len = l.text.length; l.calc = bugIsCalcText(l.text); });
     const lens = chosen.map(l => l.len);
-    if (Math.max(...lens) / Math.max(1, Math.min(...lens)) > (chosen.some(l => l.calc) ? 2.4 : 1.8)) continue;   // độ dài gần nhau
+    const ratio = Math.max(...lens) > 200 ? 3.2 : (chosen.some(l => l.calc) ? 2.4 : 1.8);
+    if (Math.max(...lens) / Math.max(1, Math.min(...lens)) > ratio) continue;   // độ dài gần nhau
     return { lines: shuffle(chosen), subjectId: pool.subjectId };
   }
   return null;
