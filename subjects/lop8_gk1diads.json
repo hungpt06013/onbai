@@ -17,7 +17,8 @@
         false,
         true
       ],
-      "explain": "Vùng núi Đông Bắc có hướng vòng cung (các cánh cung). Dãy Hoàng Liên Sơn có hướng tây bắc – đông nam."
+      "explain": "Vùng núi Đông Bắc có hướng vòng cung (các cánh cung). Dãy Hoàng Liên Sơn có hướng tây bắc – đông nam.",
+      "calc": false
     },
     {
       "id": 2,
@@ -35,7 +36,8 @@
         false,
         true
       ],
-      "explain": "Vùng núi Đông Bắc nằm ở tả ngạn (bờ trái) sông Hồng nhưng chủ yếu là đồi núi thấp. Trường Sơn Bắc có hướng tây bắc – đông nam."
+      "explain": "Vùng núi Đông Bắc nằm ở tả ngạn (bờ trái) sông Hồng nhưng chủ yếu là đồi núi thấp. Trường Sơn Bắc có hướng tây bắc – đông nam.",
+      "calc": false
     },
     {
       "id": 3,
@@ -54,7 +56,8 @@
         false,
         true
       ],
-      "explain": "Nhiệt độ cao nhất khoảng 29°C (tháng 6 – 7), thấp nhất khoảng 16 – 17°C (tháng 1) → biên độ nhiệt khoảng 13°C. Tổng lượng mưa P = 1 670 mm."
+      "explain": "Nhiệt độ cao nhất khoảng 29°C (tháng 6 – 7), thấp nhất khoảng 16 – 17°C (tháng 1) → biên độ nhiệt khoảng 13°C. Tổng lượng mưa P = 1 670 mm.",
+      "calc": false
     },
     {
       "id": 4,
@@ -73,7 +76,8 @@
         true,
         false
       ],
-      "explain": "Tháng 5 – 10 mưa trên 100 mm; tháng 11 – 4 mưa dưới 100 mm. Tháng 8 mưa nhiều nhất (khoảng 310 mm). Tháng 1 là tháng lạnh nhất."
+      "explain": "Tháng 5 – 10 mưa trên 100 mm; tháng 11 – 4 mưa dưới 100 mm. Tháng 8 mưa nhiều nhất (khoảng 310 mm). Tháng 1 là tháng lạnh nhất.",
+      "calc": false
     },
     {
       "id": 5,
@@ -92,7 +96,8 @@
         true,
         true
       ],
-      "explain": "Nhiệt độ các tháng chỉ dao động khoảng 27 – 30°C: cao nhất khoảng 30°C (tháng 4), thấp nhất khoảng 27°C (tháng 1) → biên độ nhiệt khoảng 3°C. Tổng lượng mưa P = 1 964 mm."
+      "explain": "Nhiệt độ các tháng chỉ dao động khoảng 27 – 30°C: cao nhất khoảng 30°C (tháng 4), thấp nhất khoảng 27°C (tháng 1) → biên độ nhiệt khoảng 3°C. Tổng lượng mưa P = 1 964 mm.",
+      "calc": false
     },
     {
       "id": 6,
@@ -111,7 +116,8 @@
         false,
         false
       ],
-      "explain": "Tháng 5 – 11 mưa trên 100 mm; tháng 12 – 4 mưa dưới 100 mm. Tháng 9 mưa nhiều nhất, tháng 2 mưa ít nhất. Nhiệt độ cao nhất vào tháng 4."
+      "explain": "Tháng 5 – 11 mưa trên 100 mm; tháng 12 – 4 mưa dưới 100 mm. Tháng 9 mưa nhiều nhất, tháng 2 mưa ít nhất. Nhiệt độ cao nhất vào tháng 4.",
+      "calc": false
     },
     {
       "id": 7,
@@ -130,7 +136,8 @@
         true,
         false
       ],
-      "explain": "Nhiệt độ cao nhất khoảng 28°C (tháng 6 – 7), thấp nhất khoảng 15°C (tháng 1) → biên độ nhiệt khoảng 13°C. Tổng lượng mưa P = 2 661 mm, không phải 1 661 mm."
+      "explain": "Nhiệt độ cao nhất khoảng 28°C (tháng 6 – 7), thấp nhất khoảng 15°C (tháng 1) → biên độ nhiệt khoảng 13°C. Tổng lượng mưa P = 2 661 mm, không phải 1 661 mm.",
+      "calc": false
     },
     {
       "id": 8,
@@ -149,7 +156,8 @@
         true,
         false
       ],
-      "explain": "Tháng 4 – 10 mưa trên 100 mm; tháng 11 – 3 mưa dưới 100 mm. Tháng 7 mưa nhiều nhất (gần 600 mm) và cũng là tháng nóng nhất; tháng 1 lạnh nhất."
+      "explain": "Tháng 4 – 10 mưa trên 100 mm; tháng 11 – 3 mưa dưới 100 mm. Tháng 7 mưa nhiều nhất (gần 600 mm) và cũng là tháng nóng nhất; tháng 1 lạnh nhất.",
+      "calc": false
     },
     {
       "id": 9,
@@ -168,7 +176,8 @@
         false,
         false
       ],
-      "explain": "Nhiệt độ cao nhất khoảng 26°C (tháng 6), thấp nhất khoảng 16°C (tháng 12, tháng 1) → biên độ nhiệt khoảng 10°C. Tổng lượng mưa chỉ khoảng 1 500 – 1 600 mm."
+      "explain": "Nhiệt độ cao nhất khoảng 26°C (tháng 6), thấp nhất khoảng 16°C (tháng 12, tháng 1) → biên độ nhiệt khoảng 10°C. Tổng lượng mưa chỉ khoảng 1 500 – 1 600 mm.",
+      "calc": false
     },
     {
       "id": 10,
@@ -187,7 +196,8 @@
         false,
         false
       ],
-      "explain": "Tháng 4 (hơn 100 mm một chút) đến tháng 9 mưa trên 100 mm; tháng 10 – 3 mưa dưới 100 mm. Mưa nhiều nhất vào tháng 7 – 8; tháng 1 mưa ít và lạnh nhất."
+      "explain": "Tháng 4 (hơn 100 mm một chút) đến tháng 9 mưa trên 100 mm; tháng 10 – 3 mưa dưới 100 mm. Mưa nhiều nhất vào tháng 7 – 8; tháng 1 mưa ít và lạnh nhất.",
+      "calc": false
     },
     {
       "id": 11,
@@ -205,7 +215,8 @@
         false,
         false
       ],
-      "explain": "Độ cao trung bình phổ biến của vùng Đông Bắc là dưới 1 000 m. Vùng nằm giữa sông Hồng và sông Cả là vùng Tây Bắc."
+      "explain": "Độ cao trung bình phổ biến của vùng Đông Bắc là dưới 1 000 m. Vùng nằm giữa sông Hồng và sông Cả là vùng Tây Bắc.",
+      "calc": false
     },
     {
       "id": 12,
@@ -223,7 +234,8 @@
         false,
         true
       ],
-      "explain": "Ở vùng Đông Bắc, địa hình các-xtơ khá phổ biến, tạo nên những cảnh quan đẹp như hồ Ba Bể, vịnh Hạ Long."
+      "explain": "Ở vùng Đông Bắc, địa hình các-xtơ khá phổ biến, tạo nên những cảnh quan đẹp như hồ Ba Bể, vịnh Hạ Long.",
+      "calc": false
     },
     {
       "id": 13,
@@ -241,7 +253,8 @@
         true,
         false
       ],
-      "explain": "Tây Bắc có địa hình cao nhất nước ta. Các dãy núi cao và cao nguyên ở đây chạy song song, kéo dài theo hướng tây bắc – đông nam."
+      "explain": "Tây Bắc có địa hình cao nhất nước ta. Các dãy núi cao và cao nguyên ở đây chạy song song, kéo dài theo hướng tây bắc – đông nam.",
+      "calc": false
     },
     {
       "id": 14,
@@ -259,7 +272,8 @@
         true,
         false
       ],
-      "explain": "Đặc trưng của địa hình Tây Bắc là bị chia cắt mạnh; các cao nguyên ở đây là những cao nguyên hiểm trở."
+      "explain": "Đặc trưng của địa hình Tây Bắc là bị chia cắt mạnh; các cao nguyên ở đây là những cao nguyên hiểm trở.",
+      "calc": false
     },
     {
       "id": 15,
@@ -277,7 +291,8 @@
         false,
         false
       ],
-      "explain": "3 143 m là độ cao đo năm 1909; số liệu mới nhất năm 2019 là 3 147 m. Phan-xi-păng thuộc dãy Hoàng Liên Sơn."
+      "explain": "3 143 m là độ cao đo năm 1909; số liệu mới nhất năm 2019 là 3 147 m. Phan-xi-păng thuộc dãy Hoàng Liên Sơn.",
+      "calc": false
     },
     {
       "id": 16,
@@ -295,7 +310,8 @@
         false,
         true
       ],
-      "explain": "Trường Sơn Bắc chỉ có một số ít đỉnh cao trên 2 000 m như Pu Xai Lai Leng (2 711 m), Rào Cỏ (2 235 m)."
+      "explain": "Trường Sơn Bắc chỉ có một số ít đỉnh cao trên 2 000 m như Pu Xai Lai Leng (2 711 m), Rào Cỏ (2 235 m).",
+      "calc": false
     },
     {
       "id": 17,
@@ -313,7 +329,8 @@
         true,
         false
       ],
-      "explain": "Trường Sơn Bắc kéo dài từ phía nam sông Cả tới dãy Bạch Mã. Từ phía nam dãy Bạch Mã tới Đông Nam Bộ là vùng Trường Sơn Nam."
+      "explain": "Trường Sơn Bắc kéo dài từ phía nam sông Cả tới dãy Bạch Mã. Từ phía nam dãy Bạch Mã tới Đông Nam Bộ là vùng Trường Sơn Nam.",
+      "calc": false
     },
     {
       "id": 18,
@@ -331,7 +348,8 @@
         false,
         true
       ],
-      "explain": "Dãy Bạch Mã chạy theo hướng tây – đông, lan ra sát biển."
+      "explain": "Dãy Bạch Mã chạy theo hướng tây – đông, lan ra sát biển.",
+      "calc": false
     },
     {
       "id": 19,
@@ -349,7 +367,8 @@
         true,
         false
       ],
-      "explain": "Trường Sơn Nam có độ cao trung bình lớn hơn vùng Trường Sơn Bắc; hai sườn đông và tây không đối xứng."
+      "explain": "Trường Sơn Nam có độ cao trung bình lớn hơn vùng Trường Sơn Bắc; hai sườn đông và tây không đối xứng.",
+      "calc": false
     },
     {
       "id": 20,
@@ -367,7 +386,8 @@
         false,
         true
       ],
-      "explain": "Các khối núi cao nằm ở phía bắc và phía nam của vùng Trường Sơn Nam."
+      "explain": "Các khối núi cao nằm ở phía bắc và phía nam của vùng Trường Sơn Nam.",
+      "calc": false
     },
     {
       "id": 21,
@@ -385,7 +405,8 @@
         false,
         true
       ],
-      "explain": "Cao nguyên Lâm Viên thuộc vùng Trường Sơn Nam."
+      "explain": "Cao nguyên Lâm Viên thuộc vùng Trường Sơn Nam.",
+      "calc": false
     },
     {
       "id": 22,
@@ -403,7 +424,8 @@
         false,
         true
       ],
-      "explain": "Cánh cung Đông Triều thuộc vùng Đông Bắc. Vùng Tây Bắc cũng có địa hình các-xtơ (cánh đồng, thung lũng các-xtơ xen giữa các vùng núi đá vôi)."
+      "explain": "Cánh cung Đông Triều thuộc vùng Đông Bắc. Vùng Tây Bắc cũng có địa hình các-xtơ (cánh đồng, thung lũng các-xtơ xen giữa các vùng núi đá vôi).",
+      "calc": false
     },
     {
       "id": 23,
@@ -421,7 +443,8 @@
         false,
         true
       ],
-      "explain": "Vùng Đông Bắc nằm ở bờ trái sông Hồng, vùng Tây Bắc nằm giữa sông Hồng và sông Cả, nên ranh giới giữa hai vùng là sông Hồng."
+      "explain": "Vùng Đông Bắc nằm ở bờ trái sông Hồng, vùng Tây Bắc nằm giữa sông Hồng và sông Cả, nên ranh giới giữa hai vùng là sông Hồng.",
+      "calc": false
     }
   ]
 }

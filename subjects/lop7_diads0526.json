@@ -11,7 +11,13 @@
         "Vào sâu trong nội địa, các đô thị có quy mô càng lớn hơn.",
         "Vào sâu trong nội địa, các đô thị tập trung dày đặc hơn."
       ],
-      "answers": [true, true, false, false]
+      "answers": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "calc": false
     },
     {
       "id": 2,
@@ -23,7 +29,13 @@
         "Người Ơ-rô-pê-ô-it có nguồn gốc từ châu Á.",
         "Các nhóm người lai được hình thành do quá trình hòa huyết giữa các chủng tộc chính."
       ],
-      "answers": [true, false, false, true]
+      "answers": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "calc": false
     },
     {
       "id": 3,
@@ -35,7 +47,13 @@
         "Người nhập cư hầu như không có ảnh hưởng gì đến đời sống xã hội ở Bắc Mỹ.",
         "Sự phát triển kinh tế và văn hóa ở khu vực này có vai trò quan trọng của người nhập cư."
       ],
-      "answers": [false, true, false, true]
+      "answers": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "calc": false
     },
     {
       "id": 4,
@@ -47,7 +65,13 @@
         "Người châu Phi đến Bắc Mỹ chủ yếu làm việc trong các đồn điền, hầm mỏ, công trình xây dựng.",
         "Sau Chiến tranh thế giới thứ hai, Bắc Mỹ chỉ thu hút người nhập cư từ các nước châu Âu."
       ],
-      "answers": [true, false, true, false]
+      "answers": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "calc": false
     },
     {
       "id": 5,
@@ -59,7 +83,13 @@
         "Các chuyến thám hiểm vào châu Mỹ sau năm 1492 không có sự tham gia của Hà Lan và Đan Mạch.",
         "Lịch sử nhập cư của Bắc Mỹ gắn liền với các chuyến thám hiểm và nhu cầu lao động."
       ],
-      "answers": [true, true, false, true]
+      "answers": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "calc": false
     },
     {
       "id": 6,
@@ -71,7 +101,13 @@
         "Dải đô thị từ Bô-xtơn đến Oa-sinh-tơn là một trong những khu vực tập trung nhiều đô thị lớn.",
         "Hiện nay, dịch vụ và công nghệ cao là những động lực chính thúc đẩy đô thị hóa."
       ],
-      "answers": [false, true, true, true]
+      "answers": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "calc": false
     },
     {
       "id": 7,
@@ -83,7 +119,13 @@
         "Năm 2020, tỉ lệ dân số đô thị của Bắc Mỹ đạt mức rất cao, gần 83%.",
         "Bắc Mỹ hiện chỉ có hai siêu đô thị là Niu Oóc và Lốt An-giơ-lét."
       ],
-      "answers": [true, true, true, false]
+      "answers": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "calc": false
     },
     {
       "id": 8,
@@ -95,7 +137,13 @@
         "Người nhập cư từ châu Á ngày càng chiếm vị trí quan trọng trong cơ cấu nhập cư vào Bắc Mỹ.",
         "Đến năm 2020, tỉ trọng người nhập cư từ châu Phi đã vượt qua tỉ trọng của châu Đại Dương."
       ],
-      "answers": [true, true, true, false]
+      "answers": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "calc": false
     },
     {
       "id": 9,
@@ -107,7 +155,13 @@
         "Khu vực phía Bắc của Ca-na-đa tập trung rất ít đô thị lớn do điều kiện tự nhiên khắc nghiệt.",
         "Ven Đại Tây Dương và vùng ven Hồ Lớn là nơi có mật độ đô thị dày đặc nhất."
       ],
-      "answers": [true, false, true, true]
+      "answers": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "calc": false
     },
     {
       "id": 10,
@@ -119,7 +173,13 @@
         "Các khu vực thuộc nhóm nước phát triển (Bắc Mỹ, châu Âu) đều có tỉ lệ dân số đô thị trên 70%.",
         "Tỉ lệ dân số đô thị có xu hướng tỉ lệ thuận với mức độ phát triển kinh tế của các châu lục."
       ],
-      "answers": [true, false, true, true]
+      "answers": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "calc": false
     },
     {
       "id": 11,
@@ -131,7 +191,13 @@
         "Người Anh-điêng thuộc chủng tộc Ơ-rô-pê-ô-ít (chủ yếu đến từ Tây Ban Nha và Bồ Đào Nha).",
         "Người gốc Phi thuộc chủng tộc Nê-grô-it."
       ],
-      "answers": [true, false, false, true]
+      "answers": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "calc": false
     },
     {
       "id": 12,
@@ -143,7 +209,13 @@
         "Sự hoà trộn này đã tạo nên nền văn hoá Mỹ La-tinh độc đáo.",
         "Có sự tương đồng về dân cư và xã hội giữa các nước Trung và Nam Mỹ."
       ],
-      "answers": [false, false, true, true]
+      "answers": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "calc": false
     },
     {
       "id": 13,
@@ -155,7 +227,13 @@
         "Năm 2020, tỉ lệ dân đô thị là khoảng 50%.",
         "Năm 2020, tỉ lệ dân đô thị là khoảng 80%."
       ],
-      "answers": [false, true, false, true]
+      "answers": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "calc": false
     },
     {
       "id": 14,
@@ -167,7 +245,13 @@
         "Sau khi người Âu gốc Tây Ban Nha và Bồ Đào Nha sang xâm chiếm, sự pha trộn văn hoá của các tộc người đã hình thành ở Trung và Nam Mỹ một nền văn hoá Mỹ La-tinh độc đáo.",
         "Ngôn ngữ chính là tiếng Anh."
       ],
-      "answers": [false, true, true, false]
+      "answers": [
+        false,
+        true,
+        true,
+        false
+      ],
+      "calc": false
     },
     {
       "id": 15,
@@ -179,7 +263,13 @@
         "Tiếng Bồ Đào Nha được sử dụng chủ yếu ở Bra-xin.",
         "Người dân Trung và Nam Mỹ chỉ sử dụng tiếng Bồ Đào Nha."
       ],
-      "answers": [true, false, true, false]
+      "answers": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "calc": false
     },
     {
       "id": 16,
@@ -191,7 +281,13 @@
         "Nền văn hóa kém phong phú và đa dạng.",
         "Sự kết hợp của các nền văn hóa trên thế giới với nền văn hóa bản địa đã tạo nên nền văn hóa Mỹ La-tinh đặc sắc, phong phú."
       ],
-      "answers": [false, true, false, true]
+      "answers": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "calc": false
     },
     {
       "id": 17,
@@ -203,7 +299,13 @@
         "Quá trình cải cách ruộng đất không triệt để không phải là một trong những nguyên nhân dẫn đến đô thị hóa.",
         "Đô thị hóa tự phát không gây sức ép về kinh tế - xã hội và môi trường."
       ],
-      "answers": [true, true, false, false]
+      "answers": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "calc": false
     },
     {
       "id": 18,
@@ -215,7 +317,13 @@
         "Năm 2020, mật độ dân số trung bình ở Trung và Nam Mỹ là 33 người/km².",
         "Dân cư tập trung chủ yếu ở các vùng ven biển trong khi nội địa có mật độ dân số rất thấp."
       ],
-      "answers": [true, false, true, true]
+      "answers": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "calc": false
     },
     {
       "id": 19,
@@ -227,7 +335,13 @@
         "Đô thị hóa tự phát không tạo ra bất kỳ vấn đề gì cho xã hội.",
         "Một phần trăm lớn dân cư được lôi cuốn vào các thành phố lớn để tìm kiếm việc làm."
       ],
-      "answers": [false, true, false, true]
+      "answers": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "calc": false
     },
     {
       "id": 20,
@@ -239,7 +353,13 @@
         "Các đô thị lớn tập trung chủ yếu ở các nước Bra-xin, Mê-hi-cô và các vùng ven biển.",
         "Vùng nội địa và các khu vực xa biển thường có nhiều thành phố lớn với dân số đông đúc."
       ],
-      "answers": [true, false, true, false]
+      "answers": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "calc": false
     },
     {
       "id": 21,
@@ -251,7 +371,13 @@
         "Phân bố dân cư không đều, với những khu vực dân cư dày đặc và những vùng hoang vắng.",
         "Đối với Bra-xin, dân cư tập trung chủ yếu ở các vùng phía tây nội địa."
       ],
-      "answers": [true, false, true, false]
+      "answers": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "calc": false
     },
     {
       "id": 22,
@@ -263,7 +389,13 @@
         "Ri-ô de Gia-nê-rô là thủ đô của Bra-xin hiện nay.",
         "Các thành phố này đều là những trung tâm kinh tế, chính trị và văn hóa quan trọng của khu vực."
       ],
-      "answers": [true, true, false, true]
+      "answers": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "calc": false
     },
     {
       "id": 23,
@@ -275,7 +407,13 @@
         "Các quốc gia Trung và Nam Mỹ đều có lãnh thổ tiếp giáp với Đại Tây Dương.",
         "Pa-ra-guay và Bô-li-vi là những quốc gia có đặc điểm không có đường biển."
       ],
-      "answers": [true, false, false, true]
+      "answers": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "calc": false
     },
     {
       "id": 24,
@@ -287,7 +425,13 @@
         "Nền văn hóa Mỹ La-tinh không có sự ảnh hưởng từ các nền văn hóa bản địa cổ xưa.",
         "Sự pha trộn giữa nền văn hóa Âu và nền văn hóa bản địa đã tạo nên những lễ hội và tập tục độc đáo ở Trung và Nam Mỹ."
       ],
-      "answers": [true, false, false, true]
+      "answers": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "calc": false
     },
     {
       "id": 25,
@@ -299,7 +443,13 @@
         "Carnival chỉ có sự tham gia của người dân địa phương Bra-xin.",
         "Lễ hội này biểu tượng cho sự sống động, phong phú và đa dạng của nền văn hóa Mỹ La-tinh."
       ],
-      "answers": [true, true, false, true]
+      "answers": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "calc": false
     }
   ]
 }

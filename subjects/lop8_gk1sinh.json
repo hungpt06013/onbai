@@ -11,7 +11,8 @@
         "Môi trường, khí hậu.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 2,
@@ -23,7 +24,8 @@
         "Dạ dày.",
         "Ruột non."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 3,
@@ -35,7 +37,8 @@
         "Tuyến ruột.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 4,
@@ -47,7 +50,8 @@
         "Thức ăn phải đảm bảo an toàn vệ sinh, không được là nguồn lây bệnh.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 5,
@@ -59,7 +63,8 @@
         "Hậu môn.",
         "Kết tràng."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 6,
@@ -71,7 +76,8 @@
         "Ruột non.",
         "Dạ dày."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 7,
@@ -83,7 +89,8 @@
         "Giảm thị lực.",
         "Tiêu hóa kém."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 8,
@@ -95,7 +102,8 @@
         "Tiết dịch tiêu hóa.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 9,
@@ -107,7 +115,8 @@
         "Thải bỏ các chất thừa không hấp thụ được.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 10,
@@ -119,7 +128,8 @@
         "Hấp thụ chất dinh dưỡng.",
         "Nghiền nát thức ăn."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 11,
@@ -131,7 +141,8 @@
         "Hỗng tràng.",
         "Hồi tràng."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 12,
@@ -143,7 +154,8 @@
         "Dạ dày.",
         "Ruột non."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 13,
@@ -155,7 +167,8 @@
         "Kích thước rất dài (2,8 – 3 mét).",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 14,
@@ -167,7 +180,8 @@
         "Vitamin.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 15,
@@ -179,7 +193,8 @@
         "Carbohydrate (gluxit).",
         "Nước."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 16,
@@ -191,7 +206,8 @@
         "Lớp cơ.",
         "Lớp màng bọc."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 17,
@@ -203,7 +219,8 @@
         "(2), (4), (5), (7).",
         "(1), (3), (5), (7)."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 18,
@@ -215,7 +232,8 @@
         "Ăn các loại thức ăn thô cứng hoặc quá cay nóng.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 19,
@@ -227,7 +245,8 @@
         "tế bào răng bị mòn đi vì hoạt động nhai.",
         "vi khuẩn gây ra, hình thành các lỗ nhỏ trên răng."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 20,
@@ -239,7 +258,8 @@
         "răng trắng sáng hơn.",
         "không ảnh hưởng gì."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 21,
@@ -251,7 +271,8 @@
         "Khám răng định kì.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 22,
@@ -263,7 +284,8 @@
         "các chất cơ thể thải ra ngoài.",
         "các enzyme tiêu hóa."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 23,
@@ -275,7 +297,8 @@
         "quá trình thải phân.",
         "lượng thức ăn ăn trong một ngày."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 24,
@@ -287,7 +310,8 @@
         "chỉ vitamin và chất khoáng.",
         "protein, enzyme và hormone."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 25,
@@ -299,7 +323,8 @@
         "trao đổi khí với môi trường.",
         "lọc máu, tạo nước tiểu."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 26,
@@ -311,7 +336,8 @@
         "miệng, hầu, thực quản, dạ dày, ruột non, ruột già.",
         "miệng, thực quản, dạ dày, túi mật, ruột non, ruột già."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 27,
@@ -323,7 +349,8 @@
         "Dạ dày.",
         "Gan."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 28,
@@ -335,7 +362,8 @@
         "Ruột non.",
         "Ruột già."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 29,
@@ -347,7 +375,8 @@
         "lipase.",
         "trypsin."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 30,
@@ -359,7 +388,8 @@
         "glycerol và acid béo.",
         "protein."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 31,
@@ -371,7 +401,8 @@
         "Lipid.",
         "Cellulose."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 32,
@@ -383,7 +414,8 @@
         "nước bọt.",
         "dịch vị."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 33,
@@ -395,7 +427,8 @@
         "ho, khó thở.",
         "đau khớp gối."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 34,
@@ -407,7 +440,8 @@
         "bỏ bữa sáng, ăn khuya.",
         "để căng thẳng kéo dài."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 35,
@@ -419,7 +453,8 @@
         "chế độ dinh dưỡng.",
         "năng lượng."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 36,
@@ -431,7 +466,8 @@
         "cung cấp đủ năng lượng cho cơ thể.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 37,
@@ -443,7 +479,8 @@
         "trẻ em tiêu hóa kém.",
         "người cao tuổi không cần năng lượng."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 38,
@@ -455,7 +492,8 @@
         "chỉ ăn thực phẩm đắt tiền.",
         "nấu thật nhiều món."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 39,
@@ -467,7 +505,8 @@
         "Thực phẩm nhiễm chì, formaldehyde.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 40,
@@ -479,7 +518,8 @@
         "Histamine.",
         "Formaldehyde."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 41,
@@ -491,7 +531,8 @@
         "Histamine.",
         "Formaldehyde."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 42,
@@ -503,7 +544,8 @@
         "xương chắc khỏe.",
         "tăng sức đề kháng."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 43,
@@ -515,7 +557,8 @@
         "Chỉ dùng đồ hộp còn hạn sử dụng.",
         "Che đậy thực phẩm sau khi chế biến."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 44,
@@ -527,7 +570,8 @@
         "Tránh chất béo, chất kích thích vào bữa tối.",
         "Ăn uống vui vẻ, thoải mái."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 45,
@@ -536,7 +580,8 @@
       "img": "https://i.postimg.cc/0Q8B1DmW/image.png",
       "a": [
         "Tuyến nước bọt"
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 46,
@@ -547,7 +592,8 @@
         "Hầu",
         "Họng",
         "Hầu họng"
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 47,
@@ -556,7 +602,8 @@
       "img": "https://i.postimg.cc/0Q8B1DmW/image.png",
       "a": [
         "Thực quản"
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 48,
@@ -565,7 +612,8 @@
       "img": "https://i.postimg.cc/0Q8B1DmW/image.png",
       "a": [
         "Dạ dày"
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 49,
@@ -575,7 +623,8 @@
       "a": [
         "Tuyến tụy",
         "Tụy"
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 50,
@@ -584,7 +633,8 @@
       "img": "https://i.postimg.cc/0Q8B1DmW/image.png",
       "a": [
         "Ruột non"
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 51,
@@ -593,7 +643,8 @@
       "img": "https://i.postimg.cc/0Q8B1DmW/image.png",
       "a": [
         "Ruột già"
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 52,
@@ -602,7 +653,8 @@
       "img": "https://i.postimg.cc/0Q8B1DmW/image.png",
       "a": [
         "Hậu môn"
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 53,
@@ -611,7 +663,8 @@
       "img": "https://i.postimg.cc/0Q8B1DmW/image.png",
       "a": [
         "Túi mật"
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 54,
@@ -620,7 +673,8 @@
       "img": "https://i.postimg.cc/0Q8B1DmW/image.png",
       "a": [
         "Gan"
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 55,
@@ -630,7 +684,8 @@
       "a": [
         "Khoang miệng",
         "Miệng"
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 56,
@@ -642,7 +697,8 @@
         "protein chuỗi ngắn.",
         "acid béo."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 57,
@@ -654,7 +710,8 @@
         "(1), (3).",
         "(1), (2), (3), (5)."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 58,
@@ -666,7 +723,8 @@
         "Ngũ cốc.",
         "Sữa và sản phẩm từ sữa."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 59,
@@ -678,7 +736,8 @@
         "Không dung nạp lactose.",
         "Viêm thanh quản."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 60,
@@ -690,7 +749,8 @@
         "enzyme lipase, enzyme pepsin, hydrochloric acid.",
         "enzyme lipase, enzyme pepsin, enzyme amylase."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 61,
@@ -702,7 +762,8 @@
         "Hemoglobin của hồng cầu kết hợp với khí CO₂ có trong không khí.",
         "Hemoglobin của hồng cầu kết hợp với khí N₂ có trong không khí."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 62,
@@ -714,7 +775,8 @@
         "Là các mảnh chất tế bào của tế bào sinh tiểu cầu.",
         "Là phần lỏng (màu vàng nhạt), có chứa các chất dinh dưỡng, muối khoáng..."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 63,
@@ -726,7 +788,8 @@
         "Tiêu hủy các chất thải, thừa do tế bào đưa ra.",
         "Cả tham gia vận chuyển các chất (dinh dưỡng, hoocmôn, kháng thể, chất khoáng, chất thải) và là môi trường chuyển hóa của các quá trình trao đổi chất."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 64,
@@ -738,7 +801,8 @@
         "Hemoglobin.",
         "Myoglobin."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 65,
@@ -750,7 +814,8 @@
         "O₂.",
         "CO."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 66,
@@ -762,7 +827,8 @@
         "Vận chuyển các chất thải.",
         "Vận chuyển chất dinh dưỡng, O₂, CO₂ và các chất thải."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 67,
@@ -774,7 +840,8 @@
         "3 loại.",
         "2 loại."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 68,
@@ -786,7 +853,8 @@
         "Bạch cầu.",
         "Kháng thể."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 69,
@@ -798,7 +866,8 @@
         "45%.",
         "55%."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 70,
@@ -810,7 +879,8 @@
         "Bạch cầu và hồng cầu.",
         "Hồng cầu, bạch cầu và tiểu cầu."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 71,
@@ -822,7 +892,8 @@
         "Làm cơ thể mất kiểm soát các cơ quan.",
         "Làm tim không đập nữa."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 72,
@@ -834,7 +905,8 @@
         "Bảo vệ cơ thể nhờ cơ chế làm đông máu.",
         "Tất cả các đáp án còn lại."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 73,
@@ -846,7 +918,8 @@
         "Tĩnh mạch phổi.",
         "Tất cả các đáp án còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 74,
@@ -858,7 +931,8 @@
         "Động mạch chủ.",
         "Tĩnh mạch chủ."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 75,
@@ -870,7 +944,8 @@
         "Tâm nhĩ phải.",
         "Tâm thất trái."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 76,
@@ -882,7 +957,8 @@
         "Động mạch vành.",
         "Động mạch cảnh trong."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 77,
@@ -895,7 +971,8 @@
         "6 trường hợp."
       ],
       "c": 0,
-      "explain": "4 nhóm máu truyền chéo cho nhau có 4 × 3 = 12 trường hợp. Chỉ 5 trường hợp không gây kết dính: O → A, O → B, O → AB, A → AB, B → AB. Vậy có 12 − 5 = 7 trường hợp gây kết dính hồng cầu."
+      "explain": "4 nhóm máu truyền chéo cho nhau có 4 × 3 = 12 trường hợp. Chỉ 5 trường hợp không gây kết dính: O → A, O → B, O → AB, A → AB, B → AB. Vậy có 12 − 5 = 7 trường hợp gây kết dính hồng cầu.",
+      "calc": false
     },
     {
       "id": 78,
@@ -907,7 +984,8 @@
         "Kháng sinh – kháng thể.",
         "Vi khuẩn – protein độc."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 79,
@@ -919,7 +997,8 @@
         "Phổi.",
         "Não."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 80,
@@ -931,7 +1010,8 @@
         "Nhóm máu A.",
         "Nhóm máu B."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 81,
@@ -943,7 +1023,8 @@
         "Xơ vữa động mạch.",
         "Sốt xuất huyết."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 82,
@@ -955,7 +1036,8 @@
         "Miễn dịch tập nhiễm.",
         "Miễn dịch bẩm sinh."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 83,
@@ -967,7 +1049,8 @@
         "Nhóm máu B.",
         "Nhóm máu AB."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 84,
@@ -979,7 +1062,8 @@
         "kháng nguyên.",
         "protein độc."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 85,
@@ -991,7 +1075,8 @@
         "Bảo vệ cơ thể, tham gia vào quá trình làm đông máu.",
         "Duy trì máu ở trạng thái lỏng, vận chuyển các chất."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 86,
@@ -1003,7 +1088,8 @@
         "Khả năng cơ thể nhận biết, ngăn cản mầm bệnh xâm nhập và tiêu diệt mầm bệnh khi đã vào cơ thể.",
         "Khả năng cơ thể đào thải mầm bệnh ra ngoài qua hệ bài tiết và hệ tiêu hóa."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 87,
@@ -1015,7 +1101,8 @@
         "Phân tử protein do vi khuẩn, virus tạo ra.",
         "Chất kháng sinh do tế bào lympho B tạo ra."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 88,
@@ -1027,7 +1114,8 @@
         "Tế bào nhớ.",
         "Tương bào."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 89,
@@ -1039,7 +1127,8 @@
         "Các tiểu cầu.",
         "Các hồng cầu."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 90,
@@ -1051,7 +1140,8 @@
         "Kháng nguyên hoặc mầm bệnh đã bất hoạt hay giảm độc lực.",
         "Mầm bệnh còn sống và vẫn giữ nguyên độc lực ban đầu."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 91,
@@ -1063,7 +1153,8 @@
         "Tiêu diệt toàn bộ mầm bệnh đang có sẵn trong cơ thể.",
         "Kích thích cơ thể tạo hồng cầu để tăng sức đề kháng."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 92,
@@ -1075,7 +1166,8 @@
         "Kháng nguyên có trên màng bạch cầu.",
         "Kháng nguyên có trong huyết tương."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 93,
@@ -1087,7 +1179,8 @@
         "4 nhóm.",
         "5 nhóm."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 94,
@@ -1099,7 +1192,8 @@
         "Trong tế bào tiểu cầu.",
         "Trong huyết tương."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 95,
@@ -1111,7 +1205,8 @@
         "Cả kháng nguyên A và B.",
         "Không gây kết dính hồng cầu nào."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 96,
@@ -1123,7 +1218,8 @@
         "Nhóm A và nhóm O.",
         "Nhóm O và nhóm AB."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 97,
@@ -1135,7 +1231,8 @@
         "Huyết tương của máu truyền bị đông lại thành cục.",
         "Hồng cầu của người nhận tăng lên quá mức."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 98,
@@ -1147,7 +1244,8 @@
         "Bạch cầu trong máu người nhận không tiêu diệt bạch cầu trong máu được truyền.",
         "Tiểu cầu trong máu người nhận không làm đông tiểu cầu trong máu được truyền."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 99,
@@ -1159,7 +1257,8 @@
         "Tim, phổi và hệ mạch.",
         "Tim và hệ mạch."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 100,
@@ -1171,7 +1270,8 @@
         "Là nơi máu nhận O₂ và thải CO₂ ra ngoài.",
         "Là nơi sản xuất ra các tế bào máu."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 101,
@@ -1183,7 +1283,8 @@
         "Mao mạch.",
         "Tim."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 102,
@@ -1195,7 +1296,8 @@
         "Cả động mạch và tĩnh mạch đều dẫn máu từ tim đến mao mạch.",
         "Cả động mạch và tĩnh mạch đều dẫn máu từ mao mạch về tim."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 103,
@@ -1207,7 +1309,8 @@
         "Tâm thất trái.",
         "Tâm thất phải."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 104,
@@ -1219,7 +1322,8 @@
         "Từ máu giàu chất dinh dưỡng thành máu giàu chất thải.",
         "Từ máu giàu O₂ thành máu giàu chất dinh dưỡng."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 105,
@@ -1231,7 +1335,8 @@
         "Tâm thất phải.",
         "Tâm thất trái."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 106,
@@ -1243,7 +1348,8 @@
         "Máu giàu CO₂, màu đỏ thẫm.",
         "Máu giàu chất dinh dưỡng, màu đỏ tươi."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 107,
@@ -1255,7 +1361,8 @@
         "Lượng huyết tương giảm khiến máu bị đặc lại.",
         "Số lượng hồng cầu hoặc hàm lượng hemoglobin trong máu giảm."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 108,
@@ -1267,7 +1374,8 @@
         "Thừa cholesterol trong máu do ít vận động.",
         "Thiếu calcium và vitamin D trong khẩu phần ăn."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 109,
@@ -1279,7 +1387,8 @@
         "Mệt mỏi, da xanh xao, tim đập nhanh.",
         "Ho kéo dài, đau họng, sổ mũi."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 110,
@@ -1291,7 +1400,8 @@
         "Ăn nhiều cá, uống đủ nước.",
         "Ăn nhiều muối, đường và chất béo."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 111,
@@ -1303,7 +1413,8 @@
         "Làm tổn thương cấu trúc thành động mạch.",
         "Làm tiểu cầu mất khả năng đông máu."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 112,
@@ -1315,7 +1426,8 @@
         "Glucose trong máu tăng cao, kết hợp với Na⁺ lắng đọng trên thành mạch.",
         "Vi khuẩn xâm nhập vào máu, bám vào và phá hủy thành mạch máu."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 113,
@@ -1327,7 +1439,8 @@
         "Suy thận.",
         "Đau tim."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 114,
@@ -1339,7 +1452,8 @@
         "Hút thuốc lá, uống nhiều rượu bia.",
         "Tập thể dục vừa sức, đều đặn."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     }
   ]
 }

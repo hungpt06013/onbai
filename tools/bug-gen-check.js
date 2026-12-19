@@ -11,12 +11,7 @@ const BUG_OPT_BAD = [/không phải/i, /cả hai/i, /cả (ba|bốn)/i, /đều 
 const BUG_CTX = /(hình|bảng|biểu đồ|sơ đồ|đồ thị|tư liệu|đoạn (trích|văn|tư)|bản đồ|lược đồ|bức tranh|ảnh)\s*(sau|bên|dưới|trên|vẽ|minh họa|trong)|(hình ảnh|bảng|biểu đồ|sơ đồ|đồ thị|lược đồ)\b/i;
 const BUG_BLANK = /\.{3,}|…+|_{3,}|\(\s*\d+\s*\)/g;
 
-// Dòng có tính toán: có số cùng đơn vị đo/đại lượng (gam, mol, %, N, Pa, cm ...). Năm tháng lịch sử không bị tính.
-const BUG_UNIT = /(\d\s*(gam|g|kg|mol|ml|mL|l|lít|cm|mm|m|km|N|Pa|J|W|V|A|Ω|°C|%|amu|M)\b|\d\s*%|\d\s*(cm|m|km)[²³2-3]|N\/m|kg\/m|g\/mol|g\/cm)/;
-function bugIsCalcText(s) {
-  const t = String(s).replace(/<[^>]+>/g, '');
-  return /\d/.test(t) && BUG_UNIT.test(t);
-}
+// Dòng tính toán: lấy từ cờ `calc` ghi sẵn trong từng câu hỏi (subjects/*.json).
 // Số giây cho một hồ sơ. mode: relaxed ×2 | normal ×1 | hard ×0,8 (free xử lý ở game: không có đồng hồ)
 function bugDossierSeconds(lines, lv, mode) {
   const base = 30 + 5 * (lines.length - 3) + (lv.boss ? 15 : 0);
@@ -77,16 +72,16 @@ function bugClassifyMcq(q) {
   if (hasWrong) {
     if (!full) return { why: 'câu "chọn ý sai" nhưng đáp án không phải câu hoàn chỉnh' };
     const topic = bugStemTopic(qq);
-    return { kind: 'neg', items: keep.map((o, i) => ({ truth: i !== ci, text: bugStripOpt(o) })), topic, media, qid: q.id,
+    return { kind: 'neg', calc: q.calc === true, items: keep.map((o, i) => ({ truth: i !== ci, text: bugStripOpt(o) })), topic, media, qid: q.id,
       explain: 'Đề gốc hỏi: «' + qq.replace(/\s+/g, ' ').trim() + '». Đây là nhận định sai.' };
   }
   // Câu dẫn chung chung
   const stripped = qq.replace(/\s+/g, ' ').trim();
   if (BUG_GENERIC.test(stripped) || stripped.replace(/\s/g, '').length < 22) {
     if (!full) return { why: 'câu hỏi quá chung / không có nội dung' };
-    return { kind: 'standalone', q2: { id: q.id, q: qq, o: keep, c: ci, standalone: true, topic: bugStemTopic(qq), media } };
+    return { kind: 'standalone', q2: { id: q.id, q: qq, o: keep, c: ci, standalone: true, topic: bugStemTopic(qq), media, calc: q.calc === true } };
   }
-  return { kind: 'normal', q2: { id: q.id, q: qq, o: keep, c: ci, media } };
+  return { kind: 'normal', q2: { id: q.id, q: qq, o: keep, c: ci, media, calc: q.calc === true } };
 }
 // Lý do loại (hoặc null) — giữ lại cho script thống kê
 function bugMcqExcludeReason(q) { const r = bugClassifyMcq(q); return r.why || null; }
@@ -132,7 +127,7 @@ function bugBuildPool(subjectId, questions) {
       const r = bugClassifyMcq(q);
       if (r.why) excluded[r.why] = (excluded[r.why] || 0) + 1;
       else if (r.kind === 'neg') {
-        r.items.forEach((it, i) => tf.push({ sid: subjectId, qid: r.qid + '#n' + i, truth: it.truth, text: it.text, topic: r.topic, explain: r.explain, media: r.media, src: 'neg' }));
+        r.items.forEach((it, i) => tf.push({ sid: subjectId, qid: r.qid + '#n' + i, truth: it.truth, text: it.text, topic: r.topic, explain: r.explain, media: r.media, src: 'neg', calc: r.calc }));
       } else { r.q2.src = r.kind; mcq.push(r.q2); }
     } else if (q.type === 'tf') {
       const ctx = bugTfContext(q.q);
@@ -143,7 +138,7 @@ function bugBuildPool(subjectId, questions) {
         const key = String(s).trim().toLowerCase();
         if (seenTf.has(key)) { excluded['tf: statement trùng'] = (excluded['tf: statement trùng'] || 0) + 1; return; }
         seenTf.add(key);
-        tf.push({ sid: subjectId, qid: q.id + '#' + i, truth: q.answers[i], text: String(s).trim(), topic, explain: q.explain || null });
+        tf.push({ sid: subjectId, qid: q.id + '#' + i, truth: q.answers[i], text: String(s).trim(), topic, explain: q.explain || null, calc: q.calc === true });
       });
     } else {
       excluded['type: text (chưa dùng)'] = (excluded['type: text (chưa dùng)'] || 0) + 1;
@@ -179,13 +174,13 @@ function bugMakeDossier(pool, rng, opts) {
     if (c.kind === 'mcq') {
       const correct = c.q.o[c.q.c];
       const hint = c.q.standalone ? 'Chủ đề: ' + (c.q.topic || opts.subjectName || 'môn đang chơi') : 'Chủ đề: «' + String(c.q.q).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').replace(/^(điền[^\n:]*:|chọn[^\n:]*:)/i, '').trim().split(' ').slice(0, 4).join(' ') + '…»';
-      if (role === 'ok') return { key: c.key, kind: 'mcq', bug: false, text: bugLineText(c.q, correct), hint, media: c.q.media || null };
+      if (role === 'ok') return { key: c.key, kind: 'mcq', bug: false, text: bugLineText(c.q, correct), hint, media: c.q.media || null, calc: c.q.calc === true };
       const wrongIdx = c.q.o.map((_, k) => k).filter(k => k !== c.q.c);
       const k = wrongIdx[Math.floor(rng() * wrongIdx.length)];
-      return { key: c.key, kind: 'mcq', bug: true, text: bugLineText(c.q, c.q.o[k]), fixText: bugLineText(c.q, correct), media: c.q.media || null,
+      return { key: c.key, kind: 'mcq', bug: true, text: bugLineText(c.q, c.q.o[k]), fixText: bugLineText(c.q, correct), media: c.q.media || null, calc: c.q.calc === true,
         correctAnswer: correct, wrongAnswer: c.q.o[k], fixOptions: shuffle(c.q.o), hint };
     }
-    return { key: c.key, kind: 'tf', bug: role === 'bug', text: bugTfLineText(c.t), explain: c.t.explain, media: c.t.media || null,
+    return { key: c.key, kind: 'tf', bug: role === 'bug', text: bugTfLineText(c.t), explain: c.t.explain, media: c.t.media || null, calc: c.t.calc === true,
       hint: c.t.topic ? 'Chủ đề: ' + c.t.topic : 'Chủ đề: ' + (opts.subjectName || 'môn đang chơi') };
   };
   for (let attempt = 0; attempt < 120; attempt++) {
@@ -205,7 +200,7 @@ function bugMakeDossier(pool, rng, opts) {
     for (const c of bugCands) { if (nb >= nBugs) break; if (tryAdd(c, 'bug')) nb++; }
     for (const c of okCands) { if (no >= nOk) break; if (tryAdd(c, 'ok')) no++; }
     if (nb < nBugs || no < nOk) continue;
-    chosen.forEach(l => { l.len = l.text.length; l.calc = bugIsCalcText(l.text); });
+    chosen.forEach(l => { l.len = l.text.length; });
     const lens = chosen.map(l => l.len);
     const ratio = Math.max(...lens) > 200 ? 3.2 : (chosen.some(l => l.calc) ? 2.4 : 1.8);
     if (Math.max(...lens) / Math.max(1, Math.min(...lens)) > ratio) continue;   // độ dài gần nhau
@@ -270,4 +265,4 @@ if (require.main === module) {
   });
   console.log('  Phân bố vị trí dòng lỗi (tổng):', JSON.stringify(gpos));
 }
-module.exports = { bugDossierSeconds, bugIsCalcText, bugBuildPool, bugMakeDossier, bugComposeLine, bugMcqExcludeReason, bugTfContext };
+module.exports = { bugDossierSeconds, bugBuildPool, bugMakeDossier, bugComposeLine, bugMcqExcludeReason, bugTfContext };

@@ -11,7 +11,8 @@
         "75%.",
         "85%."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 2,
@@ -23,7 +24,8 @@
         "Tây - Đông và Đông Bắc - Tây Nam.",
         "Vòng cung và Đông Bắc - Tây Nam."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 3,
@@ -35,7 +37,8 @@
         "3/4 diện tích.",
         "1/4 diện tích."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 4,
@@ -47,7 +50,8 @@
         "Cao nguyên Kon Tum.",
         "Cao nguyên Mơ Nông."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 5,
@@ -59,7 +63,8 @@
         "4 vùng.",
         "5 vùng."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 6,
@@ -71,7 +76,8 @@
         "Trường Sơn Bắc.",
         "Trường Sơn Nam."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 7,
@@ -83,7 +89,8 @@
         "35 000 km².",
         "40 000 km²."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 8,
@@ -95,7 +102,8 @@
         "Đồng bằng Tuy Hòa.",
         "Đồng bằng Quảng Nam."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 9,
@@ -107,7 +115,8 @@
         "Trường Sơn Bắc.",
         "Trường Sơn Nam."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 10,
@@ -119,7 +128,8 @@
         "Sông Đà và sông Lô.",
         "Sông Hồng và sông Cả."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 11,
@@ -131,7 +141,8 @@
         "Ở giữa thấp hơn, có các dãy núi, các sơn nguyên và cao nguyên.",
         "Địa hình thấp với nhiều dãy núi hướng vòng cung."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 12,
@@ -143,7 +154,8 @@
         "Có 3 mạch núi lớn hướng tây bắc – đông nam.",
         "Gồm các dãy núi liền kề với các cao nguyên."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 13,
@@ -155,7 +167,8 @@
         "Trường Sơn Bắc.",
         "Trường Sơn Nam."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 14,
@@ -167,7 +180,8 @@
         "Từ phía nam sông Cả tới dãy Hoành Sơn.",
         "Từ sông Hồng tới dãy Bạch Mã."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 15,
@@ -179,7 +193,8 @@
         "các khối núi và cao nguyên.",
         "các cao nguyên và đồng bằng."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 16,
@@ -191,7 +206,8 @@
         "Đồng bằng sông Mã.",
         "Đồng bằng sông Cả."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 17,
@@ -203,7 +219,8 @@
         "Trên bề mặt đồng bằng không có đê, có mạng lưới sông ngòi, kênh rạch chằng chịt.",
         "Địa hình chia làm 3 dải: giáp biển là cồn cát, đầm phá; giữa là vùng thấp trũng; dải trong cùng được bồi tụ thành đồng bằng."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 18,
@@ -215,7 +232,8 @@
         "Cà Mau và Đồng Tháp Mười.",
         "Tứ giác Long Xuyên và Cà Mau."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 19,
@@ -227,7 +245,8 @@
         "Đồng bằng có các vùng trũng lớn, nhiều nơi chưa được bồi lấp xong.",
         "Địa hình cao ở rìa phía tây và tây bắc, bề mặt bị chia cắt thành nhiều ô."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 20,
@@ -239,7 +258,8 @@
         "Ngập lụt, cát chảy, cát bay, khô hạn.",
         "Trượt lở đất, xâm nhập mặn, ngập lụt."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 21,
@@ -251,7 +271,8 @@
         "Giàu chất dinh dưỡng.",
         "Nghèo chất dinh dưỡng."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 22,
@@ -263,7 +284,8 @@
         "Có điều kiện để phát triển các loại hình du lịch tham quan, nghỉ dưỡng, nhất là du lịch sinh thái.",
         "Địa hình bị chia cắt mạnh, lắm sông suối thuận lợi cho phát triển giao thông vận tải."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 23,
@@ -275,7 +297,8 @@
         "Núi thấp chiếm ưu thế.",
         "Hướng núi vòng cung."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 24,
@@ -287,7 +310,8 @@
         "Nước sông không có phù sa.",
         "Chế độ nước sông thất thường."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 25,
@@ -299,7 +323,8 @@
         "Được bồi tụ phù sa hằng năm.",
         "Được bón nhiều phân hóa học."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 26,
@@ -311,7 +336,8 @@
         "Giáp biển thường là cồn cát và đầm phá.",
         "Bị chia cắt thành nhiều đồng bằng nhỏ bởi các mạch núi."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 27,
@@ -323,7 +349,8 @@
         "Cây lương thực, cây thực phẩm.",
         "Cây ăn quả cận nhiệt và ôn đới."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 28,
@@ -335,7 +362,8 @@
         "Thuận lợi phát triển giao thông vận tải đường bộ, đường sông.",
         "Cung cấp các nguồn lợi thiên nhiên khác như: khoáng sản, thủy sản…"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 29,
@@ -347,7 +375,8 @@
         "Nguồn nhân lực phục vụ du lịch dồi dào.",
         "Khí hậu ổn định, ít thiên tai."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 30,
@@ -359,7 +388,8 @@
         "Khoáng sản, thủy điện, nông lâm nghiệp, du lịch.",
         "Nhiệt điện, cây rau đậu, đánh bắt thủy hải sản."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 31,
@@ -371,7 +401,8 @@
         "Các đồng bằng duyên hải miền Trung.",
         "Đáp án khác."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 32,
@@ -383,7 +414,8 @@
         "Trung du.",
         "Đáp án khác."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 33,
@@ -395,7 +427,8 @@
         "Vùng núi Trường Sơn Bắc.",
         "Vùng núi Trường Sơn Nam."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 34,
@@ -407,7 +440,8 @@
         "Phía nam dãy Bạch Mã, chủ yếu ở Tây Nguyên, Duyên hải Nam Trung Bộ và một phần Đông Nam Bộ.",
         "Tả ngạn sông Hồng đến biên giới phía Bắc."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 35,
@@ -419,7 +453,8 @@
         "Phía nam dãy Bạch Mã, chủ yếu ở Tây Nguyên, Duyên hải Nam Trung Bộ và một phần Đông Nam Bộ.",
         "Tả ngạn sông Hồng đến biên giới phía Bắc."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 36,
@@ -431,7 +466,8 @@
         "Dải đồng bằng duyên hải miền Trung bị đồi núi ngăn cách thành nhiều đồng bằng nhỏ.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 37,
@@ -443,7 +479,8 @@
         "Từ Tây Bắc tới Đông Nam Bộ.",
         "Từ Đông Bắc tới Đông Nam Bộ."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 38,
@@ -455,7 +492,8 @@
         "1% diện tích.",
         "5% diện tích."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 39,
@@ -467,7 +505,8 @@
         "Hoàng Liên Sơn.",
         "Tất cả các ý còn lại đều sai."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 40,
@@ -479,7 +518,8 @@
         "Dãy Đông Triều.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 41,
@@ -491,7 +531,8 @@
         "Đông Bắc, Trường Sơn Bắc, Trường Sơn Nam.",
         "Đông Bắc, Tây Bắc, Trường Sơn Bắc."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 42,
@@ -503,7 +544,8 @@
         "Dãy Pu Đen Đinh.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 43,
@@ -515,7 +557,8 @@
         "Các đồng bằng duyên hải miền Trung.",
         "Đáp án khác."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 44,
@@ -527,7 +570,8 @@
         "Tây Côn Lĩnh.",
         "Pu Xai Lai Leng."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 45,
@@ -539,7 +583,8 @@
         "Sông Gâm, Ngân Sơn, Bắc Sơn, Đông Triều.",
         "Sông Gâm, Ngân Sơn, Bạch Mã, Đông Triều."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 46,
@@ -551,7 +596,8 @@
         "Kon Tum, Sơn La, Đắk Lắk, Lâm Viên.",
         "Kon Tum, Plây Ku, Đắk Lắk, Lâm Viên."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 47,
@@ -563,7 +609,8 @@
         "Động đất, núi lửa, sóng thần.",
         "Lũ nguồn, sạt lở núi, rét đậm, rét hại."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 48,
@@ -575,7 +622,8 @@
         "15 000 km².",
         "25 000 km²."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 49,
@@ -587,7 +635,8 @@
         "Chủ yếu là đất bạc màu do được khai thác lâu đời.",
         "Ngoài đất phù sa còn có diện tích lớn đất phèn, đất mặn."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 50,
@@ -599,7 +648,8 @@
         "Trên các cao nguyên badan ở Tây Nguyên.",
         "Dải ven biển Duyên hải Nam Trung Bộ."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     }
   ]
 }

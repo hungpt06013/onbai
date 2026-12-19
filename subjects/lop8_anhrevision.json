@@ -9,7 +9,8 @@
         "mountainous"
       ],
       "allValid": true,
-      "explain": "Trước danh từ \"regions\" cần tính từ: mountainous (thuộc miền núi)."
+      "explain": "Trước danh từ \"regions\" cần tính từ: mountainous (thuộc miền núi).",
+      "calc": false
     },
     {
       "id": 2,
@@ -19,7 +20,8 @@
         "minorities"
       ],
       "allValid": true,
-      "explain": "ethnic minorities = các dân tộc thiểu số (danh từ số nhiều, đối lập với \"the majority\")."
+      "explain": "ethnic minorities = các dân tộc thiểu số (danh từ số nhiều, đối lập với \"the majority\").",
+      "calc": false
     },
     {
       "id": 3,
@@ -29,7 +31,8 @@
         "natural"
       ],
       "allValid": true,
-      "explain": "Trước danh từ \"scenery\" cần tính từ: natural scenery = cảnh quan thiên nhiên."
+      "explain": "Trước danh từ \"scenery\" cần tính từ: natural scenery = cảnh quan thiên nhiên.",
+      "calc": false
     },
     {
       "id": 4,
@@ -39,7 +42,8 @@
         "economical"
       ],
       "allValid": true,
-      "explain": "Sau \"very\" cần tính từ; economical = tiết kiệm (tiền bạc). Economic = thuộc về kinh tế, không hợp nghĩa."
+      "explain": "Sau \"very\" cần tính từ; economical = tiết kiệm (tiền bạc). Economic = thuộc về kinh tế, không hợp nghĩa.",
+      "calc": false
     },
     {
       "id": 5,
@@ -49,7 +53,8 @@
         "traditionally"
       ],
       "allValid": true,
-      "explain": "Bổ nghĩa cho động từ \"wear\" cần trạng từ: traditionally (theo truyền thống)."
+      "explain": "Bổ nghĩa cho động từ \"wear\" cần trạng từ: traditionally (theo truyền thống).",
+      "calc": false
     },
     {
       "id": 6,
@@ -59,7 +64,8 @@
         "customary"
       ],
       "allValid": true,
-      "explain": "It is + tính từ + for sb to do sth: customary = theo phong tục, thông lệ."
+      "explain": "It is + tính từ + for sb to do sth: customary = theo phong tục, thông lệ.",
+      "calc": false
     },
     {
       "id": 7,
@@ -69,7 +75,8 @@
         "ornamental"
       ],
       "allValid": true,
-      "explain": "Trước danh từ \"patterns\" cần tính từ: ornamental = để trang trí."
+      "explain": "Trước danh từ \"patterns\" cần tính từ: ornamental = để trang trí.",
+      "calc": false
     },
     {
       "id": 8,
@@ -79,7 +86,8 @@
         "decorative"
       ],
       "allValid": true,
-      "explain": "Trước danh từ \"plants\" cần tính từ: decorative plants = cây cảnh trang trí."
+      "explain": "Trước danh từ \"plants\" cần tính từ: decorative plants = cây cảnh trang trí.",
+      "calc": false
     },
     {
       "id": 9,
@@ -89,7 +97,8 @@
         "spiritual"
       ],
       "allValid": true,
-      "explain": "Trước danh từ \"life\" cần tính từ: spiritual life = đời sống tinh thần."
+      "explain": "Trước danh từ \"life\" cần tính từ: spiritual life = đời sống tinh thần.",
+      "calc": false
     },
     {
       "id": 10,
@@ -100,7 +109,8 @@
         "ceremonious"
       ],
       "allValid": true,
-      "explain": "Trước danh từ \"occasions\" cần tính từ: ceremonial occasions = những dịp lễ nghi (ceremonious cũng được chấp nhận)."
+      "explain": "Trước danh từ \"occasions\" cần tính từ: ceremonial occasions = những dịp lễ nghi (ceremonious cũng được chấp nhận).",
+      "calc": false
     },
     {
       "id": 11,
@@ -110,7 +120,8 @@
         "offering"
       ],
       "allValid": true,
-      "explain": "Sau mạo từ \"an\" cần danh từ: an offering = lễ vật dâng cúng."
+      "explain": "Sau mạo từ \"an\" cần danh từ: an offering = lễ vật dâng cúng.",
+      "calc": false
     },
     {
       "id": 12,
@@ -120,7 +131,8 @@
         "festive"
       ],
       "allValid": true,
-      "explain": "look + tính từ: festive = rộn ràng, không khí lễ hội."
+      "explain": "look + tính từ: festive = rộn ràng, không khí lễ hội.",
+      "calc": false
     },
     {
       "id": 13,
@@ -130,7 +142,8 @@
         "performer"
       ],
       "allValid": true,
-      "explain": "Sau \"Every\" cần danh từ đếm được số ít chỉ người: performer = người biểu diễn."
+      "explain": "Sau \"Every\" cần danh từ đếm được số ít chỉ người: performer = người biểu diễn.",
+      "calc": false
     },
     {
       "id": 14,
@@ -140,7 +153,8 @@
         "strengthen"
       ],
       "allValid": true,
-      "explain": "help sb + động từ nguyên mẫu: strengthen = củng cố, làm mạnh thêm."
+      "explain": "help sb + động từ nguyên mẫu: strengthen = củng cố, làm mạnh thêm.",
+      "calc": false
     },
     {
       "id": 15,
@@ -150,7 +164,8 @@
         "habitual"
       ],
       "allValid": true,
-      "explain": "Trước danh từ \"tendency\" cần tính từ: habitual = thành thói quen."
+      "explain": "Trước danh từ \"tendency\" cần tính từ: habitual = thành thói quen.",
+      "calc": false
     },
     {
       "id": 16,
@@ -160,7 +175,8 @@
         "maintenance"
       ],
       "allValid": true,
-      "explain": "Sau tính từ \"Regular\" và trước \"of\" cần danh từ: maintenance = sự bảo trì, tu sửa."
+      "explain": "Sau tính từ \"Regular\" và trước \"of\" cần danh từ: maintenance = sự bảo trì, tu sửa.",
+      "calc": false
     },
     {
       "id": 17,
@@ -170,7 +186,8 @@
         "attentively"
       ],
       "allValid": true,
-      "explain": "Bổ nghĩa cho động từ \"listened\" cần trạng từ: attentively = chăm chú."
+      "explain": "Bổ nghĩa cho động từ \"listened\" cần trạng từ: attentively = chăm chú.",
+      "calc": false
     },
     {
       "id": 18,
@@ -180,7 +197,8 @@
         "technological"
       ],
       "allValid": true,
-      "explain": "Trước danh từ \"advancements\" cần tính từ: technological = thuộc về công nghệ."
+      "explain": "Trước danh từ \"advancements\" cần tính từ: technological = thuộc về công nghệ.",
+      "calc": false
     },
     {
       "id": 19,
@@ -191,7 +209,8 @@
         "economise"
       ],
       "allValid": true,
-      "explain": "need to + động từ nguyên mẫu: economize (on sth) = tiết kiệm, cắt giảm (economise là cách viết Anh – Anh)."
+      "explain": "need to + động từ nguyên mẫu: economize (on sth) = tiết kiệm, cắt giảm (economise là cách viết Anh – Anh).",
+      "calc": false
     },
     {
       "id": 20,
@@ -202,7 +221,8 @@
         "customise"
       ],
       "allValid": true,
-      "explain": "allow sb to + động từ: customize = điều chỉnh theo ý mình (customise là cách viết Anh – Anh)."
+      "explain": "allow sb to + động từ: customize = điều chỉnh theo ý mình (customise là cách viết Anh – Anh).",
+      "calc": false
     },
     {
       "id": 21,
@@ -212,7 +232,8 @@
         "decoratively"
       ],
       "allValid": true,
-      "explain": "Bổ nghĩa cho động từ (phân từ) \"arranged\" cần trạng từ: decoratively."
+      "explain": "Bổ nghĩa cho động từ (phân từ) \"arranged\" cần trạng từ: decoratively.",
+      "calc": false
     },
     {
       "id": 22,
@@ -222,7 +243,8 @@
         "spiritually"
       ],
       "allValid": true,
-      "explain": "Bổ nghĩa cho tính từ \"calm\" cần trạng từ: spiritually calm = bình an về tinh thần."
+      "explain": "Bổ nghĩa cho tính từ \"calm\" cần trạng từ: spiritually calm = bình an về tinh thần.",
+      "calc": false
     },
     {
       "id": 23,
@@ -233,7 +255,8 @@
         "performances"
       ],
       "allValid": true,
-      "explain": "Chủ ngữ của \"left\" là danh từ: the gong performance = màn trình diễn cồng chiêng (số nhiều performances cũng đúng)."
+      "explain": "Chủ ngữ của \"left\" là danh từ: the gong performance = màn trình diễn cồng chiêng (số nhiều performances cũng đúng).",
+      "calc": false
     },
     {
       "id": 24,
@@ -243,7 +266,8 @@
         "habitually"
       ],
       "allValid": true,
-      "explain": "Bổ nghĩa cho động từ \"act\" cần trạng từ: habitually = theo thói quen."
+      "explain": "Bổ nghĩa cho động từ \"act\" cần trạng từ: habitually = theo thói quen.",
+      "calc": false
     },
     {
       "id": 25,
@@ -253,7 +277,8 @@
         "maintained"
       ],
       "allValid": true,
-      "explain": "Thì hiện tại hoàn thành have + V3: maintained = duy trì, giữ gìn."
+      "explain": "Thì hiện tại hoàn thành have + V3: maintained = duy trì, giữ gìn.",
+      "calc": false
     },
     {
       "id": 26,
@@ -263,7 +288,8 @@
         "technologist"
       ],
       "allValid": true,
-      "explain": "Sau \"a skilled\" cần danh từ chỉ người: technologist = chuyên gia công nghệ."
+      "explain": "Sau \"a skilled\" cần danh từ chỉ người: technologist = chuyên gia công nghệ.",
+      "calc": false
     },
     {
       "id": 27,
@@ -274,7 +300,8 @@
         "attention"
       ],
       "allValid": true,
-      "explain": "Sau tính từ \"Good\" cần danh từ: attendance = sự chuyên cần, đi học đầy đủ (attention = sự chú ý cũng được chấp nhận)."
+      "explain": "Sau tính từ \"Good\" cần danh từ: attendance = sự chuyên cần, đi học đầy đủ (attention = sự chú ý cũng được chấp nhận).",
+      "calc": false
     },
     {
       "id": 28,
@@ -284,7 +311,8 @@
         "unnatural"
       ],
       "allValid": true,
-      "explain": "feel + tính từ, nghĩa phủ định (nói chuyện với màn hình cả ngày thay vì gặp mặt): unnatural = không tự nhiên."
+      "explain": "feel + tính từ, nghĩa phủ định (nói chuyện với màn hình cả ngày thay vì gặp mặt): unnatural = không tự nhiên.",
+      "calc": false
     },
     {
       "id": 29,
@@ -294,7 +322,8 @@
         "economically"
       ],
       "allValid": true,
-      "explain": "So sánh hơn của trạng từ bổ nghĩa cho \"operate\": more economically = tiết kiệm hơn."
+      "explain": "So sánh hơn của trạng từ bổ nghĩa cho \"operate\": more economically = tiết kiệm hơn.",
+      "calc": false
     },
     {
       "id": 30,
@@ -304,7 +333,8 @@
         "performing"
       ],
       "allValid": true,
-      "explain": "performing arts = nghệ thuật biểu diễn (cụm danh từ cố định)."
+      "explain": "performing arts = nghệ thuật biểu diễn (cụm danh từ cố định).",
+      "calc": false
     },
     {
       "id": 31,
@@ -314,7 +344,8 @@
         "festively"
       ],
       "allValid": true,
-      "explain": "Bổ nghĩa cho \"decorated\" cần trạng từ: festively = rực rỡ không khí lễ hội."
+      "explain": "Bổ nghĩa cho \"decorated\" cần trạng từ: festively = rực rỡ không khí lễ hội.",
+      "calc": false
     },
     {
       "id": 32,
@@ -324,7 +355,8 @@
         "ceremonial"
       ],
       "allValid": true,
-      "explain": "Trước danh từ \"artifacts\" cần tính từ: ceremonial artifacts = đồ vật dùng trong nghi lễ."
+      "explain": "Trước danh từ \"artifacts\" cần tính từ: ceremonial artifacts = đồ vật dùng trong nghi lễ.",
+      "calc": false
     },
     {
       "id": 33,
@@ -334,7 +366,8 @@
         "minor"
       ],
       "allValid": true,
-      "explain": "\"Only\" cho thấy tỉ lệ nhỏ → cần tính từ trái nghĩa với major: minor = nhỏ, ít."
+      "explain": "\"Only\" cho thấy tỉ lệ nhỏ → cần tính từ trái nghĩa với major: minor = nhỏ, ít.",
+      "calc": false
     },
     {
       "id": 34,
@@ -344,7 +377,8 @@
         "economics"
       ],
       "allValid": true,
-      "explain": "study + danh từ chỉ môn học: economics = kinh tế học."
+      "explain": "study + danh từ chỉ môn học: economics = kinh tế học.",
+      "calc": false
     },
     {
       "id": 35,
@@ -354,7 +388,8 @@
         "attendant"
       ],
       "allValid": true,
-      "explain": "flight attendant = tiếp viên hàng không."
+      "explain": "flight attendant = tiếp viên hàng không.",
+      "calc": false
     },
     {
       "id": 36,
@@ -364,7 +399,8 @@
         "strongly"
       ],
       "allValid": true,
-      "explain": "Bổ nghĩa cho tính từ \"aware\" cần trạng từ: strongly."
+      "explain": "Bổ nghĩa cho tính từ \"aware\" cần trạng từ: strongly.",
+      "calc": false
     },
     {
       "id": 37,
@@ -374,7 +410,8 @@
         "maintained"
       ],
       "allValid": true,
-      "explain": "Bị động: is well-maintained = được bảo tồn, giữ gìn tốt."
+      "explain": "Bị động: is well-maintained = được bảo tồn, giữ gìn tốt.",
+      "calc": false
     },
     {
       "id": 38,
@@ -384,7 +421,8 @@
         "unnaturally"
       ],
       "allValid": true,
-      "explain": "Bổ nghĩa cho \"behave\" cần trạng từ; bị nhốt trong lồng nhỏ thì cư xử KHÔNG tự nhiên → unnaturally."
+      "explain": "Bổ nghĩa cho \"behave\" cần trạng từ; bị nhốt trong lồng nhỏ thì cư xử KHÔNG tự nhiên → unnaturally.",
+      "calc": false
     },
     {
       "id": 39,
@@ -394,7 +432,8 @@
         "ornamenting"
       ],
       "allValid": true,
-      "explain": "spend + thời gian + V-ing: ornamenting = trang trí."
+      "explain": "spend + thời gian + V-ing: ornamenting = trang trí.",
+      "calc": false
     },
     {
       "id": 40,
@@ -404,7 +443,8 @@
         "economic"
       ],
       "allValid": true,
-      "explain": "Trước danh từ \"challenges\" cần tính từ: economic challenges = thách thức về kinh tế."
+      "explain": "Trước danh từ \"challenges\" cần tính từ: economic challenges = thách thức về kinh tế.",
+      "calc": false
     },
     {
       "id": 41,
@@ -417,7 +457,8 @@
         "got"
       ],
       "c": 2,
-      "explain": "detest + V-ing (ghét làm gì)."
+      "explain": "detest + V-ing (ghét làm gì).",
+      "calc": false
     },
     {
       "id": 42,
@@ -430,7 +471,8 @@
         "are feeling"
       ],
       "c": 2,
-      "explain": "Since + mốc quá khứ (S + V2) → mệnh đề chính dùng hiện tại hoàn thành: have felt."
+      "explain": "Since + mốc quá khứ (S + V2) → mệnh đề chính dùng hiện tại hoàn thành: have felt.",
+      "calc": false
     },
     {
       "id": 43,
@@ -443,7 +485,8 @@
         "don’t manage"
       ],
       "c": 0,
-      "explain": "Câu điều kiện loại 1: Unless (= If … not) + hiện tại đơn, không dùng thêm \"not\"."
+      "explain": "Câu điều kiện loại 1: Unless (= If … not) + hiện tại đơn, không dùng thêm \"not\".",
+      "calc": false
     },
     {
       "id": 44,
@@ -456,7 +499,8 @@
         "as efficiently"
       ],
       "c": 1,
-      "explain": "Bổ nghĩa cho động từ \"harvest\" + \"than\" → so sánh hơn của trạng từ: more efficiently."
+      "explain": "Bổ nghĩa cho động từ \"harvest\" + \"than\" → so sánh hơn của trạng từ: more efficiently.",
+      "calc": false
     },
     {
       "id": 45,
@@ -469,7 +513,8 @@
         "moreover"
       ],
       "c": 2,
-      "explain": "Hai vế trái ngược (ưu điểm – nhược điểm) → however (tuy nhiên)."
+      "explain": "Hai vế trái ngược (ưu điểm – nhược điểm) → however (tuy nhiên).",
+      "calc": false
     },
     {
       "id": 46,
@@ -482,7 +527,8 @@
         "a lot"
       ],
       "c": 1,
-      "explain": "\"luggage\" là danh từ không đếm được → How much."
+      "explain": "\"luggage\" là danh từ không đếm được → How much.",
+      "calc": false
     },
     {
       "id": 47,
@@ -495,7 +541,8 @@
         "Whose"
       ],
       "c": 2,
-      "explain": "Hỏi lựa chọn giữa các đối tượng cho sẵn (the Tay or the Thai) → Which."
+      "explain": "Hỏi lựa chọn giữa các đối tượng cho sẵn (the Tay or the Thai) → Which.",
+      "calc": false
     },
     {
       "id": 48,
@@ -508,7 +555,8 @@
         "a / Ø"
       ],
       "c": 0,
-      "explain": "\"unique\" bắt đầu bằng âm /j/ → a unique; tên dân tộc dùng the: the Ede people."
+      "explain": "\"unique\" bắt đầu bằng âm /j/ → a unique; tên dân tộc dùng the: the Ede people.",
+      "calc": false
     },
     {
       "id": 49,
@@ -521,7 +569,8 @@
         "went"
       ],
       "c": 2,
-      "explain": "fancy + V-ing (thích, muốn làm gì)."
+      "explain": "fancy + V-ing (thích, muốn làm gì).",
+      "calc": false
     },
     {
       "id": 50,
@@ -534,7 +583,8 @@
         "will organize"
       ],
       "c": 1,
-      "explain": "The last time + S + V2 (quá khứ đơn) + was …"
+      "explain": "The last time + S + V2 (quá khứ đơn) + was …",
+      "calc": false
     },
     {
       "id": 51,
@@ -547,7 +597,8 @@
         "because"
       ],
       "c": 0,
-      "explain": "otherwise = nếu không thì (nếu không mang áo ấm thì có thể bị cảm)."
+      "explain": "otherwise = nếu không thì (nếu không mang áo ấm thì có thể bị cảm).",
+      "calc": false
     },
     {
       "id": 52,
@@ -560,7 +611,8 @@
         "convenience"
       ],
       "c": 1,
-      "explain": "So sánh bằng as + trạng từ + as, bổ nghĩa cho \"travel\": as conveniently as."
+      "explain": "So sánh bằng as + trạng từ + as, bổ nghĩa cho \"travel\": as conveniently as.",
+      "calc": false
     },
     {
       "id": 53,
@@ -573,7 +625,8 @@
         "many"
       ],
       "c": 2,
-      "explain": "\"information\" không đếm được, nghĩa \"rất ít\" → very little."
+      "explain": "\"information\" không đếm được, nghĩa \"rất ít\" → very little.",
+      "calc": false
     },
     {
       "id": 54,
@@ -586,7 +639,8 @@
         "connection"
       ],
       "c": 1,
-      "explain": "peer pressure = áp lực từ bạn bè đồng trang lứa."
+      "explain": "peer pressure = áp lực từ bạn bè đồng trang lứa.",
+      "calc": false
     },
     {
       "id": 55,
@@ -599,7 +653,8 @@
         "is raining"
       ],
       "c": 0,
-      "explain": "Câu điều kiện loại 1: If + hiện tại đơn, S + will + V."
+      "explain": "Câu điều kiện loại 1: If + hiện tại đơn, S + will + V.",
+      "calc": false
     },
     {
       "id": 56,
@@ -615,7 +670,8 @@
         0,
         1
       ],
-      "explain": "log in to và log on to đều có nghĩa là đăng nhập (câu 87 cũng dùng \"log on to\") → chọn \"in\" hoặc \"on\" đều đúng."
+      "explain": "log in to và log on to đều có nghĩa là đăng nhập (câu 87 cũng dùng \"log on to\") → chọn \"in\" hoặc \"on\" đều đúng.",
+      "calc": false
     },
     {
       "id": 57,
@@ -628,7 +684,8 @@
         "hospitably"
       ],
       "c": 1,
-      "explain": "Có \"than\" → so sánh hơn của tính từ dài: more hospitable."
+      "explain": "Có \"than\" → so sánh hơn của tính từ dài: more hospitable.",
+      "calc": false
     },
     {
       "id": 58,
@@ -641,7 +698,8 @@
         "How often"
       ],
       "c": 2,
-      "explain": "Câu trả lời là thời gian (late November or early December) → When."
+      "explain": "Câu trả lời là thời gian (late November or early December) → When.",
+      "calc": false
     },
     {
       "id": 59,
@@ -654,7 +712,8 @@
         "training"
       ],
       "c": 0,
-      "explain": "browse online stores = dạo xem các cửa hàng trực tuyến."
+      "explain": "browse online stores = dạo xem các cửa hàng trực tuyến.",
+      "calc": false
     },
     {
       "id": 60,
@@ -667,7 +726,8 @@
         "Ø"
       ],
       "c": 2,
-      "explain": "The communal house (nhà rông) – nói về một loại công trình đặc trưng, đã xác định → the."
+      "explain": "The communal house (nhà rông) – nói về một loại công trình đặc trưng, đã xác định → the.",
+      "calc": false
     },
     {
       "id": 61,
@@ -680,7 +740,8 @@
         "offerings"
       ],
       "c": 0,
-      "explain": "have high expectations of sb = kì vọng cao vào ai."
+      "explain": "have high expectations of sb = kì vọng cao vào ai.",
+      "calc": false
     },
     {
       "id": 62,
@@ -693,7 +754,8 @@
         "won’t see"
       ],
       "c": 1,
-      "explain": "since + mốc quá khứ → hiện tại hoàn thành: haven’t seen."
+      "explain": "since + mốc quá khứ → hiện tại hoàn thành: haven’t seen.",
+      "calc": false
     },
     {
       "id": 63,
@@ -706,7 +768,8 @@
         "However"
       ],
       "c": 1,
-      "explain": "Hai vế tương phản, đứng đầu mệnh đề → Although + S + V."
+      "explain": "Hai vế tương phản, đứng đầu mệnh đề → Although + S + V.",
+      "calc": false
     },
     {
       "id": 64,
@@ -719,7 +782,8 @@
         "that"
       ],
       "c": 0,
-      "explain": "Cấu trúc It is + N/adj + for sb to do sth (\"it\" là chủ ngữ giả)."
+      "explain": "Cấu trúc It is + N/adj + for sb to do sth (\"it\" là chủ ngữ giả).",
+      "calc": false
     },
     {
       "id": 65,
@@ -732,7 +796,8 @@
         "a few"
       ],
       "c": 1,
-      "explain": "\"advice\" không đếm được → some advice."
+      "explain": "\"advice\" không đếm được → some advice.",
+      "calc": false
     },
     {
       "id": 66,
@@ -745,7 +810,8 @@
         "desert"
       ],
       "c": 1,
-      "explain": "Người Tày sống chủ yếu ở vùng núi phía Bắc → mountainous areas."
+      "explain": "Người Tày sống chủ yếu ở vùng núi phía Bắc → mountainous areas.",
+      "calc": false
     },
     {
       "id": 67,
@@ -758,7 +824,8 @@
         "No problem at all"
       ],
       "c": 1,
-      "explain": "Đáp lại lời khen món quà: I’m glad you like it (Mình vui vì bạn thích nó)."
+      "explain": "Đáp lại lời khen món quà: I’m glad you like it (Mình vui vì bạn thích nó).",
+      "calc": false
     },
     {
       "id": 68,
@@ -771,7 +838,8 @@
         "turn"
       ],
       "c": 0,
-      "explain": "pass on sth to sb = truyền lại cái gì cho ai."
+      "explain": "pass on sth to sb = truyền lại cái gì cho ai.",
+      "calc": false
     },
     {
       "id": 69,
@@ -784,7 +852,8 @@
         "cause"
       ],
       "c": 1,
-      "explain": "reduce stress = giảm căng thẳng."
+      "explain": "reduce stress = giảm căng thẳng.",
+      "calc": false
     },
     {
       "id": 70,
@@ -797,7 +866,8 @@
         "played"
       ],
       "c": 2,
-      "explain": "spend + thời gian + V-ing."
+      "explain": "spend + thời gian + V-ing.",
+      "calc": false
     },
     {
       "id": 71,
@@ -830,7 +900,8 @@
         "visited our hometown for the last 2 years"
       ],
       "allValid": true,
-      "explain": "The last time + S + V2 + was + khoảng thời gian + ago → S + haven’t/hasn’t + V3 + for + khoảng thời gian."
+      "explain": "The last time + S + V2 + was + khoảng thời gian + ago → S + haven’t/hasn’t + V3 + for + khoảng thời gian.",
+      "calc": false
     },
     {
       "id": 72,
@@ -851,7 +922,8 @@
         "study harder you ll pass the upcoming entrance exam"
       ],
       "allValid": true,
-      "explain": "Câu mệnh lệnh + or + S + will … → If you don’t + V, S + won’t … (cách viết khẳng định \"If you study harder, you will pass…\" cũng được chấp nhận)."
+      "explain": "Câu mệnh lệnh + or + S + will … → If you don’t + V, S + won’t … (cách viết khẳng định \"If you study harder, you will pass…\" cũng được chấp nhận).",
+      "calc": false
     },
     {
       "id": 73,
@@ -872,7 +944,8 @@
         "run so fast as a sports car does"
       ],
       "allValid": true,
-      "explain": "S1 + V + adv-er + than + S2 → S2 + doesn’t + V + as + adv + as + S1."
+      "explain": "S1 + V + adv-er + than + S2 → S2 + doesn’t + V + as + adv + as + S1.",
+      "calc": false
     },
     {
       "id": 74,
@@ -887,7 +960,8 @@
         "up playing online games so as to focus on his studies"
       ],
       "allValid": true,
-      "explain": "stop + V-ing = give up + V-ing (từ bỏ)."
+      "explain": "stop + V-ing = give up + V-ing (từ bỏ).",
+      "calc": false
     },
     {
       "id": 75,
@@ -920,7 +994,8 @@
         "nonetheless many tourists traveled there to take photos"
       ],
       "allValid": true,
-      "explain": "Although + mệnh đề 1, mệnh đề 2 → Mệnh đề 1; however, mệnh đề 2 (nevertheless / nonetheless cũng được)."
+      "explain": "Although + mệnh đề 1, mệnh đề 2 → Mệnh đề 1; however, mệnh đề 2 (nevertheless / nonetheless cũng được).",
+      "calc": false
     },
     {
       "id": 76,
@@ -947,7 +1022,8 @@
         "been learning about vietnamese ethnic cultures for 3 months"
       ],
       "allValid": true,
-      "explain": "S + started + V-ing + khoảng thời gian + ago → S + have + V3 / have been + V-ing + for + khoảng thời gian."
+      "explain": "S + started + V-ing + khoảng thời gian + ago → S + have + V3 / have been + V-ing + for + khoảng thời gian.",
+      "calc": false
     },
     {
       "id": 77,
@@ -964,7 +1040,8 @@
         "do not preserve our traditional customs they ll disappear in the future"
       ],
       "allValid": true,
-      "explain": "Unless = If … not."
+      "explain": "Unless = If … not.",
+      "calc": false
     },
     {
       "id": 78,
@@ -997,7 +1074,8 @@
         "speaks english more fluently than her"
       ],
       "allValid": true,
-      "explain": "S + V + adv-er + than any other + N → No + N + V + as + adv + as + S."
+      "explain": "S + V + adv-er + than any other + N → No + N + V + as + adv + as + S.",
+      "calc": false
     },
     {
       "id": 79,
@@ -1010,7 +1088,8 @@
         "should manage their time effectively otherwise they ll feel stressed before exams"
       ],
       "allValid": true,
-      "explain": "or (nếu không thì) = ; otherwise,"
+      "explain": "or (nếu không thì) = ; otherwise,",
+      "calc": false
     },
     {
       "id": 80,
@@ -1023,7 +1102,8 @@
         "3 weeks weaving a traditional brocade dress"
       ],
       "allValid": true,
-      "explain": "It takes sb + thời gian + to V → S + spend(s) + thời gian + V-ing."
+      "explain": "It takes sb + thời gian + to V → S + spend(s) + thời gian + V-ing.",
+      "calc": false
     },
     {
       "id": 81,
@@ -1038,7 +1118,8 @@
         "prefers to do diy projects rather than watching tv in her free time"
       ],
       "allValid": true,
-      "explain": "like A better than B → prefer + V-ing + to + V-ing (hoặc prefer to V rather than V)."
+      "explain": "like A better than B → prefer + V-ing + to + V-ing (hoặc prefer to V rather than V).",
+      "calc": false
     },
     {
       "id": 82,
@@ -1087,7 +1168,8 @@
         "has it been since you first joined the school s english-speaking club"
       ],
       "allValid": true,
-      "explain": "When did you start + V-ing …? → How long have you + V3 …? Cách nói tự nhiên hơn: How long have you been a member of / been in the school’s English speaking club? (đều được chấp nhận)."
+      "explain": "When did you start + V-ing …? → How long have you + V3 …? Cách nói tự nhiên hơn: How long have you been a member of / been in the school’s English speaking club? (đều được chấp nhận).",
+      "calc": false
     },
     {
       "id": 83,
@@ -1108,7 +1190,8 @@
         "live more peacefully than city dwellers"
       ],
       "allValid": true,
-      "explain": "S1 + don’t + V + as + adv + as + S2 → S2 + V + more + adv + than + S1."
+      "explain": "S1 + don’t + V + as + adv + as + S2 → S2 + V + more + adv + than + S1.",
+      "calc": false
     },
     {
       "id": 84,
@@ -1135,7 +1218,8 @@
         "which delayed the festival"
       ],
       "allValid": true,
-      "explain": "Because + nguyên nhân, kết quả → Nguyên nhân, so + kết quả (therefore / as a result / consequently cũng được)."
+      "explain": "Because + nguyên nhân, kết quả → Nguyên nhân, so + kết quả (therefore / as a result / consequently cũng được).",
+      "calc": false
     },
     {
       "id": 85,
@@ -1152,7 +1236,8 @@
         "advisable to stay up too late scrolling through social media"
       ],
       "allValid": true,
-      "explain": "You shouldn’t + V → It is not advisable (for you) to + V."
+      "explain": "You shouldn’t + V → It is not advisable (for you) to + V.",
+      "calc": false
     },
     {
       "id": 86,
@@ -1173,7 +1258,8 @@
         "been to a gong festival in the central highlands"
       ],
       "allValid": true,
-      "explain": "This is the first time + S + have ever + V3 → S + have never + V3 + before."
+      "explain": "This is the first time + S + have ever + V3 → S + have never + V3 + before.",
+      "calc": false
     },
     {
       "id": 87,
@@ -1230,7 +1316,8 @@
         "he logs into the platform before 8am he ll miss the online quiz"
       ],
       "allValid": true,
-      "explain": "If … not = Unless (động từ sau Unless ở dạng khẳng định: he logs on)."
+      "explain": "If … not = Unless (động từ sau Unless ở dạng khẳng định: he logs on).",
+      "calc": false
     },
     {
       "id": 88,
@@ -1245,7 +1332,8 @@
         "is more convenient than living in a small village is"
       ],
       "allValid": true,
-      "explain": "A is less + adj + than B → B is more + adj + than A."
+      "explain": "A is less + adj + than B → B is more + adj + than A.",
+      "calc": false
     },
     {
       "id": 89,
@@ -1259,7 +1347,8 @@
         "we visit the museum of ethnology this weekend"
       ],
       "allValid": true,
-      "explain": "Why don’t we + V? → How about + V-ing?"
+      "explain": "Why don’t we + V? → How about + V-ing?",
+      "calc": false
     },
     {
       "id": 90,
@@ -1280,7 +1369,8 @@
         "she wrote to her penpal was last summer"
       ],
       "allValid": true,
-      "explain": "S + haven’t/hasn’t + V3 + since + mốc → The last time + S + V2 + was + mốc."
+      "explain": "S + haven’t/hasn’t + V3 + since + mốc → The last time + S + V2 + was + mốc.",
+      "calc": false
     },
     {
       "id": 91,
@@ -1293,7 +1383,8 @@
         "perform<u>ed</u>"
       ],
       "c": 0,
-      "explain": "decorated đọc /ɪd/ (tận cùng âm /t/); maintained, offered, performed đọc /d/."
+      "explain": "decorated đọc /ɪd/ (tận cùng âm /t/); maintained, offered, performed đọc /d/.",
+      "calc": false
     },
     {
       "id": 92,
@@ -1306,7 +1397,8 @@
         "m<u>u</u>lti-ethnic"
       ],
       "c": 2,
-      "explain": "custom, culture, multi-ethnic đọc /ʌ/; communal đọc /juː/ (/kəˈmjuːnl/) hoặc /jʊ/."
+      "explain": "custom, culture, multi-ethnic đọc /ʌ/; communal đọc /juː/ (/kəˈmjuːnl/) hoặc /jʊ/.",
+      "calc": false
     },
     {
       "id": 93,
@@ -1322,7 +1414,8 @@
         0,
         2
       ],
-      "explain": "pressure /ˈpreʃə/ đọc /ʃ/; dissolve /dɪˈzɒlv/ đọc /z/; assist, passage đọc /s/. Cả pressure và dissolve đều khác assist, passage nên chọn pressure hoặc dissolve đều đúng."
+      "explain": "pressure /ˈpreʃə/ đọc /ʃ/; dissolve /dɪˈzɒlv/ đọc /z/; assist, passage đọc /s/. Cả pressure và dissolve đều khác assist, passage nên chọn pressure hoặc dissolve đều đúng.",
+      "calc": false
     },
     {
       "id": 94,
@@ -1335,7 +1428,8 @@
         "hab<u>i</u>tual"
       ],
       "c": 0,
-      "explain": "minority đọc /aɪ/ (/maɪˈnɒrəti/); spiritual, festival, habitual đọc /ɪ/."
+      "explain": "minority đọc /aɪ/ (/maɪˈnɒrəti/); spiritual, festival, habitual đọc /ɪ/.",
+      "calc": false
     },
     {
       "id": 95,
@@ -1348,7 +1442,8 @@
         "ch<u>o</u>ir"
       ],
       "c": 3,
-      "explain": "choice, noise, join: \"oi\" đọc /ɔɪ/; choir /ˈkwaɪə/: \"oi\" đọc /waɪ/."
+      "explain": "choice, noise, join: \"oi\" đọc /ɔɪ/; choir /ˈkwaɪə/: \"oi\" đọc /waɪ/.",
+      "calc": false
     },
     {
       "id": 96,
@@ -1361,7 +1456,8 @@
         "festival"
       ],
       "c": 2,
-      "explain": "performance /pəˈfɔːməns/ nhấn âm 2; ornament, ceremony, festival nhấn âm 1."
+      "explain": "performance /pəˈfɔːməns/ nhấn âm 2; ornament, ceremony, festival nhấn âm 1.",
+      "calc": false
     },
     {
       "id": 97,
@@ -1374,7 +1470,8 @@
         "ceremonial"
       ],
       "c": 2,
-      "explain": "traditional /trəˈdɪʃənl/ nhấn âm 2; technological, economical, ceremonial nhấn âm 3."
+      "explain": "traditional /trəˈdɪʃənl/ nhấn âm 2; technological, economical, ceremonial nhấn âm 3.",
+      "calc": false
     },
     {
       "id": 98,
@@ -1387,7 +1484,8 @@
         "perform"
       ],
       "c": 2,
-      "explain": "strengthen /ˈstreŋθn/ nhấn âm 1; maintain, attend, perform nhấn âm 2."
+      "explain": "strengthen /ˈstreŋθn/ nhấn âm 1; maintain, attend, perform nhấn âm 2.",
+      "calc": false
     },
     {
       "id": 99,
@@ -1400,7 +1498,8 @@
         "longevity"
       ],
       "c": 2,
-      "explain": "connectivity /ˌkɒnekˈtɪvəti/ nhấn âm 3; minority, majority, longevity nhấn âm 2."
+      "explain": "connectivity /ˌkɒnekˈtɪvəti/ nhấn âm 3; minority, majority, longevity nhấn âm 2.",
+      "calc": false
     },
     {
       "id": 100,
@@ -1413,7 +1512,8 @@
         "mountainous"
       ],
       "c": 2,
-      "explain": "habitual /həˈbɪtʃuəl/ nhấn âm 2; spiritual, customary, mountainous nhấn âm 1."
+      "explain": "habitual /həˈbɪtʃuəl/ nhấn âm 2; spiritual, customary, mountainous nhấn âm 1.",
+      "calc": false
     }
   ]
 }

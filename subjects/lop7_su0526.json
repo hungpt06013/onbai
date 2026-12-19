@@ -11,7 +11,8 @@
         "Chỉ áp dụng trong cuộc kháng chiến lần thứ ba.",
         "Được áp dụng trong cả ba lần kháng chiến."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 2,
@@ -23,7 +24,8 @@
         "Quốc công tiết chế",
         "Nguyên soái"
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 3,
@@ -35,7 +37,8 @@
         "Hịch tướng sĩ",
         "Nam dược thần hiệu"
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 4,
@@ -47,7 +50,8 @@
         "Nhà Trần chuẩn bị chu đáo về mọi mặt cho cuộc kháng chiến.",
         "Quân và dân nhà Trần có tinh thần quyết chiến quyết thắng."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 5,
@@ -59,7 +63,8 @@
         "Cây cối hai bên bờ sông rậm rạp dễ bề mai phục.",
         "Con đường rút lui về Thăng Long thuận lợi."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 6,
@@ -71,7 +76,8 @@
         "Ngăn chặn cuộc xâm lược của quân Nguyên đối với Nhật Bản và các nước Đông Nam Á, góp phần làm suy yếu đế chế Nguyên.",
         "Đưa Đại Việt trở thành nước hùng mạnh nhất khu vực Đông Nam Á."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 7,
@@ -83,7 +89,8 @@
         "Củng cố lực lượng chờ phản công.",
         "Đánh nhanh thắng nhanh."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 8,
@@ -95,7 +102,8 @@
         "Toàn bộ nhân dân Thăng Long.",
         "Các bô lão có uy tín."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 9,
@@ -107,7 +115,8 @@
         "nhà Minh yêu cầu nhà Trần truyền ngôi cho nhà Hồ.",
         "quý tộc Trần suy tôn Hồ Quý Ly lên ngôi."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 10,
@@ -119,7 +128,8 @@
         "Xã hội Đại Việt lâm vào một cuộc khủng hoảng sâu sắc, tình hình rối ren, nhân dân bất bình.",
         "Muốn biến Đại Việt trở thành nước hùng mạnh nhất khu vực thời bấy giờ."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 11,
@@ -131,7 +141,8 @@
         "Văn hoá, giáo dục.",
         "Cải cách toàn diện."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 12,
@@ -143,7 +154,8 @@
         "Lập lại kỉ cương, cải tổ quy chế quan lại.",
         "Tăng cường lực lượng quân đội chính quy, xây dựng nhiều thành luỹ."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 13,
@@ -155,7 +167,8 @@
         "Góp phần phát triển văn hoá dân tộc.",
         "Nhiều biện pháp cải cách chưa triệt để, kết quả thực hiện còn hạn chế."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 14,
@@ -167,7 +180,8 @@
         "Nhà Hồ không thực hiện chế độ triều cống nhà Minh.",
         "Quân đội nhà Hồ quấy nhiễu biên giới phía Nam."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 15,
@@ -179,7 +193,8 @@
         "Do tác động của cuộc khởi nghĩa Trần Ngỗi và Trần Quý Khoáng.",
         "Vương triều Hồ đã thất bại trong cuộc kháng chiến chống Minh."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 16,
@@ -191,7 +206,8 @@
         "Lam Sơn (Thanh Hoá).",
         "Thọ Xuân (Thanh Hoá)."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 17,
@@ -203,7 +219,8 @@
         "Nghệ An là quê hương của Nguyễn Chích, nên ông rất hiểu về vùng đất này.",
         "Nghệ An là vùng đất rộng, người đông, địa thế hiểm yếu, có thể làm căn cứ lâu dài để phát triển lực lượng nghĩa quân."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 18,
@@ -215,7 +232,8 @@
         "Đông Quan (Hà Nội).",
         "Tây Đô (Thanh Hoá)."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 19,
@@ -227,7 +245,8 @@
         "Liễu Thăng.",
         "Trần Trí."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 20,
@@ -239,7 +258,8 @@
         "Do đường lối lãnh đạo đúng đắn, sáng tạo của bộ chỉ huy nghĩa quân.",
         "Do nghĩa quân Lam Sơn có tinh thần kỉ luật cao, lực lượng đông đảo và vũ khí tốt."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     }
   ]
 }

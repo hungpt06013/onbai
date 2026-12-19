@@ -16,7 +16,8 @@
         true,
         false,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 2,
@@ -33,7 +34,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 3,
@@ -50,7 +52,8 @@
         false,
         true,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 4,
@@ -68,7 +71,8 @@
         true,
         true
       ],
-      "explain": "“Chế độ quân chủ chuyên chế bị lật đổ” là kết quả, không phải tính chất của cách mạng. Về tính chất, cách mạng Anh là một cuộc cách mạng tư sản nhưng không triệt để."
+      "explain": "“Chế độ quân chủ chuyên chế bị lật đổ” là kết quả, không phải tính chất của cách mạng. Về tính chất, cách mạng Anh là một cuộc cách mạng tư sản nhưng không triệt để.",
+      "calc": false
     },
     {
       "id": 5,
@@ -85,7 +89,8 @@
         false,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 6,
@@ -102,7 +107,8 @@
         false,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 7,
@@ -119,7 +125,8 @@
         true,
         false,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 8,
@@ -136,7 +143,8 @@
         false,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 9,
@@ -154,7 +162,8 @@
         true,
         true
       ],
-      "explain": "Cuối thế kỉ XVIII, Pháp theo chế độ quân chủ chuyên chế, không phải quân chủ lập hiến (đề gốc in lỗi “quân chuyên chế hiến”).<br>Trang nguồn ghi ý về nông nghiệp là Sai, nhưng theo SGK, nông nghiệp Pháp lạc hậu, mất mùa đói kém thường xuyên xảy ra nên ý này Đúng."
+      "explain": "Cuối thế kỉ XVIII, Pháp theo chế độ quân chủ chuyên chế, không phải quân chủ lập hiến (đề gốc in lỗi “quân chuyên chế hiến”).<br>Trang nguồn ghi ý về nông nghiệp là Sai, nhưng theo SGK, nông nghiệp Pháp lạc hậu, mất mùa đói kém thường xuyên xảy ra nên ý này Đúng.",
+      "calc": false
     },
     {
       "id": 10,
@@ -171,7 +180,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 11,
@@ -188,7 +198,8 @@
         false,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 12,
@@ -205,7 +216,8 @@
         true,
         true,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 13,
@@ -222,7 +234,8 @@
         true,
         false,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 14,
@@ -239,7 +252,8 @@
         false,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 15,
@@ -256,7 +270,8 @@
         true,
         true,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 16,
@@ -274,7 +289,8 @@
         true,
         false
       ],
-      "explain": "“Tư tưởng Tự do, Bình đẳng, Bác ái được truyền bá rộng rãi” là ý nghĩa, không phải kết quả của cách mạng tư sản Pháp."
+      "explain": "“Tư tưởng Tự do, Bình đẳng, Bác ái được truyền bá rộng rãi” là ý nghĩa, không phải kết quả của cách mạng tư sản Pháp.",
+      "calc": false
     },
     {
       "id": 17,
@@ -291,7 +307,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 18,
@@ -308,7 +325,8 @@
         true,
         false,
         false
-      ]
+      ],
+      "calc": false
     }
   ]
 }

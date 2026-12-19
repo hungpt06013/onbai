@@ -10,7 +10,8 @@
       ],
       "answers": [
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 2,
@@ -21,7 +22,8 @@
       ],
       "answers": [
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 3,
@@ -32,7 +34,8 @@
       ],
       "answers": [
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 4,
@@ -43,7 +46,8 @@
       ],
       "answers": [
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 5,
@@ -54,7 +58,8 @@
       ],
       "answers": [
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 6,
@@ -65,7 +70,8 @@
       ],
       "answers": [
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 7,
@@ -76,7 +82,8 @@
       ],
       "answers": [
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 8,
@@ -87,7 +94,8 @@
       ],
       "answers": [
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 9,
@@ -98,7 +106,8 @@
       ],
       "answers": [
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 10,
@@ -109,7 +118,8 @@
       ],
       "answers": [
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 11,
@@ -120,7 +130,8 @@
       ],
       "answers": [
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 12,
@@ -131,7 +142,8 @@
       ],
       "answers": [
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 13,
@@ -142,7 +154,8 @@
       ],
       "answers": [
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 14,
@@ -153,7 +166,8 @@
       ],
       "answers": [
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 15,
@@ -164,7 +178,8 @@
       ],
       "answers": [
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 16,
@@ -175,7 +190,8 @@
       ],
       "answers": [
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 17,
@@ -186,7 +202,8 @@
       ],
       "answers": [
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 18,
@@ -197,7 +214,8 @@
       ],
       "answers": [
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 19,
@@ -208,7 +226,8 @@
       ],
       "answers": [
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 20,
@@ -219,7 +238,8 @@
       ],
       "answers": [
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 21,
@@ -230,7 +250,8 @@
       ],
       "answers": [
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 22,
@@ -241,7 +262,8 @@
       ],
       "answers": [
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 23,
@@ -252,7 +274,8 @@
       ],
       "answers": [
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 24,
@@ -263,7 +286,8 @@
       ],
       "answers": [
         true
-      ]
+      ],
+      "calc": false
     }
   ]
 }

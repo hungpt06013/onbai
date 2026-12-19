@@ -11,7 +11,8 @@
         "Quý tộc mới với nông dân.",
         "Tư sản với địa chủ phong kiến."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 2,
@@ -23,7 +24,8 @@
         "Quân chủ chuyên chế.",
         "Xã hội chủ nghĩa."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 3,
@@ -35,7 +37,8 @@
         "tư sản Bắc Mỹ với nông dân.",
         "nô lệ với chủ nô trong lãnh địa."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 4,
@@ -47,7 +50,8 @@
         "Mở thêm nhiều hải cảng để thúc đẩy giao lưu, trao đổi hàng hóa.",
         "Thực hiện nhiều chính sách khuyến khích công thương nghiệp phát triển."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 5,
@@ -59,7 +63,8 @@
         "Độc lập, tự do và thấm nhuần tư tưởng của cách mạng tư sản Pháp.",
         "Độc lập, bình đẳng giữa người da trắng với người da đen."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 6,
@@ -71,7 +76,8 @@
         "Mục tiêu chống chế độ phong kiến.",
         "Tính chất của cuộc cách mạng."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 7,
@@ -83,7 +89,8 @@
         "Tuyên ngôn Độc lập của nước Việt Nam Dân chủ Cộng hòa (1945).",
         "Tuyên ngôn độc lập của nước In-đô-nê-xi-a (1945)."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 8,
@@ -95,7 +102,8 @@
         "quân chủ chuyên chế.",
         "cộng hòa liên bang."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 9,
@@ -107,7 +115,8 @@
         "Tư sản, nông dân, bình dân thành thị.",
         "Địa chủ, công dân, bình dân thành thị."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 10,
@@ -119,7 +128,8 @@
         "Cải cách nông nô.",
         "Triết học Ánh sáng."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 11,
@@ -131,7 +141,8 @@
         "S.Mông-te-xki-ơ, G.G. Rút-xô và Vôn-te.",
         "G.G. Rút-xô, Vôn-te và Xanh Xi-mông."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 12,
@@ -143,7 +154,8 @@
         "Ảnh hưởng sâu sắc đến nhiều nước trên thế giới.",
         "Thiết lập chính thể dân chủ nhân dân ở nước Pháp."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 13,
@@ -155,7 +167,8 @@
         "Pháp.",
         "Đức."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 14,
@@ -167,7 +180,8 @@
         "Giêm Oát.",
         "Giêm Ha-gri-vơ."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 15,
@@ -179,7 +193,8 @@
         "“công xưởng của thế giới”.",
         "“nước đi tiên phong trong công nghiệp”."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 16,
@@ -191,7 +206,8 @@
         "Máy hơi nước.",
         "Máy kéo sợi Gien-ni."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 17,
@@ -203,7 +219,8 @@
         "Anh từ một nước nông nghiệp trở thành nước công nghiệp phát triển nhất thế giới.",
         "Công nghiệp hóa diễn ra đầu tiên ở Anh."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 18,
@@ -215,7 +232,8 @@
         "Anh là nước khởi đầu cách mạng công nghiệp.",
         "Anh công nghiệp hóa việc sản xuất."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 19,
@@ -227,7 +245,8 @@
         "vốn, đội ngũ công nhân làm thuê.",
         "tư bản và các thiết bị máy móc."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 20,
@@ -239,7 +258,8 @@
         "Cách mạng công nghiệp đã đưa loài người bước sang nền văn minh công nghiệp.",
         "Cách mạng công nghiệp đã làm hình thành hai giai cấp cơ bản của xã hội tư bản."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     }
   ]
 }

@@ -12,7 +12,8 @@
         "420 × 297 mm"
       ],
       "c": 1,
-      "explain": "Các khổ giấy chính: A0 = 1189 × 841 mm, A1 = 841 × 594 mm, A2 = 594 × 420 mm, A3 = 420 × 297 mm, A4 = 297 × 210 mm."
+      "explain": "Các khổ giấy chính: A0 = 1189 × 841 mm, A1 = 841 × 594 mm, A2 = 594 × 420 mm, A3 = 420 × 297 mm, A4 = 297 × 210 mm.",
+      "calc": false
     },
     {
       "id": 2,
@@ -25,7 +26,8 @@
         "10 : 1"
       ],
       "c": 0,
-      "explain": "Tỉ lệ = kích thước trên bản vẽ : kích thước thật = 20 : 200 = 1 : 10 (tỉ lệ thu nhỏ)."
+      "explain": "Tỉ lệ = kích thước trên bản vẽ : kích thước thật = 20 : 200 = 1 : 10 (tỉ lệ thu nhỏ).",
+      "calc": true
     },
     {
       "id": 3,
@@ -38,7 +40,8 @@
         "Đường tâm, đường trục đối xứng"
       ],
       "c": 2,
-      "explain": "Nét liền mảnh: đường kích thước, đường gióng (và đường gạch gạch trên mặt cắt). Nét liền đậm: đường bao thấy, cạnh thấy. Nét đứt mảnh: đường bao khuất, cạnh khuất. Nét gạch dài chấm mảnh: đường tâm, đường trục đối xứng."
+      "explain": "Nét liền mảnh: đường kích thước, đường gióng (và đường gạch gạch trên mặt cắt). Nét liền đậm: đường bao thấy, cạnh thấy. Nét đứt mảnh: đường bao khuất, cạnh khuất. Nét gạch dài chấm mảnh: đường tâm, đường trục đối xứng.",
+      "calc": false
     },
     {
       "id": 4,
@@ -51,7 +54,8 @@
         "Đường kích thước vẽ bằng nét gạch dài chấm mảnh thường có mũi tên 2 đầu"
       ],
       "c": 1,
-      "explain": "Đường kích thước vẽ bằng nét liền mảnh, song song với phần tử được ghi kích thước, hai đầu có mũi tên."
+      "explain": "Đường kích thước vẽ bằng nét liền mảnh, song song với phần tử được ghi kích thước, hai đầu có mũi tên.",
+      "calc": false
     },
     {
       "id": 5,
@@ -64,7 +68,8 @@
         "32"
       ],
       "c": 2,
-      "explain": "Mỗi lần chia đôi được khổ nhỏ hơn kế tiếp: A0 = 2 tờ A1 = 4 tờ A2 = 8 tờ A3 = 16 tờ A4."
+      "explain": "Mỗi lần chia đôi được khổ nhỏ hơn kế tiếp: A0 = 2 tờ A1 = 4 tờ A2 = 8 tờ A3 = 16 tờ A4.",
+      "calc": false
     },
     {
       "id": 6,
@@ -77,7 +82,8 @@
         "Chiều rộng lề bên phải là 20 cm, các lề khác 10 cm"
       ],
       "c": 0,
-      "explain": "Khung bản vẽ cách mép trái tờ giấy 20 mm (để đóng ghim), các mép còn lại 10 mm."
+      "explain": "Khung bản vẽ cách mép trái tờ giấy 20 mm (để đóng ghim), các mép còn lại 10 mm.",
+      "calc": false
     },
     {
       "id": 7,
@@ -90,7 +96,8 @@
         "Góc trái phía trên bản vẽ"
       ],
       "c": 0,
-      "explain": "Khung tên luôn đặt ở góc phải, phía dưới bản vẽ."
+      "explain": "Khung tên luôn đặt ở góc phải, phía dưới bản vẽ.",
+      "calc": false
     },
     {
       "id": 8,
@@ -103,7 +110,8 @@
         "Hình trụ được bao bởi một hình chữ nhật uốn cong và đáy là 2 hình tròn."
       ],
       "c": 3,
-      "explain": "Hình trụ là khối tròn xoay (tạo thành khi quay hình chữ nhật quanh một cạnh), không phải khối đa diện. Ba ý còn lại mô tả đúng các khối đa diện."
+      "explain": "Hình trụ là khối tròn xoay (tạo thành khi quay hình chữ nhật quanh một cạnh), không phải khối đa diện. Ba ý còn lại mô tả đúng các khối đa diện.",
+      "calc": false
     },
     {
       "id": 9,
@@ -116,7 +124,8 @@
         "Trong phương pháp chiếu góc thứ nhất, ba hình chiếu vuông góc sẽ cùng nằm trên 1 mặt phẳng"
       ],
       "c": 3,
-      "explain": "Sau khi chiếu, mặt phẳng hình chiếu bằng được xoay xuống dưới và mặt phẳng hình chiếu cạnh được xoay sang phải để ba hình chiếu cùng nằm trên một mặt phẳng (mặt phẳng bản vẽ). Hình chiếu đứng có hướng chiếu từ trước tới; hình chiếu cạnh có hướng chiếu từ trái sang, lên mặt phẳng bên phải vật thể; hình chiếu bằng có hướng chiếu từ trên xuống với tia chiếu vuông góc (không chỉ song song) với mặt phẳng hình chiếu."
+      "explain": "Sau khi chiếu, mặt phẳng hình chiếu bằng được xoay xuống dưới và mặt phẳng hình chiếu cạnh được xoay sang phải để ba hình chiếu cùng nằm trên một mặt phẳng (mặt phẳng bản vẽ). Hình chiếu đứng có hướng chiếu từ trước tới; hình chiếu cạnh có hướng chiếu từ trái sang, lên mặt phẳng bên phải vật thể; hình chiếu bằng có hướng chiếu từ trên xuống với tia chiếu vuông góc (không chỉ song song) với mặt phẳng hình chiếu.",
+      "calc": false
     },
     {
       "id": 10,
@@ -129,7 +138,8 @@
         "Hoàn thiện các nét vẽ và ghi kích thước"
       ],
       "c": 0,
-      "explain": "Trình tự: (1) Phân tích vật thể thành các khối đơn giản → (2) Chọn hướng chiếu → (3) Vẽ các hình chiếu các bộ phận bằng nét liền mảnh → (4) Hoàn thiện các nét vẽ và ghi kích thước."
+      "explain": "Trình tự: (1) Phân tích vật thể thành các khối đơn giản → (2) Chọn hướng chiếu → (3) Vẽ các hình chiếu các bộ phận bằng nét liền mảnh → (4) Hoàn thiện các nét vẽ và ghi kích thước.",
+      "calc": false
     },
     {
       "id": 11,
@@ -142,7 +152,8 @@
         "Hình biểu diễn, kích thước, yêu cầu kĩ thuật, khung tên"
       ],
       "c": 1,
-      "explain": "Đọc bản vẽ chi tiết theo trình tự: khung tên → hình biểu diễn → kích thước → yêu cầu kĩ thuật."
+      "explain": "Đọc bản vẽ chi tiết theo trình tự: khung tên → hình biểu diễn → kích thước → yêu cầu kĩ thuật.",
+      "calc": false
     },
     {
       "id": 12,
@@ -155,7 +166,8 @@
         "Khung tên"
       ],
       "c": 2,
-      "explain": "Bảng kê của bản vẽ lắp ghi số thứ tự, tên gọi chi tiết, số lượng và vật liệu của từng chi tiết."
+      "explain": "Bảng kê của bản vẽ lắp ghi số thứ tự, tên gọi chi tiết, số lượng và vật liệu của từng chi tiết.",
+      "calc": false
     },
     {
       "id": 13,
@@ -168,7 +180,8 @@
         "Là mặt phẳng cắt song song với mặt phẳng hình chiếu đứng hoặc mặt phẳng hình chiếu cạnh, nhằm biểu diễn các bộ phận và kích thước của ngôi nhà theo chiều ngang"
       ],
       "c": 0,
-      "explain": "Mặt cắt là HÌNH CẮT (không phải mặt phẳng cắt) có mặt phẳng cắt song song với mặt phẳng hình chiếu đứng hoặc cạnh, biểu diễn các bộ phận và kích thước ngôi nhà theo CHIỀU CAO."
+      "explain": "Mặt cắt là HÌNH CẮT (không phải mặt phẳng cắt) có mặt phẳng cắt song song với mặt phẳng hình chiếu đứng hoặc cạnh, biểu diễn các bộ phận và kích thước ngôi nhà theo CHIỀU CAO.",
+      "calc": false
     },
     {
       "id": 14,
@@ -181,7 +194,8 @@
         "4"
       ],
       "c": 1,
-      "explain": "Chiều dài A0 = 1189 mm, chiều rộng A1 = 594 mm → 1189 : 594 ≈ 2 lần."
+      "explain": "Chiều dài A0 = 1189 mm, chiều rộng A1 = 594 mm → 1189 : 594 ≈ 2 lần.",
+      "calc": false
     },
     {
       "id": 15,
@@ -194,7 +208,8 @@
         "Nét gạch dài chấm mảnh"
       ],
       "c": 0,
-      "explain": "Chiều rộng nét liền đậm (thường 0,5 mm) được chọn trước; các nét mảnh lấy bằng khoảng một nửa (0,25 mm)."
+      "explain": "Chiều rộng nét liền đậm (thường 0,5 mm) được chọn trước; các nét mảnh lấy bằng khoảng một nửa (0,25 mm).",
+      "calc": false
     },
     {
       "id": 16,
@@ -207,7 +222,8 @@
         "Đầu đường gióng kích thước có mũi tên"
       ],
       "c": 1,
-      "explain": "Đường gióng vẽ bằng nét liền mảnh, vuông góc với đường kích thước và vượt quá đường kích thước khoảng 2–4 mm. Mũi tên nằm ở đầu đường kích thước, không phải đường gióng."
+      "explain": "Đường gióng vẽ bằng nét liền mảnh, vuông góc với đường kích thước và vượt quá đường kích thước khoảng 2–4 mm. Mũi tên nằm ở đầu đường kích thước, không phải đường gióng.",
+      "calc": false
     },
     {
       "id": 17,
@@ -227,7 +243,8 @@
         true,
         false
       ],
-      "explain": "Ghi kích thước đường kính: đường kích thước vẽ bằng nét liền mảnh, đi qua tâm, hai mũi tên chạm vào đường tròn, trước chữ số ghi kí hiệu Ø. Nét gạch chấm mảnh là đường tâm; \"vượt quá 2–4 mm\" và \"vuông góc với đường kích thước\" là đặc điểm của đường gióng."
+      "explain": "Ghi kích thước đường kính: đường kích thước vẽ bằng nét liền mảnh, đi qua tâm, hai mũi tên chạm vào đường tròn, trước chữ số ghi kí hiệu Ø. Nét gạch chấm mảnh là đường tâm; \"vượt quá 2–4 mm\" và \"vuông góc với đường kích thước\" là đặc điểm của đường gióng.",
+      "calc": false
     },
     {
       "id": 18,
@@ -249,7 +266,8 @@
         false,
         true
       ],
-      "explain": "Bản vẽ kĩ thuật dùng trong thiết kế, chế tạo, kiểm tra, lắp ráp, sử dụng và sửa chữa sản phẩm. Tính chi phí bảo hành và phân phối sản phẩm là công việc kinh doanh, không cần bản vẽ kĩ thuật."
+      "explain": "Bản vẽ kĩ thuật dùng trong thiết kế, chế tạo, kiểm tra, lắp ráp, sử dụng và sửa chữa sản phẩm. Tính chi phí bảo hành và phân phối sản phẩm là công việc kinh doanh, không cần bản vẽ kĩ thuật.",
+      "calc": false
     },
     {
       "id": 19,
@@ -271,7 +289,8 @@
         true,
         true
       ],
-      "explain": "Chữ số kích thước chỉ trị số thật, ghi song song (cùng chiều) với đường kích thước: ở phía trên với đường kích thước nằm ngang, ở bên trái với đường kích thước thẳng đứng. Không ghi phía dưới hay bên phải."
+      "explain": "Chữ số kích thước chỉ trị số thật, ghi song song (cùng chiều) với đường kích thước: ở phía trên với đường kích thước nằm ngang, ở bên trái với đường kích thước thẳng đứng. Không ghi phía dưới hay bên phải.",
+      "calc": false
     },
     {
       "id": 20,
@@ -284,7 +303,8 @@
         "Hình chiếu của tâm chiếu"
       ],
       "c": 1,
-      "explain": "Hình nhận được trên mặt phẳng khi chiếu vật thể lên mặt phẳng đó gọi là hình chiếu của vật thể."
+      "explain": "Hình nhận được trên mặt phẳng khi chiếu vật thể lên mặt phẳng đó gọi là hình chiếu của vật thể.",
+      "calc": false
     },
     {
       "id": 21,
@@ -306,7 +326,8 @@
         true,
         false
       ],
-      "explain": "Chiếu góc thứ nhất: vật thể nằm giữa người quan sát và mặt phẳng hình chiếu. Hình chiếu đứng: từ trước tới; hình chiếu bằng: từ trên xuống, đặt DƯỚI hình chiếu đứng; hình chiếu cạnh: từ TRÁI sang, đặt bên phải hình chiếu đứng."
+      "explain": "Chiếu góc thứ nhất: vật thể nằm giữa người quan sát và mặt phẳng hình chiếu. Hình chiếu đứng: từ trước tới; hình chiếu bằng: từ trên xuống, đặt DƯỚI hình chiếu đứng; hình chiếu cạnh: từ TRÁI sang, đặt bên phải hình chiếu đứng.",
+      "calc": false
     },
     {
       "id": 22,
@@ -319,7 +340,8 @@
         "Hình vuông"
       ],
       "c": 2,
-      "explain": "Lăng trụ tam giác đều đặt đáy song song với mặt phẳng hình chiếu bằng: hình chiếu đứng và hình chiếu cạnh là hình chữ nhật, hình chiếu bằng là tam giác đều."
+      "explain": "Lăng trụ tam giác đều đặt đáy song song với mặt phẳng hình chiếu bằng: hình chiếu đứng và hình chiếu cạnh là hình chữ nhật, hình chiếu bằng là tam giác đều.",
+      "calc": false
     },
     {
       "id": 23,
@@ -332,7 +354,8 @@
         "Hình chóp"
       ],
       "c": 0,
-      "explain": "Quay hình chữ nhật quanh một cạnh → hình trụ; quay tam giác vuông quanh một cạnh góc vuông → hình nón; quay nửa hình tròn quanh đường kính → hình cầu."
+      "explain": "Quay hình chữ nhật quanh một cạnh → hình trụ; quay tam giác vuông quanh một cạnh góc vuông → hình nón; quay nửa hình tròn quanh đường kính → hình cầu.",
+      "calc": false
     },
     {
       "id": 24,
@@ -345,7 +368,8 @@
         "Khó bị oxy hóa, dẫn nhiệt"
       ],
       "c": 2,
-      "explain": "Kim loại đen (gang, thép) có thành phần chính là sắt nên cứng, chắc, bền nhưng dễ bị oxy hóa (rỉ sét)."
+      "explain": "Kim loại đen (gang, thép) có thành phần chính là sắt nên cứng, chắc, bền nhưng dễ bị oxy hóa (rỉ sét).",
+      "calc": false
     },
     {
       "id": 25,
@@ -358,7 +382,8 @@
         "Nhôm"
       ],
       "c": 2,
-      "explain": "Đồng dẫn điện rất tốt, mềm, dễ kéo sợi nên thường dùng làm lõi dây điện."
+      "explain": "Đồng dẫn điện rất tốt, mềm, dễ kéo sợi nên thường dùng làm lõi dây điện.",
+      "calc": false
     },
     {
       "id": 26,
@@ -371,7 +396,8 @@
         "Làm dây dẫn điện, chi tiết máy như vỏ máy công nghiệp, vật gia dụng như khung cửa, tủ,…"
       ],
       "c": 2,
-      "explain": "Đồng và hợp kim đồng: dây dẫn điện, bạc trượt, vòng đệm, vòi nước, chi tiết tiếp xúc trong đồ điện. Làm chi tiết máy, khóa cửa, đinh vít là ứng dụng của thép; làm vỏ máy, nồi cơm là ứng dụng của nhôm."
+      "explain": "Đồng và hợp kim đồng: dây dẫn điện, bạc trượt, vòng đệm, vòi nước, chi tiết tiếp xúc trong đồ điện. Làm chi tiết máy, khóa cửa, đinh vít là ứng dụng của thép; làm vỏ máy, nồi cơm là ứng dụng của nhôm.",
+      "calc": false
     },
     {
       "id": 27,
@@ -384,7 +410,8 @@
         "Là kim loại màu có tỉ lệ carbon trong vật liệu &gt; 2,14%"
       ],
       "c": 1,
-      "explain": "Gang và thép đều là kim loại đen (hợp kim sắt – carbon): thép có tỉ lệ carbon ≤ 2,14%, gang có tỉ lệ carbon &gt; 2,14%."
+      "explain": "Gang và thép đều là kim loại đen (hợp kim sắt – carbon): thép có tỉ lệ carbon ≤ 2,14%, gang có tỉ lệ carbon &gt; 2,14%.",
+      "calc": false
     },
     {
       "id": 28,
@@ -397,7 +424,8 @@
         "Hợp kim"
       ],
       "c": 2,
-      "explain": "Khung xe máy làm bằng thép (kim loại đen) vì cứng, chắc, chịu lực tốt."
+      "explain": "Khung xe máy làm bằng thép (kim loại đen) vì cứng, chắc, chịu lực tốt.",
+      "calc": false
     },
     {
       "id": 29,
@@ -410,7 +438,8 @@
         "Mềm và giòn"
       ],
       "c": 0,
-      "explain": "Tỉ lệ carbon càng cao thì vật liệu càng cứng và giòn (vì thế gang giòn hơn thép)."
+      "explain": "Tỉ lệ carbon càng cao thì vật liệu càng cứng và giòn (vì thế gang giòn hơn thép).",
+      "calc": false
     },
     {
       "id": 30,
@@ -423,7 +452,8 @@
         "5"
       ],
       "c": 2,
-      "explain": "4 tính chất cơ bản: tính chất cơ học, tính chất vật lí, tính chất hóa học và tính chất công nghệ."
+      "explain": "4 tính chất cơ bản: tính chất cơ học, tính chất vật lí, tính chất hóa học và tính chất công nghệ.",
+      "calc": false
     },
     {
       "id": 31,
@@ -436,7 +466,8 @@
         "Thường có màu trắng sáng, nhẹ, dễ kéo dài, tính dẫn điện dẫn nhiệt tốt, ít bị oxy hóa trong cuộc sống."
       ],
       "c": 1,
-      "explain": "Gang: màu xám, cứng, giòn, không dát mỏng được, chịu mài mòn. Màu trắng sáng, dẻo, dễ gia công, rỉ màu nâu là thép; màu vàng/đỏ, dễ dát mỏng là đồng; trắng sáng, nhẹ là nhôm."
+      "explain": "Gang: màu xám, cứng, giòn, không dát mỏng được, chịu mài mòn. Màu trắng sáng, dẻo, dễ gia công, rỉ màu nâu là thép; màu vàng/đỏ, dễ dát mỏng là đồng; trắng sáng, nhẹ là nhôm.",
+      "calc": false
     },
     {
       "id": 32,
@@ -449,7 +480,8 @@
         "Có tính chống mài mòn"
       ],
       "c": 0,
-      "explain": "Kim loại màu (đồng, nhôm,…) dẫn điện, dẫn nhiệt tốt, ít bị oxy hóa nên khả năng chống ăn mòn CAO chứ không thấp."
+      "explain": "Kim loại màu (đồng, nhôm,…) dẫn điện, dẫn nhiệt tốt, ít bị oxy hóa nên khả năng chống ăn mòn CAO chứ không thấp.",
+      "calc": false
     },
     {
       "id": 33,
@@ -462,7 +494,8 @@
         "Cao su"
       ],
       "c": 3,
-      "explain": "Săm, lốp xe làm bằng cao su vì cao su dẻo, đàn hồi tốt, không thấm nước, không thấm khí."
+      "explain": "Săm, lốp xe làm bằng cao su vì cao su dẻo, đàn hồi tốt, không thấm nước, không thấm khí.",
+      "calc": false
     },
     {
       "id": 34,
@@ -475,7 +508,8 @@
         "Kim loại màu"
       ],
       "c": 0,
-      "explain": "Thép không gỉ (inox) là thép hợp kim có thêm crom, niken nên khó bị rỉ."
+      "explain": "Thép không gỉ (inox) là thép hợp kim có thêm crom, niken nên khó bị rỉ.",
+      "calc": false
     }
   ]
 }

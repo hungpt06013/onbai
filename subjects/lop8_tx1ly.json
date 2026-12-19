@@ -11,7 +11,8 @@
         "260 kg/m³.",
         "270 kg/m³."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 2,
@@ -23,7 +24,8 @@
         "42608 N/m³.",
         "19608 N/m³."
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 3,
@@ -35,7 +37,8 @@
         "Khối lượng riêng của nước bằng 5/4 khối lượng riêng của dầu hỏa.",
         "Khối lượng riêng của dầu hỏa bằng 5/4 khối lượng riêng của dầu hỏa."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 4,
@@ -47,7 +50,8 @@
         "Vì trọng lượng riêng của miếng đồng lớn hơn trọng lượng của miếng nhôm có cùng thể tích.",
         "Vì trọng lượng riêng của đồng lớn hơn trọng lượng riêng của nhôm."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 5,
@@ -59,7 +63,8 @@
         "1440,6 kg/m³.",
         "1300,6 kg/m³."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 6,
@@ -71,7 +76,8 @@
         "390000 kg.",
         "156 kg."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 7,
@@ -83,7 +89,8 @@
         "Chỉ cần dùng một cái lực kế.",
         "Chỉ cần dùng một cái cân."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 8,
@@ -95,7 +102,8 @@
         "50000 N.",
         "45000 N."
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 9,
@@ -107,7 +115,8 @@
         "0,667 m³.",
         "0,778 m⁴."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 10,
@@ -119,7 +128,8 @@
         "1111,1 kg/m³.",
         "1000 kg/m³."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 11,
@@ -131,7 +141,8 @@
         "1.280 cm³.",
         "12.800 cm³."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 12,
@@ -143,7 +154,8 @@
         "D = P.V.",
         "d = P/V."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 13,
@@ -155,7 +167,8 @@
         "2700 kg/m³.",
         "2700 N/m³."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 14,
@@ -167,7 +180,8 @@
         "160 N.",
         "1600 N."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 15,
@@ -179,7 +193,8 @@
         "Anh đúng.",
         "Cả ba bạn cùng sai."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 16,
@@ -191,7 +206,8 @@
         "tăng/giảm 50%.",
         "không đổi."
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 17,
@@ -204,7 +220,8 @@
         "Khối lượng riêng của nước và của dầu bằng nhau.",
         "Chưa đủ yếu tố để xác định."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 18,
@@ -216,7 +233,8 @@
         "m(nhôm) > m(đồng) > m(thủy tinh).",
         "m(nhôm) > m(thủy tinh) > m(đồng)."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 19,
@@ -228,7 +246,8 @@
         "kilogram (kí hiệu: kg).",
         "gram (kí hiệu: g)."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 20,
@@ -240,7 +259,8 @@
         "Cân.",
         "Ca đong."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 21,
@@ -252,7 +272,8 @@
         "997 kg/m³.",
         "995 kg/m³."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 22,
@@ -264,7 +285,8 @@
         "khối lượng của cả chai nước.",
         "khối lượng của nước trong chai."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 23,
@@ -276,7 +298,8 @@
         "2,808 m³.",
         "280,8 m³."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 24,
@@ -288,7 +311,8 @@
         "d = 10/D.",
         "D + d = 10."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 25,
@@ -300,7 +324,8 @@
         "100 kg/m³ = 10 g/mL.",
         "1 kg/m³ = 0,01 g/mL."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 26,
@@ -312,7 +337,8 @@
         "0,6 g/cm³.",
         "2,88 g/cm³."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 27,
@@ -324,7 +350,8 @@
         "400 N.",
         "500 N."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 28,
@@ -336,7 +363,8 @@
         "D = 4 g/L.",
         "D = 4 000 g/L."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 29,
@@ -348,7 +376,8 @@
         "khối lượng riêng của dầu lớn hơn khối lượng riêng của nước.",
         "thể tích của dầu nhỏ hơn thể tích của nước."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 30,
@@ -360,7 +389,8 @@
         "Cần dùng một cái cân và bình chia độ.",
         "Chỉ cần dùng một bình chia độ."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 31,
@@ -372,7 +402,8 @@
         "Trọng lượng riêng của vật càng tăng.",
         "Khối lượng riêng của vật càng giảm."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 32,
@@ -384,7 +415,8 @@
         "chì.",
         "đá."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 33,
@@ -396,7 +428,8 @@
         "1,38.",
         "3,2."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 34,
@@ -408,7 +441,8 @@
         "12643 N/m³.",
         "1264 N/m³."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 35,
@@ -420,7 +454,8 @@
         "Hiện tượng sai; Lời giải thích đúng.",
         "Hiện tượng sai; Lời giải thích sai."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 36,
@@ -432,7 +467,8 @@
         "1,6N.",
         "61N."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 37,
@@ -444,7 +480,8 @@
         "khối lượng của dầu hỏa bằng 5/4 thể tích của dầu hỏa.",
         "khối lượng riêng của nước bằng 5/4 khối lượng riêng của dầu hỏa."
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 38,
@@ -456,7 +493,8 @@
         "275 kg.",
         "2750 kg."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 39,
@@ -468,7 +506,8 @@
         "1 m³ sắt có khối lượng là 7800 kg.",
         "1 m³ sắt có trọng lượng là 7800 kg."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 40,
@@ -480,7 +519,8 @@
         "(1) khối lượng riêng; (2) thể tích; (3) khối lượng cho thể tích.",
         "(1) thể tích; (2) khối lượng; (3) thể tích cho khối lượng."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 41,
@@ -492,7 +532,8 @@
         "0,54 kg.",
         "0,054 kg."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 42,
@@ -504,7 +545,8 @@
         "226 kg.",
         "2260 kg."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 43,
@@ -516,7 +558,8 @@
         "kg/m³.",
         "N/cm³."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 44,
@@ -528,7 +571,8 @@
         "N/cm³.",
         "kg/m³."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 45,
@@ -540,7 +584,8 @@
         "20 °C.",
         "4 °C."
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 46,
@@ -552,7 +597,8 @@
         "Khả năng dẫn điện của chất đó",
         "Khối lượng của một đơn vị thể tích chất đó"
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 47,
@@ -564,7 +610,8 @@
         "Nước nặng hơn sắt",
         "Sắt có diện tích tiếp xúc lớn hơn nước"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 48,
@@ -576,7 +623,8 @@
         "Đo trọng lượng viên đá bằng cân lò xo",
         "Tính diện tích bề mặt của viên đá"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 49,
@@ -588,7 +636,8 @@
         "1,08 g/mL",
         "0,82 g/mL"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 50,
@@ -600,7 +649,8 @@
         "Bè gỗ được buộc cố định vào bờ nên không chìm.",
         "Diện tích bè gỗ lớn nên làm tăng lực hấp dẫn của nước."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     }
   ]
 }

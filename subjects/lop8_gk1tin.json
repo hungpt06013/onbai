@@ -11,7 +11,8 @@
         "máy tính / chiếc bàn tính hiển thị số",
         "máy tính / chiếc máy tính cơ khí"
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 2,
@@ -24,7 +25,8 @@
         "máy tính điện - cơ",
         "Đáp án khác"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 3,
@@ -36,7 +38,8 @@
         "Có thiết kế giống với máy tính ngày nay.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 4,
@@ -48,7 +51,8 @@
         "có những ứng dụng ngoài tính toán thuần túy",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 5,
@@ -61,7 +65,8 @@
         "Máy tính điện tử",
         "Đáp án khác."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 6,
@@ -73,7 +78,8 @@
         "5",
         "7"
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 7,
@@ -85,7 +91,8 @@
         "Vi xử lí, vi xử lí mật độ tích hợp siêu cao",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 8,
@@ -97,7 +104,8 @@
         "Thông minh hơn và giá thành hợp lí hơn.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 9,
@@ -109,7 +117,8 @@
         "Cách mạng công nghiệp 4.0 và kinh tế tri thức",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 10,
@@ -121,7 +130,8 @@
         "Máy tính được chế tạo bằng các vật liệu có giá thành cao hơn.",
         "Kiến trúc máy tính ngày càng được tối ưu, giúp tiêu thụ ít điện năng và đạt hiệu suất cao hơn."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 11,
@@ -133,7 +143,8 @@
         "Càng về sau, các máy tính càng nhỏ, nhẹ, tiêu thụ ít điện năng, tốc độ, độ tin cậy cao hơn, dung lượng bộ nhớ lớn hơn, thông minh hơn và giá thành hợp lí hơn.",
         "Kiến trúc máy tính ngày càng được tối ưu, giúp tiêu thụ ít điện năng và đạt hiệu suất cao hơn."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 12,
@@ -145,7 +156,8 @@
         "1945 – 1955.",
         "1955 – 1965."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 13,
@@ -157,7 +169,8 @@
         "1945 – 1955.",
         "1955 – 1965."
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 14,
@@ -169,7 +182,8 @@
         "1945 – 1955.",
         "1955 – 1965."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 15,
@@ -181,7 +195,8 @@
         "1974 – 1989.",
         "1955 – 1965."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 16,
@@ -193,7 +208,8 @@
         "1974 – 1989.",
         "1955 – 1965."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 17,
@@ -205,7 +221,8 @@
         "3, 7.",
         "5, 6."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 18,
@@ -253,7 +270,8 @@
         "1-b; 2-a; 3-c; 4-d; 5-h; 6-g; 7-e",
         "1-b; 2-a; 3-d; 4-c; 5-h; 6-e; 7-g"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 19,
@@ -265,7 +283,8 @@
         "Thông tin được thu thập, lưu trữ, xử lí, truyền, trao đổi.",
         "Thông tin được thu thập, lưu trữ, xử lí, truyền, trao đổi thông qua các thiết bị, phương tiện công nghệ kĩ thuật số."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 20,
@@ -277,7 +296,8 @@
         "Thông tin được thu thập, lưu trữ, xử lí, truyền, trao đổi.",
         "Thông tin được thu thập, lưu trữ, xử lí, truyền, trao đổi thông qua các thiết bị, phương tiện công nghệ kĩ thuật số."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 21,
@@ -289,7 +309,8 @@
         "Có nguồn thông tin đáng tin cậy nhưng cũng có nguồn thông tin không thực sự đáng tin cậy.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 22,
@@ -301,7 +322,8 @@
         "được bảo hộ quyền tác giả và có độ tin cậy khác nhau.",
         "được bảo hộ quyền tác giả và rất đáng tin cậy."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 23,
@@ -313,7 +335,8 @@
         "Cả hai đặc điểm: dễ nhân bản, lan truyền nhưng khó xóa bỏ hoàn toàn và có thể được truy cập từ xa nếu được cho phép.",
         "Đáp án khác."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 24,
@@ -325,7 +348,8 @@
         "Có công cụ hỗ trợ tìm kiếm, xử lí, chuyển đổi hiệu quả.",
         "Có thể truy cập từ xa."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 25,
@@ -337,7 +361,8 @@
         "trích dẫn nguồn thông tin trong bài viết.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 26,
@@ -349,7 +374,8 @@
         "Giải quyết được các vấn đề được đặt ra",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 27,
@@ -361,7 +387,8 @@
         "độ tin cậy.",
         "Tất cả các ý còn lại."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 28,
@@ -373,7 +400,8 @@
         "Thông tin thiếu kiểm chứng dẫn em đến quyết định sai lầm.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 29,
@@ -385,7 +413,8 @@
         "Cả hai ý về thẩm quyền, uy tín của người cung cấp và về kết luận không có chứng cứ.",
         "Cả hai ý về thẩm quyền, uy tín của người cung cấp và về kết luận không có chứng cứ đều sai."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 30,
@@ -395,7 +424,8 @@
         "Internet.",
         "Thông báo chính thức của Sở Giáo dục và Đào tạo địa phương."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 31,
@@ -407,7 +437,8 @@
         "Từ dữ liệu được thu thập và quản trị bởi các tổ chức đó.",
         "Từ các trang mạng xã hội giải trí cá nhân."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 32,
@@ -419,7 +450,8 @@
         "Hướng dẫn của một người giỏi Tin học.",
         "Câu trả lời trên một số diễn đàn về chụp ảnh."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 33,
@@ -431,7 +463,8 @@
         "Nguồn tin từ Liên đoàn bóng đá châu Phi.",
         "Nguồn tin từ diễn đàn bóng đá Việt Nam."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 34,
@@ -443,7 +476,8 @@
         "Vì nó quyết định thông tin có còn ý nghĩa không hay đã trở nên lỗi thời.",
         "Đáp án khác."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 35,
@@ -455,7 +489,8 @@
         "Bài viết hướng dẫn phòng tránh dịch bệnh trên trang web của cơ quan y tế.",
         "Bài viết trên tài khoản mạng xã hội của một nhà báo có uy tín và có trích dẫn nguồn thông tin từ trang web của Chính phủ."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 36,
@@ -467,7 +502,8 @@
         "vi phạm / vi phạm đạo đức / xã hội.",
         "vi phạm / xã hội / vi phạm đạo đức."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 37,
@@ -479,7 +515,8 @@
         "Ghi âm trái phép các cuộc nói chuyện.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 38,
@@ -491,7 +528,8 @@
         "Tặng đĩa nhạc có bản quyền em đã mua cho người khác.",
         "Tải một bài trình chiếu của người khác từ Internet và sử dụng như là của mình tạo ra."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 39,
@@ -503,7 +541,8 @@
         "Hầu hết thông tin trên Internet là có bản quyền.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 40,
@@ -515,7 +554,8 @@
         "Cả việc mua sản phẩm có dấu bản quyền và việc vi phạm quyền của tác giả đối với tác phẩm.",
         "Đáp án khác."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 41,
@@ -527,7 +567,8 @@
         "Bài đăng trên mạng xã hội, diễn đàn.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 42,
@@ -539,7 +580,8 @@
         "Làm cho xã hội và mỗi người trở nên tốt đẹp hơn, biết ứng xử lễ phép, lịch sự, tôn trọng danh dự của mình và người khác.",
         "Tất cả các ý còn lại."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 43,
@@ -551,7 +593,8 @@
         "Lén thu âm cuộc trao đổi trực tiếp hoặc qua điện thoại.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 44,
@@ -563,7 +606,8 @@
         "Cả việc tạo nhóm Zalo trao đổi đáp án và việc chuyển sang chế độ im lặng.",
         "Đăng tải và chia sẻ các thông tin chưa được kiểm chứng lên mạng xã hội."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 45,
@@ -575,7 +619,8 @@
         "Tham gia cá cược bóng đá qua Internet.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 46,
@@ -587,7 +632,8 @@
         "Cả hành vi của Bình và hành vi của Lan.",
         "Nam mua một phần mềm có bản quyền và cài đặt lên máy tính cá nhân của mình để học tập."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 47,
@@ -599,7 +645,8 @@
         "Đồng ý một phần.",
         "Chỉ đồng ý khi sử dụng tai nghe hoặc thiết bị rảnh tay."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 48,
@@ -611,7 +658,8 @@
         "Chúng ta có thể tùy ý sử dụng bất kì hình ảnh, âm thanh nào để làm màn hình nền, nhạc chờ, nhạc chuông cho điện thoại của bản thân.",
         "Nên nói xin phép, xin lỗi khi phải dừng trao đổi với bạn để nghe điện thoại."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 49,
@@ -623,7 +671,8 @@
         "Cả hành vi của Vân (chụp bài văn gửi cho Long) và của Long (gõ lại, coi là bài văn của mình).",
         "Vân mua cuốn sách các bài văn hay trong hiệu sách."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 50,
@@ -635,7 +684,8 @@
         "Sáng tác một bài thơ về lớp và gửi các bạn cùng đọc.",
         "Tạo một trang cá nhân để chia sẻ những kinh nghiệm học tập của mình."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 51,
@@ -647,7 +697,8 @@
         "Charles Babbage",
         "Alan Turing"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 52,
@@ -659,7 +710,8 @@
         "In ra dưới dạng chữ số trên băng giấy",
         "Đáp án khác"
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 53,
@@ -671,7 +723,8 @@
         "Có khả năng tự động nhận diện và điều khiển bằng giọng nói",
         "Được tích hợp sẵn pin lithium dung lượng lớn bên trong máy"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 54,
@@ -683,7 +736,8 @@
         "Nguyên lý Archimedes",
         "Đáp án khác"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 55,
@@ -695,7 +749,8 @@
         "Thông tin số chiếm tỉ lệ rất lớn",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 56,
@@ -707,7 +762,8 @@
         "Từ rất nhỏ cho đến nhỏ và rất lớn",
         "Tất cả các ý còn lại."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 57,
@@ -719,7 +775,8 @@
         "Chỉ tin tưởng vào các thông tin có đính kèm nhiều hình ảnh hoạt hình sặc sỡ",
         "Cần kiểm tra nguồn tin, tính xác thực và không tùy tiện tin vào các nguồn tin chưa kiểm duyệt"
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 58,
@@ -731,7 +788,8 @@
         "Mạch tích hợp (IC)",
         "Tích hợp quy mô rất lớn, gồm hàng trăm nghìn thành phần trên một chip silicon duy nhất"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 59,
@@ -743,7 +801,8 @@
         "Các trang web lớn",
         "Tất cả các ý còn lại đều sai."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 60,
@@ -755,7 +814,8 @@
         "IBM PC",
         "Macintosh"
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 61,
@@ -767,7 +827,8 @@
         "Từ không tiêu thụ điện năng đến tiêu thụ nhiều điện và đến tiêu thụ ít điện năng",
         "Tất cả các ý còn lại đều sai."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 62,
@@ -779,7 +840,8 @@
         "Ý kiến mang tính cá nhân",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 63,
@@ -791,7 +853,8 @@
         "Nhiều văn bản, hình ảnh, video trên Internet, mạng xã hội được luật bản quyền bảo vệ và người dùng phải xin phép khi sử dụng",
         "Internet là kho dữ liệu số khổng lồ và thường xuyên được cập nhật"
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 64,
@@ -803,7 +866,8 @@
         "Ngày càng tụt hậu",
         "Tất cả các ý còn lại đều sai."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 65,
@@ -815,7 +879,8 @@
         "Nguồn thông tin được công bố từ các cơ quan chính phủ",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 66,
@@ -827,7 +892,8 @@
         "Cả hai lí do: sự phát triển nhanh chóng của các thiết bị số và các chương trình số hóa thông tin của các quốc gia.",
         "Không phải do sự phát triển của các thiết bị số, cũng không phải do các chương trình số hóa thông tin."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 67,
@@ -839,7 +905,8 @@
         "Thể hiện dưới nhiều hình dạng như chữ và số, hình ảnh, âm thanh, video",
         "Các công cụ công nghệ thông tin và truyền thông giúp thu thập, lưu trữ, xử lí và truyền dữ liệu số rất tiện lợi với tốc độ nhanh"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 68,
@@ -851,7 +918,8 @@
         "Ống chân không hoặc van nhiệt điện; đầu vào dùng thẻ đục lỗ và băng giấy; kết quả được in ra giấy.",
         "Mạch tích hợp (IC)"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 69,
@@ -863,7 +931,8 @@
         "Thư mục gốc (Root Folder)",
         "Bộ nhớ RAM (Random Access Memory)"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 70,
@@ -875,7 +944,8 @@
         "Có thể được nhân bản, chia sẻ dễ dàng, nhanh chóng mà không làm giảm chất lượng gốc",
         "Chỉ có thể xem được vào ban ngày và tự động khóa lại vào ban đêm"
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 71,
@@ -887,7 +957,8 @@
         "Phát trực tiếp hoặc chia sẻ các vụ bạo lực học đường. Đưa lên mạng thông tin cá nhân của người khác khi không được cho phép",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 72,
@@ -899,7 +970,8 @@
         "Hàng triệu MB",
         "Đáp án khác"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 73,
@@ -911,7 +983,8 @@
         "Chạy nhanh và đáng tin cậy",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 74,
@@ -923,7 +996,8 @@
         "Bút cảm ứng",
         "Thư giấy"
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 75,
@@ -935,7 +1009,8 @@
         "Tra cứu thông tin pháp luật",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 76,
@@ -947,7 +1022,8 @@
         "Con người sử dụng các cách tính thủ công",
         "Các công cụ giao tiếp người - máy tính ngày càng phát triển với các công nghệ mới, hiện đại, tiện dụng cho người dùng"
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 77,
@@ -959,7 +1035,8 @@
         "Được trải nghiệm nhiều tính năng khác nhau: nghe, gọi, chơi trò chơi, xem video...",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 78,
@@ -972,7 +1049,8 @@
         "2"
       ],
       "c": 1,
-      "explain": "Ý 2, 3, 4 đúng"
+      "explain": "Ý 2, 3, 4 đúng",
+      "calc": true
     },
     {
       "id": 79,
@@ -984,7 +1062,8 @@
         "Phép cộng và phép nhân",
         "Tất cả các ý còn lại."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 80,
@@ -996,7 +1075,8 @@
         "Khi hoạt động tỏa ra nhiều nhiệt lượng và không đảm bảo kết quả luôn đáng tin cậy",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 81,
@@ -1008,7 +1088,8 @@
         "Thế hệ máy tính thứ nhất",
         "Thế hệ máy tính thứ ba"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 82,
@@ -1020,7 +1101,8 @@
         "Đáp án khác",
         "Đáng tin cậy"
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 83,
@@ -1032,7 +1114,8 @@
         ".log",
         ".docx"
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 84,
@@ -1044,7 +1127,8 @@
         "Cố tình thu âm, quay phim, chụp ảnh người khác khi chưa có sự đồng ý của họ",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 85,
@@ -1056,7 +1140,8 @@
         "Kinh doanh.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 86,
@@ -1068,7 +1153,8 @@
         "Thông tin số là hình thức thông tin mang lại cho con người",
         "Thông tin số là nội dung đem lại cho con người"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 87,
@@ -1080,7 +1166,8 @@
         "Kích thước nhỏ, tiện lợi",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 88,
@@ -1092,7 +1179,8 @@
         "Sinh hoạt và giải trí",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 89,
@@ -1104,7 +1192,8 @@
         "Không vi phạm pháp luật",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 90,
@@ -1116,7 +1205,8 @@
         "Tích hợp quy mô rất lớn, gồm hàng trăm nghìn thành phần trên một chip silicon duy nhất",
         "Bóng bán dẫn và lõi từ (magnetic core)"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 91,
@@ -1128,7 +1218,8 @@
         "Khi tìm kiếm thông tin trên Internet cần biết ta sẽ nhận được rất nhiều tài liệu liên quan.",
         "Thông tin trên mạng xã hội có độ tin cậy thấp"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 92,
@@ -1140,7 +1231,8 @@
         ".png",
         ".mp4"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 93,
@@ -1152,7 +1244,8 @@
         "Ra lệnh cho máy tính bằng giọng nói",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 94,
@@ -1164,7 +1257,8 @@
         "Trêu đùa bằng cách lấy một ảnh của bạn, cắt ghép với những ảnh khác để gây cười rồi gửi cho một số bạn",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 95,
@@ -1176,7 +1270,8 @@
         "Cả hai việc: xác định tài liệu cung cấp thông tin đáng tin cậy và thông tin chính xác.",
         "Không phải việc xác định tài liệu đáng tin cậy, cũng không phải việc xác định tài liệu chính xác."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 96,
@@ -1188,7 +1283,8 @@
         "Thông tin số có độ tin cậy giống nhau",
         "Thông tin số rất đa dạng"
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 97,
@@ -1200,7 +1296,8 @@
         "Video",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 98,
@@ -1212,7 +1309,8 @@
         "Hình ảnh, âm thanh, video",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 99,
@@ -1224,7 +1322,8 @@
         "Internet là kho dữ liệu số khổng lồ và thường xuyên được cập nhật",
         "Nhiều văn bản, hình ảnh, video trên Internet, mạng xã hội được luật bản quyền bảo vệ và người dùng phải xin phép khi sử dụng"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 100,
@@ -1236,7 +1335,8 @@
         "Tiêu thụ từ nhiều đến ít năng lượng",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 101,
@@ -1248,7 +1348,8 @@
         "Các công cụ công nghệ thông tin và truyền thông giúp thu thập, lưu trữ, xử lí và truyền dữ liệu số rất tiện lợi với tốc độ nhanh",
         "Nhiều văn bản, hình ảnh, video trên Internet, mạng xã hội được luật bản quyền bảo vệ và người dùng phải xin phép khi sử dụng"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 102,
@@ -1260,7 +1361,8 @@
         "Thể hiện dưới nhiều hình dạng như chữ và số, hình ảnh, âm thanh, video",
         "Các công cụ công nghệ thông tin và truyền thông giúp thu thập, lưu trữ, xử lí và truyền dữ liệu số rất tiện lợi với tốc độ nhanh"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 103,
@@ -1272,7 +1374,8 @@
         "ENIAC",
         "Pascaline"
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 104,
@@ -1284,7 +1387,8 @@
         "Thế hệ máy tính thứ nhất",
         "Thế hệ máy tính thứ hai"
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 105,
@@ -1296,7 +1400,8 @@
         "Đầu thế kỷ XIX (năm 1833)",
         "Thế kỷ XX sau Chiến tranh thế giới thứ hai"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 106,
@@ -1308,7 +1413,8 @@
         "Năm 1945",
         "Năm 1973"
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 107,
@@ -1320,7 +1426,8 @@
         "Để điều khiển tự động các máy dệt vải công nghiệp",
         "Để kết nối các máy tính trong mạng diện rộng"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 108,
@@ -1332,7 +1439,8 @@
         "Máy tính đa năng (Analytical Engine)",
         "Máy tính cá nhân Bull Micral"
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 109,
@@ -1344,7 +1452,8 @@
         "John von Neumann",
         "Trương Trọng Thi"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 110,
@@ -1356,7 +1465,8 @@
         "Năm 1945",
         "Năm 1975"
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 111,
@@ -1368,7 +1478,8 @@
         "4 thành phần (Bộ xử lý trung tâm CPU, Bộ nhớ, Thiết bị vào, Thiết bị ra)",
         "5 thành phần (Bộ vi xử lý, Đèn điện tử, Thước logic, Bàn tính, Chuột)"
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 112,
@@ -1380,7 +1491,8 @@
         "Chuyển đổi dữ liệu từ dạng hình ảnh sang âm thanh",
         "Tạo ra mạng internet kết nối toàn cầu"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 113,
@@ -1392,7 +1504,8 @@
         "Thể hiện cách tiếp cận \"tự động hóa việc tính toán\" và có cấu trúc gồm bộ nhớ, bộ xử lý, vào/ra",
         "Thực hiện việc tính toán hoàn toàn bằng các linh kiện bóng bán dẫn"
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 114,
@@ -1404,7 +1517,8 @@
         "Đèn điện tử chân không",
         "Mạch tích hợp cỡ siêu lớn (ULSI)"
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 115,
@@ -1416,7 +1530,8 @@
         "Việc tăng kích thước các bóng bán dẫn để thu nhiều năng lượng",
         "Việc không sử dụng bộ nhớ trong cấu trúc máy tính"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 116,
@@ -1428,7 +1543,8 @@
         "Thế hệ thứ ba",
         "Thế hệ thứ tư"
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 117,
@@ -1440,7 +1556,8 @@
         "Thế hệ thứ ba",
         "Thế hệ thứ tư"
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 118,
@@ -1452,7 +1569,8 @@
         "Apple II",
         "IBM System/360"
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 119,
@@ -1464,7 +1582,8 @@
         "Giúp máy tính hoạt động không cần sử dụng nguồn điện",
         "Giúp loại bỏ hoàn toàn các thiết bị vào ra như bàn phím và màn hình"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 120,
@@ -1476,7 +1595,8 @@
         "Là thông tin được truyền miệng trực tiếp giữa hai người",
         "Là các tài liệu in ấn cổ điển không thể sao chép"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 121,
@@ -1488,7 +1608,8 @@
         "Hồ sơ lưu trữ bằng thẻ giấy",
         "Sách báo in truyền thống"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 122,
@@ -1500,7 +1621,8 @@
         "Hoàn toàn không có tính bản quyền và ai cũng có thể tự do mạo danh tác giả",
         "Có độ tin cậy rất khác nhau và có công cụ tìm kiếm, xử lý hiệu quả"
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 123,
@@ -1512,7 +1634,8 @@
         "Tự động biến mất sau 24 giờ mà không thể lưu lại",
         "Không ai có thể chia sẻ cho người khác"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 124,
@@ -1524,7 +1647,8 @@
         "Màu sắc giao diện của trang web chứa thông tin",
         "Tốc độ đường truyền mạng tại thời điểm xem"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 125,
@@ -1536,7 +1660,8 @@
         "Thước gỗ kẻ bảng",
         "Điện thoại thông minh"
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 126,
@@ -1548,7 +1673,8 @@
         "Chép lại bài viết của người khác và ghi tên mình làm tác giả",
         "Tự ý đăng tải hình ảnh riêng tư của người khác khi chưa được cho phép"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 127,
@@ -1560,7 +1686,8 @@
         "Vì các tệp ảnh số có kích thước quá lớn không thể di chuyển",
         "Vì đường truyền internet không cho phép can thiệp dữ liệu cũ"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 128,
@@ -1572,7 +1699,8 @@
         "Tin đồn truyền tay trên nhóm chat không rõ nguồn gốc",
         "Bình luận cá nhân bên dưới một video quảng cáo"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 129,
@@ -1584,7 +1712,8 @@
         "Sao chép nguyên văn cuốn sách điện tử rồi mang đi bán lấy tiền",
         "Lấy video của người khác và nhận là do mình tự quay"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 130,
@@ -1596,7 +1725,8 @@
         "Vì mọi thông tin trên Internet đều hoàn toàn sai sự thật",
         "Vì máy tính bắt buộc người dùng phải tìm kiếm trước khi mở tệp"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 131,
@@ -1608,7 +1738,8 @@
         "Giúp máy tính hoạt động bền bỉ hơn",
         "Hoàn toàn không ảnh hưởng gì đến ai"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 132,
@@ -1620,7 +1751,8 @@
         "Lời bình luận trong một trò chơi điện tử trực tuyến",
         "Một trang blog cá nhân chuyên về ẩm thực"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 133,
@@ -1632,7 +1764,8 @@
         "Gửi thông tin tài khoản cá nhân cho người lạ trên mạng",
         "Đăng tải toàn bộ giấy tờ cá nhân lên hội nhóm công khai"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 134,
@@ -1644,7 +1777,8 @@
         "Xóa hết các dấu câu trong đoạn văn",
         "Khẳng định toàn bộ ý tưởng là do mình tự nghĩ ra"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 135,
@@ -1656,7 +1790,8 @@
         "Phần mềm soạn thảo văn bản Word",
         "Phần mềm máy tính bỏ túi Calculator"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 136,
@@ -1668,7 +1803,8 @@
         "Là mật khẩu dùng để đăng nhập vào máy tính",
         "Là địa chỉ hòm thư điện tử của người dùng"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 137,
@@ -1680,7 +1816,8 @@
         "Đặt từ khóa trong cặp dấu ngoặc vuông [...]",
         "Gõ thêm nhiều dấu phẩy giữa các từ"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 138,
@@ -1692,7 +1829,8 @@
         "Trang tin đồn giải trí không kiểm duyệt",
         "Các đoạn quảng cáo thương mại tự bật lên trên mạng"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 139,
@@ -1704,7 +1842,8 @@
         "Số lượt yêu thích (Like) và lượt chia sẻ trên mạng xã hội",
         "Tính phù hợp với mục tiêu giải quyết vấn đề"
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 140,
@@ -1716,7 +1855,8 @@
         "Bắt buộc máy tính phải khóa tệp tin",
         "Giúp trang chiếu tự động đổi màu"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 141,
@@ -1728,7 +1868,8 @@
         "Không trả về bất kỳ kết quả nào",
         "Chỉ các tệp hình ảnh về năng lượng"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 142,
@@ -1740,7 +1881,8 @@
         "Máy tìm kiếm sẽ tự động dịch cụm từ sang tiếng Anh",
         "Số lượng trang web trả về sẽ nhiều hơn gấp 10 lần"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 143,
@@ -1752,7 +1894,8 @@
         "Vì blog cá nhân chỉ chứa dữ liệu âm thanh",
         "Vì máy tính sẽ bị hỏng nếu mở blog cá nhân"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 144,
@@ -1764,7 +1907,8 @@
         "Xóa bỏ toàn bộ văn bản và chỉ để lại các trang trắng",
         "Thay đổi phông chữ thành chữ không đọc được"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 145,
@@ -1776,7 +1920,8 @@
         "Tính tiền phí internet khi tải trang web về",
         "Xem trang web đó có nhiều màu sắc hay không"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 146,
@@ -1788,7 +1933,8 @@
         "Khóa tệp tin bằng mật khẩu bí mật không cho ai mở",
         "Xóa hết tên các thành viên trong nhóm trước khi gửi"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 147,
@@ -1800,7 +1946,8 @@
         "điện năng",
         "các loại năng lượng trên thế giới"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 148,
@@ -1812,7 +1959,8 @@
         "Chọn đại con số lớn hơn để bài viết thêm ấn tượng",
         "Bỏ luôn không làm bài thuyết trình nữa"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 149,
@@ -1824,7 +1972,8 @@
         "Đạt chuẩn thiết kế slide chuyên nghiệp",
         "Giúp người xem đọc chữ nhanh hơn"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 150,
@@ -1841,7 +1990,8 @@
         false,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 151,
@@ -1858,7 +2008,8 @@
         true,
         false,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 152,
@@ -1875,7 +2026,8 @@
         false,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 153,
@@ -1892,7 +2044,8 @@
         false,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 154,
@@ -1910,7 +2063,8 @@
         false,
         true
       ],
-      "explain": "VLSI (mạch tích hợp cỡ rất lớn) là của thế hệ thứ tư, còn ULSI (mạch tích hợp cỡ siêu lớn) mới là của thế hệ thứ năm."
+      "explain": "VLSI (mạch tích hợp cỡ rất lớn) là của thế hệ thứ tư, còn ULSI (mạch tích hợp cỡ siêu lớn) mới là của thế hệ thứ năm.",
+      "calc": false
     },
     {
       "id": 155,
@@ -1927,7 +2081,8 @@
         false,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 156,
@@ -1944,7 +2099,8 @@
         true,
         false,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 157,
@@ -1961,7 +2117,8 @@
         false,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 158,
@@ -1978,7 +2135,8 @@
         false,
         true,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 159,
@@ -1995,7 +2153,8 @@
         false,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 160,
@@ -2012,7 +2171,8 @@
         false,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 161,
@@ -2029,7 +2189,8 @@
         true,
         false,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 162,
@@ -2046,7 +2207,8 @@
         false,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 163,
@@ -2063,7 +2225,8 @@
         false,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 164,
@@ -2080,7 +2243,8 @@
         false,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 165,
@@ -2097,7 +2261,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 166,
@@ -2114,7 +2279,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 167,
@@ -2131,7 +2297,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 168,
@@ -2148,7 +2315,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 169,
@@ -2165,7 +2333,8 @@
         false,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 170,
@@ -2182,7 +2351,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 171,
@@ -2199,7 +2369,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 172,
@@ -2216,7 +2387,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 173,
@@ -2233,7 +2405,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 174,
@@ -2250,7 +2423,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 175,
@@ -2267,7 +2441,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 176,
@@ -2284,7 +2459,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 177,
@@ -2301,7 +2477,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 178,
@@ -2318,7 +2495,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 179,
@@ -2335,7 +2513,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 180,
@@ -2352,7 +2531,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 181,
@@ -2369,7 +2549,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 182,
@@ -2386,7 +2567,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 183,
@@ -2403,7 +2585,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 184,
@@ -2420,7 +2603,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 185,
@@ -2437,7 +2621,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     }
   ]
 }

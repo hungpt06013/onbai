@@ -11,7 +11,8 @@
         "cả hiện tượng vật lí và hoá học.",
         "không có hiện tượng gì."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 2,
@@ -23,7 +24,8 @@
         "Nạn cháy rừng tạo khói đen dày đặc gây ô nhiễm môi trường.",
         "Khi mưa giông thường có sấm sét."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 3,
@@ -35,7 +37,8 @@
         "Thịt bị cháy khi nướng.",
         "Pháo hoa có nhiều màu sắc sặc sỡ."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 4,
@@ -47,7 +50,8 @@
         "Sữa chua lên men.",
         "Nước hóa rắn ở 0°C."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 5,
@@ -59,7 +63,8 @@
         "Sắt (iron) nóng chảy.",
         "Sắt (iron) bị gỉ."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 6,
@@ -71,7 +76,8 @@
         "Cồn bay hơi khi mở nắp.",
         "Mở lọ nước hoa thấy mùi thơm."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 7,
@@ -83,7 +89,8 @@
         "Đun nước, nước sôi bốc hơi.",
         "Đốt cháy than để nấu nướng."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 8,
@@ -95,7 +102,8 @@
         "Đun nóng đường, đường chảy rồi chuyển màu đen, có mùi hắc.",
         "Trời nắng, nước bốc hơi hình thành mây."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 9,
@@ -107,7 +115,8 @@
         "hiện tượng chất bị phân hủy.",
         "hiện tượng biến đổi chất, có thể tạo ra chất mới hoặc không."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 10,
@@ -119,7 +128,8 @@
         "sự thay đổi về trạng thái của chất.",
         "sự thay đổi về hình dạng của chất."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 11,
@@ -131,7 +141,8 @@
         "biến đổi về hình dạng.",
         "khối lượng thay đổi."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 12,
@@ -143,7 +154,8 @@
         "Chỉ có a.",
         "a và b."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 13,
@@ -155,7 +167,8 @@
         "Thủy tinh nóng chảy được thổi thành bình cầu.",
         "Đốt cháy mẩu giấy."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 14,
@@ -167,7 +180,8 @@
         "Thuỷ tinh nóng chảy được thổi thành bình cầu.",
         "Một lá đồng bị nung nóng, trên mặt đồng phủ một lớp màu đen."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 15,
@@ -179,7 +193,8 @@
         "cầu vồng xuất hiện sau mưa.",
         "đun sôi nước."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 16,
@@ -191,7 +206,8 @@
         "sữa chua lên men.",
         "nước bốc hơi."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 17,
@@ -203,7 +219,8 @@
         "Mang các hạt chất rắn nghiền được bột màu trắng.",
         "Nung một chất bột màu trắng, màu trắng không đổi nhưng thoát ra một chất khí có thể làm đục nước vôi trong."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 18,
@@ -215,7 +232,8 @@
         "Sắt (iron) cháy trong lưu huỳnh (sulfur) tạo thành muối iron (II) sufide.",
         "Khí hydrogen cháy trong oxygen tạo thành nước."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 19,
@@ -227,7 +245,8 @@
         "(b), (c).",
         "(a), (c), (d), (e)."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 20,
@@ -239,7 +258,8 @@
         "(b), (c), (d).",
         "(a), (d), (e)."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 21,
@@ -251,7 +271,8 @@
         "(c).",
         "Cả (a), (b), (c)."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 22,
@@ -263,7 +284,8 @@
         "Cả hiện tượng vật lý và hóa học.",
         "Không xảy ra hiện tượng gì cả."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 23,
@@ -275,7 +297,8 @@
         "3.",
         "2."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 24,
@@ -287,7 +310,8 @@
         "sự trao đổi của 2 hay nhiều chất ban đầu để tạo chất mới.",
         "là quá trình phân hủy chất ban đầu thành nhiều chất."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 25,
@@ -299,7 +323,8 @@
         "cần phải đun nóng.",
         "cả 3 điều kiện còn lại."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 26,
@@ -311,7 +336,8 @@
         "Có sự thay đổi màu sắc.",
         "Có ít nhất một trong số các dấu hiệu còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 27,
@@ -323,7 +349,8 @@
         "Từ trạng thái lỏng chuyển sang trạng thái hơi.",
         "Từ trạng rắn chuyển sang trạng thái hơi."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 28,
@@ -335,7 +362,8 @@
         "số phân tử trong mỗi chất.",
         "số nguyên tố tạo ra chất."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 29,
@@ -347,7 +375,8 @@
         "có chất mới tạo thành.",
         "có chất không tan trong nước."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 30,
@@ -359,7 +388,8 @@
         "Ý 1 sai, ý 2 đúng.",
         "Cả hai ý đều đúng và ý 1 giải thích cho ý 2."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 31,
@@ -371,7 +401,8 @@
         "Cả phân tử và nguyên tử.",
         "Không phải phân tử, cũng không phải nguyên tử."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 32,
@@ -383,7 +414,8 @@
         "Trong phản ứng hoá học, liên kết trong các phân tử không bị phá vỡ.",
         "Trong phản ứng hoá học các phân tử được bảo toàn."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 33,
@@ -395,7 +427,8 @@
         "Trong phản ứng hoá học, các phân tử bị phân chia.",
         "Trong phản ứng hoá học, các phân tử bị phá vỡ."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 34,
@@ -407,7 +440,8 @@
         "số nguyên tử của mỗi nguyên tố.",
         "số phân tử của mỗi chất."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 35,
@@ -419,7 +453,8 @@
         "Sodium cháy trong không khí tạo thành sodium oxide Na₂O.",
         "Calcium oxide (CaO) để lâu ngày trong không khí bị biến đổi thành calcium carbonate CaCO₃."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 36,
@@ -431,7 +466,8 @@
         "Quả bóng bay bay lên không trung rồi nổ tung.",
         "Bơm khí H₂ vào bóng bay."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 37,
@@ -443,7 +479,8 @@
         "Quả bóng bay trên cao rồi nổ tung.",
         "Khi chiên trứng gà nếu đun quá lửa sẽ có mùi khét."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 38,
@@ -455,7 +492,8 @@
         "a, c, d.",
         "a, b, c, d, e."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 39,
@@ -467,7 +505,8 @@
         "Do để nguội nước.",
         "Do đun sôi nước."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 40,
@@ -479,7 +518,8 @@
         "sắt từ oxide.",
         "sắt và khí oxygen."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 41,
@@ -491,7 +531,8 @@
         "carbon dioxide, nước.",
         "potassium chloride, carbon dioxide, nước."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 42,
@@ -503,7 +544,8 @@
         "Hydrochloric acid + calcium carbonate → calcium chloride + carbon dioxide.",
         "Calcium chloride + nước → acid chloride + calcium carbonate."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 43,
@@ -515,7 +557,8 @@
         "Cồn + khí oxygen → carbon dioxide + hơi nước",
         "Cồn → hơi nước + carbon dioxide"
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 44,
@@ -527,7 +570,8 @@
         "Iron(II) diiron(III) oxide → iron + oxygen.",
         "Iron + iron(II) diiron(III) oxide → oxygen."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 45,
@@ -539,7 +583,8 @@
         "Phosphorus + khí oxygen → diphosphorus pentaoxide",
         "Diphosphorus pentaoxide + khí oxygen → phosphorus"
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 46,
@@ -551,7 +596,8 @@
         "Là phản ứng hấp thụ năng lượng dưới dạng nhiệt.",
         "Là phản ứng giải phóng ion dưới dạng nhiệt."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 47,
@@ -563,7 +609,8 @@
         "Là phản ứng hấp thụ ion dưới dạng nhiệt.",
         "Là phản ứng giải phóng ion dưới dạng nhiệt."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 48,
@@ -575,7 +622,8 @@
         "(c) và (d).",
         "(a) và (b)."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 49,
@@ -587,7 +635,8 @@
         "Đốt cháy cồn.",
         "Nung đá vôi."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 50,
@@ -599,7 +648,8 @@
         "Để rút ngắn thời gian nung vôi.",
         "Vì than hấp thu bớt lượng nhiệt tỏa ra của phản ứng nung vôi."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 51,
@@ -611,7 +661,8 @@
         "(3).",
         "(4)."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 52,
@@ -623,7 +674,8 @@
         "chlorine.",
         "nhôm (aluminium) và chlorine."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 53,
@@ -635,7 +687,8 @@
         "(1), (2), (4).",
         "(1), (4), (5)."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 54,
@@ -647,7 +700,8 @@
         "cần phải đun nóng.",
         "cần chất xúc tác."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 55,
@@ -659,7 +713,8 @@
         "Trạng thái của các chất.",
         "Tính chất của các chất."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 56,
@@ -671,7 +726,8 @@
         "khác loại, cùng loại.",
         "cùng loại, khác loại."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 57,
@@ -683,7 +739,8 @@
         "Phản ứng quang hợp của cây xanh.",
         "Phản ứng oxi hóa thức ăn trong cơ thể."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 58,
@@ -695,7 +752,8 @@
         "(2), (3), (4).",
         "(1), (4)."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 59,
@@ -707,7 +765,8 @@
         "có sự tỏa nhiệt và phát sáng.",
         "dung dịch sủi bọt khí."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 60,
@@ -719,7 +778,8 @@
         "(a), (b), (d).",
         "(b), (c), (d)."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 61,
@@ -731,7 +791,8 @@
         "Cả hai ý đúng nhưng ý thứ nhất không liên quan đến ý thứ hai.",
         "Cả hai ý đúng và ý thứ nhất giải thích cho ý thứ hai."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 62,
@@ -743,7 +804,8 @@
         "iron (II) chloride.",
         "iron (II) chloride và hydrogen."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 63,
@@ -755,7 +817,8 @@
         "(3).",
         "(4)."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 64,
@@ -767,7 +830,8 @@
         "Số nguyên tử của mỗi nguyên tố trước và sau phản ứng.",
         "Trạng thái chất trước và sau phản ứng."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 65,
@@ -779,7 +843,8 @@
         "khác loại, cùng loại.",
         "cùng loại, khác loại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 66,
@@ -791,7 +856,8 @@
         "Phản ứng quang hợp của cây xanh.",
         "Phản ứng oxi hóa thức ăn trong cơ thể."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 67,
@@ -803,7 +869,8 @@
         "có sự tỏa nhiệt và phát sáng.",
         "xuất hiện chất kết tủa màu trắng."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 68,
@@ -815,7 +882,8 @@
         "6,022.10²⁴.",
         "6,022.10²⁵."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 69,
@@ -827,7 +895,8 @@
         "12,044.10²³.",
         "18,055.10²³."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 70,
@@ -839,7 +908,8 @@
         "2,5 mol.",
         "3,5 mol."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 71,
@@ -851,7 +921,8 @@
         "24,2 lít.",
         "24,97 lít."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 72,
@@ -863,7 +934,8 @@
         "cùng tính chất hóa học.",
         "cùng tính chất vật lí."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 73,
@@ -875,7 +947,8 @@
         "619,75 lít.",
         "247,9 lít."
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 74,
@@ -887,7 +960,8 @@
         "0,3 mol.",
         "0,4 mol."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 75,
@@ -900,7 +974,8 @@
         "4."
       ],
       "c": 3,
-      "explain": "a, b, c và e sai; chỉ d đúng.<br>(a) 2 mol O₂ chứa 2 × 6,022.10²³ = 12,044.10²³ phân tử (không phải 10²⁴).<br>(b) 12,044.10²³ nguyên tử Cu = 2 mol → 2 × 64 = 128 g; 4,958 L SO₂ = 0,2 mol → 0,2 × 64 = 12,8 g.<br>(c) 1,5 mol O₂ nặng 1,5 × 32 = 48 g; 1,5 mol N₂ nặng 1,5 × 28 = 42 g.<br>(d) Cùng nhiệt độ, áp suất và cùng số mol thì các khí có thể tích bằng nhau.<br>(e) n(Mg) = 7,2 : 24 = 0,3 mol; n(H₂) = 6,1975 : 24,79 = 0,25 mol → 0,3 không gấp đôi 0,25."
+      "explain": "a, b, c và e sai; chỉ d đúng.<br>(a) 2 mol O₂ chứa 2 × 6,022.10²³ = 12,044.10²³ phân tử (không phải 10²⁴).<br>(b) 12,044.10²³ nguyên tử Cu = 2 mol → 2 × 64 = 128 g; 4,958 L SO₂ = 0,2 mol → 0,2 × 64 = 12,8 g.<br>(c) 1,5 mol O₂ nặng 1,5 × 32 = 48 g; 1,5 mol N₂ nặng 1,5 × 28 = 42 g.<br>(d) Cùng nhiệt độ, áp suất và cùng số mol thì các khí có thể tích bằng nhau.<br>(e) n(Mg) = 7,2 : 24 = 0,3 mol; n(H₂) = 6,1975 : 24,79 = 0,25 mol → 0,3 không gấp đôi 0,25.",
+      "calc": true
     },
     {
       "id": 76,
@@ -912,7 +987,8 @@
         "6,4 gam.",
         "0,64 gam."
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 77,
@@ -924,7 +1000,8 @@
         "HCl.",
         "NaOH."
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 78,
@@ -936,7 +1013,8 @@
         "0,01 mol.",
         "0,1 mol."
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 79,
@@ -948,7 +1026,8 @@
         "12,044.10²³.",
         "6,022.10²³."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 80,
@@ -960,7 +1039,8 @@
         "12,044.10²³.",
         "6,022.10²³."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 81,
@@ -972,7 +1052,8 @@
         "10 gam.",
         "12 gam."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 82,
@@ -984,7 +1065,8 @@
         "bằng nhau.",
         "không thể so sánh được."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 83,
@@ -996,7 +1078,8 @@
         "4,8 L H₂; 24,79 L N₂; 4,958 L O₂; 12,395 L CO₂.",
         "49,58 L H₂; 2,479 L N₂; 4,958 L O₂; 12,395 L CO₂."
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 84,
@@ -1008,7 +1091,8 @@
         "0,15 mol CaCO₃; 0,75 mol HCl; 1,25 mol CuO.",
         "0,15 mol CaCO₃; 0,25 mol HCl; 1,25 mol CuO."
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 85,
@@ -1020,7 +1104,8 @@
         "3,4 gam S; 3 gam C; 14,4 gam Mg; 9,3 gam P.",
         "3,2 gam S; 3,6 gam C; 14,4 gam Mg; 9,3 gam P."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 86,
@@ -1032,7 +1117,8 @@
         "Cl₂.",
         "N₂."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 87,
@@ -1044,7 +1130,8 @@
         "Cl₂.",
         "CuSO₄."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 88,
@@ -1056,7 +1143,8 @@
         "3.",
         "2."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 89,
@@ -1068,7 +1156,8 @@
         "4.",
         "5."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 90,
@@ -1080,7 +1169,8 @@
         "CH₄, H₂S, O₂.",
         "Cl₂, SO₂, N₂."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 91,
@@ -1092,7 +1182,8 @@
         "CH₄, H₂S, CO₂, C₂H₄.",
         "Cl₂, SO₂, N₂, CH₄."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 92,
@@ -1104,7 +1195,8 @@
         "64 gam.",
         "8 gam."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 93,
@@ -1116,7 +1208,8 @@
         "chlorine.",
         "carbonic."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 94,
@@ -1128,7 +1221,8 @@
         "NH₃, CH₄, O₂.",
         "H₂, NH₃, Cl₂."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 95,
@@ -1140,7 +1234,8 @@
         "O₂, Cl₂, H₂S, SO₂, CO₂, HCl.",
         "H₂, NH₃, N₂, HCl, CO₂, O₂."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 96,
@@ -1152,7 +1247,8 @@
         "Cl₂, SO₂, NH₃, C₂H₄.",
         "Cl₂, SO₂, CO₂, O₂."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 97,
@@ -1165,7 +1261,8 @@
         "4."
       ],
       "c": 3,
-      "explain": "a, b, d và e đúng; chỉ c sai.<br>(a) Đúng: đó là định nghĩa mol (6,022.10²³ là số Avogadro).<br>(b) Đúng: ở điều kiện chuẩn (25 °C, 1 bar), 1 mol khí bất kì chiếm 24,79 L.<br>(c) Sai: n(O₂) = 6,4 : 32 = 0,2 mol; n(N₂) = 2,8 : 28 = 0,1 mol → thể tích O₂ gấp đôi thể tích N₂.<br>(d) Đúng: m = 0,25 × 44 = 11 gam.<br>(e) Đúng: 9,033.10²³ phân tử H₂O = 1,5 mol → m = 1,5 × 18 = 27 gam > 2,7 gam."
+      "explain": "a, b, d và e đúng; chỉ c sai.<br>(a) Đúng: đó là định nghĩa mol (6,022.10²³ là số Avogadro).<br>(b) Đúng: ở điều kiện chuẩn (25 °C, 1 bar), 1 mol khí bất kì chiếm 24,79 L.<br>(c) Sai: n(O₂) = 6,4 : 32 = 0,2 mol; n(N₂) = 2,8 : 28 = 0,1 mol → thể tích O₂ gấp đôi thể tích N₂.<br>(d) Đúng: m = 0,25 × 44 = 11 gam.<br>(e) Đúng: 9,033.10²³ phân tử H₂O = 1,5 mol → m = 1,5 × 18 = 27 gam > 2,7 gam.",
+      "calc": true
     },
     {
       "id": 98,
@@ -1177,7 +1274,8 @@
         "đồng nhất của chất rắn và dung môi.",
         "đồng nhất của dung môi và chất tan."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 99,
@@ -1189,7 +1287,8 @@
         "số gam chất đó có thể tan trong 100 gam dung môi để tạo thành dung dịch bão hòa.",
         "số gam chất đó có thể tan trong 100 gam nước để tạo thành dung dịch bão hòa."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 100,
@@ -1201,7 +1300,8 @@
         "phần lớn là tăng.",
         "phần lớn là giảm."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 101,
@@ -1213,7 +1313,8 @@
         "hầu hết tăng.",
         "không đổi."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 102,
@@ -1225,7 +1326,8 @@
         "số gam chất tan có trong 100 gam nước.",
         "số gam chất tan có trong 1 lít dung dịch."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 103,
@@ -1237,7 +1339,8 @@
         "số mol chất tan trong 1 lít dung dịch.",
         "số mol chất tan trong 1 lít dung môi."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 104,
@@ -1249,7 +1352,8 @@
         "C% = (m<sub>ct</sub> / m<sub>dd</sub>) × 100%.",
         "C% = (m<sub>H₂O</sub> / m<sub>ct</sub>) × 100%."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 105,
@@ -1261,7 +1365,8 @@
         "C<sub>M</sub> = V / m.",
         "C<sub>M</sub> = n / V."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 106,
@@ -1273,7 +1378,8 @@
         "Bão hòa.",
         "Quá bão hòa."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 107,
@@ -1285,7 +1391,8 @@
         "45 gam.",
         "12 gam."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 108,
@@ -1297,7 +1404,8 @@
         "36,5 gam.",
         "37,2 gam."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 109,
@@ -1309,7 +1417,8 @@
         "42,1 gam.",
         "43,5 gam."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 110,
@@ -1321,7 +1430,8 @@
         "15 gam.",
         "30 gam."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 111,
@@ -1333,7 +1443,8 @@
         "Tăng lượng chất tan đồng thời giữ nguyên lượng dung môi.",
         "Giảm lượng chất tan đồng thời giảm lượng dung môi."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 112,
@@ -1345,7 +1456,8 @@
         "10%.",
         "5%."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 113,
@@ -1357,7 +1469,8 @@
         "97 gam.",
         "98 gam."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 114,
@@ -1369,7 +1482,8 @@
         "185 gam H₂SO₄ và 15 gam H₂O.",
         "30 gam H₂SO₄ và 170 gam H₂O."
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 115,
@@ -1381,7 +1495,8 @@
         "4 gam.",
         "3 gam."
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 116,
@@ -1393,7 +1508,8 @@
         "0,24M.",
         "0,25M."
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 117,
@@ -1405,7 +1521,8 @@
         "0,4M.",
         "0,5M."
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 118,
@@ -1417,7 +1534,8 @@
         "5,04 gam.",
         "10 gam."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 119,
@@ -1429,7 +1547,8 @@
         "28,6 gam.",
         "29,4 gam."
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 120,
@@ -1441,7 +1560,8 @@
         "1,5 mol.",
         "4 mol."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 121,
@@ -1453,7 +1573,8 @@
         "0,9 gam NaCl, 1000 mL nước cất.",
         "0,9 gam NaCl, 991 mL nước cất."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 122,
@@ -1465,7 +1586,8 @@
         "5 gam.",
         "9 gam."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 123,
@@ -1478,7 +1600,8 @@
         "2 gam."
       ],
       "c": 1,
-      "explain": "Ở 80°C: 138 gam dung dịch bão hòa có 38 gam NaCl và 100 gam nước → 690 gam dung dịch có 190 gam NaCl và 500 gam nước.<br>Ở 20°C, 500 gam nước chỉ hòa tan được 5 × 36 = 180 gam NaCl → kết tinh 190 − 180 = 10 gam.<br>Đề in có các lựa chọn 3, 4, 6, 2 gam (không có đáp án đúng) nên đã thay 4 gam bằng 10 gam."
+      "explain": "Ở 80°C: 138 gam dung dịch bão hòa có 38 gam NaCl và 100 gam nước → 690 gam dung dịch có 190 gam NaCl và 500 gam nước.<br>Ở 20°C, 500 gam nước chỉ hòa tan được 5 × 36 = 180 gam NaCl → kết tinh 190 − 180 = 10 gam.<br>Đề in có các lựa chọn 3, 4, 6, 2 gam (không có đáp án đúng) nên đã thay 4 gam bằng 10 gam.",
+      "calc": true
     },
     {
       "id": 124,
@@ -1490,7 +1613,8 @@
         "170 mL.",
         "180 mL."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 125,
@@ -1502,7 +1626,8 @@
         "16 gam.",
         "17 gam."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 126,
@@ -1514,7 +1639,8 @@
         "33 gam.",
         "21 gam."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 127,
@@ -1526,7 +1652,8 @@
         "272,2 gam.",
         "300 gam."
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     }
   ]
 }

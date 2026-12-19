@@ -11,7 +11,8 @@
         "Lạc hậu.",
         "Xấu xa."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 2,
@@ -23,7 +24,8 @@
         "vùng miền này sang vùng miền khác.",
         "địa phương này sang địa phương khác."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 3,
@@ -35,7 +37,8 @@
         "duy trì hạnh phúc gia đình.",
         "thúc đẩy kinh tế - xã hội."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 4,
@@ -47,7 +50,8 @@
         "Trân trọng những giá trị truyền thống tốt đẹp của dân tộc.",
         "Học tập, thực hành theo những chuẩn giá trị truyền thống."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 5,
@@ -59,7 +63,8 @@
         "Đó là lối sống thiếu văn hóa và đạo đức.",
         "Biết phân biệt giá trị văn hóa giữa các dân tộc"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 6,
@@ -71,7 +76,8 @@
         "Tuyên truyền chống phá nhà nước.",
         "Cổ vũ và duy trì các hủ tục lạc hậu"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 7,
@@ -83,7 +89,8 @@
         "Lễ phép với thây, cô giáo.",
         "Gây gổ đánh nhau."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 8,
@@ -95,7 +102,8 @@
         "nhận được nhiều đơn hàng từ mọi người.",
         "có thêm địa vị để thăng tiến trong công việc."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 9,
@@ -107,7 +115,8 @@
         "Quảng bá với du khách về di sản văn hóa.",
         "Chê bai các phong tục tập quán."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 10,
@@ -119,7 +128,8 @@
         "Thực hiện nghĩa vụ quân sự khi đến tuôi.",
         "Viết, vẽ, khắc tên mình lên di tích lịch sử."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 11,
@@ -131,7 +141,8 @@
         "Xuyên tạc các lễ hội truyền thống địa phương.",
         "Sưu tầm nét văn hóa của các vùng miền."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 12,
@@ -143,7 +154,8 @@
         "Hủ tục lạc hậu.",
         "Phong tục lỗi thời."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 13,
@@ -155,7 +167,8 @@
         "giá trị đồng tiền của dân tộc.",
         "dân số của mỗi dân tộc."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 14,
@@ -167,7 +180,8 @@
         "Giao lưu giữa các dân tộc.",
         "Học tập giữa các dân tộc."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 15,
@@ -179,7 +193,8 @@
         "Tiếp thu mọi giá trị của các dân tộc trên thế giới.",
         "Từ chối học hỏi giá trị tốt đẹp từ các dân tộc."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 16,
@@ -191,7 +206,8 @@
         "Không xem phim của Việt Nam, chỉ xem phim hành động của nước ngoài.",
         "Học hỏi giá trị nhân văn của thế giới trong việc đối xử với động vật."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 17,
@@ -203,7 +219,8 @@
         "lợi dụng dân tộc để làm giàu bản thân.",
         "giúp đỡ các dân tộc nhằm vụ lợi."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 18,
@@ -215,7 +232,8 @@
         "Học hỏi nhưng có chọn lọc.",
         "Vừa học hỏi vừa tiếp thu."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 19,
@@ -227,7 +245,8 @@
         "hết mình.",
         "hiệu quả."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 20,
@@ -239,7 +258,8 @@
         "ỷ nại, dựa dẫm.",
         "dựa dẫm, lười nhác."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 21,
@@ -251,7 +271,8 @@
         "sao chép kết quả người khác.",
         "hưởng lợi từ việc làm của bạn"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 22,
@@ -263,7 +284,8 @@
         "xa lánh và hắt hủi.",
         "tìm cách hãm hại."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 23,
@@ -275,7 +297,8 @@
         "cải tiến phương pháp học tập.",
         "làm qua loa đại khái cho xong."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 24,
@@ -287,7 +310,8 @@
         "ngày càng bị mọi người căm ghét.",
         "bị suy giảm kết quả lao động."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 25,
@@ -299,7 +323,8 @@
         "lao động tự phát.",
         "lao động ép buộc."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 26,
@@ -311,7 +336,8 @@
         "Kết quả công việc ngày càng tăng.",
         "Hiệu quả công việc bị suy giảm."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 27,
@@ -323,7 +349,8 @@
         "tự phát.",
         "ép buộc."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 28,
@@ -335,7 +362,8 @@
         "công bằng.",
         "trung thực"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 29,
@@ -347,7 +375,8 @@
         "sự thật.",
         "chính nghĩa"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 30,
@@ -359,7 +388,8 @@
         "Góp phần gia tăng tội phạm và bạo lực.",
         "Hạn chế việc giao tiếp ngoài xã hội."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 31,
@@ -371,7 +401,8 @@
         "tự nhận thức bản thân.",
         "lao động cần cù, sáng tạo"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 32,
@@ -383,7 +414,8 @@
         "tội phạm.",
         "may rủi."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 33,
@@ -395,7 +427,8 @@
         "tự nhiên.",
         "môi trường."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 34,
@@ -407,7 +440,8 @@
         "Hưởng trợ cấp thất nghiệp.",
         "Xả thải chưa qua xử lý."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 35,
@@ -419,7 +453,8 @@
         "Xây dựng thiết chế văn hóa.",
         "Đảo mật thông tin nội bộ."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 36,
@@ -431,7 +466,8 @@
         "Sử dụng nhiều túi ni lông.",
         "Hưởng ứng chương trình Giờ trái đất."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 37,
@@ -443,7 +479,8 @@
         "tự nhiên.",
         "môi trường."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 38,
@@ -455,7 +492,8 @@
         "Đẩy mạnh khai thác tài nguyên rừng.",
         "Mở rộng trồng rừng đầu nguồn."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 39,
@@ -467,7 +505,8 @@
         "Đốt và xả khí lên cao",
         "Chôn trực tiếp xuống đất."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 40,
@@ -479,7 +518,8 @@
         "Săn bắt động vật quý hiếm.",
         "Xả rác không đúng quy định."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 41,
@@ -496,7 +536,8 @@
         false,
         true,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 42,
@@ -513,7 +554,8 @@
         false,
         true,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 43,
@@ -530,7 +572,8 @@
         false,
         true,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 44,
@@ -547,7 +590,8 @@
         true,
         false,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 45,
@@ -564,7 +608,8 @@
         true,
         false,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 46,
@@ -581,7 +626,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 47,
@@ -598,7 +644,8 @@
         true,
         true,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 48,
@@ -615,7 +662,8 @@
         true,
         true,
         false
-      ]
+      ],
+      "calc": false
     }
   ]
 }

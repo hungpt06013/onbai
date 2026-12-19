@@ -11,7 +11,8 @@
         "tầng lớp có quan hệ gần gũi với nhân dân.",
         "tầng lớp đã thực hiện nhiều chính sách tiến bộ đối với nhân dân."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 2,
@@ -23,7 +24,8 @@
         "sự phát triển của công thương nghiệp tư bản bị chế độ phong kiến kìm hãm.",
         "mâu thuẫn giữa quý tộc mới với giai cấp tư sản Anh."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 3,
@@ -35,7 +37,8 @@
         "Chiến tranh giành độc lập.",
         "Nội chiến giữa quân đội của Quốc hội với quân đội của nhà vua."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 4,
@@ -47,7 +50,8 @@
         "Diễn ra dưới hình thức cuộc nội chiến.",
         "Lật đổ nền quân chủ chuyên chế, thiết lập chế độ quân chủ lập hiến."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 5,
@@ -59,7 +63,8 @@
         "mâu thuẫn giữa sự phát triển kinh tế thuộc địa với chính sách cai trị của thực dân Anh.",
         "mâu thuẫn giữa chủ nghĩa tư bản với chế độ phong kiến."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 6,
@@ -71,7 +76,8 @@
         "đó là ngày Chiến tranh giành độc lập thắng lợi.",
         "đó là ngày quân đội thuộc địa giành được thắng lợi quân sự quyết định."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 7,
@@ -83,7 +89,8 @@
         "phân chia thành 3 đẳng cấp: Tăng lữ, Quý tộc và Nông dân.",
         "phân chia thành 3 đẳng cấp: Tăng lữ, Quý tộc và Đẳng cấp thứ ba."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 8,
@@ -95,7 +102,8 @@
         "S. Mông-te-xki-ơ, G. G. Rút-xô và Vôn-te.",
         "G. G. Rút-xô, Vôn-te, Xanh Xi-mông."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 9,
@@ -107,7 +115,8 @@
         "lên án chế độ phong kiến, đưa ra lí thuyết xây dựng nhà nước tư bản chủ nghĩa.",
         "lên án chế độ phong kiến, đưa ra lí thuyết xây dựng nhà nước quân chủ lập hiến."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 10,
@@ -119,7 +128,8 @@
         "quân chủ chuyên chế.",
         "tiền phong kiến."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 11,
@@ -131,7 +141,8 @@
         "giữa tư sản và chế độ phong kiến.",
         "giữa các tầng lớp nhân dân Pháp và chế độ phong kiến."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 12,
@@ -143,7 +154,8 @@
         "đều có sự xâm nhập kinh tế tư bản chủ nghĩa vào nông nghiệp.",
         "đều do quý tộc mới lãnh đạo."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 13,
@@ -155,7 +167,8 @@
         "“Tự do, cơm áo, hoà bình”.",
         "“Mọi người sinh ra đều bình đẳng”."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 14,
@@ -167,7 +180,8 @@
         "quần chúng nhân dân Pháp.",
         "lực lượng quân đội cách mạng."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 15,
@@ -179,7 +193,8 @@
         "Quý tộc mới.",
         "Thợ thủ công."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 16,
@@ -191,7 +206,8 @@
         "M. Rô-be-spi-e.",
         "G. Rút-xô."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 17,
@@ -203,7 +219,8 @@
         "3 - 5 - 2 - 1 - 4.",
         "4 - 3 - 1 - 5 - 2."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 18,
@@ -215,7 +232,8 @@
         "Quý tộc phong kiến và chủ nô.",
         "Giai cấp tư sản và quý tộc mới."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 19,
@@ -227,7 +245,8 @@
         "lật đổ sự tồn tại của chế độ quân chủ lập hiến ở Anh.",
         "đưa nhân dân lao động lên nắm chính quyền ở Anh."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 20,
@@ -239,7 +258,8 @@
         "Quyền lực của vua là tối cao và tuyệt đối.",
         "Không thừa nhận vai trò của Nghị viện."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 21,
@@ -251,7 +271,8 @@
         "15 thuộc địa.",
         "16 thuộc địa."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 22,
@@ -263,7 +284,8 @@
         "Tuyên ngôn Độc lập.",
         "Tuyên ngôn hòa bình."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 23,
@@ -275,7 +297,8 @@
         "Tuyên ngôn Nhân quyền và Dân quyền (Pháp, 1789).",
         "Tuyên ngôn Giải phóng nô lệ (Mỹ, 1862)."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 24,
@@ -287,7 +310,8 @@
         "Lật đổ chế độ phong kiến chuyên chế ở Bắc Mỹ.",
         "Nhà nước quân chủ lập hiến ra đời ở Bắc Mỹ."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 25,
@@ -299,7 +323,8 @@
         "Là cuộc cách mạng triệt để nhất trong các cuộc cách mạng tư sản.",
         "Đưa người dân lao động ở Bắc Mỹ lên nắm chính quyền."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 26,
@@ -311,7 +336,8 @@
         "Chiến tranh giải phóng dân tộc.",
         "Đấu tranh thống nhất đất nước."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 27,
@@ -323,7 +349,8 @@
         "Mục tiêu chống chế độ phong kiến.",
         "Tính chất của cuộc cách mạng."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 28,
@@ -335,7 +362,8 @@
         "Với nhiều ngành nghề hoàn toàn mới lạ, đi trước thế giới.",
         "Phát triển nhất châu Âu và có nhiều ngành nghề mới lạ, đi trước thế giới."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 29,
@@ -347,7 +375,8 @@
         "Cuộc cách mạng lật đổ chế độ phong kiến, xác lập quan hệ sản xuất xã hội chủ nghĩa.",
         "Cuộc chiến tranh giành ngôi vua giữa tầng lớp quý tộc mới."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 30,
@@ -359,7 +388,8 @@
         "Đặt quan hệ hữu nghị hợp tác phát triển toàn diện với các nước ở lục địa này.",
         "Biến nơi đây thành hải cảng cho giao thương Á – Âu."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 31,
@@ -371,7 +401,8 @@
         "Chấp nhận yêu cầu đó và nhượng bộ cho 13 thuộc địa này.",
         "Chấp nhận yêu cầu đó và cho phép hình thành Hợp chúng quốc Hoa Kỳ."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 32,
@@ -383,7 +414,8 @@
         "1785",
         "1795"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 33,
@@ -395,7 +427,8 @@
         "Một bên là vua, các thế lực phong kiến và giai cấp tư sản; một bên là nông dân và bình dân thành thị.",
         "Tất cả các ý còn lại."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 34,
@@ -407,7 +440,8 @@
         "Triệu tập Quốc hội, gồm đa số đại biểu là quý tộc mới và tư sản, nhằm tăng thêm các khoản thuế mới.",
         "Tất cả các ý còn lại."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 35,
@@ -419,7 +453,8 @@
         "Hợp chúng quốc Mỹ được thành lập.",
         "Chiến thắng Yorktown."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 36,
@@ -431,7 +466,8 @@
         "Số đông quý tộc vừa và nhỏ chuyển sang kinh doanh theo lối tư bản chủ nghĩa, đuổi tá điền, rào đất, biến ruộng đất thành đồng cỏ để chăn nuôi cừu,...",
         "Nông dân không có đất để trồng trọt, chăn nuôi, cuộc sống vô cùng khổ cực."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 37,
@@ -443,7 +479,8 @@
         "Chính sách tăng thuế.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 38,
@@ -455,7 +492,8 @@
         "Sự phân hóa giai cấp, chia thành 2 phe đối lập.",
         "Tất cả các ý còn lại."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 39,
@@ -467,7 +505,8 @@
         "Thắng lợi của giai cấp tư sản là thắng lợi của chế độ xã hội cũ, của chế độ tư hữu tư bản chủ nghĩa đối với chế độ phong kiến.",
         "Tất cả các ý còn lại."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 40,
@@ -479,7 +518,8 @@
         "Chưa giải quyết được vấn đề ruộng đất của nông dân.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 41,
@@ -491,7 +531,8 @@
         "Nhân dân cảng Bô-xtơn tấn công ba tàu chở chè của Anh.",
         "Đầu thế kỷ XVIII, người Anh thành lập 13 thuộc địa ở Bắc Mỹ."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 42,
@@ -503,7 +544,8 @@
         "Thành lập Hợp chúng quốc Mỹ.",
         "Mở đường cho kinh tế tư bản chủ nghĩa phát triển."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 43,
@@ -515,7 +557,8 @@
         "Là cuộc cách mạng vô sản.",
         "Tất cả các ý còn lại đều sai."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 44,
@@ -527,7 +570,8 @@
         "Thiết lập chế độ cộng hòa tổng thống.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 45,
@@ -539,7 +583,8 @@
         "Quý tộc mới.",
         "Công nhân."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 46,
@@ -551,7 +596,8 @@
         "Cách mạng tháng Mười Nga.",
         "Tất cả các ý còn lại."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 47,
@@ -563,7 +609,8 @@
         "Hô-xê Ri-dan.",
         "Bô-ni-pha-xi-ô."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 48,
@@ -575,7 +622,8 @@
         "B. Phran-klin.",
         "T. Giép-phéc-xơn."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 49,
@@ -587,7 +635,8 @@
         "Nền quân chủ được phục hồi.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 50,
@@ -599,7 +648,8 @@
         "Cả mâu thuẫn giữa nông dân với địa chủ, quý tộc và mâu thuẫn giữa tư sản, quý tộc mới với chế độ quân chủ chuyên chế.",
         "Đáp án khác."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 51,
@@ -611,7 +661,8 @@
         "Đẳng cấp thứ ba và Tăng lữ.",
         "Giai cấp tư sản và nông dân."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 52,
@@ -623,7 +674,8 @@
         "vua Lu-i XVI.",
         "vua Sác-lơ I."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 53,
@@ -635,7 +687,8 @@
         "Nông dân.",
         "Quý tộc phong kiến."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 54,
@@ -647,7 +700,8 @@
         "Trào lưu Triết học Ánh sáng được đón nhận rộng rãi trong xã hội.",
         "Trật tự ba đẳng cấp ngày càng khoét sâu mâu thuẫn trong xã hội."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 55,
@@ -659,7 +713,8 @@
         "Bầu các đại biểu của Quốc hội mới.",
         "Tăng thuế cũ, đặt thêm các loại thuế mới."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 56,
@@ -671,7 +726,8 @@
         "3 - 1 - 2 - 5 - 4.",
         "1 - 2 - 3 - 4 - 5."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 57,
@@ -683,7 +739,8 @@
         "Quần chúng nhân dân Pa-ri đánh chiếm ngục Ba-xti (tháng 7/1789).",
         "Vua Lu-i XVI bị xử tử với tội danh phản bội Tổ quốc (tháng 1/1793)."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 58,
@@ -695,7 +752,8 @@
         "Lu-i XVI.",
         "Vôn-te."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 59,
@@ -707,7 +765,8 @@
         "Tuyên ngôn của Đảng Cộng sản (1848).",
         "Tuyên ngôn Giải phóng nô lệ (Mỹ, 1862)."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 60,
@@ -719,7 +778,8 @@
         "Cải cách, duy tân đất nước.",
         "Nội chiến cách mạng."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 61,
@@ -731,7 +791,8 @@
         "Quý tộc phong kiến.",
         "Tầng lớp chủ nô."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 62,
@@ -743,7 +804,8 @@
         "Để lại nhiều bài học kinh nghiệm cho phong trào cách mạng các nước.",
         "Đưa giai cấp công nhân và nhân dân lao động Pháp lên nắm chính quyền."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 63,
@@ -755,7 +817,8 @@
         "lực lượng lãnh đạo cách mạng.",
         "mục tiêu chống phong kiến."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 64,
@@ -767,7 +830,8 @@
         "Nước công nghiệp hiện đại.",
         "Nước có tiềm lực lớn mạnh nhất."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 65,
@@ -779,7 +843,8 @@
         "Bước đầu thoái trào.",
         "Bước đầu có những chính sách cởi mở."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 66,
@@ -791,7 +856,8 @@
         "Nhân dân muốn chiếm đoạt ngôi vua.",
         "Tất cả các ý còn lại."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 67,
@@ -803,7 +869,8 @@
         "Xoá bỏ nhiều trở ngại trên con đường phát triển của chủ nghĩa tư bản.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 68,
@@ -815,7 +882,8 @@
         "Chế độ quân chủ chuyên chế đạt đến độ chuẩn.",
         "Tất cả các ý còn lại."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 69,
@@ -827,7 +895,8 @@
         "Nguồn cơn cho sự chiếm đóng của Anh quốc.",
         "Tất cả các ý còn lại."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 70,
@@ -839,7 +908,8 @@
         "G. Rousseau",
         "F. Engels"
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 71,
@@ -851,7 +921,8 @@
         "Vay nặng lãi giới quý tộc và tư sản.",
         "Tất cả các ý còn lại."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 72,
@@ -863,7 +934,8 @@
         "1789",
         "1799"
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 73,
@@ -875,7 +947,8 @@
         "Lật đổ hoàn toàn chế độ phong kiến.",
         "Nước Pháp trở thành siêu cường."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 74,
@@ -887,7 +960,8 @@
         "“cái quạt khổng lồ thổi sạch mọi rác rưởi của chế độ phong kiến châu Âu”",
         "Tất cả các ý còn lại đều sai."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 75,
@@ -899,7 +973,8 @@
         "Trở thành mối đe dọa đến sự tồn tại của các quốc gia theo chế độ phong kiến thời bấy giờ.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 76,
@@ -911,7 +986,8 @@
         "Cả mâu thuẫn trong lòng chế độ phong kiến và mâu thuẫn giữa Đẳng cấp thứ ba với Tăng lữ, Quý tộc.",
         "Không phải các mâu thuẫn đó."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 77,
@@ -923,7 +999,8 @@
         "15-7-1789",
         "14-8-1789"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 78,
@@ -935,7 +1012,8 @@
         "Những cản trở đối với công thương nghiệp bị xóa bỏ, tạo điều kiện cho chủ nghĩa tư bản phát triển.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 79,
@@ -947,7 +1025,8 @@
         "Xóa bỏ chế độ đẳng cấp và quan hệ sản xuất phong kiến.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 80,
@@ -959,7 +1038,8 @@
         "Cách mạng tháng Mười Nga.",
         "Tất cả các ý còn lại."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 81,
@@ -971,7 +1051,8 @@
         "Lật đổ chế độ quân chủ chuyên chế, bảo vệ Tổ quốc.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 82,
@@ -983,7 +1064,8 @@
         "Cách mạng tư sản Pháp cuối thế kỉ XVIII.",
         "Cách mạng tháng Mười Nga."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 83,
@@ -995,7 +1077,8 @@
         "Phong kiến.",
         "Chiếm hữu nô lệ."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 84,
@@ -1007,7 +1090,8 @@
         "Phong kiến.",
         "Chiếm hữu nô lệ."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 85,
@@ -1019,7 +1103,8 @@
         "Bóc lột, đàn áp nhân dân.",
         "Tất cả các ý còn lại."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 86,
@@ -1031,7 +1116,8 @@
         "Mâu thuẫn giữa việc nắm quyền lực.",
         "Tất cả các ý còn lại."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 87,
@@ -1043,7 +1129,8 @@
         "Đề xuất vấn đề vay tiền và ban hành thuế mới.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 88,
@@ -1055,7 +1142,8 @@
         "Vì cả hai lí do: giải quyết triệt để nhiệm vụ dân tộc, dân chủ và để lại dấu ấn sâu sắc trong lịch sử châu Âu, nhân loại.",
         "Không vì lí do nào trong hai lí do đó."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 89,
@@ -1067,7 +1155,8 @@
         "Xóa bỏ chế độ phong kiến chuyên chế, xác lập nền dân chủ tư sản; xóa bỏ chế độ đẳng cấp, ban hành các quyền tự do, bình đẳng; đảm bảo quyền tư hữu về ruộng đất cho nông dân.",
         "Tất cả các ý còn lại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 90,
@@ -1079,7 +1168,8 @@
         "Thế kỉ đấu tranh.",
         "Tất cả các ý còn lại đều sai."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     }
   ]
 }

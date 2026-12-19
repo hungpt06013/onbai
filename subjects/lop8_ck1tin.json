@@ -11,7 +11,8 @@
         "Sử dụng bóng bán dẫn thu nhỏ kích thước.",
         "Truyền dữ liệu không dây qua mạng."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 2,
@@ -23,7 +24,8 @@
         "Cả bốn phép tính cộng, trừ, nhân, chia.",
         "Phép tính lũy thừa và khai căn."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 3,
@@ -35,7 +37,8 @@
         "ENIAC.",
         "IBM PC."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 4,
@@ -47,7 +50,8 @@
         "IBM PC.",
         "Bull Micral."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 5,
@@ -59,7 +63,8 @@
         "Đèn điện tử chân không.",
         "Bộ vi xử lý."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 6,
@@ -71,7 +76,8 @@
         "Mạch tích hợp cỡ lớn.",
         "Bộ vi xử lý."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 7,
@@ -83,7 +89,8 @@
         "Mạch tích hợp (IC).",
         "Bộ vi xử lý siêu lớn."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 8,
@@ -95,7 +102,8 @@
         "Mạch tích hợp cơ bản.",
         "Mạch tích hợp cỡ rất lớn (VLSI) và bộ vi xử lý."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 9,
@@ -107,7 +115,8 @@
         "Thế hệ thứ ba.",
         "Thế hệ thứ tư."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 10,
@@ -119,7 +128,8 @@
         "Bộ vi xử lý, đĩa cứng, cổng USB và nguồn điện.",
         "Hệ điều hành, phần mềm ứng dụng, bàn phím và chuột."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 11,
@@ -131,7 +141,8 @@
         "Phép lũy thừa.",
         "Phép khai căn bậc hai."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 12,
@@ -143,7 +154,8 @@
         "Pascaline có màn hình, cỗ máy Babbage dùng bìa đục lỗ.",
         "Pascaline dùng vi xử lý, cỗ máy Babbage dùng bánh răng."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 13,
@@ -155,7 +167,8 @@
         "Chỉ tính được phép cộng trừ đơn giản.",
         "Tốc độ xử lý chậm hơn nhưng lưu trữ nhiều hơn."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 14,
@@ -167,7 +180,8 @@
         "Thế hệ 3 và 4.",
         "Thế hệ thứ nhất, thứ hai và thứ ba."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 15,
@@ -179,7 +193,8 @@
         "Do máy tính không cần dùng nguồn điện.",
         "Do các thế hệ trước bị cấm sử dụng."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 16,
@@ -191,7 +206,8 @@
         "Apple II và IBM PC.",
         "IBM System/360 và Cray-1."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 17,
@@ -203,7 +219,8 @@
         "Xử lý song song, mạch siêu lớn (ULSI) và ứng dụng trí tuệ nhân tạo (AI).",
         "Chỉ xử lý các bài toán số học đơn giản."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 18,
@@ -215,7 +232,8 @@
         "Tiêu thụ nhiều điện năng hơn máy tính bàn.",
         "Chỉ dùng để xem giờ."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 19,
@@ -227,7 +245,8 @@
         "Nhận dạng giọng nói, khuôn mặt và điều khiển bằng cử chỉ, màn hình cảm ứng.",
         "Chỉ giao tiếp thông qua tín hiệu đèn báo sáng tối."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 20,
@@ -239,7 +258,8 @@
         "Độ tin cậy giảm dần theo thời gian, tốc độ nhanh hơn.",
         "Càng hiện đại máy tính càng khó sử dụng hơn nhưng giá thành hợp lý hơn."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 21,
@@ -251,7 +271,8 @@
         "Trí tuệ nhân tạo (AI) trong máy tính thế hệ mới.",
         "Mạng dây dẫn cơ học."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 22,
@@ -263,7 +284,8 @@
         "Mọi người đều ngừng lao động để máy tính làm việc.",
         "Đóng cửa toàn bộ các nhà máy truyền thống."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 23,
@@ -275,7 +297,8 @@
         "Đa dạng gồm văn bản, hình ảnh, âm thanh, video và số liệu.",
         "Chỉ lưu trữ được trên giấy in."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 24,
@@ -287,7 +310,8 @@
         "Tốc độ lan truyền rất chậm chạp.",
         "Luôn luôn biến mất hoàn toàn sau 24 giờ."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 25,
@@ -299,7 +323,8 @@
         "Dễ dàng thu hồi triệt để trong vài giây.",
         "Không ai có thể xem lại được."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 26,
@@ -311,7 +336,8 @@
         "Mạng Internet và dịch vụ lưu trữ đám mây.",
         "Thư viện sách giấy truyền thống."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 27,
@@ -323,7 +349,8 @@
         "Không có ý nghĩa gì đối với chất lượng tin.",
         "Để xác định tốc độ đường truyền mạng."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 28,
@@ -335,7 +362,8 @@
         "Bắt buộc phải sao chép qua đĩa than.",
         "Cần hàng tuần để hoàn thành một bản sao."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 29,
@@ -347,7 +375,8 @@
         "USB flash drive.",
         "Bảng đá khắc chữ cổ."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 30,
@@ -359,7 +388,8 @@
         "Nguồn nào có ảnh chụp cũng đều đúng 100%.",
         "Nguồn nào nhiều chữ cũng đều đáng tin."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 31,
@@ -371,7 +401,8 @@
         "Do người dùng phải gửi thư tay đến từng nơi.",
         "Do mỗi máy tính tự in ra giấy hàng loạt."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 32,
@@ -383,7 +414,8 @@
         "Vì máy tính không bao giờ xóa được dữ liệu.",
         "Do nhà mạng bắt buộc giữ lại."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 33,
@@ -395,7 +427,8 @@
         "Càng nhiều người đọc thì thông tin càng sai.",
         "Vì lượt like chỉ dành cho bài viết bán hàng."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 34,
@@ -407,7 +440,8 @@
         "Tự động tăng dung lượng bộ nhớ máy tính.",
         "Không gây bất kỳ ảnh hưởng nào."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 35,
@@ -419,7 +453,8 @@
         "Lời đồn miệng ngoài cổng trường.",
         "Trang cá nhân của một người lạ trên mạng."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 36,
@@ -431,7 +466,8 @@
         "Đăng trên cổng thông tin có đuôi tên miền .gov.vn.",
         "Số liệu thống kê có nguồn từ Tổng cục Thống kê."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 37,
@@ -443,7 +479,8 @@
         "Giúp chép nguyên văn bài làm của người khác mà không bị phát hiện.",
         "Giúp hoàn thành bài nhanh mà không cần đọc nội dung."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 38,
@@ -455,7 +492,8 @@
         "Kích thước vật lý của tệp tin lưu trên máy.",
         "Dây cáp mạng nối vào máy tính."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 39,
@@ -467,7 +505,8 @@
         "Mua dùng thử ngay lập tức.",
         "Khuyên tất cả bạn bè trong lớp cùng mua."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 40,
@@ -479,7 +518,8 @@
         "Bấm chia sẻ tiếp bài viết đó.",
         "Báo công an bắt giữ ngay lập tức."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 41,
@@ -491,7 +531,8 @@
         "Viết lại ra mẩu giấy nháp rồi xóa tệp trên máy.",
         "Chụp ảnh màn hình lưu tạm trong ứng dụng chat."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 42,
@@ -503,7 +544,8 @@
         "Chia sẻ lại mọi thông tin giật gân miễn là có nhiều người xem.",
         "Tự do sao chép nội dung bài luận của bạn gửi thầy cô."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 43,
@@ -515,7 +557,8 @@
         "Chia sẻ công khai số điện thoại của trưởng đoàn.",
         "Đăng tải mọi hình ảnh kể cả lúc bạn sơ ý khó coi."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 44,
@@ -527,7 +570,8 @@
         "Cặp dấu ngoặc kép \" \".",
         "Cặp dấu nháy đơn ‘ ‘."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 45,
@@ -539,7 +583,8 @@
         "Số điện thoại của ban quản trị mạng.",
         "Cấu hình máy tính của người đọc."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 46,
@@ -551,7 +596,8 @@
         "Tên miền trang web.",
         "Nhãn dữ liệu."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 47,
@@ -563,7 +609,8 @@
         "làm bài thuyết trình năng lượng",
         "tìm tệp slide năng lượng"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 48,
@@ -575,7 +622,8 @@
         "Khóa tệp không cho người khác xem.",
         "Tự động xóa tệp sau khi học xong."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 49,
@@ -587,7 +635,8 @@
         "Vì Google là trang web trả phí.",
         "Vì bắt buộc phải ghi tên người tìm kiếm."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 50,
@@ -599,7 +648,8 @@
         "Để máy tính tự động đếm ngày lưu trữ tài liệu.",
         "Vì đây là quy định của nhà cung cấp mạng."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 51,
@@ -611,7 +661,8 @@
         "Có nhiều trò chơi điện tử hơn.",
         "Luôn có nhạc nền tự động phát."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 52,
@@ -623,7 +674,8 @@
         "Tránh phải nộp bài cho thầy cô.",
         "Tự động hoàn thành bài thi học kỳ."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 53,
@@ -635,7 +687,8 @@
         "In trang web đó ra giấy.",
         "Tự động gửi trang web qua email."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 54,
@@ -647,7 +700,8 @@
         "Xóa luôn trang đó không cần ghi nguồn.",
         "Đổi thành ‘Nguồn: Máy tính của tôi’."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 55,
@@ -659,7 +713,8 @@
         "trí tuệ nhân tạo",
         "AI thông minh như thế nào"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 56,
@@ -671,7 +726,8 @@
         "Tự bịa ra một con số trung bình cộng.",
         "Bỏ cuộc không làm bài thuyết trình nữa."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 57,
@@ -683,7 +739,8 @@
         "Chụp lại màn hình video độ nét thấp.",
         "Tải ảnh từ tin nhắn chất lượng thấp."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 58,
@@ -695,7 +752,8 @@
         "Làm chuột máy tính bị mòn nhanh hơn.",
         "Màn hình máy tính tự động tăng độ sáng."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 59,
@@ -707,7 +765,8 @@
         "Thời khóa biểu chung của cả trường.",
         "Danh bạ điện thoại công cộng của bệnh viện."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 60,
@@ -719,7 +778,8 @@
         "Sử dụng phần mềm nguồn mở theo giấy phép GNU/GPL.",
         "Sử dụng phần mềm dùng thử hợp pháp do nhà phát hành cung cấp."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 61,
@@ -731,7 +791,8 @@
         "Chia sẻ bài giảng công khai của thầy cô lên nhóm học tập.",
         "Đọc thông báo trên bảng tin của trường."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 62,
@@ -743,7 +804,8 @@
         "Hành vi giúp quảng bá phim miễn phí cho rạp chiếu.",
         "Hành động được các nhà làm phim khuyến khích."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 63,
@@ -755,7 +817,8 @@
         "Giúp bạn có thêm động lực học tập.",
         "Được pháp luật khuyến khích."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 64,
@@ -767,7 +830,8 @@
         "Thuộc sở hữu của công ty sản xuất máy tính.",
         "Thuộc sở hữu chung của toàn bộ người dùng mạng."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 65,
@@ -779,7 +843,8 @@
         "Phát triển ý tưởng khoa học.",
         "Kỹ năng tổng hợp thông tin."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 66,
@@ -791,7 +856,8 @@
         "Để nguyên trạng thái đăng nhập cho người sau dùng tiếp.",
         "Tháo rời chuột máy tính."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 67,
@@ -803,7 +869,8 @@
         "Vì mạng xã hội sẽ tính thêm phí lưu trữ.",
         "Vì máy tính sẽ tự động khóa tài khoản."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 68,
@@ -815,7 +882,8 @@
         "Đạo văn là hành vi được khuyến khích trong nghiên cứu.",
         "Cả hai hành vi đều là vi phạm pháp luật."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 69,
@@ -827,7 +895,8 @@
         "Vì mạng xã hội có thể tự động phạt tiền học sinh.",
         "Không có hậu quả nào nghiêm trọng."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 70,
@@ -839,7 +908,8 @@
         "Khiến học sinh không thể tiếp cận kiến thức mới.",
         "Làm giảm tốc độ phát triển công nghệ."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 71,
@@ -851,7 +921,8 @@
         "Vì bức ảnh không còn đẹp mắt nữa.",
         "Vì máy tính sẽ báo lỗi hiển thị."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 72,
@@ -863,7 +934,8 @@
         "Chỉ cần bảo vệ bản thân, không cần quan tâm đến người khác.",
         "Cố gắng bẻ khóa các phần mềm đắt tiền chia sẻ cho mọi người."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 73,
@@ -875,7 +947,8 @@
         "Sử dụng càng nhiều tài liệu không rõ nguồn gốc càng tốt.",
         "Không cần tuân thủ bất kỳ quy tắc nào."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 74,
@@ -887,7 +960,8 @@
         "Vì bạn bè sẽ không thích xem.",
         "Vì bức ảnh sẽ tự động biến mất."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 75,
@@ -899,7 +973,8 @@
         "Nhắc bạn và nhấp nút đăng xuất tài khoản giúp bạn ngay lập tức.",
         "Đổi mật khẩu tài khoản của bạn để trêu chọc."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 76,
@@ -911,7 +986,8 @@
         "Cổ vũ Hùng đăng ngay để kiếm nhiều like.",
         "Xin Hùng gửi bức ảnh cho nhóm khác xem trước."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 77,
@@ -923,7 +999,8 @@
         "Bật điện thoại của mình lên quay lại để đăng lên mạng bóc phốt.",
         "Bỏ qua và không làm gì cả."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 78,
@@ -935,7 +1012,8 @@
         "Đăng bài chửi bới xúc phạm người quản trị trang mạng.",
         "Bỏ qua vì coi như bức ảnh không còn là của mình."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 79,
@@ -947,7 +1025,8 @@
         "Tham gia các diễn đàn trao đổi kiến thức Tin học.",
         "Gửi email học tập cho thầy cô giáo."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 80,
@@ -959,7 +1038,8 @@
         "Nhóm kín không chịu sự điều chỉnh của pháp luật.",
         "Người bị ghép ảnh phải tự chịu trách nhiệm vì để lộ mặt."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 81,
@@ -971,7 +1051,8 @@
         "Dấu . và dấu %",
         "Dấu ^ và dấu \\"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 82,
@@ -983,7 +1064,8 @@
         "Dữ liệu số căn lề Trái, dữ liệu văn bản căn lề Phải.",
         "Dữ liệu số căn lề Đều hai bên."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 83,
@@ -995,7 +1077,8 @@
         "AutoSum.",
         "Conditional Formatting."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 84,
@@ -1007,7 +1090,8 @@
         "Ký hiệu &amp;.",
         "Ký hiệu #."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 85,
@@ -1019,7 +1103,8 @@
         "B$5",
         "$B$5"
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 86,
@@ -1031,7 +1116,8 @@
         "$C4",
         "C$4"
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 87,
@@ -1043,7 +1129,8 @@
         "Phím F5.",
         "Phím F12."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 88,
@@ -1055,7 +1142,8 @@
         "Phần mềm bảng tính bị nhiễm virus.",
         "Ô tính bị chia cho số 0."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 89,
@@ -1067,7 +1155,8 @@
         "Địa chỉ hỗn hợp.",
         "Địa chỉ vùng tính."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 90,
@@ -1079,7 +1168,8 @@
         "Khi văn bản quá dài.",
         "Khi xóa mất trang tính."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 91,
@@ -1091,7 +1181,8 @@
         "Để bảo mật không cho người khác nhìn thấy số tiền.",
         "Để tệp bảng tính có dung lượng nhẹ hơn."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 92,
@@ -1103,7 +1194,8 @@
         "40",
         "15"
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 93,
@@ -1115,7 +1207,8 @@
         "=A2+B1",
         "=A1+B2"
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 94,
@@ -1127,7 +1220,8 @@
         "=B1+C1",
         "=B2+C2"
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 95,
@@ -1139,7 +1233,8 @@
         "=$B2+C$1",
         "=$C2+C$2"
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 96,
@@ -1151,7 +1246,8 @@
         "Báo lỗi cú pháp",
         "Hiển thị chuỗi ###"
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 97,
@@ -1163,7 +1259,8 @@
         "Bôi đậm dãy số.",
         "Tô màu đỏ cho ô tính."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 98,
@@ -1175,7 +1272,8 @@
         "Khi người dùng in trang tính ra giấy.",
         "Khi lưu tệp bảng tính vào máy tính."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 99,
@@ -1187,7 +1285,8 @@
         ":=B5*C5",
         "=B5:C5"
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 100,
@@ -1199,7 +1298,8 @@
         "=$D$5*E2",
         "=D5*10"
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 101,
@@ -1211,7 +1311,8 @@
         "=C5+D5+E5:3",
         "=(C5*D5*E5)/3"
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 102,
@@ -1223,7 +1324,8 @@
         "=D5-$C$2",
         "=D5*(1-15)"
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 103,
@@ -1235,7 +1337,8 @@
         "10",
         "50"
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 104,
@@ -1247,7 +1350,8 @@
         "=A$2*$B1",
         "=$A$2*$B$1"
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 105,
@@ -1259,7 +1363,8 @@
         "Do Excel không cho phép chia cho số 100.",
         "Do người dùng chưa kẻ khung bảng tính."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 106,
@@ -1271,7 +1376,8 @@
         "Đổi màu chữ của các ô tính theo điều kiện.",
         "Vẽ biểu đồ đồ họa từ bảng số liệu."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 107,
@@ -1283,7 +1389,8 @@
         "Filter.",
         "Clear."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 108,
@@ -1295,7 +1402,8 @@
         "Filter.",
         "Find &amp; Select."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 109,
@@ -1307,7 +1415,8 @@
         "Dải lệnh Data.",
         "Dải lệnh View."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 110,
@@ -1319,7 +1428,8 @@
         "Hình chiếc bút chì.",
         "Hình chiếc thước kẻ."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 111,
@@ -1331,7 +1441,8 @@
         "Bị chuyển sang một tệp bảng tính mới.",
         "Tự động đổi giá trị thành số 0."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 112,
@@ -1343,7 +1454,8 @@
         "Đóng phần mềm Excel mà không lưu.",
         "Kéo giãn chiều rộng của toàn bộ các cột."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 113,
@@ -1355,7 +1467,8 @@
         "Xếp theo độ đậm nhạt của chữ.",
         "Xếp theo thứ tự ngẫu nhiên."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 114,
@@ -1367,7 +1480,8 @@
         "Xếp theo ngày sinh nhật của người dùng.",
         "Xếp theo bảng chữ cái tên tháng."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 115,
@@ -1379,7 +1493,8 @@
         "Gõ dấu bằng vào ô đầu tiên.",
         "Chọn dải lệnh Insert."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 116,
@@ -1391,7 +1506,8 @@
         "Một tiêu chí hoặc nhiều tiêu chí (Custom Sort).",
         "Bắt buộc phải sắp xếp toàn bộ các cột."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 117,
@@ -1403,7 +1519,8 @@
         "Đổi phông chữ cho toàn bảng.",
         "In toàn bộ trang tính ra giấy."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 118,
@@ -1415,7 +1532,8 @@
         "Sắp xếp chỉ áp dụng cho số; Lọc chỉ áp dụng cho chữ.",
         "Cả hai thao tác có kết quả hoàn toàn giống nhau."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 119,
@@ -1427,7 +1545,8 @@
         "Vì phần mềm không cho phép chọn nhiều ô.",
         "Vì chọn 1 ô thì máy tính sắp xếp nhanh hơn."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 120,
@@ -1439,7 +1558,8 @@
         "Danh sách được sắp theo thứ tự bảng chữ cái tên học sinh.",
         "Các học sinh có điểm bằng nhau bị xóa đi."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 121,
@@ -1451,7 +1571,8 @@
         "Bắt buộc phải sắp xếp ngược chiều với tiêu chí thứ nhất.",
         "Chỉ áp dụng cho các hàng có giá trị bằng 0."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 122,
@@ -1463,7 +1584,8 @@
         "Chỉ những học sinh không thuộc lớp 8A1.",
         "Bảng tính sẽ bị trống hoàn toàn."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 123,
@@ -1475,7 +1597,8 @@
         "Làm tăng gấp đôi dung lượng bộ nhớ máy tính.",
         "Tự động tính tổng cho toàn bộ các cột."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 124,
@@ -1487,7 +1610,8 @@
         "Dữ liệu bị biến thành các ô rỗng.",
         "Trang tính mới báo lỗi #VALUE!."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 125,
@@ -1499,7 +1623,8 @@
         "Chọn lệnh Sort A to Z rồi xem 3 hàng cuối cùng.",
         "Xóa bớt các bạn có điểm thấp đi."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 126,
@@ -1511,7 +1636,8 @@
         "Xóa hết các cuốn sách xuất bản trước năm 2024.",
         "Chỉ cần đổi màu chữ cho các cuốn sách Khoa học."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 127,
@@ -1523,7 +1649,8 @@
         "Đổi tên tất cả các bạn thành tên khác.",
         "Sắp xếp cột Số thứ tự tăng dần."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 128,
@@ -1535,7 +1662,8 @@
         "Dữ liệu bị chuyển sang tệp Word.",
         "Phần mềm Excel tự động đóng lại."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 129,
@@ -1547,7 +1675,8 @@
         "Sắp xếp toàn trường theo thứ tự bảng chữ cái tên học sinh.",
         "Tự gõ lại danh sách từng em bằng trí nhớ."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 130,
@@ -1559,7 +1688,8 @@
         "Tự động tách tất cả các ô bị gộp ra.",
         "Tự động xóa các ô bị gộp."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 131,
@@ -1571,7 +1701,8 @@
         "Khóa tệp bảng tính để bảo vệ bản quyền.",
         "Tự động tính toán các phép toán nâng cao mà không cần công thức."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 132,
@@ -1583,7 +1714,8 @@
         "Biểu đồ đoạn thẳng (Line Chart).",
         "Biểu đồ phân tán (Scatter Chart)."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 133,
@@ -1595,7 +1727,8 @@
         "Biểu đồ thanh ngang.",
         "Biểu đồ dạng vòng (Doughnut)."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 134,
@@ -1607,7 +1740,8 @@
         "Biểu đồ cột chồng.",
         "Biểu đồ radar."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 135,
@@ -1619,7 +1753,8 @@
         "Trục tọa độ (Axis).",
         "Nhãn dữ liệu (Data Labels)."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 136,
@@ -1631,7 +1766,8 @@
         "Đổi màu chữ của bảng số liệu gốc.",
         "Đổi tên tệp bảng tính."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 137,
@@ -1643,7 +1779,8 @@
         "Chú giải.",
         "Tiêu đề trục hoành."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 138,
@@ -1655,7 +1792,8 @@
         "Biểu đồ đoạn thẳng.",
         "Biểu đồ tán xạ."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 139,
@@ -1667,7 +1805,8 @@
         "Đường zích-zắc gấp khúc.",
         "Chiếc phễu lọc."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 140,
@@ -1679,7 +1818,8 @@
         "Phải xóa biểu đồ cũ đi và vẽ lại ở ô mới.",
         "Dùng lệnh Sort trên dải lệnh Data."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 141,
@@ -1691,7 +1831,8 @@
         "Vì biểu đồ tròn chỉ vẽ được tối đa 2 ngày.",
         "Vì phần mềm Excel sẽ báo lỗi cú pháp."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 142,
@@ -1703,7 +1844,8 @@
         "Bị xóa mất hoàn toàn khỏi trang tính.",
         "Báo lỗi xung đột dữ liệu."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 143,
@@ -1715,7 +1857,8 @@
         "Toàn bộ số liệu trong bảng tính bị xóa.",
         "Máy tính báo lỗi #DIV/0!."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 144,
@@ -1727,7 +1870,8 @@
         "Khi dữ liệu là các danh mục không có thứ tự thời gian.",
         "Khi muốn tính tổng chi tiêu."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 145,
@@ -1739,7 +1883,8 @@
         "Biểu đồ chỉ dành cho trẻ em xem hình ảnh.",
         "Cả hai cách có tốc độ truyền đạt hoàn toàn như nhau."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 146,
@@ -1751,7 +1896,8 @@
         "Biểu đồ tán xạ bong bóng.",
         "Biểu đồ hình nến."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 147,
@@ -1763,7 +1909,8 @@
         "Biểu đồ thanh ngang so sánh.",
         "Biểu đồ phân tán."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 148,
@@ -1775,7 +1922,8 @@
         "Chọn nút Filter trên dải lệnh Data.",
         "Đổi tên tệp Excel."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 149,
@@ -1787,7 +1935,8 @@
         "Tự động hoàn thành các văn bản hành chính không cần người đọc.",
         "Khóa các dữ liệu số để không ai can thiệp được."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 150,
@@ -1799,7 +1948,8 @@
         "Càng dùng nhiều màu sắc lòe loẹt và chữ nhỏ càng tốt.",
         "Không cần có tiêu đề để người xem tự đoán."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 151,
@@ -1816,7 +1966,8 @@
         true,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 152,
@@ -1833,7 +1984,8 @@
         false,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 153,
@@ -1850,7 +2002,8 @@
         false,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 154,
@@ -1867,7 +2020,8 @@
         true,
         true,
         false
-      ]
+      ],
+      "calc": true
     },
     {
       "id": 155,
@@ -1884,7 +2038,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 156,
@@ -1901,7 +2056,8 @@
         false,
         true,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 157,
@@ -1918,7 +2074,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 158,
@@ -1935,7 +2092,8 @@
         true,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 159,
@@ -1952,7 +2110,8 @@
         true,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 160,
@@ -1969,7 +2128,8 @@
         false,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 161,
@@ -1986,7 +2146,8 @@
         true,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 162,
@@ -2003,7 +2164,8 @@
         true,
         true,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 163,
@@ -2020,7 +2182,8 @@
         false,
         true,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 164,
@@ -2037,7 +2200,8 @@
         false,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 165,
@@ -2054,7 +2218,8 @@
         true,
         true,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 166,
@@ -2071,7 +2236,8 @@
         true,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 167,
@@ -2088,7 +2254,8 @@
         false,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 168,
@@ -2105,7 +2272,8 @@
         true,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 169,
@@ -2122,7 +2290,8 @@
         true,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 170,
@@ -2139,7 +2308,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 171,
@@ -2156,7 +2326,8 @@
         true,
         true,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 172,
@@ -2173,7 +2344,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 173,
@@ -2190,7 +2362,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": true
     },
     {
       "id": 174,
@@ -2207,7 +2380,8 @@
         true,
         true,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 175,
@@ -2224,7 +2398,8 @@
         true,
         true,
         false
-      ]
+      ],
+      "calc": true
     },
     {
       "id": 176,
@@ -2241,7 +2416,8 @@
         true,
         true,
         false
-      ]
+      ],
+      "calc": true
     },
     {
       "id": 177,
@@ -2258,7 +2434,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 178,
@@ -2275,7 +2452,8 @@
         true,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 179,
@@ -2292,7 +2470,8 @@
         true,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 180,
@@ -2309,7 +2488,8 @@
         true,
         true,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 181,
@@ -2326,7 +2506,8 @@
         true,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 182,
@@ -2343,7 +2524,8 @@
         false,
         true,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 183,
@@ -2360,7 +2542,8 @@
         true,
         true,
         false
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 184,
@@ -2377,7 +2560,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 185,
@@ -2394,7 +2578,8 @@
         false,
         true,
         true
-      ]
+      ],
+      "calc": true
     },
     {
       "id": 186,
@@ -2411,7 +2596,8 @@
         true,
         false,
         true
-      ]
+      ],
+      "calc": false
     }
   ]
 }

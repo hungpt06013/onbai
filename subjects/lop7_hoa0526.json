@@ -12,7 +12,8 @@
         "(4)."
       ],
       "img": "https://i.postimg.cc/rm8XmyZR/image.png",
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 2,
@@ -24,7 +25,8 @@
         "Phân tử luôn là hỗn hợp.",
         "Phân tử có thể là đơn chất hoặc hợp chất."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 3,
@@ -36,7 +38,8 @@
         "100 amu.",
         "133 amu."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 4,
@@ -49,7 +52,8 @@
         "Carbon – 24, hydrogen – 6, oxygen – 16."
       ],
       "img": "https://i.postimg.cc/3RbST3sw/image.png",
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 5,
@@ -62,7 +66,8 @@
         "(4)."
       ],
       "img": "https://i.postimg.cc/3xBzqQxR/image.png",
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 6,
@@ -74,7 +79,8 @@
         "3.",
         "2."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 7,
@@ -87,7 +93,8 @@
         "Calcium hydroxide là hợp chất."
       ],
       "img": "https://i.postimg.cc/DZsgt1Pj/image.png",
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 8,
@@ -99,7 +106,8 @@
         "Nhẹ hơn 0,87 lần.",
         "Nhẹ hơn 1,125 lần."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 9,
@@ -111,7 +119,8 @@
         "3.",
         "4."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 10,
@@ -124,7 +133,8 @@
         "23 amu và Na."
       ],
       "img": "https://i.postimg.cc/ZKY8LG2M/image.png",
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 11,
@@ -136,7 +146,8 @@
         "chất tạo thành từ các nguyên tố kim loại và nguyên tố phi kim.",
         "chất tạo thành từ 2 nguyên tố kim loại trở lên."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 12,
@@ -148,7 +159,8 @@
         "Các phân tử khí trơ đều do các nguyên tử khí trơ kết hợp với nhau theo một trật tự xác định.",
         "Phân tử kim loại do các nguyên tử kim loại kết hợp với nhau theo một trật tự xác định."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 13,
@@ -160,7 +172,8 @@
         "phần tử do một hoặc nhiều nguyên tử kết hợp với nhau và mang đầy đủ tính chất của chất.",
         "hạt nhỏ nhất do các nguyên tố hoá học kết hợp với nhau tạo thành chất."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 14,
@@ -172,7 +185,8 @@
         "tổng khối lượng các nguyên tử có trong hạt hợp thành của chất.",
         "khối lượng của nhiều nguyên tử."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 15,
@@ -184,7 +198,8 @@
         "32 amu.",
         "44 amu."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 16,
@@ -196,7 +211,8 @@
         "những chất luôn có tên gọi trùng với tên nguyên tố hoá học.",
         "chất tạo ra từ một nguyên tố hoá học."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 17,
@@ -208,7 +224,8 @@
         "(3); (4).",
         "(1); (4)."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 18,
@@ -220,7 +237,8 @@
         "Hydrochloric acid do hai nguyên tố cấu tạo nên là H, Cl.",
         "Nước do hai nguyên tố cấu tạo nên là H, O."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 19,
@@ -232,7 +250,8 @@
         "(3); (4).",
         "(1); (4)."
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 20,
@@ -244,7 +263,8 @@
         "151 amu.",
         "153 amu."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 21,
@@ -256,7 +276,8 @@
         "một nguyên tử.",
         "một phân tử."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 22,
@@ -268,7 +289,8 @@
         "98 amu.",
         "96 amu."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 23,
@@ -280,7 +302,8 @@
         "3.",
         "4."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 24,
@@ -292,7 +315,8 @@
         "Một, hai hay nhiều đơn chất.",
         "Không xác định được."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 25,
@@ -304,7 +328,8 @@
         "hai nguyên tố hóa học trở lên.",
         "một phân tử."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 26,
@@ -316,7 +341,8 @@
         "3 nguyên tố.",
         "4 nguyên tố."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 27,
@@ -328,7 +354,8 @@
         "Số lượng nguyên tử trong phân tử.",
         "Nguyên tử cùng loại hay khác loại."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 28,
@@ -340,7 +367,8 @@
         "đơn chất, hỗn hợp, hợp chất.",
         "đơn chất và hợp chất."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 29,
@@ -352,7 +380,8 @@
         "(b), (d).",
         "(c), (e)."
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 30,
@@ -364,7 +393,8 @@
         "Water do nguyên tố H và O tạo tên.",
         "Vôi sống do nguyên tố Ca và O tạo nên."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 31,
@@ -376,7 +406,8 @@
         "Khí chlorine do nguyên tố Cl tạo nên.",
         "Sodium chloride do nguyên tố Na và Cl tạo nên."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 32,
@@ -388,7 +419,8 @@
         "218 amu.",
         "414 amu."
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 33,
@@ -400,7 +432,8 @@
         "256 amu.",
         "326 amu."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 34,
@@ -412,7 +445,8 @@
         "544 amu.",
         "548 amu."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 35,
@@ -424,7 +458,8 @@
         "(1), (2), (3): đơn chất.",
         "(2), (4): đơn chất."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 36,
@@ -436,7 +471,8 @@
         "góp chung electron.",
         "chuyển proton từ nguyên tử này sang nguyên tử kia."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 37,
@@ -448,7 +484,8 @@
         "cộng hóa trị.",
         "không liên kết."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 38,
@@ -460,7 +497,8 @@
         "kim loại.",
         "phi kim."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 39,
@@ -472,7 +510,8 @@
         "Các nguyên tố khí hiếm đều rất khó hoặc không kết hợp với nguyên tố khác thành hợp chất.",
         "Hợp chất tạo bởi các nguyên tố khí hiếm đều ở thể khí."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 40,
@@ -484,7 +523,8 @@
         "nhường electron hoặc nhận electron để lớp electron ngoài cùng đạt trạng thái bền (có 8 electron).",
         "nhường electron hoặc nhận electron hoặc góp chung electron."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 41,
@@ -496,7 +536,8 @@
         "phi kim.",
         "đơn chất."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 42,
@@ -508,7 +549,8 @@
         "7 electron.",
         "8 electron."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 43,
@@ -520,7 +562,8 @@
         "dùng chung electron.",
         "chuyển electron giữa các lớp."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 44,
@@ -532,7 +575,8 @@
         "Các chất cộng hóa trị thường dễ bay hơi.",
         "Các chất cộng hóa trị thường có nhiệt độ nóng chảy cao hơn các chất ion."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 45,
@@ -544,7 +588,8 @@
         "Dung dịch muối ăn dẫn được điện.",
         "Trong phân tử muối ăn, liên kết giữa ion Na⁺ và ion Cl⁻ là liên kết ion."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 46,
@@ -556,7 +601,8 @@
         "Để tạo ion dương thì nguyên tử của nguyên tố kim loại sẽ nhận thêm electron để có đủ 8 electron ở lớp electron ngoài cùng.",
         "Để tạo ion dương thì nguyên tử của nguyên tố hoá học sẽ nhường các electron ở lớp ngoài cùng."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 47,
@@ -568,7 +614,8 @@
         "Để tạo ion dương thì nguyên tố phi kim sẽ nhường electron.",
         "Để tạo ion âm thì nguyên tố kim loại sẽ nhận electron."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 48,
@@ -580,7 +627,8 @@
         "khí hiếm.",
         "ion dương hoặc ion âm."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 49,
@@ -592,7 +640,8 @@
         "khí hiếm.",
         "ion dương hoặc ion âm."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 50,
@@ -604,7 +653,8 @@
         "một hay nhiều cặp electron dùng chung.",
         "một hay nhiều cặp neutron dùng chung."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 51,
@@ -616,7 +666,8 @@
         "một hay nhiều cặp electron dùng chung.",
         "một hay nhiều cặp neutron dùng chung."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 52,
@@ -628,7 +679,8 @@
         "F⁻",
         "F²⁻"
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 53,
@@ -640,7 +692,8 @@
         "K⁻",
         "K²⁻"
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 54,
@@ -652,7 +705,8 @@
         "O⁻",
         "O²⁻"
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 55,
@@ -664,7 +718,8 @@
         "Ba⁻",
         "Ba²⁻"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 56,
@@ -676,7 +731,8 @@
         "nhường đi 1 electron.",
         "nhường đi 2 electron."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 57,
@@ -688,7 +744,8 @@
         "nhường đi 1 electron.",
         "nhường đi 2 electron."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 58,
@@ -700,7 +757,8 @@
         "nhường đi 1 electron.",
         "nhường đi 2 electron."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 59,
@@ -712,7 +770,8 @@
         "nhường đi 1 electron.",
         "nhường đi 3 electron."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 60,
@@ -724,7 +783,8 @@
         "Nitrogen.",
         "Fluorine."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 61,
@@ -736,7 +796,8 @@
         "Nitrogen.",
         "Sodium oxide."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 62,
@@ -748,7 +809,8 @@
         "7 electron.",
         "8 electron."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 63,
@@ -760,7 +822,8 @@
         "9 electron.",
         "8 electron."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 64,
@@ -772,7 +835,8 @@
         "5.",
         "8."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 65,
@@ -784,7 +848,8 @@
         "3.",
         "4."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 66,
@@ -796,7 +861,8 @@
         "nhường bớt electron.",
         "nhận hay nhường electron phụ thuộc vào từng kim loại cụ thể."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 67,
@@ -808,7 +874,8 @@
         "phi kim.",
         "tất cả đơn chất."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 68,
@@ -820,7 +887,8 @@
         "phi kim.",
         "tất cả đơn chất."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 69,
@@ -832,7 +900,8 @@
         "nhường bớt electron.",
         "nhận hay nhường electron phụ thuộc vào từng kim loại cụ thể."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 70,
@@ -844,7 +913,8 @@
         "5.",
         "6."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 71,
@@ -856,7 +926,8 @@
         "5.",
         "6."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 72,
@@ -868,7 +939,8 @@
         "NH₃, H₂O, Na₂O, CH₄.",
         "K₂S, MgCl₂, Na₂O."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 73,
@@ -880,7 +952,8 @@
         "liên kết giữa ion dương và ion âm.",
         "liên kết giữa các ion dương trong phân tử."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 74,
@@ -892,7 +965,8 @@
         "7 electron.",
         "8 electron."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 75,
@@ -904,7 +978,8 @@
         "CaO, KCl.",
         "SO₂, NaCl."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 76,
@@ -916,7 +991,8 @@
         "Chất chỉ có liên kết cộng hoá trị là chất cộng hoá trị và luôn ở thể khí.",
         "Hợp chất có chứa kim loại thường là chất ion."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 77,
@@ -928,7 +1004,8 @@
         "Một số hợp chất có cả liên kết ion và liên kết cộng hoá trị.",
         "Ở điều kiện thường, hợp chất ở thể rắn là chất ion."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 78,
@@ -940,7 +1017,8 @@
         "Khi các chất ion và chất cộng hoá trị tan trong nước đều tạo dung dịch có khả năng dẫn điện được.",
         "Các chất ion luôn ở thể rắn."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 79,
@@ -952,7 +1030,8 @@
         "3.",
         "4."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 80,
@@ -964,7 +1043,8 @@
         "3.",
         "2."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 81,
@@ -976,7 +1056,8 @@
         "3.",
         "4."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 82,
@@ -988,7 +1069,8 @@
         "CaCl.",
         "Ca₂Cl₂."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 83,
@@ -1000,7 +1082,8 @@
         "Công thức hoá học gồm kí hiệu hoá học của các nguyên tố và số lượng của các nguyên tố đó.",
         "Công thức hoá học biểu diễn thành phần nguyên tử tạo ra chất."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 84,
@@ -1012,7 +1095,8 @@
         "3.",
         "6."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 85,
@@ -1024,7 +1108,8 @@
         "2.",
         "4."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 86,
@@ -1036,7 +1121,8 @@
         "KOH.",
         "Fe(OH)₃."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 87,
@@ -1048,7 +1134,8 @@
         "Trong hợp chất, nguyên tố luôn có hóa trị bằng II.",
         "Trong hợp chất, nguyên tố N luôn có hóa trị bằng III."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 88,
@@ -1060,7 +1147,8 @@
         "FeO.",
         "Fe₃O₂."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 89,
@@ -1072,7 +1160,8 @@
         "P₄O₅.",
         "P₄O₁₀."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 90,
@@ -1084,7 +1173,8 @@
         "nguyên tử của nguyên tố khác.",
         "nguyên tử helium."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 91,
@@ -1096,7 +1186,8 @@
         "Iron (Fe = 56 amu).",
         "Silver (Ag = 108 amu)."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 92,
@@ -1108,7 +1199,8 @@
         "3.",
         "4."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 93,
@@ -1120,7 +1212,8 @@
         "Fe.",
         "FeO."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 94,
@@ -1132,7 +1225,8 @@
         "5.",
         "6."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 95,
@@ -1144,7 +1238,8 @@
         "Công thức hoá học cho ta biết được khối lượng phân tử của chất.",
         "Công thức hoá học cho biết được trật tự liên kết giữa các nguyên tử trong phân tử."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 96,
@@ -1156,7 +1251,8 @@
         "3.",
         "4."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 97,
@@ -1168,7 +1264,8 @@
         "144 amu.",
         "128 amu."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 98,
@@ -1180,7 +1277,8 @@
         "Co₂.",
         "Co²."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 99,
@@ -1192,7 +1290,8 @@
         "Khối lượng phân tử calcium carbonate là 68 amu.",
         "Trong phân tử calcium carbonate tỉ lệ số nguyên tử Ca: C: O là 1: 1: 3."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 100,
@@ -1204,7 +1303,8 @@
         "N₂.",
         "N2."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 101,
@@ -1216,7 +1316,8 @@
         "III.",
         "IV."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 102,
@@ -1228,7 +1329,8 @@
         "Cr₂O₃.",
         "Cr₂(OH)₃."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 103,
@@ -1240,7 +1342,8 @@
         "NO.",
         "N₂O₃."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 104,
@@ -1252,7 +1355,8 @@
         "1.",
         "4."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 105,
@@ -1264,7 +1368,8 @@
         "IV.",
         "V."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 106,
@@ -1276,7 +1381,8 @@
         "SO₃.",
         "CaS."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 107,
@@ -1288,7 +1394,8 @@
         "I, V, III, II, IV, III.",
         "II, V, III, I, IV, III."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 108,
@@ -1300,7 +1407,8 @@
         "Hoá trị của nguyên tố bằng số nguyên tử H và nguyên tử O liên kết với nguyên tố đó.",
         "Hoá trị của nguyên tố bằng số nguyên tử O liên kết với nguyên tố đó nhân với 2."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 109,
@@ -1312,7 +1420,8 @@
         "SO₃.",
         "CaS."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 110,
@@ -1324,7 +1433,8 @@
         "Al₂(SO₄)₃.",
         "Al₃SO₄."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 111,
@@ -1336,7 +1446,8 @@
         "31,66%.",
         "38%."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 112,
@@ -1348,7 +1459,8 @@
         "Nitrogen.",
         "Carbon."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 113,
@@ -1360,7 +1472,8 @@
         "Cu₂Cl₃.",
         "CuOH."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 114,
@@ -1372,7 +1485,8 @@
         "III.",
         "IV."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 115,
@@ -1384,7 +1498,8 @@
         "SO",
         "S₂O."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 116,
@@ -1396,7 +1511,8 @@
         "50%.",
         "60%."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 117,
@@ -1408,7 +1524,8 @@
         "FeSO₄.",
         "FeCl₂."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 118,
@@ -1420,7 +1537,8 @@
         "C luôn có hóa trị là IV.",
         "Cả H luôn có hóa trị là I và O luôn có hóa trị là II đều đúng."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 119,
@@ -1432,7 +1550,8 @@
         "2.",
         "4."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 120,
@@ -1444,7 +1563,8 @@
         "2.",
         "4."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 121,
@@ -1456,7 +1576,8 @@
         "1 Ca, 1 N và 6 O.",
         "1 Ca, 2 N và 6 O."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 122,
@@ -1468,7 +1589,8 @@
         "50%.",
         "70%."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 123,
@@ -1480,7 +1602,8 @@
         "Từ 4 nguyên tố trở lên.",
         "Từ 1 nguyên tố."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 124,
@@ -1492,7 +1615,8 @@
         "Chỉ từ 3 nguyên tố.",
         "Từ 2 nguyên tố trở lên."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 125,
@@ -1504,7 +1628,8 @@
         "Chất trên do 3 nguyên tố là nhôm (aluminium), sulfur và oxygen tạo nên.",
         "Phân tử khối của aluminium sulfate bằng 278 amu."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 126,
@@ -1516,7 +1641,8 @@
         "1 và 4.",
         "4 và 1."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 127,
@@ -1528,7 +1654,8 @@
         "Fe, NO₂, H₂O.",
         "Cu(NO₃)₂, KCl, HCl."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 128,
@@ -1540,7 +1667,8 @@
         "2 lần.",
         "64 lần."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 129,
@@ -1552,7 +1680,8 @@
         "phi kim.",
         "kim loại."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 130,
@@ -1564,7 +1693,8 @@
         "nguyên tử oxygen và nguyên tử hydrogen góp chung electron.",
         "nguyên tử oxygen và nguyên tử hydrogen góp chung proton."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 131,
@@ -1576,7 +1706,8 @@
         "các đám mây electron.",
         "các electron hoá trị."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 132,
@@ -1588,7 +1719,8 @@
         "phi kim.",
         "kim loại."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 133,
@@ -1600,7 +1732,8 @@
         "nhường 1 electron cho nguyên tử chlorine.",
         "nhận 2 electron từ nguyên tử chlorine."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 134,
@@ -1612,7 +1745,8 @@
         "nhận 2 electron từ nguyên tử sodium.",
         "nhận 4 electron từ nguyên tử sodium."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 135,
@@ -1624,7 +1758,8 @@
         "Ca²⁺ và Cl⁻.",
         "Ca²⁺ và Cl²⁻."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 136,
@@ -1636,7 +1771,8 @@
         "Magnesium oxide, nước, khí carbon dioxide.",
         "Muối ăn, khí ammonia, khí carbon dioxide."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 137,
@@ -1648,7 +1784,8 @@
         "III.",
         "IV."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 138,
@@ -1660,7 +1797,8 @@
         "Na₂Cl₂.",
         "NCl."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 139,
@@ -1672,7 +1810,8 @@
         "X₂(SO₄)₃.",
         "X₃SO₄."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 140,
@@ -1684,7 +1823,8 @@
         "III.",
         "IV."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 141,
@@ -1696,7 +1836,8 @@
         "12%.",
         "40%."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 142,
@@ -1708,7 +1849,8 @@
         "SO₂.",
         "SO₃."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 143,
@@ -1720,7 +1862,8 @@
         "48 amu.",
         "64 amu."
       ],
-      "c": 1
+      "c": 1,
+      "calc": true
     },
     {
       "id": 144,
@@ -1732,7 +1875,8 @@
         "Fe₃O₄.",
         "FeS."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 145,
@@ -1744,7 +1888,8 @@
         "Ammonium nitrate (NH₄NO₃).",
         "Urea ((NH₂)₂CO)."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 146,
@@ -1756,7 +1901,8 @@
         "CO₂, CaCO₃, Mg₂Cl, Ba(OH)₂, Zn(SO₄)₂.",
         "CuSO₄, AgNO₃, Ba₂O, Fe(NO₃)₃, K₂Cl."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 147,
@@ -1768,7 +1914,8 @@
         "CrO₂.",
         "CrO₃."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 148,
@@ -1780,7 +1927,8 @@
         "XY₂.",
         "X₂Y₃."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 149,
@@ -1792,7 +1940,8 @@
         "XY₂.",
         "X₂Y₃."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 150,
@@ -1804,7 +1953,8 @@
         "Cr₂(SO₄)₂.",
         "Cr₃(SO₄)₂."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 151,
@@ -1816,7 +1966,8 @@
         "XY₂.",
         "X₂Y₃."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 152,
@@ -1828,7 +1979,8 @@
         "3.",
         "4."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     }
   ]
 }

@@ -17,7 +17,8 @@
         false,
         true
       ],
-      "explain": "Đầu thế kỉ XVI, nhà Lê lâm vào khủng hoảng: các phe phái phong kiến tranh chấp quyết liệt, khởi nghĩa nông dân nổ ra ở nhiều nơi, Mạc Đăng Dung dần thâu tóm mọi quyền hành. Mâu thuẫn “quý tộc – nông nô” là của xã hội phong kiến châu Âu; sản xuất lúc này trì trệ chứ không phát triển."
+      "explain": "Đầu thế kỉ XVI, nhà Lê lâm vào khủng hoảng: các phe phái phong kiến tranh chấp quyết liệt, khởi nghĩa nông dân nổ ra ở nhiều nơi, Mạc Đăng Dung dần thâu tóm mọi quyền hành. Mâu thuẫn “quý tộc – nông nô” là của xã hội phong kiến châu Âu; sản xuất lúc này trì trệ chứ không phát triển.",
+      "calc": false
     },
     {
       "id": 2,
@@ -34,7 +35,8 @@
         false,
         false,
         true
-      ]
+      ],
+      "calc": false
     },
     {
       "id": 3,
@@ -52,7 +54,8 @@
         true,
         false
       ],
-      "explain": "Câu hỏi tìm ý KHÔNG đúng: ý nào không đúng với nội dung được hỏi thì chọn Đúng, ý nào đúng với nội dung đó thì chọn Sai. Mâu thuẫn “quý tộc – nông nô” và “sản xuất được chú trọng” không đúng với tình hình lúc đó (chọn Đúng); dân chúng nổi dậy ở nhiều nơi và Mạc Đăng Dung thâu tóm quyền hành là đúng (chọn Sai)."
+      "explain": "Câu hỏi tìm ý KHÔNG đúng: ý nào không đúng với nội dung được hỏi thì chọn Đúng, ý nào đúng với nội dung đó thì chọn Sai. Mâu thuẫn “quý tộc – nông nô” và “sản xuất được chú trọng” không đúng với tình hình lúc đó (chọn Đúng); dân chúng nổi dậy ở nhiều nơi và Mạc Đăng Dung thâu tóm quyền hành là đúng (chọn Sai).",
+      "calc": false
     },
     {
       "id": 4,
@@ -70,7 +73,8 @@
         true,
         false
       ],
-      "explain": "Xung đột Nam – Bắc triều làm đất nước bị chia cắt; làng mạc bị tàn phá, sản xuất đình trệ, trao đổi buôn bán giữa các vùng gặp nhiều khó khăn; nhân dân khốn cùng vì nạn đói, bị bắt đi lính, đi phu, nhiều gia đình li tán. Sông Bến Hải (vĩ tuyến 17) là giới tuyến tạm thời năm 1954, không liên quan đến Bài 5."
+      "explain": "Xung đột Nam – Bắc triều làm đất nước bị chia cắt; làng mạc bị tàn phá, sản xuất đình trệ, trao đổi buôn bán giữa các vùng gặp nhiều khó khăn; nhân dân khốn cùng vì nạn đói, bị bắt đi lính, đi phu, nhiều gia đình li tán. Sông Bến Hải (vĩ tuyến 17) là giới tuyến tạm thời năm 1954, không liên quan đến Bài 5.",
+      "calc": false
     },
     {
       "id": 5,
@@ -88,7 +92,8 @@
         false,
         true
       ],
-      "explain": "Hai cuộc xung đột tàn phá kinh tế và chia cắt đất nước. “Tạo điều kiện cho thương mại phát triển” và “tạo điều kiện cho nhà Minh đem quân sang xâm lược” không phải là hậu quả của hai cuộc xung đột này."
+      "explain": "Hai cuộc xung đột tàn phá kinh tế và chia cắt đất nước. “Tạo điều kiện cho thương mại phát triển” và “tạo điều kiện cho nhà Minh đem quân sang xâm lược” không phải là hậu quả của hai cuộc xung đột này.",
+      "calc": false
     },
     {
       "id": 6,
@@ -106,7 +111,8 @@
         false,
         true
       ],
-      "explain": "Năm 1545, Nguyễn Kim chết, con rể là Trịnh Kiểm lên thay, nắm toàn bộ binh quyền (không phải do nhà Mạc giao); từ đó mâu thuẫn hai họ Trịnh, Nguyễn ngày càng gay gắt. Nguyễn Phúc Nguyên dần cắt đứt quan hệ lệ thuộc với họ Trịnh; năm 1627, lấy cớ họ Nguyễn không chịu nộp thuế, họ Trịnh đem quân đánh vào Thuận Hóa."
+      "explain": "Năm 1545, Nguyễn Kim chết, con rể là Trịnh Kiểm lên thay, nắm toàn bộ binh quyền (không phải do nhà Mạc giao); từ đó mâu thuẫn hai họ Trịnh, Nguyễn ngày càng gay gắt. Nguyễn Phúc Nguyên dần cắt đứt quan hệ lệ thuộc với họ Trịnh; năm 1627, lấy cớ họ Nguyễn không chịu nộp thuế, họ Trịnh đem quân đánh vào Thuận Hóa.",
+      "calc": false
     },
     {
       "id": 7,
@@ -124,7 +130,8 @@
         true,
         false
       ],
-      "explain": "Hai bên lấy sông Gianh làm ranh giới, chia cắt đất nước thành Đàng Ngoài và Đàng Trong. Cuộc xung đột làm suy kiệt sức người, sức của, tàn phá đồng ruộng, xóm làng, giết hại nhiều người dân vô tội. Sông Bến Hải (vĩ tuyến 17) là giới tuyến tạm thời năm 1954, không liên quan đến Bài 5."
+      "explain": "Hai bên lấy sông Gianh làm ranh giới, chia cắt đất nước thành Đàng Ngoài và Đàng Trong. Cuộc xung đột làm suy kiệt sức người, sức của, tàn phá đồng ruộng, xóm làng, giết hại nhiều người dân vô tội. Sông Bến Hải (vĩ tuyến 17) là giới tuyến tạm thời năm 1954, không liên quan đến Bài 5.",
+      "calc": false
     },
     {
       "id": 8,
@@ -142,7 +149,8 @@
         false,
         true
       ],
-      "explain": "Câu hỏi tìm ý KHÔNG đúng: ý nào không đúng với nội dung được hỏi thì chọn Đúng, ý nào đúng với nội dung đó thì chọn Sai. “Thương mại phát triển mạnh mẽ” và “Sông Bến Hải làm giới tuyến” không phải hệ quả của xung đột Nam – Bắc triều (chọn Đúng); đất nước bị chia cắt và đời sống nhân dân đói nghèo, li tán là hệ quả thật (chọn Sai)."
+      "explain": "Câu hỏi tìm ý KHÔNG đúng: ý nào không đúng với nội dung được hỏi thì chọn Đúng, ý nào đúng với nội dung đó thì chọn Sai. “Thương mại phát triển mạnh mẽ” và “Sông Bến Hải làm giới tuyến” không phải hệ quả của xung đột Nam – Bắc triều (chọn Đúng); đất nước bị chia cắt và đời sống nhân dân đói nghèo, li tán là hệ quả thật (chọn Sai).",
+      "calc": false
     },
     {
       "id": 9,
@@ -160,7 +168,8 @@
         true,
         false
       ],
-      "explain": "Câu hỏi tìm ý KHÔNG đúng: ý nào không đúng với nội dung được hỏi thì chọn Đúng, ý nào đúng với nội dung đó thì chọn Sai. “Mạc Đăng Dung trao quyền lực cho họ Nguyễn” và “nhà Mạc giao binh quyền cho Trịnh Kiểm” là sai (chọn Đúng); Nguyễn Phúc Nguyên đối lập, ngừng nộp thuế và mâu thuẫn hai họ ngày càng gay gắt là nguyên nhân thật (chọn Sai)."
+      "explain": "Câu hỏi tìm ý KHÔNG đúng: ý nào không đúng với nội dung được hỏi thì chọn Đúng, ý nào đúng với nội dung đó thì chọn Sai. “Mạc Đăng Dung trao quyền lực cho họ Nguyễn” và “nhà Mạc giao binh quyền cho Trịnh Kiểm” là sai (chọn Đúng); Nguyễn Phúc Nguyên đối lập, ngừng nộp thuế và mâu thuẫn hai họ ngày càng gay gắt là nguyên nhân thật (chọn Sai).",
+      "calc": false
     },
     {
       "id": 10,
@@ -178,7 +187,8 @@
         false,
         true
       ],
-      "explain": "Câu hỏi tìm ý KHÔNG đúng: ý nào không đúng với nội dung được hỏi thì chọn Đúng, ý nào đúng với nội dung đó thì chọn Sai. “Thương mại phát triển mạnh mẽ” và “Sông Bến Hải làm giới tuyến” không phải hệ quả của xung đột Trịnh – Nguyễn (chọn Đúng); chia cắt đất nước theo sông Gianh và đời sống nhân dân đói nghèo, li tán là hệ quả thật (chọn Sai)."
+      "explain": "Câu hỏi tìm ý KHÔNG đúng: ý nào không đúng với nội dung được hỏi thì chọn Đúng, ý nào đúng với nội dung đó thì chọn Sai. “Thương mại phát triển mạnh mẽ” và “Sông Bến Hải làm giới tuyến” không phải hệ quả của xung đột Trịnh – Nguyễn (chọn Đúng); chia cắt đất nước theo sông Gianh và đời sống nhân dân đói nghèo, li tán là hệ quả thật (chọn Sai).",
+      "calc": false
     },
     {
       "id": 11,
@@ -196,7 +206,8 @@
         false,
         false
       ],
-      "explain": "Mạc Đăng Dung dần thâu tóm mọi quyền hành rồi năm 1527 ép vua Lê nhường ngôi, chứ không khởi nghĩa nông dân. Năm 1527, ông được phong là An Hưng Vương."
+      "explain": "Mạc Đăng Dung dần thâu tóm mọi quyền hành rồi năm 1527 ép vua Lê nhường ngôi, chứ không khởi nghĩa nông dân. Năm 1527, ông được phong là An Hưng Vương.",
+      "calc": false
     },
     {
       "id": 12,
@@ -214,7 +225,8 @@
         true,
         false
       ],
-      "explain": "Câu “Đăng Dung uy quyền ngày một lớn, lòng người đều hướng theo” là của Ngô Sỹ Liên trong Đại Việt sử ký toàn thư."
+      "explain": "Câu “Đăng Dung uy quyền ngày một lớn, lòng người đều hướng theo” là của Ngô Sỹ Liên trong Đại Việt sử ký toàn thư.",
+      "calc": false
     },
     {
       "id": 13,
@@ -232,7 +244,8 @@
         false,
         false
       ],
-      "explain": "Một bộ phận quan lại trung thành với Triều Lê ra sức chống lại nhằm khôi phục vương triều. Nhà Mạc chỉ quản lí được khu vực từ Ninh Bình trở ra phía bắc (ý này không có nguyên văn trong SGK)."
+      "explain": "Một bộ phận quan lại trung thành với Triều Lê ra sức chống lại nhằm khôi phục vương triều. Nhà Mạc chỉ quản lí được khu vực từ Ninh Bình trở ra phía bắc (ý này không có nguyên văn trong SGK).",
+      "calc": false
     },
     {
       "id": 14,
@@ -250,7 +263,8 @@
         false,
         false
       ],
-      "explain": "Chính quyền do Nguyễn Kim lập ra được gọi là Nam triều, để phân biệt với Bắc triều của nhà Mạc ở phía bắc. Mâu thuẫn giữa Nam triều và Bắc triều dẫn đến cuộc xung đột."
+      "explain": "Chính quyền do Nguyễn Kim lập ra được gọi là Nam triều, để phân biệt với Bắc triều của nhà Mạc ở phía bắc. Mâu thuẫn giữa Nam triều và Bắc triều dẫn đến cuộc xung đột.",
+      "calc": false
     },
     {
       "id": 15,
@@ -268,7 +282,8 @@
         false,
         true
       ],
-      "explain": "Năm 1592, nhà Mạc chạy lên Cao Bằng, không phải vào Thuận Hóa."
+      "explain": "Năm 1592, nhà Mạc chạy lên Cao Bằng, không phải vào Thuận Hóa.",
+      "calc": false
     },
     {
       "id": 16,
@@ -286,7 +301,8 @@
         false,
         false
       ],
-      "explain": "Giai đoạn 1570 – 1583, vùng bờ biển từ Thanh Hóa đến Thuận Hóa trở thành chiến trường khốc liệt. Từ năm 1583, sau khi củng cố lực lượng, quân Nam triều đánh ra Bắc; năm 1592 chiếm được Thăng Long."
+      "explain": "Giai đoạn 1570 – 1583, vùng bờ biển từ Thanh Hóa đến Thuận Hóa trở thành chiến trường khốc liệt. Từ năm 1583, sau khi củng cố lực lượng, quân Nam triều đánh ra Bắc; năm 1592 chiếm được Thăng Long.",
+      "calc": false
     },
     {
       "id": 17,
@@ -304,7 +320,8 @@
         false,
         false
       ],
-      "explain": "Làng mạc bị tàn phá; đời sống nhân dân khốn cùng vì nạn đói, vì bị bắt đi lính, đi phu, nhiều gia đình phải li tán."
+      "explain": "Làng mạc bị tàn phá; đời sống nhân dân khốn cùng vì nạn đói, vì bị bắt đi lính, đi phu, nhiều gia đình phải li tán.",
+      "calc": false
     },
     {
       "id": 18,
@@ -322,7 +339,8 @@
         true,
         false
       ],
-      "explain": "Năm 1545, Nguyễn Kim chết, con rể là Trịnh Kiểm lên thay, nắm toàn bộ binh quyền. Nguyễn Hoàng là người con thứ của Nguyễn Kim."
+      "explain": "Năm 1545, Nguyễn Kim chết, con rể là Trịnh Kiểm lên thay, nắm toàn bộ binh quyền. Nguyễn Hoàng là người con thứ của Nguyễn Kim.",
+      "calc": false
     },
     {
       "id": 19,
@@ -340,7 +358,8 @@
         true,
         false
       ],
-      "explain": "Nguyễn Phúc Nguyên là con trai của Nguyễn Hoàng, lên thay khi Nguyễn Hoàng mất và dần cắt đứt quan hệ lệ thuộc với họ Trịnh. Xung đột Trịnh – Nguyễn bùng nổ do mâu thuẫn giữa hai dòng họ Trịnh, Nguyễn, không phải do nhà Mạc."
+      "explain": "Nguyễn Phúc Nguyên là con trai của Nguyễn Hoàng, lên thay khi Nguyễn Hoàng mất và dần cắt đứt quan hệ lệ thuộc với họ Trịnh. Xung đột Trịnh – Nguyễn bùng nổ do mâu thuẫn giữa hai dòng họ Trịnh, Nguyễn, không phải do nhà Mạc.",
+      "calc": false
     },
     {
       "id": 20,
@@ -358,7 +377,8 @@
         false,
         true
       ],
-      "explain": "Họ Nguyễn tuyên bố chống lại họ Trịnh, mong tiêu diệt họ Trịnh để khôi phục quyền lợi cho vua Lê. Ý “dùng niên hiệu vua Lê, thừa nhận quốc hiệu Đại Việt” không có nguyên văn trong SGK nhưng đúng với cả Đàng Trong và Đàng Ngoài."
+      "explain": "Họ Nguyễn tuyên bố chống lại họ Trịnh, mong tiêu diệt họ Trịnh để khôi phục quyền lợi cho vua Lê. Ý “dùng niên hiệu vua Lê, thừa nhận quốc hiệu Đại Việt” không có nguyên văn trong SGK nhưng đúng với cả Đàng Trong và Đàng Ngoài.",
+      "calc": false
     },
     {
       "id": 21,
@@ -376,7 +396,8 @@
         false,
         false
       ],
-      "explain": "Quân Trịnh mạnh hơn nhưng bất lợi vì phải điều quân đi xa, còn quân Nguyễn có hệ thống thành lũy phòng ngự kiên cố (Lũy Thầy), nên không bên nào giành được thắng lợi quyết định. Cuối cùng hai bên lấy sông Gianh làm ranh giới, chia cắt đất nước."
+      "explain": "Quân Trịnh mạnh hơn nhưng bất lợi vì phải điều quân đi xa, còn quân Nguyễn có hệ thống thành lũy phòng ngự kiên cố (Lũy Thầy), nên không bên nào giành được thắng lợi quyết định. Cuối cùng hai bên lấy sông Gianh làm ranh giới, chia cắt đất nước.",
+      "calc": false
     },
     {
       "id": 22,
@@ -394,7 +415,8 @@
         true,
         false
       ],
-      "explain": "Ở Đàng Ngoài, họ Trịnh nắm toàn quyền thống trị nhưng vẫn phải dựa vào danh nghĩa vua Lê. Ở Đàng Trong, con cháu họ Nguyễn nối nhau cầm quyền, gọi là “chúa Nguyễn”."
+      "explain": "Ở Đàng Ngoài, họ Trịnh nắm toàn quyền thống trị nhưng vẫn phải dựa vào danh nghĩa vua Lê. Ở Đàng Trong, con cháu họ Nguyễn nối nhau cầm quyền, gọi là “chúa Nguyễn”.",
+      "calc": false
     },
     {
       "id": 23,
@@ -412,7 +434,8 @@
         false,
         false
       ],
-      "explain": "Cuộc xung đột làm ảnh hưởng đến sự phát triển chung của quốc gia – dân tộc. Đàng Ngoài là vùng từ sông Gianh trở ra Bắc, Đàng Trong là vùng từ sông Gianh trở vào Nam."
+      "explain": "Cuộc xung đột làm ảnh hưởng đến sự phát triển chung của quốc gia – dân tộc. Đàng Ngoài là vùng từ sông Gianh trở ra Bắc, Đàng Trong là vùng từ sông Gianh trở vào Nam.",
+      "calc": false
     },
     {
       "id": 24,
@@ -430,7 +453,8 @@
         false,
         false
       ],
-      "explain": "Trong xung đột Trịnh – Nguyễn, toàn bộ vùng Quảng Bình (nay thuộc tỉnh Quảng Trị), Hà Tĩnh trở thành chiến trường ác liệt. Nhiều đợt di dân từ Đàng Ngoài vào Đàng Trong đã đẩy nhanh quá trình khai phá vùng đất phía Nam, làm cho lãnh thổ Đại Việt được mở rộng."
+      "explain": "Trong xung đột Trịnh – Nguyễn, toàn bộ vùng Quảng Bình (nay thuộc tỉnh Quảng Trị), Hà Tĩnh trở thành chiến trường ác liệt. Nhiều đợt di dân từ Đàng Ngoài vào Đàng Trong đã đẩy nhanh quá trình khai phá vùng đất phía Nam, làm cho lãnh thổ Đại Việt được mở rộng.",
+      "calc": false
     },
     {
       "id": 25,
@@ -448,7 +472,8 @@
         false,
         false
       ],
-      "explain": "Lũy Thầy (tỉnh Quảng Trị) là thành lũy kiên cố giúp chúa Nguyễn chống lại các cuộc tấn công của chúa Trịnh. Quảng Bình Quan thuộc hệ thống di tích Lũy Thầy (Hình 5.1 SGK)."
+      "explain": "Lũy Thầy (tỉnh Quảng Trị) là thành lũy kiên cố giúp chúa Nguyễn chống lại các cuộc tấn công của chúa Trịnh. Quảng Bình Quan thuộc hệ thống di tích Lũy Thầy (Hình 5.1 SGK).",
+      "calc": false
     },
     {
       "id": 26,
@@ -466,7 +491,8 @@
         false,
         true
       ],
-      "explain": "Việc khai phá vùng đất phía Nam chỉ gắn với thời kì xung đột Trịnh – Nguyễn (di dân vào Đàng Trong). Trong xung đột Nam – Bắc triều, trao đổi buôn bán giữa các vùng cũng gặp nhiều khó khăn."
+      "explain": "Việc khai phá vùng đất phía Nam chỉ gắn với thời kì xung đột Trịnh – Nguyễn (di dân vào Đàng Trong). Trong xung đột Nam – Bắc triều, trao đổi buôn bán giữa các vùng cũng gặp nhiều khó khăn.",
+      "calc": false
     },
     {
       "id": 27,
@@ -484,7 +510,8 @@
         false,
         false
       ],
-      "explain": "Đây là các cuộc nội chiến giữa các thế lực phong kiến trong nước, không phải chống ngoại xâm. Nhân dân là những người chịu khổ cực nhất: bị bắt đi lính, đi phu, đói khổ, li tán."
+      "explain": "Đây là các cuộc nội chiến giữa các thế lực phong kiến trong nước, không phải chống ngoại xâm. Nhân dân là những người chịu khổ cực nhất: bị bắt đi lính, đi phu, đói khổ, li tán.",
+      "calc": false
     }
   ]
 }

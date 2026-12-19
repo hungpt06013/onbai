@@ -11,7 +11,8 @@
         "Bếp mặt trời nóng lên nhờ ánh sáng mặt trời.",
         "Ánh sáng mặt trời dùng để tạo điện năng."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 2,
@@ -23,7 +24,8 @@
         "Các tia sáng luôn song song nhau.",
         "Các tia sáng cho ta biết ánh sáng truyền nhanh hay chậm."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 3,
@@ -35,7 +37,8 @@
         "Ánh sáng bóng đèn phải có màu vàng.",
         "Kích thước bóng đèn khá lớn."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 4,
@@ -47,7 +50,8 @@
         "phân kỳ; loe rộng ra",
         "song song; giao nhau"
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 5,
@@ -59,7 +63,8 @@
         "Chùm sáng sau khi hội tụ sẽ trở thành chùm sáng phân kì.",
         "Người ta quy ước biểu diễn đường truyền của ánh sáng bằng một đường thẳng."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 6,
@@ -71,7 +76,8 @@
         "Khi Mặt Trời che khuất Mặt Trăng, không cho ánh sáng từ Mặt Trăng tới Trái Đất.",
         "Khi Mặt Trăng che khuất Mặt Trời, ta chỉ nhìn thấy phía sau Mặt Trăng tối đen."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 7,
@@ -83,7 +89,8 @@
         "Để tránh bóng tối và bóng nửa tối khi học sinh viết bài.",
         "Để học sinh không bị chói mắt."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 8,
@@ -95,7 +102,8 @@
         "Trong môi trường đồng tính nhưng không trong suốt, ánh sáng không truyền theo đường thẳng.",
         "Trong môi trường trong suốt nhưng không đồng tính, ánh sáng luôn truyền theo đường thẳng."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 9,
@@ -107,7 +115,8 @@
         "Trái Đất – Mặt Trăng – Mặt Trời.",
         "Mặt Trăng – Trái Đất – Mặt Trời."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 10,
@@ -119,7 +128,8 @@
         "hội tụ.",
         "đầu tiên hội tụ sau đó phân kì."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 11,
@@ -131,7 +141,8 @@
         "loe rộng ra",
         "chỉ cắt nhau một lần"
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 12,
@@ -143,7 +154,8 @@
         "Chùm sáng xuất phát từ bóng đèn tròn là chùm hội tụ.",
         "Chùm sáng xuất phát từ bóng đèn dài là chùm sáng song song."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 13,
@@ -155,7 +167,8 @@
         "Trong môi trường trong suốt và không đổi, ánh sáng truyền đi theo đường gấp khúc.",
         "Trong môi trường trong suốt và không thay đổi, ánh sáng truyền đi theo đường cong."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 14,
@@ -167,7 +180,8 @@
         "vùng chỉ nhận được ánh sáng từ một phần của nguồn sáng.",
         "vùng nằm cạnh vật chắn sáng."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 15,
@@ -179,7 +193,8 @@
         "vùng nằm phía trước vật cản, chỉ nhận được ánh sáng từ một phần của nguồn sáng.",
         "vùng nằm cạnh vật chắn sáng."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 16,
@@ -191,7 +206,8 @@
         "một vùng bóng tối tròn.",
         "một vùng tối hình bàn tay, xung quanh có viền mờ hơn."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 17,
@@ -203,7 +219,8 @@
         "Mặt Trời bị che khuất và không thấy tia sáng nào của Mặt Trời.",
         "một phần Mặt Trời bị che khuất, phần còn lại là bóng nửa tối."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 18,
@@ -215,7 +232,8 @@
         "hóa năng.",
         "cơ năng."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 19,
@@ -227,7 +245,8 @@
         "song song.",
         "Cả A, B, C đều sai."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 20,
@@ -239,7 +258,8 @@
         "Không thay đổi.",
         "Lúc đầu giảm đi, sau đó tăng lên."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 21,
@@ -251,7 +271,8 @@
         "Nhiệt năng.",
         "Năng lượng âm."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 22,
@@ -263,7 +284,8 @@
         "Ánh sáng mặt trời làm pin quang điện hoạt động.",
         "Ánh sáng mặt trời làm nóng bếp mặt trời."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 23,
@@ -275,7 +297,8 @@
         "Tia phản xạ luôn song song với tia tới.",
         "Góc hợp bởi tia tới và pháp tuyến bằng góc hợp bởi tia phản xạ và pháp tuyến."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 24,
@@ -287,7 +310,8 @@
         "Ánh sáng chiếu đến mặt hồ gợn sóng.",
         "Ánh sáng chiếu đến tấm bạc láng, phẳng."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 25,
@@ -299,7 +323,8 @@
         "Phản xạ ánh sáng là hiện tượng ánh sáng bị hắt trở lại môi trường cũ khi gặp bề mặt sần sùi.",
         "Phản xạ ánh sáng là hiện tượng ánh sáng bị hắt trở lại môi trường cũ khi gặp không khí."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 26,
@@ -311,7 +336,8 @@
         "phân kỳ.",
         "song song."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 27,
@@ -323,7 +349,8 @@
         "song song.",
         "phân kỳ."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 28,
@@ -336,7 +363,8 @@
         "song song hướng thẳng đứng xuống phía dưới."
       ],
       "img": "https://i.postimg.cc/D0wSqT0s/image.png",
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 29,
@@ -349,7 +377,8 @@
         "140°."
       ],
       "img": "https://i.postimg.cc/j21SPnGT/image.png",
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 30,
@@ -361,7 +390,8 @@
         "60°",
         "120°"
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 31,
@@ -373,7 +403,8 @@
         "tia tới và mặt gương.",
         "tia phản xạ và pháp tuyến của gương tại điểm tới."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 32,
@@ -385,7 +416,8 @@
         "15°",
         "60°"
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 33,
@@ -397,7 +429,8 @@
         "tia phản xạ và pháp tuyến của gương tại điểm tới.",
         "tia tới và mặt gương."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 34,
@@ -409,7 +442,8 @@
         "Ánh sáng chiếu tới tấm thảm len.",
         "Ánh sáng chiếu tới bức tường."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 35,
@@ -422,7 +456,8 @@
         "Hình 4"
       ],
       "img": "https://i.postimg.cc/J4B1SnfW/image.png",
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 36,
@@ -434,7 +469,8 @@
         "Mặt phẳng vuông góc với tia tới.",
         "Mặt phẳng tạo bởi tia tới và pháp tuyến với gương ở điểm tới."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 37,
@@ -446,7 +482,8 @@
         "65°",
         "70°"
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 38,
@@ -458,7 +495,8 @@
         "ảnh không thể hứng được trên màn nhưng có thể nhìn thấy được.",
         "ảnh luôn ngược chiều với ảnh thật."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 39,
@@ -470,7 +508,8 @@
         "ảnh thật, ngược chiều với vật.",
         "ảnh thật, cùng chiều với vật."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 40,
@@ -482,7 +521,8 @@
         "Khoảng cách từ vật tới gương bằng khoảng cách từ ảnh tới gương.",
         "Vật đặt trước gương phẳng luôn cho ảnh ngược chiều với vật."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 41,
@@ -494,7 +534,8 @@
         "là ảnh ảo, đối xứng với vật qua gương phẳng.",
         "là ảnh ảo, khoảng cách từ ảnh tới gương phẳng bằng khoảng cách từ vật tới gương phẳng."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 42,
@@ -506,7 +547,8 @@
         "4.",
         "2."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 43,
@@ -518,7 +560,8 @@
         "Ảnh của một vật qua gương phẳng có thể nhỏ hơn vật, tùy thuộc vào vị trí của vật trước gương.",
         "Ảnh của một vật qua gương phẳng là ảnh ảo, không hứng được trên màn, có kích thước bằng vật."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 44,
@@ -530,7 +573,8 @@
         "Vì ảnh và vật đối xứng nhau qua gương.",
         "Vì ảnh và vật không thể giống nhau về hình dạng và kích thước."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 45,
@@ -542,7 +586,8 @@
         "d < d'.",
         "Không so sánh được vì ảnh là ảo, vật là thật."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 46,
@@ -554,7 +599,8 @@
         "Đặt vật trước gương và vuông góc với mặt gương.",
         "Đặt vật sau gương và vuông góc với mặt phẳng gương."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 47,
@@ -566,7 +612,8 @@
         "100 cm.",
         "15 cm."
       ],
-      "c": 0
+      "c": 0,
+      "calc": true
     },
     {
       "id": 48,
@@ -578,7 +625,8 @@
         "tăng thêm 20 cm.",
         "giảm đi 20 cm."
       ],
-      "c": 2
+      "c": 2,
+      "calc": true
     },
     {
       "id": 49,
@@ -590,7 +638,8 @@
         "3,2 m.",
         "1,6 m."
       ],
-      "c": 3
+      "c": 3,
+      "calc": true
     },
     {
       "id": 50,
@@ -602,7 +651,8 @@
         "điện trường.",
         "điện từ trường."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 51,
@@ -614,7 +664,8 @@
         "Thanh sắt đặt trên bàn.",
         "Ti vi đang tắt."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 52,
@@ -627,7 +678,8 @@
         "Kim nam châm bị lệch khỏi vị trí ban đầu."
       ],
       "img": "https://i.postimg.cc/mrrZXwRq/image.png",
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 53,
@@ -639,7 +691,8 @@
         "hình ảnh của các hạt cát đặt trong từ trường của nam châm.",
         "hình ảnh của các hạt bụi đặt trong từ trường của nam châm."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 54,
@@ -652,7 +705,8 @@
         "Vị trí 4."
       ],
       "img": "https://i.postimg.cc/kXcd0bjB/image.png",
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 55,
@@ -665,7 +719,8 @@
         "A và B đều là cực Nam."
       ],
       "img": "https://i.postimg.cc/HW9KnCb0/image.png",
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 56,
@@ -678,7 +733,8 @@
         "Cả 2 và 3 đều đúng"
       ],
       "img": "https://i.postimg.cc/pVCGxJtZ/image.png",
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 57,
@@ -690,7 +746,8 @@
         "Gỗ",
         "Thép"
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 58,
@@ -702,7 +759,8 @@
         "Nam châm.",
         "Kim tiêm"
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 59,
@@ -714,7 +772,8 @@
         "Lực ma sát.",
         "Lực từ."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 60,
@@ -726,7 +785,8 @@
         "Vùng nào các đường mạt sắt sắp xếp mau thì từ trường ở đó yếu.",
         "Các đường sức từ bên ngoài thanh nam châm luôn đi ra từ cực Bắc và đi vào cực Nam."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 61,
@@ -738,7 +798,8 @@
         "những đường cong đi ra từ cực Bắc, đi vào ở cực Nam của nam châm.",
         "những đường cong đi ra từ cực Nam, đi vào ở cực Bắc của nam châm."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 62,
@@ -750,7 +811,8 @@
         "Là dụng cụ để xác định độ lớn của lực.",
         "Là dụng cụ để xác định hướng."
       ],
-      "c": 3
+      "c": 3,
+      "calc": false
     },
     {
       "id": 63,
@@ -762,7 +824,8 @@
         "Kim la bàn, mặt la bàn.",
         "Vỏ la bàn, mặt la bàn."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 64,
@@ -774,7 +837,8 @@
         "(2) – (3) – (1).",
         "(1) – (3) – (2)."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 65,
@@ -786,7 +850,8 @@
         "Rắc các hạt mạt nhôm lên tấm bìa đặt trong từ trường và gõ nhẹ.",
         "Rắc các hạt mạt nhôm lên tấm bìa đặt trong điện trường và gõ nhẹ."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 66,
@@ -798,7 +863,8 @@
         "Kim nam châm thử luôn chỉ theo hướng Bắc – Nam địa lý ổn định dù có xoay đi hướng nào.",
         "Kim nam châm thử bị nóng lên do dòng điện sinh ra từ không gian đó."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 67,
@@ -810,7 +876,8 @@
         "Có thể hút các vật bằng sắt.",
         "Một đầu có thể hút, còn đầu kia thì đẩy các vụn sắt."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 68,
@@ -822,7 +889,8 @@
         "Khi để hai cực khác tên gần nhau.",
         "Khi cọ xát hai cực cùng tên vào nhau."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 69,
@@ -834,7 +902,8 @@
         "Cobalt.",
         "Gadolinium."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 70,
@@ -846,7 +915,8 @@
         "Ba cực.",
         "Bốn cực."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 71,
@@ -858,7 +928,8 @@
         "Cả hai từ cực.",
         "Mọi chỗ đều hút sắt mạnh như nhau."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     },
     {
       "id": 72,
@@ -870,7 +941,8 @@
         "quay liên tục do lực hút của vào Trái Đất.",
         "luôn chỉ theo hướng Đông – Tây địa lí."
       ],
-      "c": 1
+      "c": 1,
+      "calc": false
     },
     {
       "id": 73,
@@ -882,7 +954,8 @@
         "Một thanh nhôm.",
         "Một thanh đồng."
       ],
-      "c": 0
+      "c": 0,
+      "calc": false
     },
     {
       "id": 74,
@@ -894,7 +967,8 @@
         "Một thanh là sắt và một thanh là nam châm.",
         "Hai thanh kim loại đều là đồng."
       ],
-      "c": 2
+      "c": 2,
+      "calc": false
     }
   ]
 }
