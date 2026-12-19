@@ -4258,6 +4258,50 @@ const BUG_WRONG_STEM = /(?<![\p{L}])(sai(?!\s+(số|lệch|khác|lầm))|không 
 const BUG_OTHER_NEG = [/\bKHÔNG\b/, /(?<![\p{L}])không(?![\p{L}])(?!\s+(khí|gian|bào|trung))/iu, /ngoại trừ/i, /(?<![\p{L}])trừ(?![\p{L}])/iu];
 const BUG_GENERIC = /^\s*(chọn\s+)?(câu|phát biểu|nhận định|ý kiến|nội dung|thông tin|ý|kết luận)\s+nào\b/i;
 const bugWords = s => String(s).trim().split(/\s+/).length;
+const BUG_ALL = /^\s*(tất cả|toàn bộ)(?![\p{L}])[^.]{0,30}\.?\s*$/iu;                       // đáp án đúng "Tất cả các ý còn lại"
+const BUG_NEG_SKIP = /(đồng ý|hay không|có hay|có nên không)/i;
+const BUG_NEG_EMPH = /(?<![\p{L}])(KHÔNG(?:\s+PHẢI)?|không(?:\s+phải)?(?![\p{L}])(?!\s+(?:khí|gian|bào|trung))|ngoại trừ|trừ)(?![\p{L}])/giu;
+const BUG_GEN2 = /(chọn|đáp án|nào|đúng|sai|sau đây|điền|phát biểu|nhận định)/i;
+const BUG_BLANK_OLD = /\.{3,}|…+|_{3,}|\(\s*\d+\s*\)/g;
+// Một chỗ trống: "......", "…(1)…", "(1)....", "______"; danh sách đánh số "(1) nội dung" KHÔNG tính là chỗ trống.
+const BUG_BLANK2 = /(?:\.{2,}|…+|_{2,})\s*(?:\(\s*\d+\s*\)\s*(?:\.{2,}|…+|_{2,})?)?|\(\s*\d+\s*\)\s*(?:\.{2,}|…+|_{2,})/g;
+function bugBlankCount(q) { return (String(q).match(BUG_BLANK2) || []).length; }
+// Bỏ lời dẫn đầu câu kiểu "Điền vào chỗ trống cụm từ thích hợp:" / "Điền vào chỗ (...)."
+function bugStripLead(q) {
+  let s = String(q || '');
+  s = s.replace(/^\s*điền vào chỗ\s*\(\s*(?:\.{2,}|…+)\s*\)\s*[.:]?\s*/i, '');
+  s = s.replace(/^\s*(điền|hoàn thành|chọn|tìm)[^:.\n]{0,90}:\s+/i, '');
+  s = s.replace(/\s*chọn các (?:cụm )?từ[^.]*điền vào chỗ trống[^.]*\.?\s*$/i, '');
+  return s;
+}
+// Tách đáp án thành n phần cho n chỗ trống: "(1) a; (2) b" | "a; b" | "a / b" | "a, b"
+function bugOptParts(o, n) {
+  const t = bugStripOpt(o).replace(/[.;]+$/, '');
+  if (n <= 1) return [t.replace(/^\(\s*\d+\s*\)\s*[:.]?\s*/, '')];
+  let parts = null;
+  if (/\(\s*\d+\s*\)/.test(t)) {
+    const m = t.split(/\s*[;,]?\s*\(\s*\d+\s*\)\s*[:.]?\s*/).map(x => x.replace(/[;,]\s*$/, '').trim()).filter(x => x.length);
+    if (m.length === n) parts = m;
+  }
+  if (!parts) for (const sep of [/\s*;\s*/, /\s+\/\s+/, /\s*,\s*/]) { const p = t.split(sep).map(x => x.trim()); if (p.length === n) { parts = p; break; } }
+  return parts && parts.every(x => x.length) ? parts : null;
+}
+function bugFillBlanks(q, o) {
+  const n = bugBlankCount(q); if (!n) return null;
+  const parts = bugOptParts(o, n); if (!parts) return null;
+  let i = 0; return q.replace(BUG_BLANK2, () => ' ' + parts[i++] + ' ').replace(/\s+/g, ' ').replace(/\s+([.,;:!?)])/g, '$1').trim();
+}
+// Câu có chữ sau dấu "?": gộp lại khi phần sau chỉ là gợi ý/dữ kiện ("(biết ...)", "Biết ...", "Hãy chọn câu trả lời đúng.")
+function bugMergeTail(qq) {
+  const flat = String(qq).replace(/\s+/g, ' ').trim();
+  const i = flat.indexOf('?'); if (i < 0) return null;
+  const before = flat.slice(0, i).trim(), rest = flat.slice(i + 1).trim();
+  if (!rest || rest.includes('?') || /\(\s*[a-d1-9]\s*\)|\b[a-d]\)\s/i.test(rest)) return null;
+  if (/^hãy chọn (câu|đáp án)[^.]*\.?$/i.test(rest)) return before + '?';
+  if (/^\([^()]*\)\.?$/.test(rest)) return before + ' ' + rest.replace(/\.$/, '') + '?';
+  if (/^(biết|coi|cho biết|giả sử|lấy)(?![\p{L}])/iu.test(rest) && rest.length < 200) return rest.replace(/\s*$/, '') + ' ' + before + '?';
+  return null;
+}
 
 // Phân loại một câu mcq: { why } nếu loại, hoặc { kind:'normal'|'standalone'|'neg', q2 | items }.
 //  normal     : ghép "câu hỏi + đáp án" thành nhận định
@@ -4267,9 +4311,11 @@ function bugClassifyMcq(q) {
   if (!Array.isArray(q.o) || !(q.c >= 0 && q.c < q.o.length)) return { why: 'dữ liệu lỗi (c ngoài phạm vi)' };
   if (q.o.length < 3) return { why: 'ít hơn 3 đáp án' };
   const media = (q.img || q.table) ? { img: q.img || null, table: q.table || null } : null;
-  const qq = String(q.q || '');
+  let qq = bugStripLead(q.q);
+  const calc = q.calc === true;
   const correct = q.o[q.c];
-  if (BUG_OPT_BAD.some(r => r.test(correct))) return { why: 'đáp án đúng kiểu "Cả/Tất cả/Không có"' };
+  const allMode = BUG_ALL.test(String(correct)) && bugWords(correct) <= 9;     // "Tất cả các ý còn lại": mọi đáp án khác đều ĐÚNG
+  if (!allMode && BUG_OPT_BAD.some(r => r.test(correct))) return { why: 'đáp án đúng kiểu "Cả/Tất cả/Không có"' };
   // Bỏ các đáp án kiểu "Cả A và B / Tất cả / Không có đáp án" khỏi nhóm đáp án sai
   const keep = []; let ci = -1;
   q.o.forEach((o, i) => { if (i === q.c) { ci = keep.length; keep.push(o); } else if (!BUG_OPT_BAD.some(r => r.test(o))) keep.push(o); });
@@ -4280,47 +4326,69 @@ function bugClassifyMcq(q) {
   // Ngữ cảnh ngoài
   if (media) { if (/(đoạn (trích|văn)|tư liệu|đoạn thông tin)/i.test(qq)) return { why: 'cần đoạn tư liệu (chưa hỗ trợ)' }; }
   else if (BUG_CTX.test(qq)) return { why: 'tham chiếu hình/bảng/tư liệu không có' };
-  if (/\?./s.test(qq.replace(/\?\s*$/, ''))) return { why: 'câu hỏi nhiều phần (có chữ sau dấu ?)' };
+  if (/\?./s.test(qq.replace(/\?\s*$/, ''))) {
+    const merged = bugMergeTail(qq);
+    if (!merged) return { why: 'câu hỏi nhiều phần (có chữ sau dấu ?)' };
+    qq = merged;
+  }
   if (/(ghép|nối|chọn (phương án|đáp án|câu|phát biểu))/i.test(qq) && !BUG_GENERIC.test(qq)) return { why: 'dạng lệnh (chọn/ghép/nối)' };
   if (/stress|pronunc|underlined|different from|odd one|phát âm|trọng âm/i.test(qq)) return { why: 'câu ngữ âm/trọng âm (không hợp dạng nhận định)' };
-  if ((qq.match(BUG_BLANK) || []).length > 1) return { why: 'nhiều chỗ trống' };
+  // Chỗ trống: nhiều chỗ trống chỉ nhận khi đáp án tách được thành đúng từng phần
+  const nb = bugBlankCount(qq);
+  if (nb > 1) { if (!keep.every(o => bugOptParts(o, nb))) return { why: 'nhiều chỗ trống' }; }
+  else if (nb === 0 && (qq.match(BUG_BLANK_OLD) || []).length > 1) return { why: 'nhiều chỗ trống' };
   const L = o => String(o).length;
-  if (qq.length > 380) return { why: 'câu hỏi quá dài' };
-  if (keep.some(o => L(o) > 220)) return { why: 'đáp án quá dài' };
+  if (qq.length > (/\(\s*[a-dA-D1-9]\s*\)/.test(qq) ? 380 : 520)) return { why: 'câu hỏi quá dài' };
+  if (keep.some(o => L(o) > 300)) return { why: 'đáp án quá dài' };
   const full = keep.every(o => bugWords(o) >= 5 && /^[\p{Lu}\d"“(]/u.test(String(o).trim()));   // câu hoàn chỉnh: ≥5 từ, bắt đầu bằng chữ hoa
   // Phủ định
   const hasWrong = new RegExp(BUG_WRONG_STEM.source, 'iu').test(qq);
   const rest = qq.replace(BUG_WRONG_STEM, ' ');
-  if (BUG_OTHER_NEG.some(r => r.test(rest))) return { why: 'phủ định kiểu loại trừ (không/trừ/ngoại trừ)' };
+  const otherNeg = BUG_OTHER_NEG.some(r => r.test(rest));
+  if (hasWrong && otherNeg) return { why: 'phủ định kiểu loại trừ (không/trừ/ngoại trừ)' };
   if (hasWrong) {
+    if (allMode) return { why: 'câu "chọn ý sai" kèm đáp án "Tất cả"' };
     if (!full) return { why: 'câu "chọn ý sai" nhưng đáp án không phải câu hoàn chỉnh' };
     const topic = bugStemTopic(qq);
-    return { kind: 'neg', calc: q.calc === true, items: keep.map((o, i) => ({ truth: i !== ci, text: bugStripOpt(o) })), topic, media, qid: q.id,
+    return { kind: 'neg', calc, items: keep.map((o, i) => ({ truth: i !== ci, text: bugStripOpt(o) })), topic, media, qid: q.id,
       explain: 'Đề gốc hỏi: «' + qq.replace(/\s+/g, ' ').trim() + '». Đây là nhận định sai.' };
+  }
+  if (otherNeg) {
+    // Giữ nguyên chữ phủ định trong câu, in đậm để người chơi không đọc sót
+    if (BUG_NEG_SKIP.test(qq)) return { why: 'phủ định kiểu loại trừ (không/trừ/ngoại trừ)' };
+    qq = qq.replace(BUG_NEG_EMPH, '<b>$1</b>');
   }
   // Câu dẫn chung chung
   const stripped = qq.replace(/\s+/g, ' ').trim();
-  if (BUG_GENERIC.test(stripped) || stripped.replace(/\s/g, '').length < 22) {
-    if (!full) return { why: 'câu hỏi quá chung / không có nội dung' };
-    return { kind: 'standalone', q2: { id: q.id, q: qq, o: keep, c: ci, standalone: true, topic: bugStemTopic(qq), media, calc: q.calc === true } };
+  const shortLen = stripped.replace(/\s/g, '').length < 22;
+  const generic = BUG_GENERIC.test(stripped) || (shortLen && (bugWords(stripped) < 2 || BUG_GEN2.test(stripped)));
+  if (allMode) {
+    const others = keep.filter((_, i) => i !== ci);
+    if (generic) {
+      if (!full) return { why: 'câu hỏi quá chung / không có nội dung' };
+      return { kind: 'all', calc, topic: bugStemTopic(qq), media, qid: q.id, items: others.map(o => ({ text: bugStripOpt(o) })) };
+    }
+    return { kind: 'all', calc, topic: null, media, qid: q.id, items: others.map(o => ({ text: bugComposeLine(qq, o) })) };
   }
-  return { kind: 'normal', q2: { id: q.id, q: qq, o: keep, c: ci, media, calc: q.calc === true } };
+  if (generic) {
+    if (!full) return { why: 'câu hỏi quá chung / không có nội dung' };
+    return { kind: 'standalone', q2: { id: q.id, q: qq, o: keep, c: ci, standalone: true, topic: bugStemTopic(qq), media, calc } };
+  }
+  return { kind: 'normal', q2: { id: q.id, q: qq, o: keep, c: ci, media, calc } };
 }
 // Lý do loại (hoặc null) — giữ lại cho script thống kê
 function bugMcqExcludeReason(q) { const r = bugClassifyMcq(q); return r.why || null; }
 
 // Ghép câu hỏi + một đáp án thành một nhận định.
 function bugComposeLine(qText, optionText) {
-  let q = String(qText).replace(/^\s*(điền (vào chỗ|từ)[^\n]*|chọn[^\n]*:|hãy chọn[^:\n]*:)\s*\n+/i, '');
+  let q = bugStripLead(String(qText)).replace(/^\s*(điền (vào chỗ|từ)[^\n]*|chọn[^\n]*:|hãy chọn[^:\n]*:)\s*\n+/i, '');
   q = q.replace(/\s+/g, ' ').trim();
-  let o = bugStripOpt(optionText);
-  const oNoDot = o.replace(/[.;]+$/, '');
-  if (BUG_BLANK.test(q)) {
-    BUG_BLANK.lastIndex = 0;
-    q = q.replace(BUG_BLANK, oNoDot);
-    return /[.!?]$/.test(q) ? q : q + '.';
+  if (bugBlankCount(q) >= 1) {
+    const filled = bugFillBlanks(q, optionText);
+    if (filled != null) return /[.!?]$/.test(filled) ? filled : filled + '.';
   }
-  BUG_BLANK.lastIndex = 0;
+  const o = bugStripOpt(optionText);
+  const oNoDot = o.replace(/[.;]+$/, '');
   if (/\?$/.test(q)) return q.replace(/\?+$/, '') + ' → ' + o;
   if (/:$/.test(q)) return q.replace(/:+$/, '') + ': ' + o;
   q = q.replace(/\.+$/, '');
@@ -4351,6 +4419,8 @@ function bugBuildPool(subjectId, questions) {
       if (r.why) excluded[r.why] = (excluded[r.why] || 0) + 1;
       else if (r.kind === 'neg') {
         r.items.forEach((it, i) => tf.push({ sid: subjectId, qid: r.qid + '#n' + i, truth: it.truth, text: it.text, topic: r.topic, explain: r.explain, media: r.media, src: 'neg', calc: r.calc }));
+      } else if (r.kind === 'all') {
+        r.items.forEach((it, i) => tf.push({ sid: subjectId, qid: r.qid + '#a' + i, truth: true, text: it.text, topic: r.topic, explain: null, media: r.media, src: 'all', calc: r.calc }));
       } else { r.q2.src = r.kind; mcq.push(r.q2); }
     } else if (q.type === 'tf') {
       const ctx = bugTfContext(q.q);
