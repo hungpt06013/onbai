@@ -199,6 +199,43 @@
         "Mệnh đề f - Đúng."
       ],
       "answers": [true, false, true, true, false, true]
+    },
+    {
+      "id": 15,
+      "type": "mcq",
+      "q": "15) Câu trắc nghiệm TÍNH TOÁN: thêm \"calc\": true (mặc định không có = false).\nDùng cho câu phải bấm máy/tính nhẩm. Game Săn Bug Kiến Thức sẽ gắn nhãn dòng tính toán và cộng thêm thời gian đọc.\nVí dụ: Cho biết 13,5 kg nhôm có thể tích là 5 dm³. Khối lượng riêng của nhôm bằng bao nhiêu?",
+      "o": [
+        "2700 kg/m³ (đúng, c=0)",
+        "2700 kg/dm³",
+        "260 kg/m³",
+        "270 kg/m³"
+      ],
+      "c": 0,
+      "hint": "D = m / V",
+      "explain": "D = 13,5 / 5 = 2,7 kg/dm³ = 2700 kg/m³.",
+      "calc": true
+    },
+    {
+      "id": 16,
+      "type": "tf",
+      "q": "16) Câu Đúng/Sai TÍNH TOÁN: \"calc\": true đặt ở cấp câu hỏi, áp dụng cho tất cả mệnh đề.\nVí dụ: Khi nói về khối lượng phân tử (biết Ca = 40, C = 12, O = 16 amu), xét calcium carbonate CaCO₃:",
+      "statements": [
+        "Khối lượng phân tử của CaCO₃ bằng 100 amu.",
+        "Khối lượng phân tử của CaCO₃ bằng 84 amu.",
+        "Trong CaCO₃, nguyên tố oxygen chiếm khối lượng lớn nhất.",
+        "Khối lượng của 3 nguyên tử oxygen trong CaCO₃ là 48 amu."
+      ],
+      "answers": [true, false, true, true],
+      "explain": "M = 40 + 12 + 3×16 = 100 amu; O chiếm 48 amu là lớn nhất.",
+      "calc": true
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "q": "17) Câu điền TÍNH TOÁN: cũng dùng được \"calc\": true.\nVí dụ: Một vật có khối lượng 270 g và thể tích 100 cm³. Khối lượng riêng của vật là bao nhiêu g/cm³?",
+      "a": ["2,7", "2.7"],
+      "explain": "D = m / V = 270 / 100 = 2,7 g/cm³.",
+      "calc": true
     }
   ]
 }
