@@ -1,0 +1,812 @@
+{
+  "fullName": "CK1 SỬ Đ/S - Bài 4, 6 LS",
+  "questions": [
+    {
+      "id": 1,
+      "type": "tf",
+      "bai": "Bài 4",
+      "q": "Về Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX: Nguyên nhân phương Tây đẩy mạnh xâm lược Đông Nam Á từ nửa sau thế kỉ XVI",
+      "statements": [
+        "Đông Nam Á có vị trí giao thương chiến lược trên biển.",
+        "Chế độ phong kiến Đông Nam Á bước vào giai đoạn phát triển mạnh mẽ.",
+        "Đông Nam Á là khu vực giàu tài nguyên, nhân công.",
+        "Phương Tây cần thị trường và thuộc địa để phát triển chủ nghĩa tư bản."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "calc": false
+    },
+    {
+      "id": 2,
+      "type": "tf",
+      "bai": "Bài 4",
+      "q": "Về Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX: Lí do Xiêm là nước duy nhất ở Đông Nam Á giữ được độc lập",
+      "statements": [
+        "Do đóng cửa, cắt đứt mọi quan hệ với phương Tây.",
+        "Do không bị phương Tây chú ý.",
+        "Nhờ chính sách ngoại giao khôn khéo.",
+        "Do không có nhiều tài nguyên quý."
+      ],
+      "answers": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Do đóng cửa, cắt đứt mọi quan hệ với phương Tây.” → Xiêm mở cửa, canh tân đất nước."
+    },
+    {
+      "id": 3,
+      "type": "tf",
+      "bai": "Bài 4",
+      "q": "Về Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX: Chính sách cai trị của thực dân phương Tây ở Đông Nam Á",
+      "statements": [
+        "“Chia để trị”.",
+        "Trực tiếp hoặc gián tiếp nắm bộ máy cai trị.",
+        "Mua chuộc tầng lớp phong kiến đầu hàng.",
+        "Thi hành chính sách văn hóa nô dịch, ngu dân."
+      ],
+      "answers": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "calc": false
+    },
+    {
+      "id": 4,
+      "type": "tf",
+      "bai": "Bài 4",
+      "q": "Về Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX: Tác động về chính trị của chính sách cai trị",
+      "statements": [
+        "Tăng cường đoàn kết dân tộc trong toàn khu vực.",
+        "Xóa bỏ mọi mâu thuẫn dân tộc và tôn giáo trong từng nước.",
+        "Triều đình phong kiến giữ nguyên toàn bộ quyền lực.",
+        "Hình thành hệ thống chính trị dân chủ."
+      ],
+      "answers": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Xóa bỏ mọi mâu thuẫn dân tộc và tôn giáo trong từng nước.” → Chia rẽ dân tộc, tôn giáo.<br>• “Triều đình phong kiến giữ nguyên toàn bộ quyền lực.” → Bị phụ thuộc vào thực dân."
+    },
+    {
+      "id": 5,
+      "type": "tf",
+      "bai": "Bài 4",
+      "q": "Về Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX: Hậu quả kinh tế dưới ách đô hộ",
+      "statements": [
+        "Tài nguyên bị cạn kiệt.",
+        "Kinh tế tương đối được phát triển cân đối.",
+        "Kinh tế phát triển thiếu cân đối giữa các ngành.",
+        "Đời sống nhân dân được cải thiện một phần."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Đời sống nhân dân được cải thiện một phần.” → Nông dân ngày càng bần cùng."
+    },
+    {
+      "id": 6,
+      "type": "tf",
+      "bai": "Bài 4",
+      "q": "Về Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX: Chính sách dẫn đến thay đổi về xã hội",
+      "statements": [
+        "Áp đặt chính sách văn hóa mang đậm tính “ngu dân”.",
+        "Áp bức về văn hóa nhưng cho một số quyền tự do tôn giáo.",
+        "Thực hiện bình đẳng chủng tộc, đoàn kết các dân tộc.",
+        "Đầu tư phát triển giáo dục thuộc địa."
+      ],
+      "answers": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Áp bức về văn hóa nhưng cho một số quyền tự do tôn giáo.” → Gây xung đột văn hóa, tôn giáo.<br>• “Thực hiện bình đẳng chủng tộc, đoàn kết các dân tộc.” → Kì thị chủng tộc, chia rẽ dân tộc."
+    },
+    {
+      "id": 7,
+      "type": "tf",
+      "bai": "Bài 4",
+      "q": "Về Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX: Hình thức đấu tranh phổ biến từ thế kỉ XVI đến XIX",
+      "statements": [
+        "Đấu tranh vũ trang.",
+        "Phong trào đấu tranh diễn ra ở nhiều nước Đông Nam Á.",
+        "Khởi nghĩa nông dân.",
+        "Nhiều cuộc khởi nghĩa do quý tộc, quan lại yêu nước hoặc nông dân lãnh đạo."
+      ],
+      "answers": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "calc": false
+    },
+    {
+      "id": 8,
+      "type": "tf",
+      "bai": "Bài 4",
+      "q": "Về Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX: Mục tiêu của các cuộc đấu tranh chống thực dân",
+      "statements": [
+        "Giúp thực dân mở rộng quyền cai trị.",
+        "Đòi trao trả những người bị bắt đi làm nô lệ.",
+        "Duy trì ách cai trị của thực dân để phát triển kinh tế.",
+        "Đòi được tự do tôn giáo."
+      ],
+      "answers": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Giúp thực dân mở rộng quyền cai trị.” → Giành lại độc lập dân tộc.<br>• “Duy trì ách cai trị của thực dân để phát triển kinh tế.” → Chống lại ách cai trị."
+    },
+    {
+      "id": 9,
+      "type": "tf",
+      "bai": "Bài 4",
+      "q": "Về Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX: Ảnh hưởng tích cực của phương thức sản xuất tư bản chủ nghĩa",
+      "statements": [
+        "Tăng cường sản xuất công nghiệp chế biến.",
+        "Khuyến khích sản xuất hàng tiêu dùng.",
+        "Giúp cải thiện đời sống nông dân.",
+        "Tạo ra sự cân bằng giữa các ngành kinh tế."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "calc": false
+    },
+    {
+      "id": 10,
+      "type": "tf",
+      "bai": "Bài 4",
+      "q": "Về Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX: Hậu quả của sự xâm lược đối với các giai cấp xã hội",
+      "statements": [
+        "Giai cấp phong kiến trở nên ít dần về số lượng và có ít thế lực.",
+        "Giai cấp cũ bị phân hóa, xuất hiện lực lượng xã hội mới.",
+        "Một số giai cấp, tầng lớp mới như tư sản, công nhân ra đời.",
+        "Mâu thuẫn giữa nhân dân thuộc địa và chính quyền thực dân gia tăng."
+      ],
+      "answers": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Giai cấp phong kiến trở nên ít dần về số lượng và có ít thế lực.” → Một bộ phận vẫn giàu có, câu kết với thực dân."
+    },
+    {
+      "id": 11,
+      "type": "tf",
+      "bai": "Bài 4",
+      "q": "Về Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX: Bối cảnh trước khi Đông Nam Á bị xâm lược",
+      "statements": [
+        "Các nước châu Âu và Bắc Mỹ vẫn chưa tiến hành cách mạng tư sản.",
+        "Đông Nam Á tiến hành cách mạng công nghiệp cùng lúc với châu Âu.",
+        "Đông Nam Á vẫn chìm đắm dưới chế độ phong kiến.",
+        "Đông Nam Á có nền kinh tế công nghiệp phát triển."
+      ],
+      "answers": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Các nước châu Âu và Bắc Mỹ vẫn chưa tiến hành cách mạng tư sản.” → Đã căn bản hoàn thành.<br>• “Đông Nam Á có nền kinh tế công nghiệp phát triển.” → Chủ yếu là nông nghiệp lạc hậu."
+    },
+    {
+      "id": 12,
+      "type": "tf",
+      "bai": "Bài 4",
+      "q": "Về Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX: Quá trình xâm nhập In-đô-nê-xi-a",
+      "statements": [
+        "Thế kỉ XVI, Anh là nước phương Tây đầu tiên chiếm một số đảo ở phía đông.",
+        "Sau đó không có thêm nước phương Tây nào xâm nhập.",
+        "Giữa thế kỉ XIX, Anh hoàn thành việc xâm chiếm nước này.",
+        "Chỉ có một nước phương Tây xâm nhập In-đô-nê-xi-a."
+      ],
+      "answers": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Thế kỉ XVI, Anh là nước phương Tây đầu tiên chiếm một số đảo ở phía đông.” → Bồ Đào Nha.<br>• “Sau đó không có thêm nước phương Tây nào xâm nhập.” → Hà Lan, Tây Ban Nha, Anh cũng xâm nhập.<br>• “Giữa thế kỉ XIX, Anh hoàn thành việc xâm chiếm nước này.” → Hà Lan."
+    },
+    {
+      "id": 13,
+      "type": "tf",
+      "bai": "Bài 4",
+      "q": "Về Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX: Quá trình xâm nhập Mã Lai, Miến Điện, Phi-líp-pin",
+      "statements": [
+        "Bồ Đào Nha đến xâm lược Ma-lắc-ca năm 1511.",
+        "Anh, Hà Lan, Pháp tranh chấp ảnh hưởng tại Mã Lai và Miến Điện.",
+        "Giữa thế kỉ XVI, Tây Ban Nha đã chiếm hầu hết quần đảo Phi-líp-pin.",
+        "Ách thống trị của Tây Ban Nha ở Phi-líp-pin kéo dài hơn 300 năm."
+      ],
+      "answers": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "calc": false
+    },
+    {
+      "id": 14,
+      "type": "tf",
+      "bai": "Bài 4",
+      "q": "Về Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX: Quá trình xâm nhập ba nước Đông Dương và Xiêm",
+      "statements": [
+        "Từ thế kỉ XVI, Bồ Đào Nha, Tây Ban Nha, Anh, Pháp tìm cách tranh giành ảnh hưởng ở Đông Dương.",
+        "Thế kỉ XVI, thương nhân châu Âu chưa hề đặt chân đến Xiêm.",
+        "Giữa thế kỉ XIX, Xiêm đã trở thành thuộc địa của Anh.",
+        "Anh bắt đầu xâm nhập Xiêm sau khi chiếm Ấn Độ, một phần Mã Lai và Miến Điện."
+      ],
+      "answers": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Thế kỉ XVI, thương nhân châu Âu chưa hề đặt chân đến Xiêm.” → Đã xâm nhập vào Xiêm."
+    },
+    {
+      "id": 15,
+      "type": "tf",
+      "bai": "Bài 4",
+      "q": "Về Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX: Tình hình chính trị dưới ách đô hộ",
+      "statements": [
+        "Thực dân áp dụng một hình thức cai trị thống nhất trên cả nước thuộc địa.",
+        "Anh giữ nguyên Mã Lai, Xin-ga-po, Bru-nây là ba vương quốc độc lập.",
+        "Bộ máy trung ương và cấp tỉnh do người bản xứ toàn quyền điều hành.",
+        "Chính quyền và tầng lớp trên đã đầu hàng, phụ thuộc hoặc làm tay sai."
+      ],
+      "answers": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Thực dân áp dụng một hình thức cai trị thống nhất trên cả nước thuộc địa.” → Chia thành các vùng, cai trị khác nhau.<br>• “Anh giữ nguyên Mã Lai, Xin-ga-po, Bru-nây là ba vương quốc độc lập.” → Hòa trộn rồi chia thành bốn khu vực.<br>• “Bộ máy trung ương và cấp tỉnh do người bản xứ toàn quyền điều hành.” → Quan chức thực dân."
+    },
+    {
+      "id": 16,
+      "type": "tf",
+      "bai": "Bài 4",
+      "q": "Về Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX: Chính sách kinh tế của thực dân",
+      "statements": [
+        "Chú trọng mở mang công nghiệp nặng.",
+        "Hạn chế làm đường sắt, đường bộ, bến cảng ở thuộc địa.",
+        "Chia ruộng đất của đồn điền cho nông dân nghèo.",
+        "Cấm khai khẩn đất hoang để bảo vệ quyền lợi người bản xứ."
+      ],
+      "answers": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Hạn chế làm đường sắt, đường bộ, bến cảng ở thuộc địa.” → Mở rộng để khai thác và đàn áp.<br>• “Chia ruộng đất của đồn điền cho nông dân nghèo.” → Cướp đoạt ruộng đất lập đồn điền.<br>• “Cấm khai khẩn đất hoang để bảo vệ quyền lợi người bản xứ.” → Ép nhượng quyền khai khẩn."
+    },
+    {
+      "id": 17,
+      "type": "tf",
+      "bai": "Bài 4",
+      "q": "Về Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX: Tình hình văn hóa",
+      "statements": [
+        "Văn hóa phương Tây du nhập làm xói mòn giá trị truyền thống.",
+        "Nhiều nước như Phi-líp-pin, In-đô-nê-xi-a xảy ra xung đột văn hóa, tôn giáo.",
+        "Văn hóa truyền thống của nhiều nước bị tổn hại.",
+        "Chính sách nô dịch nhằm đồng hóa và ngu dân để dễ cai trị."
+      ],
+      "answers": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "calc": false
+    },
+    {
+      "id": 18,
+      "type": "tf",
+      "bai": "Bài 4",
+      "q": "Về Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX: Sự phân hóa xã hội",
+      "statements": [
+        "Một bộ phận quý tộc, lãnh chúa câu kết với thực dân bóc lột nông dân.",
+        "Nông dân ngày càng bần cùng, chịu thuế và lao dịch nặng nề.",
+        "Nhiều nông dân được cấp thêm ruộng đất, đời sống sung túc.",
+        "Tư sản, công nhân, trí thức tiểu tư sản đứng ngoài đấu tranh giải phóng dân tộc."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Nhiều nông dân được cấp thêm ruộng đất, đời sống sung túc.” → Phải rời ruộng đất đi bán sức lao động."
+    },
+    {
+      "id": 19,
+      "type": "tf",
+      "bai": "Bài 4",
+      "q": "Về Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX: Đấu tranh ở In-đô-nê-xi-a chống Hà Lan",
+      "statements": [
+        "Khởi nghĩa Tơ-ru-nô Giê-giô nổ ra năm 1675.",
+        "Khởi nghĩa Su-ra-pa-tít diễn ra trong những năm 1683–1719.",
+        "Khởi nghĩa Đi-pô-nê-gô-rô diễn ra trong những năm 1825–1830.",
+        "Các cuộc khởi nghĩa này đều giành thắng lợi."
+      ],
+      "answers": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Các cuộc khởi nghĩa này đều giành thắng lợi.” → Đều thất bại."
+    },
+    {
+      "id": 20,
+      "type": "tf",
+      "bai": "Bài 4",
+      "q": "Về Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX: Đấu tranh ở Phi-líp-pin và Miến Điện",
+      "statements": [
+        "Năm 1521, thổ dân đảo Mác-tan do La-pu-la-pu lãnh đạo chống Tây Ban Nha.",
+        "Đầu thế kỉ XIX, Phi-líp-pin không có cuộc khởi nghĩa nào.",
+        "Ban-đu-la chỉ huy quân đội Miến Điện chống Pháp.",
+        "Cuộc kháng chiến do Ban-đu-la chỉ huy đã giành thắng lợi."
+      ],
+      "answers": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Đầu thế kỉ XIX, Phi-líp-pin không có cuộc khởi nghĩa nào.” → Có khởi nghĩa Nô-va-lét, Khơ-rút-xơ.<br>• “Ban-đu-la chỉ huy quân đội Miến Điện chống Pháp.” → Chống Anh.<br>• “Cuộc kháng chiến do Ban-đu-la chỉ huy đã giành thắng lợi.” → Ông hi sinh năm 1825."
+    },
+    {
+      "id": 21,
+      "type": "tf",
+      "bai": "Bài 4",
+      "q": "Về Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX: Nhận xét về chính sách đô hộ của thực dân phương Tây",
+      "statements": [
+        "Phương Tây đến Đông Nam Á để giúp khu vực thoát nghèo nàn, lạc hậu.",
+        "Mục đích chính là khai hóa văn minh cho người dân bản xứ.",
+        "Đường sá, bến cảng được xây trước hết để phục vụ người dân bản xứ.",
+        "Ách đô hộ chỉ để lại hậu quả về kinh tế."
+      ],
+      "answers": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Mục đích chính là khai hóa văn minh cho người dân bản xứ.” → Xâm chiếm, vơ vét, bóc lột.<br>• “Đường sá, bến cảng được xây trước hết để phục vụ người dân bản xứ.” → Phục vụ lợi ích của thực dân.<br>• “Ách đô hộ chỉ để lại hậu quả về kinh tế.” → Cả chính trị, văn hóa, xã hội."
+    },
+    {
+      "id": 22,
+      "type": "tf",
+      "bai": "Bài 6",
+      "q": "Về Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến XVIII: Việc làm của Nguyễn Hoàng trong công cuộc khai phá phía Nam",
+      "statements": [
+        "Ông vào trấn thủ Thuận Hóa năm 1558, mở đầu công cuộc khai phá vùng đất mới.",
+        "Nguyễn Hoàng lập phủ Phú Yên năm 1611, đẩy mạnh mở rộng lãnh thổ.",
+        "Việc làm của ông đặt cơ sở cho các chúa Nguyễn tiếp tục khai phá về phía nam.",
+        "Ông vừa củng cố đất Thuận - Quảng, vừa chú trọng mở rộng lãnh thổ."
+      ],
+      "answers": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "calc": false
+    },
+    {
+      "id": 23,
+      "type": "tf",
+      "bai": "Bài 6",
+      "q": "Về Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến XVIII: Quá trình mở rộng lãnh thổ của các chúa Nguyễn",
+      "statements": [
+        "Thành lập phủ Phú Yên năm 1558.",
+        "Thành lập dinh Thái Khang (Khánh Hòa) năm 1698.",
+        "Phủ Gia Định được thành lập năm 1757.",
+        "Chúa Nguyễn hoàn thiện hệ thống chính quyền Nam Bộ năm 1698."
+      ],
+      "answers": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Thành lập phủ Phú Yên năm 1558.” → Năm 1611.<br>• “Thành lập dinh Thái Khang (Khánh Hòa) năm 1698.” → Năm 1653.<br>• “Phủ Gia Định được thành lập năm 1757.” → Năm 1698.<br>• “Chúa Nguyễn hoàn thiện hệ thống chính quyền Nam Bộ năm 1698.” → Năm 1757."
+    },
+    {
+      "id": 24,
+      "type": "tf",
+      "bai": "Bài 6",
+      "q": "Về Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến XVIII: Vai trò của đội Hoàng Sa trong việc thực thi chủ quyền biển đảo",
+      "statements": [
+        "Đội Hoàng Sa được thành lập để khai thác tài nguyên và quản lí biển đảo.",
+        "Đội chỉ hoạt động trong thế kỉ XVII và bị giải thể đầu thế kỉ XVIII.",
+        "Hoạt động của đội khẳng định chủ quyền của Việt Nam tại Hoàng Sa và Trường Sa.",
+        "Đội Hoàng Sa do chính quyền chúa Nguyễn tổ chức và quản lí."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "calc": false
+    },
+    {
+      "id": 25,
+      "type": "tf",
+      "bai": "Bài 6",
+      "q": "Về Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến XVIII: Ý nghĩa của việc khai phá vùng đất phía Nam",
+      "statements": [
+        "Mở rộng lãnh thổ đến mũi Cà Mau và các quần đảo ở Biển Đông.",
+        "Làm suy yếu sức mạnh kinh tế và quân sự của đất nước.",
+        "Đẩy lùi được sự xâm lấn của người Chăm về phía nam.",
+        "Chỉ mang ý nghĩa kinh tế."
+      ],
+      "answers": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Làm suy yếu sức mạnh kinh tế và quân sự của đất nước.” → Tăng cường sức mạnh."
+    },
+    {
+      "id": 26,
+      "type": "tf",
+      "bai": "Bài 6",
+      "q": "Về Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến XVIII: Đội Bắc Hải",
+      "statements": [
+        "Đội Bắc Hải chuyên khai thác tài nguyên và kiểm soát quần đảo Trường Sa.",
+        "Đội tiếp tục được duy trì dưới thời Tây Sơn.",
+        "Đội phối hợp cùng đội Hoàng Sa trong việc xác lập chủ quyền.",
+        "Đội tham gia khai thác sản vật biển đảo."
+      ],
+      "answers": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "calc": false
+    },
+    {
+      "id": 27,
+      "type": "tf",
+      "bai": "Bài 6",
+      "q": "Về Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến XVIII: Tên gọi của Hoàng Sa và Trường Sa trong sử sách phong kiến",
+      "statements": [
+        "Bãi Cát Vàng là một tên được dùng để chỉ quần đảo.",
+        "Bạch Long Vĩ là tên dùng để chỉ hai quần đảo này.",
+        "Vạn Lý Hoàng Sa là một tên được dùng trong sử sách.",
+        "Vạn Lý Trường Chinh là tên dùng để chỉ hai quần đảo này."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Bạch Long Vĩ là tên dùng để chỉ hai quần đảo này.” → Là đảo ở vịnh Bắc Bộ.<br>• “Vạn Lý Trường Chinh là tên dùng để chỉ hai quần đảo này.” → Không phải tên chỉ hai quần đảo."
+    },
+    {
+      "id": 28,
+      "type": "tf",
+      "bai": "Bài 6",
+      "q": "Về Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến XVIII: Nhiệm vụ của hải đội Hoàng Sa dưới thời các chúa Nguyễn",
+      "statements": [
+        "Khai thác các sản vật quý ở Biển Đông.",
+        "Trấn giữ biên giới trên đất liền phía tây.",
+        "Thu thuế ruộng đất của nông dân Nam Bộ.",
+        "Xây dựng nơi đây thành điểm trung chuyển hàng hóa của Đông Nam Á."
+      ],
+      "answers": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Trấn giữ biên giới trên đất liền phía tây.” → Hoạt động ở biển đảo.<br>• “Thu thuế ruộng đất của nông dân Nam Bộ.” → Không phải nhiệm vụ của đội."
+    },
+    {
+      "id": 29,
+      "type": "tf",
+      "bai": "Bài 6",
+      "q": "Về Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến XVIII: Hoạt động của hải đội Hoàng Sa",
+      "statements": [
+        "Thu lượm sản vật quý ở Biển Đông.",
+        "Góp phần thực thi chủ quyền của Việt Nam trên biển.",
+        "Hoạt động dưới sự quản lí của chính quyền chúa Nguyễn.",
+        "Xây dựng Hoàng Sa thành điểm trung chuyển hàng hóa của Đông Nam Á."
+      ],
+      "answers": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Xây dựng Hoàng Sa thành điểm trung chuyển hàng hóa của Đông Nam Á.” → Không phải nhiệm vụ của đội."
+    },
+    {
+      "id": 30,
+      "type": "tf",
+      "bai": "Bài 6",
+      "q": "Về Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến XVIII: Khai phá vùng đất phía Nam vào thế kỉ XVII",
+      "statements": [
+        "Năm 1558, Nguyễn Hoàng lập phủ Phú Yên.",
+        "Năm 1653, dinh Thái Khang được thành lập, gồm vùng Cà Mau ngày nay.",
+        "Năm 1653, các chúa Nguyễn thành lập phủ Gia Định.",
+        "Quá trình khai phá nhìn chung không gặp sự phản kháng từ cư dân bản địa."
+      ],
+      "answers": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Năm 1558, Nguyễn Hoàng lập phủ Phú Yên.” → Năm 1611.<br>• “Năm 1653, dinh Thái Khang được thành lập, gồm vùng Cà Mau ngày nay.” → Vùng Khánh Hòa.<br>• “Năm 1653, các chúa Nguyễn thành lập phủ Gia Định.” → Năm 1698."
+    },
+    {
+      "id": 31,
+      "type": "tf",
+      "bai": "Bài 6",
+      "q": "Về Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến XVIII: Chính sách khai hoang của các chúa Nguyễn",
+      "statements": [
+        "Tổ chức di dân từ Thuận - Quảng vào khai hoang vùng đất mới.",
+        "Khai hoang được thực hiện qua sự phối hợp giữa dân binh và nông dân.",
+        "Kết hợp khai hoang đất liền với khai thác vùng biển đảo.",
+        "Chính sách giúp ổn định đời sống dân cư và củng cố quốc phòng."
+      ],
+      "answers": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "calc": false
+    },
+    {
+      "id": 32,
+      "type": "tf",
+      "bai": "Bài 6",
+      "q": "Về Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến XVIII: Vùng đất Thuận - Quảng buổi đầu",
+      "statements": [
+        "Đầu thế kỉ XVI, dân cư Thuận - Quảng còn thưa thớt.",
+        "Đến cuối thế kỉ XVI, cả vùng chưa có xã, thôn nào.",
+        "Vùng này kéo dài từ phía nam dãy Hoành Sơn đến đèo Cù Mông.",
+        "Đèo Cù Mông là ranh giới giữa Quảng Trị và Thừa Thiên."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Đến cuối thế kỉ XVI, cả vùng chưa có xã, thôn nào.” → Có khoảng 1 226 xã, thôn.<br>• “Đèo Cù Mông là ranh giới giữa Quảng Trị và Thừa Thiên.” → Giữa Gia Lai và Đắk Lắk."
+    },
+    {
+      "id": 33,
+      "type": "tf",
+      "bai": "Bài 6",
+      "q": "Về Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến XVIII: Nguyễn Hoàng và các chúa Nguyễn kế nghiệp",
+      "statements": [
+        "Nguyễn Hoàng vào trấn thủ Thuận Hóa năm 1611.",
+        "Sử triều Nguyễn chép rằng chúa vỗ về quân dân, thu dùng hào kiệt, được dân mến phục.",
+        "Các chúa kế nghiệp tiếp tục xây dựng chính quyền phong kiến ở Đàng Trong.",
+        "Họ vừa củng cố phòng thủ Thuận - Quảng, vừa đẩy mạnh khai hoang."
+      ],
+      "answers": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Nguyễn Hoàng vào trấn thủ Thuận Hóa năm 1611.” → Năm 1558."
+    },
+    {
+      "id": 34,
+      "type": "tf",
+      "bai": "Bài 6",
+      "q": "Về Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến XVIII: Các mốc và địa danh",
+      "statements": [
+        "Năm 1693 đặt trấn Thuận Thành, sau đổi là phủ Bình Thuận.",
+        "Vùng đất phủ Bình Thuận nay thuộc Cà Mau.",
+        "Phủ Phú Yên nay thuộc tỉnh Quảng Trị.",
+        "Phủ Gia Định được thành lập trước dinh Thái Khang."
+      ],
+      "answers": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Vùng đất phủ Bình Thuận nay thuộc Cà Mau.” → Khánh Hòa, Lâm Đồng.<br>• “Phủ Phú Yên nay thuộc tỉnh Quảng Trị.” → Đắk Lắk."
+    },
+    {
+      "id": 35,
+      "type": "tf",
+      "bai": "Bài 6",
+      "q": "Về Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến XVIII: Sự kiện lập phủ Gia Định năm 1698",
+      "statements": [
+        "Chúa Nguyễn cử Nguyễn Hoàng kinh lí vùng Đông Phố.",
+        "Lấy xứ Đồng Nai làm huyện Phước Long, dựng dinh Trấn Biên.",
+        "Lấy xứ Sài Gòn làm huyện Tân Bình, dựng dinh Trấn Biên.",
+        "Đất phủ Gia Định nay gồm Đồng Nai, Tây Ninh, Đồng Tháp, TP Hồ Chí Minh."
+      ],
+      "answers": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Chúa Nguyễn cử Nguyễn Hoàng kinh lí vùng Đông Phố.” → Nguyễn Hữu Cảnh.<br>• “Lấy xứ Sài Gòn làm huyện Tân Bình, dựng dinh Trấn Biên.” → Dinh Phiên Trấn."
+    },
+    {
+      "id": 36,
+      "type": "tf",
+      "bai": "Bài 6",
+      "q": "Về Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến XVIII: Tổ chức quản lí vùng đất mới",
+      "statements": [
+        "Chúa Nguyễn tổ chức đơn vị hành chính và bộ máy cai trị.",
+        "Chính quyền quản lí dân đinh và ruộng đất.",
+        "Chính quyền đặt ra thuế và lập các trạm thu thuế ở vùng đất mới.",
+        "Người khai hoang được cấp công cụ, miễn giảm thuế, sở hữu ruộng khai khẩn."
+      ],
+      "answers": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "calc": false
+    },
+    {
+      "id": 37,
+      "type": "tf",
+      "bai": "Bài 6",
+      "q": "Về Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến XVIII: Kết quả khai hoang và phát triển buôn bán",
+      "statements": [
+        "Diện tích canh tác mở rộng, làng xóm mới hình thành, dân cư đông đúc hơn.",
+        "Chúa Nguyễn cho đào kênh, lập thương cảng.",
+        "Chúa Nguyễn cấm thuyền buôn nước ngoài đến giao thương.",
+        "Nông Nại Đại Phố, Gia Định, Bến Nghé, Hà Tiên là các trung tâm giao thương."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "calc": false
+    },
+    {
+      "id": 38,
+      "type": "tf",
+      "bai": "Bài 6",
+      "q": "Về Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến XVIII: Thực thi chủ quyền biển đảo",
+      "statements": [
+        "Chúa Nguyễn và Tây Sơn không quan tâm đến chủ quyền biển đảo.",
+        "Hoạt động của đội Hoàng Sa, Bắc Hải chỉ diễn ra một lần rồi chấm dứt.",
+        "Người vào đội Bắc Hải đều bị bắt buộc tham gia.",
+        "Người đi đội Bắc Hải phải nộp thêm tiền sưu và tiền tuần đò."
+      ],
+      "answers": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Chúa Nguyễn và Tây Sơn không quan tâm đến chủ quyền biển đảo.” → Rất chú trọng.<br>• “Hoạt động của đội Hoàng Sa, Bắc Hải chỉ diễn ra một lần rồi chấm dứt.” → Có hệ thống, liên tục.<br>• “Người vào đội Bắc Hải đều bị bắt buộc tham gia.” → Tự nguyện.<br>• “Người đi đội Bắc Hải phải nộp thêm tiền sưu và tiền tuần đò.” → Được miễn."
+    },
+    {
+      "id": 39,
+      "type": "tf",
+      "bai": "Bài 6",
+      "q": "Về Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến XVIII: Kết quả của công cuộc khai phá",
+      "statements": [
+        "Cuối thế kỉ XVIII, chúa Nguyễn làm chủ vùng từ nam Hoành Sơn đến mũi Cà Mau.",
+        "Vùng làm chủ gồm cả các đảo ở Biển Đông và vịnh Thái Lan.",
+        "Công cuộc khai phá đã hoàn tất ngay từ đầu thế kỉ XVII.",
+        "Nam Bộ được đánh thức và hồi sinh chỉ trong khoảng 10 năm."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Nam Bộ được đánh thức và hồi sinh chỉ trong khoảng 10 năm.” → Hơn một thế kỉ."
+    },
+    {
+      "id": 40,
+      "type": "tf",
+      "bai": "Bài 6",
+      "q": "Về Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến XVIII: Ý nghĩa lịch sử",
+      "statements": [
+        "Góp phần biến vùng đất hoang sơ phía Nam thành lãnh thổ không thể tách rời.",
+        "Khẳng định việc thực thi chủ quyền sớm và liên tục tại Hoàng Sa, Trường Sa.",
+        "Vùng đất mới trở thành trung tâm nông nghiệp và giao thương lớn.",
+        "Các cộng đồng cư dân luôn xung đột, không thể chung sống."
+      ],
+      "answers": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "calc": false
+    },
+    {
+      "id": 41,
+      "type": "tf",
+      "bai": "Bài 6",
+      "q": "Về Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến XVIII: Tưởng nhớ Lễ Thành hầu Nguyễn Hữu Cảnh",
+      "statements": [
+        "TP Hồ Chí Minh thường tổ chức lễ dâng hương, dâng hoa tưởng nhớ ông.",
+        "Ông có công lớn lập bộ máy hành chính ở Gia Định năm 1698.",
+        "Ông là người vào trấn thủ Thuận Hóa năm 1558.",
+        "Việc làm này thể hiện truyền thống “uống nước nhớ nguồn”."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "calc": false,
+      "explain": "Giải thích các ý sai:<br>• “Ông là người vào trấn thủ Thuận Hóa năm 1558.” → Nguyễn Hoàng."
+    }
+  ]
+}

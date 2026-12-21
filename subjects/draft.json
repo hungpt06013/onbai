@@ -236,6 +236,19 @@
       "a": ["2,7", "2.7"],
       "explain": "D = m / V = 270 / 100 = 2,7 g/cm³.",
       "calc": true
+    },
+    {
+      "id": 18,
+      "type": "mcq",
+      "bai": "Bài 4",
+      "q": "18) Trường \"bai\" (tùy chọn): gắn câu hỏi vào 1 bài. Nếu môn trong index.json có \"lessonFilter\": true thì màn chọn chế độ hiện thanh \"Chọn bài muốn học\" (Tất cả các bài / Bài 4 / Bài 5 ...), tự lấy từ các giá trị \"bai\".",
+      "o": [
+        "Đáp án A",
+        "Đáp án B (đúng, c=1)",
+        "Đáp án C",
+        "Đáp án D"
+      ],
+      "c": 1
     }
   ]
 }

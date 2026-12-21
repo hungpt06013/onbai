@@ -538,6 +538,10 @@ body.dark .apply-btn:hover { background-color: #475569 !important; }
         </div>
 
         <div class="p-8">
+          <div id="lessonFilterBar" class="hidden mb-6">
+            <p class="text-sm font-semibold text-gray-500 text-center mb-3">Chọn bài muốn học</p>
+            <div id="lessonFilterBtns" class="flex flex-wrap justify-center gap-2"></div>
+          </div>
           <div id="typeFilterBar" class="hidden mb-6">
             <p class="text-sm font-semibold text-gray-500 text-center mb-3">Chọn dạng câu hỏi muốn học</p>
             <div id="typeFilterBtns" class="flex flex-wrap justify-center gap-2"></div>
@@ -1357,6 +1361,8 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
       currentSubject = subjectKey;
       const d = subjectData[subjectKey];
       questionTypeFilter = 'all';
+      questionLessonFilter = 'all';
+      renderLessonFilterBar();
       renderTypeFilterBar();
       const totalQuestions = d.questions.length;
       subjectTitle.textContent = d.fullName;
@@ -1378,11 +1384,66 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
     // "Tất cả / Học trắc nghiệm / Học đúng sai / Học điền" phía trên 2 nút chế độ.
     const TYPE_FILTER_LABELS = { mcq: 'Học trắc nghiệm', tf: 'Học đúng sai', text: 'Học điền' };
     let questionTypeFilter = 'all'; // 'all' | 'mcq' | 'tf' | 'text'
+    // Môn có "lessonFilter": true trong index.json và câu hỏi có trường "bai" (vd. "Bài 4")
+    // hiện thanh chọn bài. 'all' = tất cả các bài.
+    let questionLessonFilter = 'all';
 
     // Danh sách câu đang học (đã lọc theo dạng câu)
     function activeQuestions() {
-      const all = subjectData[currentSubject].questions;
-      return questionTypeFilter === 'all' ? all : all.filter(q => q.type === questionTypeFilter);
+      return subjectData[currentSubject].questions.filter(q =>
+        (questionTypeFilter === 'all' || q.type === questionTypeFilter) &&
+        (questionLessonFilter === 'all' || q.bai === questionLessonFilter));
+    }
+
+    function lessonList() {
+      const all = (subjectData[currentSubject] && subjectData[currentSubject].questions) || [];
+      const out = [];
+      all.forEach(q => { if (q.bai && !out.includes(q.bai)) out.push(q.bai); });
+      return out;
+    }
+
+    function renderLessonFilterBar() {
+      const bar = document.getElementById('lessonFilterBar');
+      const btns = document.getElementById('lessonFilterBtns');
+      const entry = subjectsIndex.find(s => s.id === currentSubject);
+      const all = (subjectData[currentSubject] && subjectData[currentSubject].questions) || [];
+      const lessons = lessonList();
+      if (!entry || !entry.lessonFilter || lessons.length < 2) {
+        questionLessonFilter = 'all';
+        bar.classList.add('hidden');
+        btns.innerHTML = '';
+        return;
+      }
+      if (questionLessonFilter !== 'all' && !lessons.includes(questionLessonFilter)) questionLessonFilter = 'all';
+      // Số câu hiển thị theo dạng câu đang chọn
+      const typed = all.filter(q => questionTypeFilter === 'all' || q.type === questionTypeFilter);
+      const opts = [['all', 'Tất cả các bài', typed.length]]
+        .concat(lessons.map(b => [b, b, typed.filter(q => q.bai === b).length]));
+      btns.innerHTML = opts.map(([key, label, n]) =>
+        `<button type="button" data-lesson="${escapeHtml(key)}" class="type-filter-btn${key === questionLessonFilter ? ' active' : ''}">${escapeHtml(label)}<span class="type-filter-count">${n}</span></button>`
+      ).join('');
+      btns.querySelectorAll('button').forEach(b => b.addEventListener('click', () => setQuestionLessonFilter(b.dataset.lesson)));
+      bar.classList.remove('hidden');
+    }
+
+    function afterFilterChange() {
+      // Hàng đợi câu ngẫu nhiên giữ chỉ số theo danh sách cũ → làm lại từ đầu
+      randomQueue = []; randomQueuePos = 0; randomHistory = []; randomHistoryPos = null;
+      randomModeStats = { totalAnswered: 0, totalCorrect: 0 };
+      renderLessonFilterBar();
+      renderTypeFilterBar();
+      const totalQuestions = activeQuestions().length;
+      fullModeDesc.textContent = `Chọn từ 1 đến ${totalQuestions} câu hỏi`;
+      const customInput = document.getElementById('customQuestionCount');
+      customInput.max = totalQuestions;
+      customInput.value = Math.min(10, totalQuestions);
+      lastValidQuestionCount = Math.min(10, totalQuestions);
+    }
+
+    function setQuestionLessonFilter(lesson) {
+      if (lesson === questionLessonFilter) return;
+      questionLessonFilter = lesson;
+      afterFilterChange();
     }
 
     function renderTypeFilterBar() {
@@ -1398,8 +1459,9 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
         return;
       }
       if (questionTypeFilter !== 'all' && !types.includes(questionTypeFilter)) questionTypeFilter = 'all';
-      const opts = [['all', 'Tất cả', all.length]]
-        .concat(types.map(t => [t, TYPE_FILTER_LABELS[t], all.filter(q => q.type === t).length]));
+      const inLesson = all.filter(q => questionLessonFilter === 'all' || q.bai === questionLessonFilter);
+      const opts = [['all', 'Tất cả', inLesson.length]]
+        .concat(types.map(t => [t, TYPE_FILTER_LABELS[t], inLesson.filter(q => q.type === t).length]));
       btns.innerHTML = opts.map(([key, label, n]) =>
         `<button type="button" data-type="${key}" class="type-filter-btn${key === questionTypeFilter ? ' active' : ''}">${label}<span class="type-filter-count">${n}</span></button>`
       ).join('');
@@ -1410,16 +1472,7 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
     function setQuestionTypeFilter(type) {
       if (type === questionTypeFilter) return;
       questionTypeFilter = type;
-      // Hàng đợi câu ngẫu nhiên giữ chỉ số theo danh sách cũ → làm lại từ đầu
-      randomQueue = []; randomQueuePos = 0; randomHistory = []; randomHistoryPos = null;
-      randomModeStats = { totalAnswered: 0, totalCorrect: 0 };
-      renderTypeFilterBar();
-      const totalQuestions = activeQuestions().length;
-      fullModeDesc.textContent = `Chọn từ 1 đến ${totalQuestions} câu hỏi`;
-      const customInput = document.getElementById('customQuestionCount');
-      customInput.max = totalQuestions;
-      customInput.value = Math.min(10, totalQuestions);
-      lastValidQuestionCount = Math.min(10, totalQuestions);
+      afterFilterChange();
     }
     let quizStarted = false;
     let quizCompleted = false;
@@ -1876,6 +1929,7 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
       const state = {
         currentSubject,
         questionTypeFilter,
+        questionLessonFilter,
         quizMode,
         quizStarted,
         quizCompleted,
@@ -1920,6 +1974,8 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
         // Phục hồi tất cả biến
         currentSubject = state.currentSubject;
         questionTypeFilter = state.questionTypeFilter || 'all';
+        questionLessonFilter = state.questionLessonFilter || 'all';
+        renderLessonFilterBar();
         renderTypeFilterBar();
         quizMode = state.quizMode;
         quizStarted = state.quizStarted;
@@ -2917,6 +2973,113 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
         const showing = hintBox.style.display !== 'none';
         hintBox.style.display = showing ? 'none' : 'block';
         document.getElementById('btnHintLabel').textContent = showing ? 'Gợi ý' : 'Ẩn gợi ý';
+      }
+    });
+
+    // ===== PHÍM TẮT KHI LÀM BÀI =====
+    // 1,2,3,4: chọn đáp án trắc nghiệm theo thứ tự hiện trên màn hình (thay A,B,C,D)
+    // Đ (hoặc D) = Đúng, S = Sai: trả lời lần lượt từng ý a, b, c, d của câu Đúng/Sai
+    // Backspace: xóa đáp án vừa chọn (ý Đúng/Sai cuối cùng đã trả lời, hoặc đáp án trắc nghiệm)
+    // Enter: nộp bài / kiểm tra đáp án; nhấn Enter thêm lần nữa để qua câu tiếp theo
+    function kbCurrentQi() {
+      if (quizMode === 'random') return 0;
+      if (singleQuestionMode) return singleQuestionSelected;
+      const header = document.getElementById('quizHeader');
+      const line = (header ? header.getBoundingClientRect().bottom : 0) + 60;
+      let cur = 0;
+      for (let i = 0; i < shuffledQuestions.length; i++) {
+        const el = document.getElementById('question-' + i);
+        if (!el || el.style.display === 'none') continue;
+        if (el.getBoundingClientRect().top <= line) cur = i; else break;
+      }
+      return cur;
+    }
+
+    function kbGoToQuestion(qi) {
+      singleQuestionSelected = qi;
+      if (singleQuestionMode) { applySingleQuestionFilter(qi); saveQuizState(); return; }
+      const target = document.getElementById('question-' + qi);
+      if (!target) return;
+      const header = document.getElementById('quizHeader');
+      const headerH = header ? header.getBoundingClientRect().height + 24 : 80;
+      window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - headerH, behavior: 'instant' });
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
+      if (!quizStarted || !currentSubject) return;
+      const screen = document.getElementById('quizScreen');
+      if (!screen || screen.classList.contains('hidden')) return;
+      const t = e.target;
+      const tag = t && t.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (t && t.isContentEditable)) return;
+      if (!document.getElementById('mobileNavOverlay').classList.contains('hidden')) return;
+
+      const key = e.key;
+      const stop = () => {
+        e.preventDefault();
+        if (tag === 'BUTTON' && t.blur) t.blur(); // tránh Enter/Space bấm lại nút đang focus
+      };
+
+      // ---- Enter ----
+      if (key === 'Enter') {
+        if (quizMode === 'random') {
+          if (!btnNext.classList.contains('hidden')) { stop(); btnNext.click(); }
+          else if (!btnSubmit.disabled) { stop(); btnSubmit.click(); }
+          return;
+        }
+        if (quizMode !== 'full' || quizCompleted) return;
+        const qi = kbCurrentQi();
+        const isLast = qi >= shuffledQuestions.length - 1;
+        if (!isLast) {
+          // Câu hiện tại đã trả lời → qua câu tiếp theo
+          if (hasAnswer(userAnswers[qi])) { stop(); kbGoToQuestion(qi + 1); }
+        } else if (!btnSubmit.disabled) {
+          stop(); btnSubmit.click();
+        }
+        return;
+      }
+
+      // Từ đây trở xuống chỉ dùng khi đang trả lời (chưa nộp)
+      if (quizCompleted) return;
+      const qi = kbCurrentQi();
+      const q = shuffledQuestions[qi];
+      if (!q) return;
+      const wrap = quizMode === 'random' ? document.getElementById('quizContent') : document.getElementById('question-' + qi);
+      if (!wrap) return;
+
+      if (q.type === 'mcq') {
+        const btns = wrap.querySelectorAll('.space-y-2 > button, .space-y-3 > button');
+        if (/^[1-9]$/.test(key)) {
+          const b = btns[parseInt(key, 10) - 1];
+          if (!b) return;
+          stop();
+          if (userAnswers[qi] !== parseInt(key, 10) - 1) b.click(); // đã chọn rồi thì giữ nguyên (không bỏ chọn)
+        } else if (key === 'Backspace' || key === 'Delete') {
+          if (userAnswers[qi] !== null) { stop(); btns[userAnswers[qi]] && btns[userAnswers[qi]].click(); }
+        }
+        return;
+      }
+
+      if (q.type === 'tf') {
+        const cells = Array.from(wrap.querySelectorAll('.tf-cell'));
+        const k = key.toLowerCase();
+        const isTrue = (k === 'd' || k === 'đ');
+        const isFalse = (k === 's');
+        if (isTrue || isFalse) {
+          const idx = userAnswers[qi].findIndex(v => v === null); // ý đầu tiên chưa trả lời
+          if (idx < 0 || !cells[idx]) return;
+          stop();
+          cells[idx].querySelectorAll('.tf-btn')[isTrue ? 0 : 1].click();
+          cells[idx + 1] && cells[idx + 1].scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        } else if (key === 'Backspace' || key === 'Delete') {
+          let last = -1;
+          userAnswers[qi].forEach((v, i) => { if (v !== null) last = i; });
+          if (last >= 0 && cells[last]) {
+            stop();
+            cells[last].querySelectorAll('.tf-btn')[userAnswers[qi][last] ? 0 : 1].click(); // bấm lại = bỏ chọn
+          }
+        }
       }
     });
 

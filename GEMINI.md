@@ -11,8 +11,8 @@ Tài liệu này quy định quy trình làm việc bắt buộc dành cho AI kh
   - `index.html`: Toàn bộ giao diện, CSS inline + Tailwind CSS (CDN), KaTeX (CDN), Firebase Realtime Database compat SDK (bộ đếm người online), router (`BASE_PATH = '/onbai'`), quiz engine, math engine (minigame Hằng đẳng thức) và cơ chế kiểm tra cập nhật (`version.json`).
   - `404.html`: Script điều hướng SPA cho GitHub Pages (`pathSegmentsToKeep = 1` cho `/onbai`), chuyển đường dẫn thành query `?p=/...` để `index.html` khôi phục bằng `history.replaceState`.
   - `version.json`: File phiên bản (được GitHub Actions ghi đè timestamp UTC khi build), `index.html` polling mỗi 30 giây để thông báo người dùng reload khi có bản mới.
-  - `subjects/index.json`: Danh mục môn học và thư mục (`type: "folder"`, ví dụ `lop8_luutru`). Mỗi môn có `id` bắt đầu bằng `lop7_` hoặc `lop8_`, `label`, `subtitle`, `gradient`, `hoverGradient`, `icon`, tùy chọn `folder`, `typeFilter`.
-  - `subjects/*.json`: Ngân hàng câu hỏi từng môn (`{ "fullName": "...", "questions": [...] }`) với 3 loại câu hỏi: `mcq` (`q`, `o`, `c`), `tf` (`q`, `statements`, `answers`), `text` (`q`, `a`, tùy chọn `allValid`, `explain`).
+  - `subjects/index.json`: Danh mục môn học và thư mục (`type: "folder"`, ví dụ `lop8_luutru`). Mỗi môn có `id` bắt đầu bằng `lop7_` hoặc `lop8_`, `label`, `subtitle`, `gradient`, `hoverGradient`, `icon`, tùy chọn `folder`, `typeFilter`, `lessonFilter` (true → hiện thanh chọn bài, cần trường `bai` trong từng câu hỏi, vd. `"bai": "Bài 4"`).
+  - `subjects/*.json`: Ngân hàng câu hỏi từng môn (`{ "fullName": "...", "questions": [...] }`) với 3 loại câu hỏi (mỗi câu có thể có thêm trường tùy chọn `bai`): `mcq` (`q`, `o`, `c`), `tf` (`q`, `statements`, `answers`), `text` (`q`, `a`, tùy chọn `allValid`, `explain`).
 - **Triển khai (Deploy):** GitHub Actions (`.github/workflows/pages.yml`) tự động build `_site/` và deploy lên **GitHub Pages** mỗi khi push lên nhánh `main`.
   - *Lưu ý:* Workflow chỉ copy `index.html`, `404.html`, `version.json` và thư mục `subjects/`. Nếu thêm file tĩnh mới ở thư mục gốc (CSS/JS/ảnh), bắt buộc phải cập nhật bước `Prepare site folder` trong `.github/workflows/pages.yml`.
 
@@ -81,3 +81,14 @@ Chỉ gửi báo cáo cho người dùng **sau khi mọi kiểm tra đã PASS 10
 1. Danh sách các file đã tạo/sửa.
 2. Tính năng vừa thêm hoặc lỗi vừa sửa.
 3. Kết quả kiểm tra thực tế đã chạy (JSON validation, JS syntax check, runtime/UI check) và trạng thái push lên `origin/main`.
+
+
+---
+
+## Phụ lục – Phím tắt khi làm bài
+
+- Trắc nghiệm: `1`,`2`,`3`,`4` chọn đáp án theo thứ tự đang hiện (thay A,B,C,D).
+- Đúng/Sai: `Đ` (hoặc `D`) = Đúng, `S` = Sai, trả lời lần lượt từng ý a, b, c, d.
+- `Backspace`: xóa đáp án vừa chọn.
+- `Enter`: nộp bài / kiểm tra đáp án; nhấn thêm 1 lần để qua câu tiếp theo (chế độ làm bài đầy đủ: Enter = qua câu kế, ở câu cuối = nộp bài).
+- Code nằm ở khối `PHÍM TẮT KHI LÀM BÀI` trong `index.html`.

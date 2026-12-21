@@ -1,0 +1,285 @@
+{
+  "fullName": "CK1 SỬ - Bài 4, 5, 6, 7 LS",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mcq",
+      "bai": "Bài 4",
+      "q": "Đến cuối thế kỉ XIX, In-đô-nê-xi-a đã trở thành thuộc địa của",
+      "o": [
+        "thực dân Pháp.",
+        "thực dân Anh.",
+        "thực dân Hà Lan.",
+        "thực dân Tây Ban Nha."
+      ],
+      "c": 2,
+      "calc": false
+    },
+    {
+      "id": 2,
+      "type": "mcq",
+      "bai": "Bài 4",
+      "q": "Đến cuối thế kỉ XIX – đầu thế kỉ XX, thực dân Anh đã cơ bản hoàn thành quá trình xâm lược các quốc gia nào ở Đông Nam Á?",
+      "o": [
+        "Việt Nam và Cam-pu-chia.",
+        "Ma-lai-xi-a và Mi-an-ma.",
+        "Phi-líp-pin và Mi-an-ma.",
+        "In-đô-nê-xi-a và Lào."
+      ],
+      "c": 1,
+      "calc": false
+    },
+    {
+      "id": 3,
+      "type": "mcq",
+      "bai": "Bài 4",
+      "q": "Đến cuối thế kỉ XIX, những nước nào ở Đông Nam Á đã trở thành thuộc địa của thực dân Pháp?",
+      "o": [
+        "Việt Nam, Lào, Cam-pu-chia.",
+        "Xiêm, Mi-an-ma, In-đô-nê-xi-a.",
+        "Phi-líp-pin, Mi-an-ma, Lào.",
+        "Cam-pu-chia, Ma-lai-xi-a, Lào."
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 4,
+      "type": "mcq",
+      "bai": "Bài 4",
+      "q": "Đứng trước cuộc xâm lược của chủ nghĩa thực dân phương Tây, nhân dân Đông Nam Á đã",
+      "o": [
+        "nhanh chóng đầu hàng.",
+        "chấp nhận sự thống trị của phương Tây.",
+        "vùng lên đấu tranh.",
+        "đánh bại cuộc xâm lược của phương Tây."
+      ],
+      "c": 2,
+      "calc": false
+    },
+    {
+      "id": 5,
+      "type": "mcq",
+      "bai": "Bài 4",
+      "q": "Sự kiện mở đầu cho quá trình các nước phương Tây xâm lược các nước Đông Nam Á là",
+      "o": [
+        "Bồ Đào Nha xâm lược Ma-lắc-ca.",
+        "Tây Ban Nha, Anh lập thương điểm ở In-đô-nê-xi-a.",
+        "Thực dân Anh xâm nhập Mã Lai và Miến Điện.",
+        "Thực dân Anh xâm nhập vào Xiêm."
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 6,
+      "type": "mcq",
+      "bai": "Bài 5",
+      "q": "Đến thế kỉ XVI, nhà Lê bắt đầu",
+      "o": [
+        "phát triển cực thịnh.",
+        "phát triển không ổn định.",
+        "khủng hoảng, suy thoái.",
+        "phát triển ổn định."
+      ],
+      "c": 2,
+      "calc": false
+    },
+    {
+      "id": 7,
+      "type": "mcq",
+      "bai": "Bài 5",
+      "q": "Năm 1527 đã diễn ra sự kiện lịch sử nào sau đây?",
+      "o": [
+        "Chiến tranh Nam – Bắc triều bùng nổ.",
+        "Chính quyền Đàng Ngoài được thiết lập.",
+        "Chính quyền Đàng Trong được thiết lập.",
+        "Mạc Đăng Dung lập ra triều Mạc."
+      ],
+      "c": 3,
+      "calc": false
+    },
+    {
+      "id": 8,
+      "type": "mcq",
+      "bai": "Bài 5",
+      "q": "Xung đột Nam – Bắc triều diễn ra giữa các thế lực phong kiến nào?",
+      "o": [
+        "Nhà Mạc với nhà Nguyễn.",
+        "Nhà Mạc với nhà Lê.",
+        "Nhà Lê với nhà Nguyễn.",
+        "Nhà Trịnh với nhà Mạc."
+      ],
+      "c": 1,
+      "calc": false
+    },
+    {
+      "id": 9,
+      "type": "mcq",
+      "bai": "Bài 5",
+      "q": "Năm 1533, ai là người vào Thanh Hoá, lập một người dòng dõi nhà Lê lên làm vua, lấy danh nghĩa “phù Lê diệt Mạc”?",
+      "o": [
+        "Lê Chiêu Thống.",
+        "Nguyễn Hoàng.",
+        "Nguyễn Kim.",
+        "Trịnh Kiểm."
+      ],
+      "c": 2,
+      "calc": false
+    },
+    {
+      "id": 10,
+      "type": "mcq",
+      "bai": "Bài 5",
+      "q": "Con sông nào là ranh giới chia cắt Đàng Trong – Đàng Ngoài từ thế kỉ XVII đến cuối thế kỉ XVIII?",
+      "o": [
+        "Sông Bến Hải (Quảng Trị).",
+        "Sông La (Hà Tĩnh).",
+        "Sông Gianh (Quảng Bình).",
+        "Sông Nhật Lệ (Quảng Bình)."
+      ],
+      "c": 2,
+      "calc": false
+    },
+    {
+      "id": 11,
+      "type": "mcq",
+      "bai": "Bài 6",
+      "q": "Ai là người lập ra dinh Thái Khang (nay thuộc tỉnh Khánh Hòa) vào năm 1653?",
+      "o": [
+        "Chúa Nguyễn Hoàng.",
+        "Chúa Nguyễn Phúc Tần.",
+        "Chúa Nguyễn Phúc Nguyên.",
+        "Chúa Nguyễn Phúc Ánh."
+      ],
+      "c": 1,
+      "calc": false
+    },
+    {
+      "id": 12,
+      "type": "mcq",
+      "bai": "Bài 6",
+      "q": "Trong các thế kỉ XVI – XVIII, các chúa Nguyễn đã <b>không</b> thực hiện việc nào dưới đây?",
+      "o": [
+        "Xây dựng bộ máy chính quyền phong kiến ở Đàng Trong.",
+        "Củng cố việc phòng thủ ở vùng đất Thuận – Quảng.",
+        "Hòa hoãn với chúa Trịnh ở Đàng Ngoài.",
+        "Thực hiện chính sách khai hoang, khai phá các vùng đất mới."
+      ],
+      "c": 2,
+      "calc": false
+    },
+    {
+      "id": 13,
+      "type": "mcq",
+      "bai": "Bài 6",
+      "q": "Sự kiện dinh Thái Khang được thành lập năm 1653 có ý nghĩa gì?",
+      "o": [
+        "Tạo tiền đề cho việc hình thành tỉnh Khánh Hòa ngày nay.",
+        "Mở đầu cho việc khai phá vùng đất phía Nam.",
+        "Hoàn thành việc khai phá vùng đất Nam Bộ ngày nay.",
+        "Hoàn thành việc khai phá vùng đất phía Nam."
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 14,
+      "type": "mcq",
+      "bai": "Bài 6",
+      "q": "Phủ Gia Định được thành lập năm 1698 là dấu mốc quan trọng của người Việt vì",
+      "o": [
+        "đã khẳng định bước tiến của công cuộc khai phá vùng đất phía Nam.",
+        "đã mở đầu công cuộc khai phá vùng đất phía Nam.",
+        "đã hoàn thành công cuộc khai phá vùng đất phía Nam.",
+        "đã hoàn thiện hệ thống chính quyền ở vùng đất phía Nam."
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 15,
+      "type": "mcq",
+      "bai": "Bài 6",
+      "q": "Hoạt động khai thác, thực thi chủ quyền đối với quần đảo Hoàng Sa và quần đảo Trường Sa của các chúa Nguyễn ở thế kỉ XVII – XVIII được thực hiện qua tổ chức nào?",
+      "o": [
+        "Các đội dân binh, thủy binh.",
+        "Binh lính, nhân dân.",
+        "Đội Hoàng Sa, đội Bắc Hải.",
+        "Đội Hoàng Sa, Trường Sa."
+      ],
+      "c": 2,
+      "calc": false
+    },
+    {
+      "id": 16,
+      "type": "mcq",
+      "bai": "Bài 7",
+      "q": "Vào giữa thế kỉ XVIII, tình hình chính quyền phong kiến Đàng Ngoài có điểm gì nổi bật?",
+      "o": [
+        "Lâm vào khủng hoảng sâu sắc.",
+        "Chính quyền được củng cố về mọi mặt.",
+        "Vua Lê nắm thực quyền.",
+        "Chúa Trịnh thực hiện các cải cách."
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 17,
+      "type": "mcq",
+      "bai": "Bài 7",
+      "q": "Cuộc khởi nghĩa do Hoàng Công Chất lãnh đạo đã xây dựng căn cứ ở đâu?",
+      "o": [
+        "Sơn Tây (Hà Nội).",
+        "Thanh Hóa.",
+        "Điện Biên.",
+        "Phú Thọ."
+      ],
+      "c": 2,
+      "calc": false
+    },
+    {
+      "id": 18,
+      "type": "mcq",
+      "bai": "Bài 7",
+      "q": "Một trong các cuộc khởi nghĩa nông dân tiêu biểu ở Đàng Ngoài trong thế kỉ XVIII là",
+      "o": [
+        "khởi nghĩa Hoàng Công Chất.",
+        "khởi nghĩa Hai Bà Trưng.",
+        "khởi nghĩa Bà Triệu.",
+        "khởi nghĩa Lý Bí."
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 19,
+      "type": "mcq",
+      "bai": "Bài 7",
+      "q": "Cuộc khởi nghĩa do ai lãnh đạo đã xây dựng căn cứ ở Tam Đảo (Phú Thọ) rồi mở rộng hoạt động ra các trấn Sơn Tây, Tuyên Quang?",
+      "o": [
+        "Nguyễn Dương Hưng.",
+        "Hoàng Công Chất.",
+        "Nguyễn Hữu Cầu.",
+        "Nguyễn Danh Phương."
+      ],
+      "c": 3,
+      "calc": false
+    },
+    {
+      "id": 20,
+      "type": "mcq",
+      "bai": "Bài 7",
+      "q": "Cuộc khởi nghĩa nông dân nào diễn ra trong 10 năm (1741 – 1751) có địa bàn hoạt động chính là ở Đồ Sơn (Hải Phòng), Vân Đồn (Quảng Ninh) và tấn công uy hiếp kinh thành Thăng Long?",
+      "o": [
+        "Nguyễn Dương Hưng.",
+        "Hoàng Công Chất.",
+        "Nguyễn Hữu Cầu.",
+        "Nguyễn Danh Phương."
+      ],
+      "c": 2,
+      "calc": false
+    }
+  ]
+}
