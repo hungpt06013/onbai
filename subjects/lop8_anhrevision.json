@@ -666,9 +666,7 @@
         "at",
         "up"
       ],
-      "c": [
-        0,
-      ],
+      "c": 0,
       "calc": false
     },
     {
@@ -1408,10 +1406,7 @@
         "di<u>ss</u>olve",
         "pa<u>ss</u>age"
       ],
-      "c": [
-        2
-      ],
-      "explain": "pressure /ˈpreʃə/ đọc /ʃ/; dissolve /dɪˈzɒlv/ đọc /z/; assist, passage đọc /s/. Cả pressure và dissolve đều khác assist, passage nên chọn pressure hoặc dissolve đều đúng.",
+      "c": 2,
       "calc": false
     },
     {
