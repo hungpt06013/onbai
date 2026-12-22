@@ -2995,6 +2995,13 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
       return cur;
     }
 
+    function kbFocusText(qi) {
+      const q = shuffledQuestions[qi];
+      if (!q || q.type !== 'text') return;
+      const inp = document.querySelector('#question-' + qi + ' input.text-answer-input');
+      if (inp) inp.focus({ preventScroll: true });
+    }
+
     function kbGoToQuestion(qi) {
       singleQuestionSelected = qi;
       if (singleQuestionMode) { applySingleQuestionFilter(qi); saveQuizState(); return; }
@@ -3007,12 +3014,22 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
 
     document.addEventListener('keydown', (e) => {
       if (e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
+      const key0 = e.key;
       if (!quizStarted || !currentSubject) return;
       const screen = document.getElementById('quizScreen');
       if (!screen || screen.classList.contains('hidden')) return;
       const t = e.target;
       const tag = t && t.tagName;
-      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (t && t.isContentEditable)) return;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (t && t.isContentEditable)) {
+        // Chế độ làm bài đầy đủ: Enter trong ô viết → qua câu kế (câu cuối thì nộp bài)
+        if (key0 === 'Enter' && quizMode === 'full' && !quizCompleted && t.classList && t.classList.contains('text-answer-input')) {
+          const qi = kbCurrentQi();
+          if (qi < shuffledQuestions.length - 1) {
+            if (hasAnswer(userAnswers[qi])) { e.preventDefault(); t.blur(); kbGoToQuestion(qi + 1); kbFocusText(qi + 1); }
+          } else if (!btnSubmit.disabled) { e.preventDefault(); t.blur(); btnSubmit.click(); }
+        }
+        return;
+      }
       if (!document.getElementById('mobileNavOverlay').classList.contains('hidden')) return;
 
       const key = e.key;
@@ -3023,6 +3040,15 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
 
       // ---- Enter ----
       if (key === 'Enter') {
+        // Câu viết mà ô nhập chưa được chọn → Enter để chọn ô nhập và gõ luôn
+        if (!quizCompleted && !(quizMode === 'random' && !btnNext.classList.contains('hidden'))) {
+          const cq = kbCurrentQi();
+          if (shuffledQuestions[cq] && shuffledQuestions[cq].type === 'text') {
+            const w = quizMode === 'random' ? document.getElementById('quizContent') : document.getElementById('question-' + cq);
+            const inp = w && w.querySelector('input.text-answer-input');
+            if (inp && !inp.disabled) { stop(); inp.focus(); return; }
+          }
+        }
         if (quizMode === 'random') {
           if (!btnNext.classList.contains('hidden')) { stop(); btnNext.click(); }
           else if (!btnSubmit.disabled) { stop(); btnSubmit.click(); }
