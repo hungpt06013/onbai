@@ -385,10 +385,11 @@
       "type": "text",
       "q": "Give the correct form of the word in brackets:\nThe flight ______ politely reminded all passengers to fasten their seatbelts before takeoff. (ATTEND)",
       "a": [
-        "attendant"
+        "attendant",
+        "attendants"
       ],
       "allValid": true,
-      "explain": "flight attendant = tiếp viên hàng không.",
+      "explain": "flight attendant(s) = tiếp viên hàng không.",
       "calc": false
     },
     {
