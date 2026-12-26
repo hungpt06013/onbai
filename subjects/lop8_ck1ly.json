@@ -3566,7 +3566,7 @@
         "Lực đẩy Archimedes trong hai trường hợp là như nhau.",
         "Trọng lượng phần chất lỏng bị chiếm chỗ trong hai trường hợp là như nhau."
       ],
-      "c": 0,
+      "c": 1,
       "img": "/onbai/images/ly/b17_c45.jpg",
       "explain": "Phần chìm ở chất lỏng 1 lớn hơn → d₁ < d₂ (nên d₁ > d₂ là sai)."
     },
