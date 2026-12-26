@@ -570,51 +570,6 @@
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
-      "q": "Lớp màng ngoài của phổi còn có tên gọi khác là",
-      "o": [
-        "lá thành.",
-        "lá tạng.",
-        "phế nang.",
-        "phế quản"
-      ],
-      "c": 0,
-      "explain": "Lớp màng ngoài của phổi còn có tên gọi khác là lá thành."
-    },
-    {
-      "id": 42,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 34: Hệ hô hấp ở người",
-      "q": "Mỗi lá phổi được bao bọc bên ngoài bởi mấy lớp màng ?",
-      "o": [
-        "4 lớp",
-        "3 lớp",
-        "2 lớp",
-        "1 lớp"
-      ],
-      "c": 2,
-      "explain": "Mỗi lá phổi được bao bọc bên ngoài bởi 2 lớp màng"
-    },
-    {
-      "id": 43,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 34: Hệ hô hấp ở người",
-      "q": "Vì sao phổi phải có số lượng phế nang lớn, khoảng 700 – 800 triệu phế nang?",
-      "o": [
-        "Nhằm tăng lượng khí hít vào",
-        "Nhằm tăng diện tích bề mặt trao đổi khí",
-        "Tăng tính đàn hồi của mô phổi.",
-        "Giúp thở sâu hơn."
-      ],
-      "c": 1,
-      "explain": "Phổi phải có số lượng phế nang lớn → Nhằm tăng diện tích bề mặt trao đổi khí."
-    },
-    {
-      "id": 44,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 34: Hệ hô hấp ở người",
       "q": "Tại sao khi ăn không nên cười nói ?",
       "o": [
         "Cười nói có thể làm cho thức ăn khó trôi xuống thực quản",
@@ -626,7 +581,7 @@
       "explain": "Khi ăn, nếu cười, nói có thể làm thức ăn rơi vào đường dẫn khí gây ho, sặc do nắp thanh quản mở."
     },
     {
-      "id": 45,
+      "id": 42,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -641,7 +596,7 @@
       "explain": "Hệ hô hấp gồm phổi và hệ thống đường dẫn khí."
     },
     {
-      "id": 46,
+      "id": 43,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -656,22 +611,7 @@
       "explain": "Phổi là cơ quan trao đổi khí giữa cơ thể với môi trường."
     },
     {
-      "id": 47,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 34: Hệ hô hấp ở người",
-      "q": "Phổi người trưởng thành có khoảng",
-      "o": [
-        "200 – 300 triệu phế nang.",
-        "800 – 900 triệu phế nang.",
-        "700 – 800 triệu phế nang",
-        "500 – 600 triệu phế nang"
-      ],
-      "c": 2,
-      "explain": "Phổi người trưởng thành có khoảng 700 – 800 triệu phế nang."
-    },
-    {
-      "id": 48,
+      "id": 44,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -686,7 +626,7 @@
       "explain": "Bên trong khoang mũi có lưới mao mạch dày đặc → làm ấm không khí."
     },
     {
-      "id": 49,
+      "id": 45,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -701,22 +641,7 @@
       "explain": "Đường dẫn khí có chức năng dẫn khí, làm ấm, làm ẩm không khí và bảo vệ phổi."
     },
     {
-      "id": 50,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 34: Hệ hô hấp ở người",
-      "q": "Bộ phận nào của đường hô hấp có vai trò chủ yếu là bảo vệ, diệt trừ các tác nhân gây hại?",
-      "o": [
-        "Phế quản",
-        "Khí quản",
-        "Thanh quản",
-        "Họng"
-      ],
-      "c": 3,
-      "explain": "Họng có vai trò chủ yếu là bảo vệ, diệt trừ các tác nhân gây hại."
-    },
-    {
-      "id": 51,
+      "id": 46,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -731,37 +656,7 @@
       "explain": "Khí quản là bộ phận nối liền với thanh quản và phế quản"
     },
     {
-      "id": 52,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 34: Hệ hô hấp ở người",
-      "q": "Bộ phận nào dưới đây ngoài chức năng hô hấp còn kiêm thêm vai trò khác ?",
-      "o": [
-        "Khí quản",
-        "Thanh quản",
-        "Phổi",
-        "Phế quản"
-      ],
-      "c": 1,
-      "explain": "Thanh quản ngoài chức năng hô hấp còn kiêm thêm vai trò phát ra âm thanh."
-    },
-    {
-      "id": 53,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 34: Hệ hô hấp ở người",
-      "q": "Khí quản người được tạo thành bởi bao nhiêu vòng sụn khuyết hình chữ C ?",
-      "o": [
-        "20 – 25 vòng sụn",
-        "15 – 20 vòng sụn",
-        "10 – 15 vòng sụn",
-        "25 – 30 vòng sụn"
-      ],
-      "c": 1,
-      "explain": "Khí quản người được tạo thành bởi 15 – 20 vòng sụn khuyết hình chữ C"
-    },
-    {
-      "id": 54,
+      "id": 47,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -776,7 +671,7 @@
       "explain": "Sụn này nằm ở dưới đáy lưỡi, có thể đậy kín đường hô hấp khi ta nuốt thức ăn. Thanh thiệt là một cái nắp sụn nhỏ nằm ở dưới đáy lưỡi có nhiệm vụ ngăn không cho thức ăn đi lạc vào khí quản khi nuốt"
     },
     {
-      "id": 55,
+      "id": 48,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -791,22 +686,7 @@
       "explain": "Thực quản không thuộc hệ hô hấp."
     },
     {
-      "id": 56,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 34: Hệ hô hấp ở người",
-      "q": "Nói sự sống gắn liền với sự thở vì",
-      "o": [
-        "mọi hoạt động sống của tế bào và cơ thể đều cần năng lượng.",
-        "khi ngừng thở mọi hoạt động sống sẽ ngừng, cơ thể sẽ chết.",
-        "lấy ôxi vào để ôxi hoá chất dinh dưỡng giải phóng năng lượng cần cho sự sống.",
-        "thải CO2 và nước sinh ra trong quá trình ôxi hoá ở tế bào."
-      ],
-      "c": 1,
-      "explain": "Khi ngừng thở mọi hoạt động sống sẽ ngừng, cơ thể sẽ chết → sự sống gắn liền với sự thở."
-    },
-    {
-      "id": 57,
+      "id": 49,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -821,7 +701,7 @@
       "explain": "Hoạt động hô hấp có vai trò đảm bảo cho các hoạt động sống trong cơ thể được bình thường."
     },
     {
-      "id": 58,
+      "id": 50,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -836,7 +716,7 @@
       "explain": "Hô hấp gồm 3 giai đoạn chủ yếu: + Sự thở: trao đổi khí ở phổi với môi trường. + Trao đổi khí ở phổi: CO 2 từ máu vào tế bào phổi, O 2 từ tế bào phổi vào máu. + Trao đồi khí ở tế bào: O 2 từ máu vào tế bào, CO 2 từ tế bào vào máu."
     },
     {
-      "id": 59,
+      "id": 51,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -851,7 +731,7 @@
       "explain": "Trong quá trình hô hấp, con người sử dụng khí ôxi và loại thải khí cacbônic."
     },
     {
-      "id": 60,
+      "id": 52,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -866,21 +746,7 @@
       "explain": "Chức năng trao đổi O 2 và CO 2 được thực hiện ở các phế nang ở phổi với mao mạch."
     },
     {
-      "id": 61,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 34: Hệ hô hấp ở người",
-      "q": "Lượng khí cặn nằm trong phổi người bình thường có thể tích khoảng bao nhiêu?",
-      "o": [
-        "500 – 700 ml.",
-        "1200 – 1500 ml.",
-        "800 – 1000 ml.",
-        "1000 – 1200 ml."
-      ],
-      "c": 3
-    },
-    {
-      "id": 62,
+      "id": 53,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -894,7 +760,7 @@
       "c": 2
     },
     {
-      "id": 63,
+      "id": 54,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -908,21 +774,7 @@
       "c": 3
     },
     {
-      "id": 64,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 34: Hệ hô hấp ở người",
-      "q": "Khi luyện thở thường xuyên và vừa sức, chúng ta sẽ làm tăng",
-      "o": [
-        "dung tích sống của phổi.",
-        "lượng khí cặn của phổi.",
-        "khoảng chết trong đường dẫn khí.",
-        "lượng khí lưu thông trong hệ hô hấp."
-      ],
-      "c": 0
-    },
-    {
-      "id": 65,
+      "id": 55,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -936,7 +788,7 @@
       "c": 2
     },
     {
-      "id": 66,
+      "id": 56,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -950,21 +802,7 @@
       "c": 3
     },
     {
-      "id": 67,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 34: Hệ hô hấp ở người",
-      "q": "Nhịp hô hấp là",
-      "o": [
-        "Số lần cử động hô hấp được trong 1 giây",
-        "Số lần cử động hô hấp được trong 1 phút",
-        "Số lần hít vào được trong 1 phút",
-        "Số lần thở ra được trong 1 phút"
-      ],
-      "c": 1
-    },
-    {
-      "id": 68,
+      "id": 57,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -978,7 +816,7 @@
       "c": 3
     },
     {
-      "id": 69,
+      "id": 58,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -992,7 +830,7 @@
       "c": 1
     },
     {
-      "id": 70,
+      "id": 59,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -1006,21 +844,7 @@
       "c": 0
     },
     {
-      "id": 71,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 34: Hệ hô hấp ở người",
-      "q": "Vì sao khi chúng ta hít thở sâu thì sẽ làm tăng hiệu quả hô hấp?",
-      "o": [
-        "Vì hít thở sâu giúp loại thải hoàn toàn lượng khí cặn và khí dự trữ còn tồn đọng trong phổi, tạo ra khoảng trống để lượng khí hữu ích dung nạp vào vị trí này.",
-        "Vì khi hít thở sâu thì ôxi sẽ tiếp cận được với từng tế bào trong cơ thể, do đó, hiệu quả trao đổi khí ở tế bào sẽ cao hơn.",
-        "Vì khi hít vào gắng sức sẽ làm tăng lượng khí bổ sung cho hoạt động trao đổi khí ở phế nang và khi thở ra gắng sức sẽ giúp loại thải khí dự trữ còn tồn đọng trong phổi.",
-        "Tất cả các ý đều đúng."
-      ],
-      "c": 2
-    },
-    {
-      "id": 72,
+      "id": 60,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -1034,7 +858,7 @@
       "c": 3
     },
     {
-      "id": 73,
+      "id": 61,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -1048,7 +872,7 @@
       "c": 2
     },
     {
-      "id": 74,
+      "id": 62,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -1062,7 +886,7 @@
       "c": 0
     },
     {
-      "id": 75,
+      "id": 63,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -1076,7 +900,7 @@
       "c": 1
     },
     {
-      "id": 76,
+      "id": 64,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -1090,7 +914,7 @@
       "c": 3
     },
     {
-      "id": 77,
+      "id": 65,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -1104,7 +928,7 @@
       "c": 3
     },
     {
-      "id": 78,
+      "id": 66,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 34: Hệ hô hấp ở người",
@@ -1118,7 +942,371 @@
       "c": 0
     },
     {
+      "id": 67,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Năng lượng cho cơ thể tồn tại và hoạt động được sinh ra chủ yếu từ quá trình nào?",
+      "o": [
+        "Lọc máu ở cầu thận.",
+        "Bài tiết nước tiểu.",
+        "Thông khí ở phổi.",
+        "Hô hấp tế bào."
+      ],
+      "c": 3
+    },
+    {
+      "id": 68,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Lông mũi và lớp chất nhầy trong khoang mũi có vai trò chủ yếu là",
+      "o": [
+        "ngăn bụi và làm ẩm không khí.",
+        "trao đổi khí với máu.",
+        "đậy kín đường hô hấp khi nuốt.",
+        "làm thay đổi thể tích lồng ngực."
+      ],
+      "c": 0
+    },
+    {
+      "id": 69,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Đặc điểm nào giúp khí quản giữ lại và đẩy các vật lạ ra ngoài?",
+      "o": [
+        "Thành có nhiều phế nang.",
+        "Niêm mạc tiết chất nhầy và có nhiều lông rung.",
+        "Được cấu tạo hoàn toàn bằng cơ hoành.",
+        "Có nắp đậy chuyển động liên tục."
+      ],
+      "c": 1
+    },
+    {
+      "id": 70,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Trong đường dẫn khí, bộ phận đưa không khí trực tiếp vào các phế nang là",
+      "o": [
+        "thanh quản.",
+        "khí quản.",
+        "họng.",
+        "tiểu phế quản."
+      ],
+      "c": 3
+    },
+    {
+      "id": 71,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Đặc điểm nào của phế nang giúp quá trình trao đổi khí diễn ra dễ dàng?",
+      "o": [
+        "Có nhiều lông rung chuyển động liên tục.",
+        "Có các vòng sụn giúp đường thở luôn mở.",
+        "Có nắp đậy kín khi nuốt thức ăn.",
+        "Được bao bọc bởi mạng mao mạch máu dày đặc."
+      ],
+      "c": 3
+    },
+    {
+      "id": 72,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Sự phối hợp chức năng của đường dẫn khí và phổi giúp đảm bảo",
+      "o": [
+        "sự lưu thông và trao đổi khí.",
+        "sự lọc máu và tạo nước tiểu.",
+        "sự vận động của xương và khớp.",
+        "sự tiêu hóa và hấp thụ thức ăn."
+      ],
+      "c": 0
+    },
+    {
+      "id": 73,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Khi hít vào, xương ức và xương sườn hoạt động như thế nào?",
+      "o": [
+        "Hạ xuống, làm thể tích lồng ngực tăng.",
+        "Hạ xuống, làm thể tích lồng ngực giảm.",
+        "Nâng lên, làm thể tích lồng ngực tăng.",
+        "Nâng lên, làm thể tích lồng ngực giảm."
+      ],
+      "c": 2
+    },
+    {
+      "id": 74,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Khi thở ra, hoạt động của cơ và xương diễn ra như thế nào?",
+      "o": [
+        "Cơ hoành co, xương sườn hạ xuống.",
+        "Cơ hoành dãn, xương sườn hạ xuống.",
+        "Cơ hoành dãn, xương sườn nâng lên.",
+        "Cơ hoành co, xương sườn nâng lên."
+      ],
+      "c": 1
+    },
+    {
+      "id": 75,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Sự trao đổi khí ở phổi diễn ra như thế nào?",
+      "o": [
+        "O₂ và CO₂ đều từ máu vào phế nang.",
+        "O₂ từ máu vào phế nang, CO₂ từ phế nang vào máu.",
+        "O₂ từ phế nang vào máu, CO₂ từ máu vào phế nang.",
+        "O₂ và CO₂ đều từ phế nang vào máu."
+      ],
+      "c": 2
+    },
+    {
+      "id": 76,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Trong trao đổi khí ở tế bào, khí CO₂ khuếch tán theo chiều nào?",
+      "o": [
+        "Từ phế nang vào tế bào.",
+        "Từ tế bào vào máu.",
+        "Từ máu vào tế bào.",
+        "Từ tế bào ra thẳng môi trường."
+      ],
+      "c": 1
+    },
+    {
+      "id": 77,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Vì sao một số cơ quan của hệ hô hấp dễ mắc bệnh?",
+      "o": [
+        "Vì tiếp xúc trực tiếp với môi trường.",
+        "Vì chỉ hoạt động khi cơ thể ngủ.",
+        "Vì không được cung cấp máu.",
+        "Vì không có khả năng làm sạch không khí."
+      ],
+      "c": 0
+    },
+    {
+      "id": 78,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Nguyên nhân chính gây viêm đường hô hấp là",
+      "o": [
+        "uống nhiều nước mỗi ngày.",
+        "không khí chứa vi sinh vật hoặc chất có hại.",
+        "không khí chứa nhiều khí oxygen.",
+        "tập thể dục vừa sức thường xuyên."
+      ],
+      "c": 1
+    },
+    {
       "id": 79,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Triệu chứng nào thường gặp khi bị viêm họng?",
+      "o": [
+        "Đau rát họng, ho có đờm.",
+        "Phù nề, tiểu ra máu.",
+        "Đau lưng, tiểu dắt.",
+        "Đau và sưng các khớp ngón chân."
+      ],
+      "c": 0
+    },
+    {
+      "id": 80,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "So với viêm họng, người bị viêm phế quản thường có biểu hiện",
+      "o": [
+        "phù nề, tăng huyết áp, thiếu máu.",
+        "đau lưng và hai bên hông, tiểu són.",
+        "ho nhiều, sốt kéo dài, khò khè, khó thở.",
+        "khát nước nhiều, đường huyết thấp."
+      ],
+      "c": 2
+    },
+    {
+      "id": 81,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Tác nhân nào sau đây có thể gây viêm phổi?",
+      "o": [
+        "Khí oxygen và hơi nước.",
+        "Calcium oxalate và muối urate.",
+        "Glucose và uric acid trong máu.",
+        "Virus, vi khuẩn, nấm hoặc hóa chất."
+      ],
+      "c": 3
+    },
+    {
+      "id": 82,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Vì sao viêm phổi làm giảm khả năng trao đổi khí?",
+      "o": [
+        "Khoang mũi ngừng tiết chất nhầy.",
+        "Phế nang bị viêm, tiết nhiều dịch.",
+        "Nắp thanh quản không đóng lại được.",
+        "Khí quản bị mất các vòng sụn."
+      ],
+      "c": 1
+    },
+    {
+      "id": 83,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Một người bị đau ngực, ho, sốt, ớn lạnh, khó thở do phế nang bị viêm. Người này có thể mắc bệnh",
+      "o": [
+        "viêm phổi.",
+        "sỏi thận.",
+        "gout.",
+        "viêm cầu thận."
+      ],
+      "c": 0
+    },
+    {
+      "id": 84,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Vi khuẩn lao gây hại cho phổi bằng cách",
+      "o": [
+        "chiếm chỗ của O₂ trong hồng cầu.",
+        "phá hủy mô và mạch máu, gây chảy máu và tiết chất nhầy.",
+        "tạo thành sỏi trong phế nang.",
+        "làm cơ hoành không co được."
+      ],
+      "c": 1
+    },
+    {
+      "id": 85,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Cho các phát biểu về bệnh lao phổi:\n(1) Người bệnh thường ho kéo dài, có thể ho ra máu.\n(2) Người bệnh có thể sốt nhẹ về chiều, sút cân.\n(3) Bệnh lây qua đường hô hấp khi tiếp xúc gần.\n(4) Bệnh không lây từ người sang người.\nSố phát biểu đúng là",
+      "o": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "c": 2
+    },
+    {
+      "id": 86,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Khí CO trong khói thuốc lá gây hại chủ yếu bằng cách",
+      "o": [
+        "làm nắp thanh quản không cử động được.",
+        "làm tê liệt lớp lông rung.",
+        "chiếm chỗ của O₂ trong hồng cầu.",
+        "kết tinh thành sỏi trong phế nang."
+      ],
+      "c": 2
+    },
+    {
+      "id": 87,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Tác hại của khí NOx đối với hệ hô hấp là",
+      "o": [
+        "giúp lọc sạch không khí.",
+        "gây viêm, sưng lớp niêm mạc, cản trở trao đổi khí.",
+        "làm tăng lượng O₂ trong hồng cầu.",
+        "làm tăng dung tích của phổi."
+      ],
+      "c": 1
+    },
+    {
+      "id": 88,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Khi cấp cứu người đuối nước, việc cần làm đầu tiên là",
+      "o": [
+        "vác dốc ngược nạn nhân rồi chạy vòng quanh.",
+        "cho nạn nhân uống nước ấm ngay.",
+        "đưa nạn nhân khỏi nước, đặt nơi khô ráo, thoáng khí.",
+        "đắp chăn kín và chờ nạn nhân tự tỉnh."
+      ],
+      "c": 2
+    },
+    {
+      "id": 89,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Khi hô hấp nhân tạo, cần đặt nạn nhân ở tư thế",
+      "o": [
+        "nằm ngửa, đầu hơi ngửa ra sau.",
+        "nằm sấp, mặt úp xuống.",
+        "ngồi, đầu cúi về trước.",
+        "nằm nghiêng, đầu gập vào ngực."
+      ],
+      "c": 0
+    },
+    {
+      "id": 90,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Trong phương pháp hà hơi thổi ngạt, việc bịt mũi nạn nhân nhằm",
+      "o": [
+        "không để khí thổi vào thoát ra ngoài qua mũi.",
+        "ngăn nạn nhân hít thêm khí oxygen.",
+        "làm ấm không khí trước khi vào phổi.",
+        "giữ cho đầu nạn nhân không cử động."
+      ],
+      "c": 0
+    },
+    {
+      "id": 91,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Trong phương pháp ấn lồng ngực, việc dùng tay ấn vào ngực nạn nhân nhằm",
+      "o": [
+        "giúp dạ dày tiêu hóa thức ăn.",
+        "làm tim ngừng đập tạm thời.",
+        "làm ấm cơ thể nạn nhân.",
+        "tạo sự lưu thông khí ở phổi."
+      ],
+      "c": 3
+    },
+    {
+      "id": 92,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 34: Hệ hô hấp ở người",
+      "q": "Theo sách giáo khoa, nhịp thổi ngạt hoặc ấn lồng ngực khi hô hấp nhân tạo là khoảng",
+      "o": [
+        "60 – 70 lần/phút.",
+        "2 – 5 lần/phút.",
+        "40 – 50 lần/phút.",
+        "12 – 20 lần/phút."
+      ],
+      "c": 3
+    },
+    {
+      "id": 93,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1133,7 +1321,7 @@
       "explain": "Cấu tạo của thận gồm: phần vỏ và phần tủy với các đơn vị chức năng của thận cùng các ống góp và bể thận."
     },
     {
-      "id": 80,
+      "id": 94,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1148,7 +1336,7 @@
       "explain": "Sản phẩm bài tiết của thận là nước tiểu."
     },
     {
-      "id": 81,
+      "id": 95,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1163,7 +1351,7 @@
       "explain": "Ở người bình thường, mỗi quả thận chứa khoảng một triệu đơn vị chức năng."
     },
     {
-      "id": 82,
+      "id": 96,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1178,7 +1366,7 @@
       "explain": "Ruột già không tham gia vào hoạt động bài tiết."
     },
     {
-      "id": 83,
+      "id": 97,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1193,7 +1381,7 @@
       "explain": "- Vai trò của hệ bài tiết: + Giúp cơ thể thải các chất độc hại ra ngoài. + Nhờ hoạt động hệ bài tiết mà tính chất môi trường bên trong cơ thể luôn ổn định → hoạt động trao đổi chất diễn ra bình thường."
     },
     {
-      "id": 84,
+      "id": 98,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1208,7 +1396,7 @@
       "explain": "Hệ bài tiết nước tiểu gồm: thận, ống dẫn nước tiểu, bóng đái và ống đái."
     },
     {
-      "id": 85,
+      "id": 99,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1223,7 +1411,7 @@
       "explain": "Đơn vị chức năng của thận không bao gồm ống góp."
     },
     {
-      "id": 86,
+      "id": 100,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1238,7 +1426,7 @@
       "explain": "Cầu thận được tạo thành bởi một búi mao mạch dày đặc.."
     },
     {
-      "id": 87,
+      "id": 101,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1253,7 +1441,7 @@
       "explain": "Ống góp nằm chủ yếu ở phần tuỷ."
     },
     {
-      "id": 88,
+      "id": 102,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1268,7 +1456,7 @@
       "explain": "Ống dẫn nước tiểu có vai trò dẫn nước tiểu từ bể thận xuống bóng đái"
     },
     {
-      "id": 89,
+      "id": 103,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1283,7 +1471,7 @@
       "explain": "Bàng quang nằm liền sát với ống đái."
     },
     {
-      "id": 90,
+      "id": 104,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1298,7 +1486,7 @@
       "explain": "Ở người, thận thải khoảng 90% các sản phẩm bài tiết hoà tan trong máu"
     },
     {
-      "id": 91,
+      "id": 105,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1313,7 +1501,7 @@
       "explain": "Sản phẩm chủ yếu của hệ bài tiết là: Cacbonic, mồ hôi, nước tiểu"
     },
     {
-      "id": 92,
+      "id": 106,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1328,82 +1516,7 @@
       "explain": "Suy thận là tình trạng suy giảm chức năng của thận, thận làm việc kém hiệu quả hơn bình thường hoặc không làm việc. Nếu thận bị suy giảm chức năng mà không được chạy thận thì bệnh nhân có thể chết vì cơ thể bị nhiễm độc từ các chất thải."
     },
     {
-      "id": 93,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 35: Hệ bài tiết ở người",
-      "q": "Sự tạo thành nước tiểu trải qua các giai đoạn nào?",
-      "o": [
-        "Hấp thụ lại, bài tiết.",
-        "Lọc máu, bài tiết, hấp thụ lại.",
-        "Bài tiết và hấp thụ lại.",
-        "Lọc máu, hấp thụ lại, bài tiết tiếp."
-      ],
-      "c": 3,
-      "explain": "Sự hình thành nước tiểu gồm 3 quá trình: lọc máu, hấp thụ lại, bài tiết tiếp."
-    },
-    {
-      "id": 94,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 35: Hệ bài tiết ở người",
-      "q": "Nước tiểu chứa trong bộ phận nào dưới đây là nước tiểu chính thức ?",
-      "o": [
-        "Nang cầu thận",
-        "Bể thận",
-        "Ống thận",
-        "Tất cả các ý đều đúng."
-      ],
-      "c": 1,
-      "explain": "Nước tiểu chính thức chứa trong bể thận."
-    },
-    {
-      "id": 95,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 35: Hệ bài tiết ở người",
-      "q": "Thông thường, lượng nước tiểu trong bóng đái đạt đến thể tích bao nhiêu thì cảm giác buồn đi tiểu sẽ xuất hiện ?",
-      "o": [
-        "50 ml",
-        "1000 ml",
-        "200 ml",
-        "600 ml"
-      ],
-      "c": 2,
-      "explain": "Lượng nước tiểu trong bóng đái đạt đến khoảng 200 ml thì cảm giác buồn đi tiểu sẽ xuất hiện."
-    },
-    {
-      "id": 96,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 35: Hệ bài tiết ở người",
-      "q": "Sản phẩm được tạo ra trong quá trình lọc máu ở nang cầu thận là",
-      "o": [
-        "chất dinh dưỡng.",
-        "nước tiểu đầu.",
-        "nước tiếu chính thức.",
-        "chất cặn bã."
-      ],
-      "c": 1,
-      "explain": "Sản phẩm được tạo ra trong quá trình lọc máu ở nang cầu thận là nước tiểu đầu."
-    },
-    {
-      "id": 97,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 35: Hệ bài tiết ở người",
-      "q": "Trong nước tiểu chính thức của một người có glucozo thì có thể kết luận người đó bị bệnh gì?",
-      "o": [
-        "Dư hooc môn insulin",
-        "Sỏi thân",
-        "Đái tháo đường.",
-        "Sỏi bóng đái."
-      ],
-      "c": 2,
-      "explain": "Nước tiểu chính thức không có các chất dinh dưỡng Trong nước tiểu chính thức của một người có glucozo thì có thể kết luận người đó bị bệnh tiểu đường (Đái tháo đường)."
-    },
-    {
-      "id": 98,
+      "id": 107,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1418,7 +1531,7 @@
       "explain": "Thận giữ vai trò quan trọng nhất trong hệ bài tiết nước tiểu."
     },
     {
-      "id": 99,
+      "id": 108,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1432,7 +1545,7 @@
       "c": 3
     },
     {
-      "id": 100,
+      "id": 109,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1446,21 +1559,7 @@
       "c": 1
     },
     {
-      "id": 101,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 35: Hệ bài tiết ở người",
-      "q": "Chức năng của cầu thận là",
-      "o": [
-        "lọc máu và hình thành nước tiểu đầu.",
-        "lọc máu và hình thành nước tiểu chính thức.",
-        "hình thành nước tiểu và thải nước tiểu.",
-        "lọc máu, hình thành nước tiểu và thải nước tiểu."
-      ],
-      "c": 0
-    },
-    {
-      "id": 102,
+      "id": 110,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1474,64 +1573,7 @@
       "c": 0
     },
     {
-      "id": 103,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 35: Hệ bài tiết ở người",
-      "q": "Nước tiểu đầu được tạo ra ở quá trình nào?",
-      "o": [
-        "Quá trình lọc máu ở cầu thận",
-        "Quá trình hấp thụ lại các chất cần thiết ở ống thận",
-        "Quá trình bài tiết tiếp chất thừa, chất thải ở ống thận",
-        "Phối hợp tất cả các quá trình trên"
-      ],
-      "c": 0
-    },
-    {
-      "id": 104,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 35: Hệ bài tiết ở người",
-      "q": "Thứ tự đúng của quá trình thải nước tiểu là?",
-      "o": [
-        "Nước tiểu chính thức -> Bể thận -> Tích trữ ở bóng đái -> Ống dẫn nước tiểu -> Thải ra ngoài nhờ hoạt động cơ bụng,cơ vòng bóng đái, cơ bóng đái.",
-        "Nước tiểu chính thức -> Ống dẫn nước tiểu -> Bể thận -> Tích trữ ở bóng đái -> Thải ra ngoài nhờ hoạt động cơ bụng,cơ vòng bóng đái, cơ bóng đái.",
-        "Nước tiểu chính thức -> Tích trữ ở bóng đái -> Ống dẫn nước tiểu -> Bể thận -> Thải ra ngoài nhờ hoạt động cơ bụng,cơ vòng bóng đái, cơ bóng đái.",
-        "Nước tiểu chính thức -> Bể thận -> Ống dẫn nước tiểu -> Tích trữ ở bóng đái -> Thải ra ngoài nhờ hoạt động cơ bụng,cơ vòng bóng đái, cơ bóng đái."
-      ],
-      "c": 3
-    },
-    {
-      "id": 105,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 35: Hệ bài tiết ở người",
-      "q": "Trong quá trình lọc máu ở thận, các chất đi qua lỗ lọc nhờ",
-      "o": [
-        "sự vận chuyển chủ động của các kênh ion trên màng lọc.",
-        "sự chênh lệch áp suất giữa hai bên màng lọc.",
-        "sự co dãn linh hoạt của các lỗ lọc kèm hoạt động của prôtêin xuyên màng.",
-        "lực liên kết của dòng chất lỏng cuốn các chất đi qua lỗ lọc."
-      ],
-      "c": 1
-    },
-    {
-      "id": 106,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 35: Hệ bài tiết ở người",
-      "q": "Nước tiểu chính thức khác nước tiểu đầu ở chỗ",
-      "o": [
-        "Không có chất dinh dưỡng, các ion cần thiết và lượng nước ít hơn",
-        "Không có chất dinh dưỡng, các ion cần thiết và lượng nước nhiều hơn",
-        "Không có chất dinh dưỡng, các ion cần thiết và có protein",
-        "Không có chất dinh dưỡng, các ion cần thiết và có các tế bào máu"
-      ],
-      "c": 0,
-      "explain": "Sau quá trình hấp thụ lại và bài tiết tiếp ở ống thận, nước tiểu chính thức gần như không còn chất dinh dưỡng và cô đặc hơn (ít nước hơn) so với nước tiểu đầu."
-    },
-    {
-      "id": 107,
+      "id": 111,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1545,7 +1587,7 @@
       "c": 3
     },
     {
-      "id": 108,
+      "id": 112,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1559,21 +1601,7 @@
       "c": 3
     },
     {
-      "id": 109,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 35: Hệ bài tiết ở người",
-      "q": "Quá trình lọc máu có đặc điểm?",
-      "o": [
-        "Diễn ra ở cầu thận và tạo ra nước tiểu đầu.",
-        "Diễn ra ở ống thận và tạo nước tiểu chính thức.",
-        "Diễn ra ở ống thận và tạo nước tiểu đầu.",
-        "Diễn ra ở cầu thận và tạo ra nước tiểu chính thức."
-      ],
-      "c": 0
-    },
-    {
-      "id": 110,
+      "id": 113,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1587,7 +1615,7 @@
       "c": 2
     },
     {
-      "id": 111,
+      "id": 114,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1601,7 +1629,7 @@
       "c": 3
     },
     {
-      "id": 112,
+      "id": 115,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1615,7 +1643,7 @@
       "c": 2
     },
     {
-      "id": 113,
+      "id": 116,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1629,7 +1657,7 @@
       "c": 1
     },
     {
-      "id": 114,
+      "id": 117,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1643,105 +1671,7 @@
       "c": 3
     },
     {
-      "id": 115,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 35: Hệ bài tiết ở người",
-      "q": "Loại cơ nào dưới đây không tham gia vào hoạt động đào thải nước tiểu?",
-      "o": [
-        "Cơ vòng ống đái",
-        "Cơ lưng xô",
-        "Cơ bóng đái",
-        "Cơ bụng"
-      ],
-      "c": 1
-    },
-    {
-      "id": 116,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 35: Hệ bài tiết ở người",
-      "q": "Nước tiểu đầu được hình thành do quá trình lọc máu xảy ra ở",
-      "o": [
-        "Cầu thận.",
-        "Nang cầu thận.",
-        "ống thận.",
-        "Bể thận."
-      ],
-      "c": 0
-    },
-    {
-      "id": 117,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 35: Hệ bài tiết ở người",
-      "q": "Điều nào dưới đây là đúng khi nói về nước tiểu chính thức?",
-      "o": [
-        "Nồng độ các chất hoà tan loãng hơn",
-        "Chứa ít các chất cặn bã và các chất độc hơn",
-        "Còn chứa nhiều chất dinh dưỡng",
-        "quá trình lọc máu ở cầu thận => quá trình hấp thụ lại => quá trình bài tiết tiếp => tạo thành nước tiểu chính thức"
-      ],
-      "c": 3
-    },
-    {
       "id": 118,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 35: Hệ bài tiết ở người",
-      "q": "Điều nào dưới đây là đúng khi nói về nước tiểu đầu?",
-      "o": [
-        "Nồng độ các chất hòa tan đậm đặc",
-        "Gần như không chứa chất dinh dưỡng",
-        "Chứa ít các chất cặn bã và các chất độc",
-        "Có chứa các tế bào máu và protein"
-      ],
-      "c": 2
-    },
-    {
-      "id": 119,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 35: Hệ bài tiết ở người",
-      "q": "Thành phần của nước tiểu đầu có gì khác so với máu?",
-      "o": [
-        "Không chứa các chất cặn bã và các nguyên tố khoáng cần thiết",
-        "Không chứa chất dinh dưỡng và các tế bào máu",
-        "Không chứa các tế bào máu và protein có kích thước lớn",
-        "Không chứa các ion khoáng và các chất dinh dưỡng"
-      ],
-      "c": 2
-    },
-    {
-      "id": 120,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 35: Hệ bài tiết ở người",
-      "q": "Trong nước tiểu đầu không chứa thành phần nào dưới đây?",
-      "o": [
-        "Hồng cầu",
-        "Nước",
-        "Ion khoáng",
-        "Tất cả các ý đều đúng."
-      ],
-      "c": 0
-    },
-    {
-      "id": 121,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 35: Hệ bài tiết ở người",
-      "q": "Sự tạo thành nước tiểu có đặc điểm",
-      "o": [
-        "diễn ra liên tục.",
-        "diễn ra gián đoạn.",
-        "tuỳ từng thời điểm có thể liên tục hoặc gián đoạn.",
-        "diễn ra khi trao đổi chất quá nhiều."
-      ],
-      "c": 0
-    },
-    {
-      "id": 122,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 35: Hệ bài tiết ở người",
@@ -1755,7 +1685,259 @@
       "c": 3
     },
     {
+      "id": 119,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 35: Hệ bài tiết ở người",
+      "q": "Màng lọc ở cầu thận có đặc điểm nào sau đây?",
+      "o": [
+        "Bám sát mao mạch, có các lỗ nhỏ đường kính 30 – 40 Å.",
+        "Là lớp sụn cứng bao quanh bể thận.",
+        "Không có lỗ nên không chất nào đi qua được.",
+        "Có nhiều lông rung đẩy nước tiểu."
+      ],
+      "c": 0
+    },
+    {
+      "id": 120,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 35: Hệ bài tiết ở người",
+      "q": "Túi bao bên ngoài cầu thận được gọi là",
+      "o": [
+        "bể thận.",
+        "ống góp.",
+        "nang cầu thận.",
+        "bóng đái."
+      ],
+      "c": 2
+    },
+    {
+      "id": 121,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 35: Hệ bài tiết ở người",
+      "q": "Trong cấu tạo của thận, các cầu thận nằm chủ yếu ở",
+      "o": [
+        "phần tủy.",
+        "bể thận.",
+        "ống dẫn nước tiểu.",
+        "phần vỏ."
+      ],
+      "c": 3
+    },
+    {
+      "id": 122,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 35: Hệ bài tiết ở người",
+      "q": "Sỏi thận có thể được tạo thành khi chất nào tích tụ trong thận với nồng độ cao?",
+      "o": [
+        "Calcium oxalate, muối phosphate, muối urate.",
+        "Hồng cầu và bạch cầu.",
+        "Vitamin và chất xơ.",
+        "Khí oxygen, khí carbon dioxide."
+      ],
+      "c": 0
+    },
+    {
       "id": 123,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 35: Hệ bài tiết ở người",
+      "q": "Triệu chứng nào thường gặp ở người bị sỏi thận?",
+      "o": [
+        "Đau rát họng, ho có đờm.",
+        "Đau lưng và hai bên hông, tiểu dắt.",
+        "Đau ngực, khó thở, ớn lạnh.",
+        "Ho kéo dài, sốt nhẹ về chiều."
+      ],
+      "c": 1
+    },
+    {
+      "id": 124,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 35: Hệ bài tiết ở người",
+      "q": "Một người bị phù nề, tăng huyết áp, thiếu máu, trong nước tiểu có lẫn máu sau khi nhiễm liên cầu khuẩn. Người này có thể mắc bệnh",
+      "o": [
+        "lao phổi.",
+        "viêm phế quản.",
+        "viêm cầu thận.",
+        "đái tháo đường."
+      ],
+      "c": 2
+    },
+    {
+      "id": 125,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 35: Hệ bài tiết ở người",
+      "q": "Biện pháp nào giúp phòng bệnh viêm cầu thận?",
+      "o": [
+        "Điều trị các ổ viêm như viêm amidan, sâu răng.",
+        "Ăn thức ăn thật mặn.",
+        "Hạn chế uống nước.",
+        "Nhịn tiểu để thận được nghỉ ngơi."
+      ],
+      "c": 0
+    },
+    {
+      "id": 126,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 35: Hệ bài tiết ở người",
+      "q": "Cho các yếu tố:\n(1) Bệnh đái tháo đường.\n(2) Tăng huyết áp.\n(3) Mất máu.\n(4) Các bệnh khác về thận.\nSố yếu tố có thể gây suy thận là",
+      "o": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "c": 3
+    },
+    {
+      "id": 127,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 35: Hệ bài tiết ở người",
+      "q": "Nhóm triệu chứng nào thường gặp ở người bị suy thận?",
+      "o": [
+        "Sưng đỏ ngón chân, hạ huyết áp, ho khan.",
+        "Buồn nôn, mệt mỏi, mất ngủ, phù nề, huyết áp cao.",
+        "Đau họng, sổ mũi, hắt hơi.",
+        "Ho ra máu, sốt nhẹ về chiều."
+      ],
+      "c": 1
+    },
+    {
+      "id": 128,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 35: Hệ bài tiết ở người",
+      "q": "Việc làm nào góp phần phòng tránh bệnh suy thận?",
+      "o": [
+        "Uống thuốc tùy ý khi mệt.",
+        "Ăn thật nhiều muối.",
+        "Nhịn tiểu thường xuyên.",
+        "Duy trì huyết áp ổn định, tránh mất máu."
+      ],
+      "c": 3
+    },
+    {
+      "id": 129,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 35: Hệ bài tiết ở người",
+      "q": "Thói quen ăn quá mặn, quá chua, nhiều đường có nguy cơ",
+      "o": [
+        "ngăn hoàn toàn sỏi thận.",
+        "làm hệ bài tiết làm việc quá tải.",
+        "làm tăng số đơn vị chức năng của thận.",
+        "làm thận lọc máu tốt hơn."
+      ],
+      "c": 1
+    },
+    {
+      "id": 130,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 35: Hệ bài tiết ở người",
+      "q": "Thói quen nhịn tiểu có thể dẫn đến nguy cơ nào?",
+      "o": [
+        "Tăng số đơn vị chức năng của thận.",
+        "Giảm lượng đường trong máu.",
+        "Tăng lắng sỏi trong hệ bài tiết nước tiểu.",
+        "Tăng khả năng lọc máu của thận."
+      ],
+      "c": 2
+    },
+    {
+      "id": 131,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 35: Hệ bài tiết ở người",
+      "q": "Không giữ vệ sinh hệ bài tiết nước tiểu có thể làm",
+      "o": [
+        "giảm nguy cơ mắc bệnh về thận.",
+        "tăng nguy cơ viêm nhiễm.",
+        "tăng kích thước quả thận.",
+        "tăng khả năng tạo nước tiểu."
+      ],
+      "c": 1
+    },
+    {
+      "id": 132,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 35: Hệ bài tiết ở người",
+      "q": "Vì sao không nên ăn thức ăn ôi thiu?",
+      "o": [
+        "Vì làm thận ngừng nhận máu ngay.",
+        "Vì làm bóng đái biến mất.",
+        "Vì gây độc hại cho hệ bài tiết nước tiểu.",
+        "Vì làm tăng số cầu thận."
+      ],
+      "c": 2
+    },
+    {
+      "id": 133,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 35: Hệ bài tiết ở người",
+      "q": "Ghép thận là phương pháp",
+      "o": [
+        "ghép quả thận hoạt động bình thường để thay cho thận suy.",
+        "dùng máy lọc máu thay cho thận.",
+        "cắt bỏ cả hai quả thận, không thay thế.",
+        "dùng thuốc làm tan sỏi trong thận."
+      ],
+      "c": 0
+    },
+    {
+      "id": 134,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 35: Hệ bài tiết ở người",
+      "q": "Chạy thận nhân tạo là phương pháp",
+      "o": [
+        "truyền thêm máu cho người bệnh.",
+        "dùng máy lọc máu để thải chất độc, chất thải.",
+        "dùng thuốc để làm tan sỏi thận.",
+        "thay quả thận hỏng bằng quả thận khỏe."
+      ],
+      "c": 1
+    },
+    {
+      "id": 135,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 35: Hệ bài tiết ở người",
+      "q": "Trong máy chạy thận, chất thải rời khỏi máu bằng cách",
+      "o": [
+        "đi qua màng lọc vào dung dịch nhân tạo.",
+        "được tuyến mồ hôi hút ra ngoài.",
+        "được hồng cầu mang tới phổi.",
+        "đi theo máu trở lại tĩnh mạch."
+      ],
+      "c": 0
+    },
+    {
+      "id": 136,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 35: Hệ bài tiết ở người",
+      "q": "Đường đi của máu khi chạy thận nhân tạo là",
+      "o": [
+        "từ động mạch vào máy lọc rồi thải ra ngoài hết.",
+        "từ phổi vào máy lọc rồi đến ống đái.",
+        "từ tĩnh mạch vào bóng đái rồi về động mạch.",
+        "từ động mạch vào máy lọc rồi trở về tĩnh mạch."
+      ],
+      "c": 3
+    },
+    {
+      "id": 137,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 36: Điều hòa môi trường trong",
@@ -1769,7 +1951,7 @@
       "c": 1
     },
     {
-      "id": 124,
+      "id": 138,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 36: Điều hòa môi trường trong",
@@ -1783,7 +1965,7 @@
       "c": 0
     },
     {
-      "id": 125,
+      "id": 139,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 36: Điều hòa môi trường trong",
@@ -1797,91 +1979,7 @@
       "c": 0
     },
     {
-      "id": 126,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 36: Điều hòa môi trường trong",
-      "q": "Hệ cơ quan nào là cầu nối trung gian giữa trao đổi chất ở cấp độ tế bào và trao đổi chất ở cấp độ cơ thể?",
-      "o": [
-        "Hệ tiêu hoá",
-        "Hệ hô hấp",
-        "Hệ bài tiết",
-        "Hệ tuần hoàn"
-      ],
-      "c": 3
-    },
-    {
-      "id": 127,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 36: Điều hòa môi trường trong",
-      "q": "Điều nào sau đây đúng khi nói về trao đổi chất ở cấp độ cơ thể",
-      "o": [
-        "Là quá trình cơ thể tiếp nhận từ môi trường ngoài thức ăn, nước, ôxi và thải ra môi trường ngoài các sản phẩm bài tiết, khí cacbonic",
-        "Do sự hoạt động của các hệ cơ quan tiêu hoá, hô hấp, bài tiết.",
-        "Trong cơ thể, thức ăn được biến đổi thành chất dinh dưỡng đơn giản, có thể được hấp thụ vào máu.",
-        "Tất cả các ý đều đúng."
-      ],
-      "c": 3
-    },
-    {
-      "id": 128,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 36: Điều hòa môi trường trong",
-      "q": "Trong quá trình trao đổi chất ở cấp độ tế bào, trừ khí carbonic, các sản phẩm phân huỷ sẽ được thải vào môi trường trong và đưa đến",
-      "o": [
-        "cơ quan sinh dục.",
-        "cơ quan hô hấp",
-        "cơ quan tiêu hoá.",
-        "cơ quan bài tiết."
-      ],
-      "c": 3
-    },
-    {
-      "id": 129,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 36: Điều hòa môi trường trong",
-      "q": "Trong quá trình trao đổi chất, máu và nước mô sẽ cung cấp cho tế bào những gì?",
-      "o": [
-        "Khí oxygen và chất thải",
-        "Khí carbonic và chất thải",
-        "Khí oxygen và chất dinh dưỡng",
-        "Khí carbonic và chất dinh dưỡng"
-      ],
-      "c": 2
-    },
-    {
-      "id": 130,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 36: Điều hòa môi trường trong",
-      "q": "Loại thực phẩm nào sau đây giàu chất đạm?",
-      "o": [
-        "Dứa gai",
-        "Trứng gà",
-        "Bánh đa",
-        "Cải ngọt"
-      ],
-      "c": 1
-    },
-    {
-      "id": 131,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 36: Điều hòa môi trường trong",
-      "q": "Giá trị dinh dưỡng của thức ăn biểu hiện ở?",
-      "o": [
-        "Chỉ phụ thuộc vào thành phần các chất chứa trong thức ăn",
-        "Chỉ phụ thuộc vào năng lượng chứa trong thức ăn",
-        "Phụ thuộc vào thành phần và năng lượng các chất chứa trong thức ăn",
-        "Khả năng hấp thu chất dinh dưỡng của cơ thể"
-      ],
-      "c": 2
-    },
-    {
-      "id": 132,
+      "id": 140,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 36: Điều hòa môi trường trong",
@@ -1895,7 +1993,7 @@
       "c": 3
     },
     {
-      "id": 133,
+      "id": 141,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 36: Điều hòa môi trường trong",
@@ -1909,7 +2007,7 @@
       "c": 3
     },
     {
-      "id": 134,
+      "id": 142,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 36: Điều hòa môi trường trong",
@@ -1923,105 +2021,7 @@
       "c": 2
     },
     {
-      "id": 135,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 36: Điều hòa môi trường trong",
-      "q": "Nguyên liệu đầu vào của hệ tiêu hoá bao gồm những gì?",
-      "o": [
-        "Thức ăn, nước, muối khoáng",
-        "Oxygen, thức ăn, muối khoáng",
-        "Vitamin, muối khoáng, nước",
-        "Nước, thức ăn, oxygen, muối khoáng"
-      ],
-      "c": 0
-    },
-    {
-      "id": 136,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 36: Điều hòa môi trường trong",
-      "q": "Những nguyên tắc khi lập khẩu phần ăn?",
-      "o": [
-        "Đáp ứng đủ nhu cầu dinh dưỡng của cơ thể.",
-        "Đảm bào cân đôi các thành phần và giá trị dinh dưỡng của thức ăn.",
-        "Đảm bào cung cấp dủ năng lượng, vitamin, muối khoáng và cân đối về thành phần các chất hữu cơ.",
-        "Tất cả các ý đều đúng."
-      ],
-      "c": 3
-    },
-    {
-      "id": 137,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 36: Điều hòa môi trường trong",
-      "q": "Quá trình trao đổi chất theo 2 cấp độ không thể hiện rõ ở hệ cơ quan nào dưới đây?",
-      "o": [
-        "Hệ hô hấp",
-        "Hệ tiêu hoá",
-        "Hệ bài tiết",
-        "Tất cả các ý đều đúng."
-      ],
-      "c": 2
-    },
-    {
-      "id": 138,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 36: Điều hòa môi trường trong",
-      "q": "Nước mô không bao gồm thành phần nào dưới đây?",
-      "o": [
-        "Huyết tương",
-        "Hồng cầu",
-        "Bạch cầu",
-        "Tiểu cầu"
-      ],
-      "c": 1
-    },
-    {
-      "id": 139,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 36: Điều hòa môi trường trong",
-      "q": "Tại sao trẻ sơ sinh chỉ cần bú mẹ vẫn phát triển được?",
-      "o": [
-        "Sữa mẹ có đủ các chất dinh dưỡng cần thiết cho cơ thể",
-        "Sữa mẹ có nhiều chất kháng khuẩn",
-        "Sữa mẹ có đầy đủ năng lượng cung cấp cho trẻ",
-        "Tất cả các ý đều đúng."
-      ],
-      "c": 3
-    },
-    {
-      "id": 140,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 36: Điều hòa môi trường trong",
-      "q": "Bữa ăn hợp lý dựa trên nhu cầu dinh dưỡng của cơ thể nhằm đáp ứng được yêu cầu?",
-      "o": [
-        "Cung cấp cho cơ thể đủ các chất dinh dưỡng theo nhu cầu, lứa tuổi, khả năng lao động, môi trường, khí hậu.",
-        "Đảm bảo bữa ăn hàng ngày cân đối, đủ dinh dưỡng để phát triển tốt thể lực và trí lực, có sức khỏe để lao động",
-        "Thức ăn phải đảm bảo an toàn vệ sinh, không được là nguồn lây bệnh",
-        "Tất cả các ý đều đúng."
-      ],
-      "c": 3
-    },
-    {
-      "id": 141,
-      "type": "mcq",
-      "phan": "Phần 2: Đề cương học tập",
-      "bai": "Bài 36: Điều hòa môi trường trong",
-      "q": "Nhu cầu dinh dưỡng của con người phụ thuộc vào những yếu tố nào sau đây?\n(1) Giới tính\n(2) Độ tuổi\n(3) Hình thức lao động\n(4) Trạng thái sinh lí của cơ thể",
-      "o": [
-        "1, 2, 3, 4",
-        "1, 2, 3",
-        "1, 2, 4",
-        "2, 3, 4"
-      ],
-      "c": 0
-    },
-    {
-      "id": 142,
+      "id": 143,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 36: Điều hòa môi trường trong",
@@ -2035,7 +2035,7 @@
       "c": 0
     },
     {
-      "id": 143,
+      "id": 144,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 36: Điều hòa môi trường trong",
@@ -2049,18 +2049,130 @@
       "c": 3
     },
     {
-      "id": 144,
+      "id": 145,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 36: Điều hòa môi trường trong",
-      "q": "Người béo phì nên ăn loại thực phẩm nào dưới đây?",
+      "q": "Các chỉ số nào trong máu cần được giữ ổn định để duy trì môi trường trong?",
       "o": [
-        "Đồ ăn nhanh",
-        "Nước uống có ga",
-        "Ăn ít thức ăn nhưng nên ăn đầy đủ tinh bột",
-        "Hạn chế tinh bột, đồ chiên rán, ăn nhiều rau xanh"
+        "Số xương, số răng, số khớp.",
+        "Dung tích phổi, nhịp bước chân, thị lực.",
+        "Chiều cao, cân nặng, màu da.",
+        "Glucose, muối NaCl, urea, uric acid, pH."
       ],
       "c": 3
+    },
+    {
+      "id": 146,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 36: Điều hòa môi trường trong",
+      "q": "Một người bị bệnh tiểu đường khi chỉ số glucose máu lúc không ăn trong 8 giờ",
+      "o": [
+        "trên 7 mmol/L trong thời gian dài.",
+        "trên 4 mmol/L ngay sau khi ăn.",
+        "bằng 5 mmol/L trong thời gian dài.",
+        "dưới 3 mmol/L trong một buổi."
+      ],
+      "c": 0
+    },
+    {
+      "id": 147,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 36: Điều hòa môi trường trong",
+      "q": "Ngoài bệnh gout, uric acid trong máu cao kéo dài còn có thể dẫn đến",
+      "o": [
+        "đuối nước, ngạt thở.",
+        "viêm phổi, lao phổi.",
+        "viêm khớp, suy thận.",
+        "viêm họng, viêm mũi."
+      ],
+      "c": 2
+    },
+    {
+      "id": 148,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 36: Điều hòa môi trường trong",
+      "q": "Uric acid trong máu thấp hơn bình thường trong thời gian dài có nguy cơ gây",
+      "o": [
+        "bệnh gout.",
+        "bệnh đái tháo đường.",
+        "rối loạn chức năng gan, thận.",
+        "bệnh lao phổi."
+      ],
+      "c": 2
+    },
+    {
+      "id": 149,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 36: Điều hòa môi trường trong",
+      "q": "Để xác định nồng độ glucose, uric acid trong cơ thể, người ta thường",
+      "o": [
+        "đo chiều cao, cân nặng.",
+        "đo nhịp thở.",
+        "đo dung tích phổi.",
+        "xét nghiệm máu hoặc nước tiểu."
+      ],
+      "c": 3
+    },
+    {
+      "id": 150,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 36: Điều hòa môi trường trong",
+      "q": "Sau khi ăn quá mặn, việc uống nhiều nước có ý nghĩa",
+      "o": [
+        "giúp thải bớt muối, giữ ổn định môi trường trong.",
+        "làm tăng nồng độ glucose trong máu.",
+        "làm tăng nồng độ muối trong máu.",
+        "ngăn thận tạo nước tiểu."
+      ],
+      "c": 0
+    },
+    {
+      "id": 151,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 36: Điều hòa môi trường trong",
+      "q": "Một người nam có glucose máu 9,8 mmol/L (bình thường 3,9 – 6,4) và uric acid 171 µmol/L (bình thường 210 – 420). Nhận xét nào đúng?",
+      "o": [
+        "Glucose cao, uric acid thấp.",
+        "Cả hai chỉ số đều bình thường.",
+        "Glucose thấp, uric acid cao.",
+        "Cả hai chỉ số đều cao."
+      ],
+      "c": 0
+    },
+    {
+      "id": 152,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 36: Điều hòa môi trường trong",
+      "q": "Một người nữ có uric acid máu 171 µmol/L (bình thường ở nữ 150 – 350). Chỉ số này",
+      "o": [
+        "thấp hơn bình thường.",
+        "nằm trong giới hạn bình thường.",
+        "chứng tỏ người đó bị gout.",
+        "cao hơn bình thường."
+      ],
+      "c": 1
+    },
+    {
+      "id": 153,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 36: Điều hòa môi trường trong",
+      "q": "Lời khuyên phù hợp cho người có glucose máu 9,8 mmol/L là",
+      "o": [
+        "nhịn ăn hoàn toàn nhiều ngày.",
+        "đi khám bác sĩ và điều chỉnh chế độ ăn, hạn chế đường.",
+        "uống nhiều nước ngọt mỗi ngày.",
+        "không cần quan tâm vì chỉ số bình thường."
+      ],
+      "c": 1
     }
   ]
 }
