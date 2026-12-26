@@ -13,7 +13,8 @@
         "đường dẫn khí và cơ hoành.",
         "miệng và đường dẫn khí."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Đường dẫn khí đưa không khí ra vào, còn phổi là nơi trao đổi khí."
     },
     {
       "id": 2,
@@ -27,7 +28,8 @@
         "giữ lại các dị vật.",
         "tạo kháng thể bảo vệ."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Hô hấp giúp cơ thể lấy O₂ từ môi trường và thải CO₂ ra ngoài."
     },
     {
       "id": 3,
@@ -41,7 +43,8 @@
         "Khoang mũi → Khí quản → Phế quản → Họng → Thanh quản → Phế nang.",
         "Khoang mũi → Họng → Thanh quản → Khí quản → Phế quản → Phế nang."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Không khí đi từ trên xuống: mũi, họng, thanh quản, khí quản, phế quản rồi tới phế nang."
     },
     {
       "id": 4,
@@ -55,7 +58,8 @@
         "cho không khí đi qua và làm sạch không khí.",
         "trao đổi khí với mao mạch."
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Khí quản dẫn không khí, đồng thời có chất nhầy và lông rung để giữ, đẩy bụi ra."
     },
     {
       "id": 5,
@@ -69,7 +73,8 @@
         "giúp sưởi ấm và làm ẩm không khí trước khi đi vào các cơ quan khác của đường dẫn khí.",
         "giúp máu lưu thông từ đường ống dẫn khí đến các phế nang và ngược lại."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Thanh quản giúp phát âm và có nắp đậy đường hô hấp khi nuốt."
     },
     {
       "id": 6,
@@ -83,7 +88,8 @@
         "tham gia cử động hô hấp.",
         "trao đổi khí."
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Cơ hoành co thì lồng ngực rộng ra (hít vào), dãn thì lồng ngực hẹp lại (thở ra)."
     },
     {
       "id": 7,
@@ -97,7 +103,8 @@
         "phát âm.",
         "trao đổi khí."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Phế quản là đường ống đưa khí từ khí quản vào phổi và góp phần điều hòa lượng khí."
     },
     {
       "id": 8,
@@ -111,7 +118,8 @@
         "phát âm.",
         "trao đổi khí."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Phổi có rất nhiều phế nang để lấy O₂ vào máu và thải CO₂ ra."
     },
     {
       "id": 9,
@@ -125,7 +133,8 @@
         "khí quản.",
         "phế nang."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Phế nang có thành mỏng, được mao mạch bao quanh nên khí trao đổi dễ dàng."
     },
     {
       "id": 10,
@@ -139,7 +148,8 @@
         "một lần hít vào hoặc một lần thở ra.",
         "một lần hít vào và hai lần thở ra."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Một lần hít vào cộng một lần thở ra là một cử động hô hấp."
     },
     {
       "id": 11,
@@ -168,7 +178,8 @@
         "Tiêm vaccine phòng bệnh.",
         "Nên ăn nhiều đồ lạnh hoặc cay nóng."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Đồ lạnh hoặc cay nóng dễ kích ứng họng, nên không giúp phòng bệnh hô hấp."
     },
     {
       "id": 13,
@@ -212,7 +223,8 @@
         "Tập thể dục thường xuyên.",
         "Tiêm vaccine phòng bệnh."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Khẩu trang giúp chặn bụi và vi khuẩn, nên không đeo là sai cách phòng bệnh."
     },
     {
       "id": 16,
@@ -226,7 +238,8 @@
         "thải các chất cặn bã do tế bào tạo ra trong quá trình trao đổi chất và các chất có thể gây độc cho cơ thể.",
         "lọc và thải các chất cặn bã do tế bào tạo ra trong quá trình trao đổi chất và các chất có thể gây độc cho cơ thể."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Hệ bài tiết loại bỏ chất cặn bã và chất độc để cơ thể không bị nhiễm độc."
     },
     {
       "id": 17,
@@ -240,7 +253,8 @@
         "Thận.",
         "Da."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Ruột già thải phân (phần thức ăn không tiêu hóa), không được tính là cơ quan bài tiết."
     },
     {
       "id": 18,
@@ -254,7 +268,8 @@
         "Chất dinh dưỡng.",
         "Nước tiểu."
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Chất dinh dưỡng là chất cơ thể cần giữ lại, không phải chất thải."
     },
     {
       "id": 19,
@@ -268,7 +283,8 @@
         "Thận.",
         "Ruột già."
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Thận lọc máu và thải khoảng 90% sản phẩm bài tiết hòa tan trong máu."
     },
     {
       "id": 20,
@@ -282,7 +298,8 @@
         "thận, ống thận, bóng đái, ống đái.",
         "thận, ống dẫn nước tiểu, bóng đái, ống thận."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Nước tiểu đi theo thứ tự: thận, ống dẫn nước tiểu, bóng đái, ống đái."
     },
     {
       "id": 21,
@@ -296,7 +313,8 @@
         "phần vỏ, phần tủy, ống góp.",
         "phần vỏ, phần tủy, bể thận."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Cắt dọc quả thận sẽ thấy phần vỏ, phần tủy và bể thận."
     },
     {
       "id": 22,
@@ -310,7 +328,8 @@
         "Một triệu.",
         "Một trăm."
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Mỗi quả thận có khoảng 1 triệu đơn vị chức năng."
     },
     {
       "id": 23,
@@ -324,7 +343,8 @@
         "các sản phẩm trao đổi chất gây độc cho cơ thể.",
         "các chất dinh dưỡng và chất cặn bã."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Ống thận lấy lại những chất còn cần cho cơ thể, không để mất theo nước tiểu."
     },
     {
       "id": 24,
@@ -338,7 +358,8 @@
         "Ăn nhiều trái cây và rau xanh.",
         "Ăn thức ăn chứa nhiều chất xơ."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Thức ăn chế biến sẵn, chiên rán thường nhiều muối và dầu mỡ, làm thận phải làm việc nhiều."
     },
     {
       "id": 25,
@@ -352,7 +373,8 @@
         "1926.",
         "1981."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Ca ghép thận thành công đầu tiên được thực hiện ở Mỹ năm 1954."
     },
     {
       "id": 26,
@@ -366,7 +388,8 @@
         "ống thận và ống góp.",
         "bể thận và ống góp."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Một đơn vị chức năng gồm cầu thận (để lọc) và ống thận."
     },
     {
       "id": 27,
@@ -380,7 +403,8 @@
         "Uống nhiều nước lọc.",
         "Luyện tập thể dục thể thao đều đặn."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Vi khuẩn từ ổ viêm ở họng, amidan có thể gián tiếp làm tổn thương cầu thận."
     },
     {
       "id": 28,
@@ -394,7 +418,8 @@
         "Vi khuẩn xâm nhập từ ống đái ngược dòng lên bể thận.",
         "Lượng nước tiểu được tạo ra quá nhiều làm giãn bể thận."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Khi muối và chất khoáng trong nước tiểu quá đậm đặc, chúng kết tinh thành sỏi."
     },
     {
       "id": 29,
@@ -423,7 +448,8 @@
         "Chạy thận nhân tạo.",
         "Truyền máu."
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Ở giai đoạn cuối, thận gần như không lọc được nữa nên cần máy lọc máu thay thế."
     },
     {
       "id": 31,
@@ -437,7 +463,8 @@
         "Quá trình tiêu hóa thức ăn ở ruột non bị ngừng trệ hoàn toàn.",
         "Tim ngừng co bóp ngay khi một bên thận bị suy giảm chức năng."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Thận suy không thải được chất độc, chất độc tích lại trong máu."
     },
     {
       "id": 32,
@@ -451,7 +478,8 @@
         "Giúp làm giảm hoàn toàn lượng mồ hôi tiết ra qua da.",
         "Giúp tăng kích thước của bóng đái để nhịn tiểu được lâu hơn."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Uống đủ nước làm nước tiểu loãng hơn, muối khoáng khó kết tinh thành sỏi."
     },
     {
       "id": 33,
@@ -465,7 +493,8 @@
         "máu, huyết tương và nước mô.",
         "máu, huyết tương và bạch huyết."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Ba thành phần của môi trường trong là máu, nước mô và bạch huyết."
     },
     {
       "id": 34,
@@ -479,7 +508,8 @@
         "máu nhiễm mỡ.",
         "giảm huyết áp."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Ăn nhiều đạm làm uric acid tăng, lắng đọng ở khớp và gây bệnh gout."
     },
     {
       "id": 35,
@@ -493,7 +523,8 @@
         "đảm bảo tất cả các chất trong máu luôn có nồng độ bằng nhau.",
         "ngăn chặn hoàn toàn sự trao đổi chất giữa tế bào và môi trường trong."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Cân bằng nghĩa là các chỉ số luôn được giữ ổn định để cơ thể hoạt động bình thường."
     },
     {
       "id": 36,
@@ -507,7 +538,8 @@
         "Nồng độ uric acid trong máu.",
         "Màu sắc của tóc."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Màu tóc không phải là chỉ số của môi trường trong."
     },
     {
       "id": 37,
@@ -521,7 +553,8 @@
         "Bệnh thiếu máu.",
         "Bệnh đái tháo đường."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Glucose trong máu cao kéo dài là dấu hiệu của bệnh đái tháo đường (tiểu đường)."
     },
     {
       "id": 38,
@@ -535,7 +568,8 @@
         "Khoảng tham chiếu của chỉ số xét nghiệm.",
         "Lượng thức ăn người bệnh đã sử dụng trong ngày."
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Mỗi chỉ số có khoảng bình thường riêng, so kết quả với khoảng đó mới biết cao hay thấp."
     },
     {
       "id": 39,
@@ -549,7 +583,8 @@
         "Tăng cường sử dụng thực phẩm giàu chất đạm có nguồn gốc động vật.",
         "Điều chỉnh chế độ ăn hợp lí, uống đủ nước và thực hiện hướng dẫn điều trị của bác sĩ khi cần thiết."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Ăn uống hợp lí và uống đủ nước giúp hạn chế uric acid tăng cao; cần thì làm theo bác sĩ."
     },
     {
       "id": 40,
@@ -563,7 +598,8 @@
         "Làm tăng khả năng hấp thụ chất dinh dưỡng ở ruột non.",
         "Không ảnh hưởng vì thận chỉ có chức năng tạo nước tiểu."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Thận điều hòa nước, muối và thải chất thải, nên thận yếu thì môi trường trong bị mất cân bằng."
     },
     {
       "id": 41,
@@ -593,7 +629,7 @@
         "Hai lá phổi và hệ thống đường dẫn khí."
       ],
       "c": 3,
-      "explain": "Hệ hô hấp gồm phổi và hệ thống đường dẫn khí."
+      "explain": "Hai lá phổi trao đổi khí, đường dẫn khí đưa không khí vào và ra."
     },
     {
       "id": 43,
@@ -608,7 +644,7 @@
         "Phổi."
       ],
       "c": 3,
-      "explain": "Phổi là cơ quan trao đổi khí giữa cơ thể với môi trường."
+      "explain": "Ở phổi, O₂ từ không khí vào máu và CO₂ từ máu ra ngoài."
     },
     {
       "id": 44,
@@ -638,7 +674,7 @@
         "Bảo vệ hệ hô hấp."
       ],
       "c": 2,
-      "explain": "Đường dẫn khí có chức năng dẫn khí, làm ấm, làm ẩm không khí và bảo vệ phổi."
+      "explain": "Đường dẫn khí không trao đổi khí mà dẫn khí, làm sạch, làm ấm, làm ẩm để bảo vệ phổi."
     },
     {
       "id": 46,
@@ -653,7 +689,7 @@
         "thanh quản và phế quản."
       ],
       "c": 3,
-      "explain": "Khí quản là bộ phận nối liền với thanh quản và phế quản"
+      "explain": "Thứ tự là thanh quản, khí quản, phế quản, nên khí quản nằm giữa thanh quản và phế quản."
     },
     {
       "id": 47,
@@ -683,7 +719,7 @@
         "Phế quản"
       ],
       "c": 1,
-      "explain": "Thực quản không thuộc hệ hô hấp."
+      "explain": "Thực quản đưa thức ăn xuống dạ dày, thuộc hệ tiêu hóa."
     },
     {
       "id": 49,
@@ -698,7 +734,7 @@
         "Đảm bảo cho các hoạt động sống trong cơ thể được bình thường"
       ],
       "c": 3,
-      "explain": "Hoạt động hô hấp có vai trò đảm bảo cho các hoạt động sống trong cơ thể được bình thường."
+      "explain": "Hô hấp cung cấp O₂ để tạo năng lượng và thải CO₂, giúp các hoạt động sống diễn ra bình thường."
     },
     {
       "id": 50,
@@ -713,7 +749,7 @@
         "Tất cả các ý đều đúng."
       ],
       "c": 3,
-      "explain": "Hô hấp gồm 3 giai đoạn chủ yếu: + Sự thở: trao đổi khí ở phổi với môi trường. + Trao đổi khí ở phổi: CO 2 từ máu vào tế bào phổi, O 2 từ tế bào phổi vào máu. + Trao đồi khí ở tế bào: O 2 từ máu vào tế bào, CO 2 từ tế bào vào máu."
+      "explain": "Gồm sự thở (đưa không khí ra vào phổi), trao đổi khí ở phổi (O₂ từ phế nang vào máu, CO₂ từ máu ra phế nang) và trao đổi khí ở tế bào (O₂ từ máu vào tế bào, CO₂ từ tế bào vào máu)."
     },
     {
       "id": 51,
@@ -728,7 +764,7 @@
         "Sử dụng khí ôxi và loại thải khí nitơ"
       ],
       "c": 2,
-      "explain": "Trong quá trình hô hấp, con người sử dụng khí ôxi và loại thải khí cacbônic."
+      "explain": "Tế bào cần O₂ để tạo năng lượng và sinh ra CO₂ cần thải đi."
     },
     {
       "id": 52,
@@ -757,7 +793,8 @@
         "thể tích lồng ngực giảm.",
         "thể tích lồng ngực tăng."
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Khi thở ra, xương sườn hạ xuống và cơ hoành dãn nên lồng ngực hẹp lại."
     },
     {
       "id": 54,
@@ -771,7 +808,8 @@
         "Vi sinh vật gây bệnh",
         "Tất cả các ý đều đúng."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Bụi, khí độc và vi sinh vật đều có thể làm tổn thương hệ hô hấp."
     },
     {
       "id": 55,
@@ -785,7 +823,8 @@
         "Cơ liên sườn ngoài và cơ hoành đều co",
         "Cơ liên sườn ngoài co còn cơ hoành dãn"
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Hai nhóm cơ này co làm lồng ngực rộng ra, không khí tràn vào phổi."
     },
     {
       "id": 56,
@@ -799,7 +838,8 @@
         "thẩm thấu.",
         "khuếch tán."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Khí đi từ nơi nồng độ cao sang nơi nồng độ thấp, đó là khuếch tán."
     },
     {
       "id": 57,
@@ -813,7 +853,8 @@
         "Nói không với thuốc lá",
         "Tất cả các ý đều đúng."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Các việc này đều giúp phổi sạch và khỏe hơn."
     },
     {
       "id": 58,
@@ -827,7 +868,8 @@
         "Virus",
         "Nấm"
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Lao phổi do vi khuẩn lao Mycobacterium tuberculosis gây ra."
     },
     {
       "id": 59,
@@ -841,7 +883,8 @@
         "Caffein",
         "Heroin"
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Nicotine trong khói thuốc làm lông rung tê liệt, không quét được bụi bẩn ra ngoài."
     },
     {
       "id": 60,
@@ -855,7 +898,8 @@
         "Hệ bài tiết không bài tiết hết bụi than hít vào",
         "Vì hít vào nhiều bụi than, hệ hô hấp không thể lọc sạch hết được"
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Bụi than quá nhiều và kéo dài nên đường hô hấp không lọc hết, bụi đọng lại trong phổi."
     },
     {
       "id": 61,
@@ -869,7 +913,8 @@
         "Khí oxygen",
         "Khí hydrogen"
       ],
-      "c": 2
+      "c": 2,
+      "explain": "O₂ trong máu nhiều hơn trong tế bào nên khuếch tán từ máu vào tế bào."
     },
     {
       "id": 62,
@@ -883,7 +928,8 @@
         "Tạo đường cho không khí đi ra",
         "Vận chuyển không khí trong cơ thể."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Hít vào, thở ra liên tục giúp đưa khí mới vào và đẩy khí cũ ra."
     },
     {
       "id": 63,
@@ -897,7 +943,8 @@
         "một lần hít vào hoặc một lần thở ra.",
         "một lần hít vào và hai lần thở ra."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Một cử động hô hấp gồm một lần hít vào và một lần thở ra."
     },
     {
       "id": 64,
@@ -911,7 +958,8 @@
         "Trồng nhiều cây xanh",
         "Tất cả các ý đều đúng."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Các hoạt động này đều giúp đường hô hấp ít tiếp xúc với tác nhân gây hại."
     },
     {
       "id": 65,
@@ -925,7 +973,8 @@
         "Hệ bài tiết",
         "Hệ tuần hoàn"
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Hệ tuần hoàn mang O₂ đến tế bào và đưa CO₂ về phổi."
     },
     {
       "id": 66,
@@ -939,7 +988,8 @@
         "CO",
         "NO"
       ],
-      "c": 0
+      "c": 0,
+      "explain": "N₂ chiếm phần lớn không khí ta vẫn hít thở hằng ngày, không gây độc ở điều kiện bình thường."
     },
     {
       "id": 67,
@@ -953,7 +1003,8 @@
         "Thông khí ở phổi.",
         "Hô hấp tế bào."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Hô hấp tế bào phân giải chất hữu cơ và giải phóng năng lượng."
     },
     {
       "id": 68,
@@ -967,7 +1018,8 @@
         "đậy kín đường hô hấp khi nuốt.",
         "làm thay đổi thể tích lồng ngực."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Lông mũi cản bụi, chất nhầy giữ bụi và làm ẩm không khí."
     },
     {
       "id": 69,
@@ -981,7 +1033,8 @@
         "Được cấu tạo hoàn toàn bằng cơ hoành.",
         "Có nắp đậy chuyển động liên tục."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Chất nhầy dính vật lạ, lông rung đẩy chúng ra ngoài."
     },
     {
       "id": 70,
@@ -995,7 +1048,8 @@
         "họng.",
         "tiểu phế quản."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Tiểu phế quản là các nhánh nhỏ nhất, nối thẳng vào phế nang."
     },
     {
       "id": 71,
@@ -1009,7 +1063,8 @@
         "Có nắp đậy kín khi nuốt thức ăn.",
         "Được bao bọc bởi mạng mao mạch máu dày đặc."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Nhiều mao mạch giúp máu tiếp xúc gần với không khí trong phế nang."
     },
     {
       "id": 72,
@@ -1023,7 +1078,8 @@
         "sự vận động của xương và khớp.",
         "sự tiêu hóa và hấp thụ thức ăn."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Đường dẫn khí lo lưu thông khí, phổi lo trao đổi khí."
     },
     {
       "id": 73,
@@ -1037,7 +1093,8 @@
         "Nâng lên, làm thể tích lồng ngực tăng.",
         "Nâng lên, làm thể tích lồng ngực giảm."
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Xương ức và xương sườn nâng lên làm lồng ngực rộng ra."
     },
     {
       "id": 74,
@@ -1051,7 +1108,8 @@
         "Cơ hoành dãn, xương sườn nâng lên.",
         "Cơ hoành co, xương sườn nâng lên."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Cơ hoành dãn và xương sườn hạ làm lồng ngực hẹp lại, đẩy khí ra."
     },
     {
       "id": 75,
@@ -1065,7 +1123,8 @@
         "O₂ từ phế nang vào máu, CO₂ từ máu vào phế nang.",
         "O₂ và CO₂ đều từ phế nang vào máu."
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Mỗi khí đi từ nơi nhiều sang nơi ít: O₂ vào máu, CO₂ vào phế nang."
     },
     {
       "id": 76,
@@ -1079,7 +1138,8 @@
         "Từ máu vào tế bào.",
         "Từ tế bào ra thẳng môi trường."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Tế bào tạo ra CO₂ nên CO₂ khuếch tán từ tế bào vào máu."
     },
     {
       "id": 77,
@@ -1093,7 +1153,8 @@
         "Vì không được cung cấp máu.",
         "Vì không có khả năng làm sạch không khí."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Tiếp xúc trực tiếp với không khí nên dễ gặp bụi, khí độc và mầm bệnh."
     },
     {
       "id": 78,
@@ -1107,7 +1168,8 @@
         "không khí chứa nhiều khí oxygen.",
         "tập thể dục vừa sức thường xuyên."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Vi sinh vật và chất có hại trong không khí làm niêm mạc đường hô hấp bị viêm."
     },
     {
       "id": 79,
@@ -1121,7 +1183,8 @@
         "Đau lưng, tiểu dắt.",
         "Đau và sưng các khớp ngón chân."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Viêm họng làm họng đau, rát, sưng và ho có đờm."
     },
     {
       "id": 80,
@@ -1135,7 +1198,8 @@
         "ho nhiều, sốt kéo dài, khò khè, khó thở.",
         "khát nước nhiều, đường huyết thấp."
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Viêm phế quản biểu hiện rõ và nặng hơn viêm họng."
     },
     {
       "id": 81,
@@ -1149,7 +1213,8 @@
         "Glucose và uric acid trong máu.",
         "Virus, vi khuẩn, nấm hoặc hóa chất."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Các tác nhân này theo không khí vào phổi và gây viêm."
     },
     {
       "id": 82,
@@ -1163,7 +1228,8 @@
         "Nắp thanh quản không đóng lại được.",
         "Khí quản bị mất các vòng sụn."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Dịch trong phế nang cản trở O₂ và CO₂ trao đổi với máu."
     },
     {
       "id": 83,
@@ -1177,7 +1243,8 @@
         "gout.",
         "viêm cầu thận."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Phế nang bị viêm là đặc điểm của viêm phổi."
     },
     {
       "id": 84,
@@ -1191,7 +1258,8 @@
         "tạo thành sỏi trong phế nang.",
         "làm cơ hoành không co được."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Vi khuẩn lao phá mô và mạch máu nên người bệnh có thể ho ra máu."
     },
     {
       "id": 85,
@@ -1205,7 +1273,8 @@
         "3.",
         "4."
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Phát biểu (1), (2), (3) đúng; (4) sai vì lao phổi lây qua đường hô hấp."
     },
     {
       "id": 86,
@@ -1219,7 +1288,8 @@
         "chiếm chỗ của O₂ trong hồng cầu.",
         "kết tinh thành sỏi trong phế nang."
       ],
-      "c": 2
+      "c": 2,
+      "explain": "CO chiếm chỗ của O₂ trong hồng cầu nên cơ thể bị thiếu O₂."
     },
     {
       "id": 87,
@@ -1233,7 +1303,8 @@
         "làm tăng lượng O₂ trong hồng cầu.",
         "làm tăng dung tích của phổi."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "NOx làm niêm mạc sưng viêm, khiến khí khó trao đổi."
     },
     {
       "id": 88,
@@ -1247,7 +1318,8 @@
         "đưa nạn nhân khỏi nước, đặt nơi khô ráo, thoáng khí.",
         "đắp chăn kín và chờ nạn nhân tự tỉnh."
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Phải đưa nạn nhân khỏi nước trước để họ không hít thêm nước và để sơ cứu được."
     },
     {
       "id": 89,
@@ -1261,7 +1333,8 @@
         "ngồi, đầu cúi về trước.",
         "nằm nghiêng, đầu gập vào ngực."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Đầu hơi ngửa ra sau giúp đường thở thông thoáng."
     },
     {
       "id": 90,
@@ -1275,7 +1348,8 @@
         "làm ấm không khí trước khi vào phổi.",
         "giữ cho đầu nạn nhân không cử động."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Nếu không bịt mũi, hơi thổi vào sẽ thoát ra qua mũi thay vì vào phổi."
     },
     {
       "id": 91,
@@ -1289,7 +1363,8 @@
         "làm ấm cơ thể nạn nhân.",
         "tạo sự lưu thông khí ở phổi."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Ấn ngực đẩy khí ra, thả tay thì lồng ngực phồng lại và khí đi vào."
     },
     {
       "id": 92,
@@ -1303,7 +1378,8 @@
         "40 – 50 lần/phút.",
         "12 – 20 lần/phút."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Đây là số theo sách giáo khoa để đi thi. Ngoài đời, CPR hiện nay ép tim 100–120 lần/phút, 30 lần ép thì 2 lần thổi; hãy gọi 115."
     },
     {
       "id": 93,
@@ -1542,7 +1618,8 @@
         "Phổi thải khí carbonic.",
         "Tất cả các ý đều đúng."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Phổi thải CO₂, da thải mồ hôi, thận thải nước tiểu."
     },
     {
       "id": 109,
@@ -1556,7 +1633,8 @@
         "Cầu thận, nang cầu thận.",
         "Ống thận, cầu thận."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Cầu thận được nang cầu thận bao bên ngoài và nối với ống thận."
     },
     {
       "id": 110,
@@ -1570,7 +1648,8 @@
         "Đảm bảo các chất dinh dưỡng trong cơ thể luôn được đổi mới",
         "Giúp giảm cân."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Thải chất thừa và chất độc giúp các chỉ số trong cơ thể không bị lệch."
     },
     {
       "id": 111,
@@ -1584,7 +1663,8 @@
         "Từ các hoạt động tiêu hóa đưa vào cơ thể một số chất quá liều lượng",
         "Tất cả các ý đều đúng."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Chất thải đến từ hoạt động trao đổi chất và cả những chất đưa vào cơ thể quá mức cần."
     },
     {
       "id": 112,
@@ -1598,7 +1678,8 @@
         "Giúp cho sự trao đổi chất của cơ thể diễn ra bình thường",
         "Tất cả các ý đều đúng."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Bài tiết vừa thải chất độc, vừa giữ môi trường trong ổn định."
     },
     {
       "id": 113,
@@ -1612,7 +1693,8 @@
         "90%",
         "60%"
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Thận lọc máu và thải khoảng 90% sản phẩm bài tiết hòa tan (không tính CO₂)."
     },
     {
       "id": 114,
@@ -1626,7 +1708,8 @@
         "Những người hút nhiều thuốc lá",
         "Những người bị suy thận"
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Suy thận làm thận không tự lọc máu tốt được."
     },
     {
       "id": 115,
@@ -1640,7 +1723,8 @@
         "Tạo ra các chất cần thiết cho tế bào và các chất cặn bã dư thừa để loại ra khỏi cơ thể",
         "Tạo ra CO 2 cung cấp cho các hoạt động của cơ thể và tế bào, loại bỏ các chất thải không hòa tan trong máu"
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Trao đổi chất vừa tạo chất tế bào cần, vừa sinh ra chất cặn bã phải thải."
     },
     {
       "id": 116,
@@ -1654,7 +1738,8 @@
         "1.000",
         "10.000"
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Mỗi quả thận có khoảng 1.000.000 đơn vị chức năng."
     },
     {
       "id": 117,
@@ -1668,7 +1753,8 @@
         "Bóng đái, thận, ống dẫn nước tiểu",
         "Ống dẫn nước tiểu, bóng đái, ống đái"
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Đây là đường nước tiểu đi ra khỏi cơ thể sau khi được tạo ở thận."
     },
     {
       "id": 118,
@@ -1682,7 +1768,8 @@
         "2 năm sau khi mắc bênh",
         "Suy thận giai đoạn cuối"
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Giai đoạn cuối thận gần như mất chức năng nên phải lọc máu hoặc ghép thận."
     },
     {
       "id": 119,
@@ -1696,7 +1783,8 @@
         "Không có lỗ nên không chất nào đi qua được.",
         "Có nhiều lông rung đẩy nước tiểu."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Lỗ rất nhỏ giúp màng lọc giữ lại tế bào máu và các phân tử lớn."
     },
     {
       "id": 120,
@@ -1710,7 +1798,8 @@
         "nang cầu thận.",
         "bóng đái."
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Nang cầu thận là cái túi bao quanh búi mao mạch của cầu thận."
     },
     {
       "id": 121,
@@ -1724,7 +1813,8 @@
         "ống dẫn nước tiểu.",
         "phần vỏ."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Cầu thận nằm ở phần vỏ, còn ống góp chủ yếu ở phần tủy."
     },
     {
       "id": 122,
@@ -1738,7 +1828,8 @@
         "Vitamin và chất xơ.",
         "Khí oxygen, khí carbon dioxide."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Các muối này đậm đặc và gặp pH thích hợp sẽ kết thành sỏi."
     },
     {
       "id": 123,
@@ -1752,7 +1843,8 @@
         "Đau ngực, khó thở, ớn lạnh.",
         "Ho kéo dài, sốt nhẹ về chiều."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Sỏi cọ xát, làm tắc đường tiểu nên gây đau lưng, hông và tiểu dắt."
     },
     {
       "id": 124,
@@ -1766,7 +1858,8 @@
         "viêm cầu thận.",
         "đái tháo đường."
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Liên cầu khuẩn có thể gây viêm cầu thận, làm phù và tiểu ra máu."
     },
     {
       "id": 125,
@@ -1780,7 +1873,8 @@
         "Hạn chế uống nước.",
         "Nhịn tiểu để thận được nghỉ ngơi."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Chữa dứt ổ viêm giúp vi khuẩn không có cơ hội gây hại cho cầu thận."
     },
     {
       "id": 126,
@@ -1794,7 +1888,8 @@
         "3.",
         "4."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Cả 4 yếu tố đều có thể làm thận bị tổn thương."
     },
     {
       "id": 127,
@@ -1808,7 +1903,8 @@
         "Đau họng, sổ mũi, hắt hơi.",
         "Ho ra máu, sốt nhẹ về chiều."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Chất thải và nước ứ lại gây mệt, buồn nôn, phù và tăng huyết áp."
     },
     {
       "id": 128,
@@ -1822,7 +1918,8 @@
         "Nhịn tiểu thường xuyên.",
         "Duy trì huyết áp ổn định, tránh mất máu."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Huyết áp ổn định và đủ máu giúp thận hoạt động tốt."
     },
     {
       "id": 129,
@@ -1836,7 +1933,8 @@
         "làm tăng số đơn vị chức năng của thận.",
         "làm thận lọc máu tốt hơn."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Ăn quá mặn, chua, ngọt khiến thận phải lọc và thải nhiều hơn."
     },
     {
       "id": 130,
@@ -1850,7 +1948,8 @@
         "Tăng lắng sỏi trong hệ bài tiết nước tiểu.",
         "Tăng khả năng lọc máu của thận."
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Nước tiểu giữ lại lâu làm muối khoáng dễ lắng thành sỏi."
     },
     {
       "id": 131,
@@ -1864,7 +1963,8 @@
         "tăng kích thước quả thận.",
         "tăng khả năng tạo nước tiểu."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Không vệ sinh tạo điều kiện cho vi khuẩn xâm nhập gây viêm."
     },
     {
       "id": 132,
@@ -1878,7 +1978,8 @@
         "Vì gây độc hại cho hệ bài tiết nước tiểu.",
         "Vì làm tăng số cầu thận."
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Thức ăn ôi thiu chứa vi khuẩn và chất độc, hại cho hệ bài tiết."
     },
     {
       "id": 133,
@@ -1892,7 +1993,8 @@
         "cắt bỏ cả hai quả thận, không thay thế.",
         "dùng thuốc làm tan sỏi trong thận."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Ghép thận là đưa một quả thận khỏe vào để làm thay thận đã suy."
     },
     {
       "id": 134,
@@ -1906,7 +2008,8 @@
         "dùng thuốc để làm tan sỏi thận.",
         "thay quả thận hỏng bằng quả thận khỏe."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Máy đóng vai trò như quả thận, lọc chất độc ra khỏi máu."
     },
     {
       "id": 135,
@@ -1920,7 +2023,8 @@
         "được hồng cầu mang tới phổi.",
         "đi theo máu trở lại tĩnh mạch."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Chất thải nhỏ lọt qua màng lọc sang dung dịch, tế bào máu được giữ lại."
     },
     {
       "id": 136,
@@ -1934,7 +2038,8 @@
         "từ tĩnh mạch vào bóng đái rồi về động mạch.",
         "từ động mạch vào máy lọc rồi trở về tĩnh mạch."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Máu lấy từ động mạch, lọc sạch trong máy rồi trả về tĩnh mạch."
     },
     {
       "id": 137,
@@ -1948,7 +2053,8 @@
         "Huyết tương, các tế bào máu, kháng thể",
         "Máu, nước mô, bạch cầu"
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Ba thành phần là máu, nước mô và bạch huyết."
     },
     {
       "id": 138,
@@ -1962,7 +2068,8 @@
         "Dịch bạch huyết",
         "Dịch nhân"
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Nước mô bao quanh tế bào, là môi trường trực tiếp của tế bào."
     },
     {
       "id": 139,
@@ -1976,7 +2083,8 @@
         "Giúp tế bào không bị xâm nhập bởi các tác nhân gây hại.",
         "Sinh tổng hợp các chất cần thiết cho tế bào"
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Môi trường trong là trung gian giữa tế bào và môi trường ngoài."
     },
     {
       "id": 140,
@@ -1990,7 +2098,8 @@
         "Nước tiểu, mồ hôi",
         "Oxygen"
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Oxygen được cơ thể lấy vào, không phải chất thải ra."
     },
     {
       "id": 141,
@@ -2004,7 +2113,8 @@
         "Hệ hô hấp và da",
         "Tất cả các ý đều đúng."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Các hệ này đều giúp đưa chất vào hoặc thải chất ra ngoài."
     },
     {
       "id": 142,
@@ -2018,7 +2128,8 @@
         "Gây ra sự rối loạn hoạt động của tế bào, cơ quan, cơ thể",
         "Ngăn sự biến đổi trong hoạt động của tế bào, cơ quan, cơ thể"
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Rối loạn là hậu quả của mất cân bằng, không phải của cân bằng."
     },
     {
       "id": 143,
@@ -2032,7 +2143,8 @@
         "máu.",
         "nước bọt."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Tế bào lấy chất và thải chất trực tiếp qua nước mô bao quanh nó."
     },
     {
       "id": 144,
@@ -2046,7 +2158,8 @@
         "Khí oxy",
         "Khí carbonic"
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Hệ hô hấp thải ra khí carbonic (CO₂)."
     },
     {
       "id": 145,
@@ -2060,7 +2173,8 @@
         "Chiều cao, cân nặng, màu da.",
         "Glucose, muối NaCl, urea, uric acid, pH."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Đây là các chất và chỉ số trong máu cần ổn định để tế bào hoạt động tốt."
     },
     {
       "id": 146,
@@ -2074,7 +2188,8 @@
         "bằng 5 mmol/L trong thời gian dài.",
         "dưới 3 mmol/L trong một buổi."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Theo sách, glucose lúc đói trên 7 mmol/L kéo dài là tiểu đường."
     },
     {
       "id": 147,
@@ -2088,7 +2203,8 @@
         "viêm khớp, suy thận.",
         "viêm họng, viêm mũi."
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Uric acid dư lắng đọng ở khớp và thận, gây viêm khớp, suy thận."
     },
     {
       "id": 148,
@@ -2102,7 +2218,8 @@
         "rối loạn chức năng gan, thận.",
         "bệnh lao phổi."
       ],
-      "c": 2
+      "c": 2,
+      "explain": "Theo sách, uric acid thấp kéo dài liên quan đến rối loạn chức năng gan, thận."
     },
     {
       "id": 149,
@@ -2116,7 +2233,8 @@
         "đo dung tích phổi.",
         "xét nghiệm máu hoặc nước tiểu."
       ],
-      "c": 3
+      "c": 3,
+      "explain": "Máu và nước tiểu phản ánh nồng độ các chất trong cơ thể."
     },
     {
       "id": 150,
@@ -2130,7 +2248,8 @@
         "làm tăng nồng độ muối trong máu.",
         "ngăn thận tạo nước tiểu."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "Nước giúp pha loãng lượng muối dư và để thận thải bớt ra ngoài."
     },
     {
       "id": 151,
@@ -2144,7 +2263,8 @@
         "Glucose thấp, uric acid cao.",
         "Cả hai chỉ số đều cao."
       ],
-      "c": 0
+      "c": 0,
+      "explain": "9,8 lớn hơn 6,4 nên glucose cao; 171 nhỏ hơn 210 nên uric acid thấp."
     },
     {
       "id": 152,
@@ -2158,7 +2278,8 @@
         "chứng tỏ người đó bị gout.",
         "cao hơn bình thường."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "171 nằm giữa 150 và 350 nên bình thường với nữ."
     },
     {
       "id": 153,
@@ -2172,7 +2293,8 @@
         "uống nhiều nước ngọt mỗi ngày.",
         "không cần quan tâm vì chỉ số bình thường."
       ],
-      "c": 1
+      "c": 1,
+      "explain": "Glucose cao cần được bác sĩ kiểm tra và ăn uống hợp lí, không tự nhịn ăn."
     }
   ]
 }
