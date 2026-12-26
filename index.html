@@ -1376,7 +1376,7 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
       randomModeStats = { totalAnswered: 0, totalCorrect: 0 };
       const customInput = document.getElementById('customQuestionCount');
       customInput.max = totalQuestions;
-      const defaultValue = Math.min(10, totalQuestions);
+      const defaultValue = totalQuestions;
       customInput.value = defaultValue;
       lastValidQuestionCount = defaultValue;
       subjectScreen.classList.add('hidden');
@@ -1500,8 +1500,8 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
       fullModeDesc.textContent = `Chọn từ 1 đến ${totalQuestions} câu hỏi`;
       const customInput = document.getElementById('customQuestionCount');
       customInput.max = totalQuestions;
-      customInput.value = Math.min(10, totalQuestions);
-      lastValidQuestionCount = Math.min(10, totalQuestions);
+      customInput.value = totalQuestions;
+      lastValidQuestionCount = totalQuestions;
     }
 
     function setQuestionLessonFilter(lesson) {
@@ -2059,13 +2059,13 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
         randomQueuePos = state.randomQueuePos || 0;
         randomHistory = state.randomHistory || [];
         randomHistoryPos = state.randomHistoryPos !== undefined ? state.randomHistoryPos : null;
-        lastValidQuestionCount = state.lastValidQuestionCount || 10;
+        const totalQ = activeQuestions().length;
+        lastValidQuestionCount = state.lastValidQuestionCount || totalQ;
         singleQuestionMode = state.singleQuestionMode || false;
         singleQuestionSelected = state.singleQuestionSelected || 0;
 
         // Cập nhật subject UI
         subjectTitle.textContent = subjectData[currentSubject].fullName;
-        const totalQ = activeQuestions().length;
         fullModeDesc.textContent = `Chọn từ 1 đến ${totalQ} câu hỏi`;
         const customInput = document.getElementById('customQuestionCount');
         customInput.max = totalQ;
@@ -3373,7 +3373,7 @@ btnRestart.addEventListener('click', () => {
       const customInput = document.getElementById('customQuestionCount');
       const totalQuestions = activeQuestions().length;
       customInput.max = totalQuestions;
-      customInput.value = Math.min(10, totalQuestions);
+      customInput.value = totalQuestions;
       initializeQuiz('full', parseInt(customInput.value));
     });
     
