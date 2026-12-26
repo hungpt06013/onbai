@@ -34,6 +34,7 @@ jobs:
           cp version.json _site/
           cp -r subjects _site/
           cp -r tools _site/
+          cp -r images _site/
           # Nếu sau này có thêm file css/js/image thì copy thêm vào đây
 
       - name: Upload Pages artifact

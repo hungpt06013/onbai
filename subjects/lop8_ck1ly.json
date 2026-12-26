@@ -1,0 +1,4983 @@
+{
+  "fullName": "CK1 LÝ - Bài 13 đến 19 KHTN 8",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Áp lực là gì?",
+      "o": [
+        "Lực ép có phương vuông góc với mặt bị ép.",
+        "Lực ép có phương song song với mặt bị ép.",
+        "Lực kéo tác dụng lên một vật theo phương thẳng đứng.",
+        "Lực ma sát xuất hiện tại bề mặt tiếp xúc giữa hai vật."
+      ],
+      "c": 0
+    },
+    {
+      "id": 2,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Công thức tính áp suất trên một bề mặt bị ép là:",
+      "o": [
+        "p = F · S",
+        "p = F / S",
+        "p = S / F",
+        "p = d · V"
+      ],
+      "c": 1
+    },
+    {
+      "id": 3,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Trong hệ đo lường quốc tế (SI), đơn vị đo của áp suất là:",
+      "o": [
+        "N.",
+        "N·m.",
+        "N/m.",
+        "Pa."
+      ],
+      "c": 3
+    },
+    {
+      "id": 4,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Phát biểu nào sau đây về áp suất chất lỏng đứng yên là đúng?",
+      "o": [
+        "Chất lỏng chỉ gây áp suất lên đáy bình chứa theo phương thẳng đứng hướng xuống.",
+        "Chất lỏng chỉ gây áp suất tác dụng vuông góc lên thành bình chứa.",
+        "Chất lỏng gây áp suất theo mọi phương lên đáy bình, thành bình và các vật ở trong lòng nó.",
+        "Áp suất chất lỏng không phụ thuộc vào độ sâu tính từ mặt thoáng."
+      ],
+      "c": 2
+    },
+    {
+      "id": 5,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Khi tác dụng áp suất vào chất lỏng chứa trong bình kín thì áp suất đó sẽ được chất lỏng:",
+      "o": [
+        "chỉ truyền theo phương thẳng đứng xuống đáy bình.",
+        "truyền đi nguyên vẹn theo mọi hướng.",
+        "giảm dần về 0 khi truyền tới thành bình.",
+        "chỉ truyền theo phương nằm ngang tới thành bình."
+      ],
+      "c": 1
+    },
+    {
+      "id": 6,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Khi đưa một vật chìm dần xuống sâu hơn trong lòng một chất lỏng đứng yên thì áp suất chất lỏng tác dụng lên vật sẽ:",
+      "o": [
+        "càng lớn.",
+        "càng nhỏ.",
+        "không thay đổi.",
+        "giảm xuống bằng 0."
+      ],
+      "c": 0
+    },
+    {
+      "id": 7,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Nguyên nhân trực tiếp gây ra áp suất khí quyển tác dụng lên Trái Đất và mọi vật trên Trái Đất là do:",
+      "o": [
+        "không khí có trọng lượng và Trái Đất được bao bọc bởi một lớp khí quyển dày hàng nghìn km.",
+        "Trái Đất quay liên tục quanh trục của nó.",
+        "nhiệt độ của bầu khí quyển luôn thay đổi theo chu kì ngày và đêm.",
+        "lực hút của Mặt Trời tác dụng lên bề mặt Trái Đất."
+      ],
+      "c": 0
+    },
+    {
+      "id": 8,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Rót đầy nước vào một cốc thủy tinh, đậy kín miệng cốc bằng một tấm nylon cứng rồi úp ngược cốc xuống và nhẹ nhàng bỏ tay ra. Hiện tượng tấm nylon không bị nước đẩy rơi xuống chứng tỏ:",
+      "o": [
+        "nước trong cốc không có trọng lượng.",
+        "có sự tồn tại của áp suất khí quyển tác dụng từ dưới lên trên tấm nylon.",
+        "tấm nylon bị hút chặt vào thành cốc nhờ lực từ.",
+        "không khí chỉ gây áp suất theo phương thẳng đứng từ trên xuống."
+      ],
+      "c": 1
+    },
+    {
+      "id": 9,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Độ lớn của lực đẩy Archimedes tác dụng lên vật đặt trong chất lỏng được tính theo công thức:",
+      "o": [
+        "Fₐ = d · V",
+        "Fₐ = d / V",
+        "Fₐ = F / S",
+        "Fₐ = P · V"
+      ],
+      "c": 0
+    },
+    {
+      "id": 10,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Nhận định nào sau đây mô tả đầy đủ và chính xác nhất về phương và chiều của lực đẩy Archimedes do chất lỏng tác dụng lên vật đặt trong nó?",
+      "o": [
+        "Cùng phương và cùng chiều với trọng lực tác dụng lên vật.",
+        "Phương nằm ngang, chiều hướng vào tâm của bình chứa chất lỏng.",
+        "Phương thẳng đứng, chiều từ dưới lên trên, ngược chiều với trọng lực.",
+        "Phương xiên, chiều luôn hướng về phía thành bình chứa chất lỏng."
+      ],
+      "c": 2
+    },
+    {
+      "id": 11,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Trong các biện pháp sau, biện pháp nào nhằm mục đích làm tăng áp suất tác dụng lên bề mặt bị ép?",
+      "o": [
+        "Đặt thêm một tấm ván gỗ rộng lên nền bùn lầy trước khi bước qua.",
+        "Mài sắc lưỡi dao để giảm diện tích tiếp xúc của lưỡi dao với vật cắt.",
+        "Tăng diện tích tiếp xúc của đế giày thể thao bằng bản đế rộng.",
+        "Làm bánh xe tải có tiết diện lớn và lắp nhiều trục bánh phụ."
+      ],
+      "c": 1
+    },
+    {
+      "id": 12,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Đổ nước vào một bình trụ hở miệng. Xét 3 điểm trong lòng nước: điểm A cách mặt thoáng 0,2 m; điểm B cách mặt thoáng 0,5 m; điểm C nằm cùng độ sâu 0,5 m với điểm B nhưng lệch về sát thành bình. Nhận định nào sau đây là đúng khi so sánh áp suất nước tại 3 điểm?",
+      "o": [
+        "pA > pB = pC",
+        "pB > pC > pA",
+        "pB = pC > pA",
+        "pA = pB = pC"
+      ],
+      "c": 2
+    },
+    {
+      "id": 13,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Nhóm dụng cụ, phương tiện nào dưới đây đều hoạt động dựa trên ứng dụng của áp suất không khí trong đời sống?",
+      "o": [
+        "Giác mút treo tường, bình xịt nước, tàu đệm khí.",
+        "Cờ lê vặn ốc, bập bênh, kéo cắt giấy.",
+        "Lưỡi dao sắc, mũi đinh nhọn, kéo cắt giấy.",
+        "Cân điện tử, thước đo độ dài, lực kế lò xo."
+      ],
+      "c": 0
+    },
+    {
+      "id": 14,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Trong một máy nén thủy lực, diện tích pit-tông lớn lớn hơn nhiều lần diện tích pit-tông nhỏ. Khi người thợ tác dụng một lực nhỏ lên pit-tông nhỏ lại có thể nâng được ô tô nặng đặt trên pit-tông lớn là nhờ:",
+      "o": [
+        "chất lỏng có khối lượng riêng lớn hơn kim loại làm ô tô.",
+        "lực tác dụng lên pit-tông nhỏ được truyền nguyên vẹn sang pit-tông lớn.",
+        "áp suất tác dụng vào chất lỏng được truyền đi nguyên vẹn theo mọi hướng đến pit-tông lớn có diện tích lớn hơn nhiều lần.",
+        "áp suất khí quyển từ dưới đẩy trực tiếp pit-tông lớn đi lên."
+      ],
+      "c": 2
+    },
+    {
+      "id": 15,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Khi dùng ống hút hút bớt không khí trong một vỏ hộp sữa giấy đã uống hết, ta thấy vỏ hộp bị bẹp dúm theo nhiều phía. Hiện tượng này xảy ra là do:",
+      "o": [
+        "lực hút của miệng kéo trực tiếp các thành hộp giấy vào nhau.",
+        "áp suất không khí bên trong hộp giảm đi, nhỏ hơn áp suất khí quyển bên ngoài nên áp suất khí quyển ép hộp bẹp lại.",
+        "lượng sữa còn sót lại trong hộp tạo ra lực dính làm co rút vỏ hộp giấy.",
+        "thành vỏ hộp giấy bị mất hơi ẩm đột ngột nên tự co lại."
+      ],
+      "c": 1
+    },
+    {
+      "id": 16,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Khi máy bay cất cánh hoặc hạ cánh, hoặc khi leo lên núi cao đột ngột, ta thường thấy có tiếng động trong tai hoặc bị ù tai. Nguyên nhân của hiện tượng này là do:",
+      "o": [
+        "càng lên cao áp suất khí quyển càng tăng mạnh làm ép chặt màng nhĩ.",
+        "lượng khí oxygen đột ngột làm dây thần kinh thính giác ngừng hoạt động.",
+        "áp suất không khí bên ngoài thay đổi đột ngột, vòi tai chưa phản ứng kịp làm mất cân bằng áp suất hai bên màng nhĩ.",
+        "tiếng ồn động cơ máy bay phá vỡ hoàn toàn cấu trúc vòi tai."
+      ],
+      "c": 2
+    },
+    {
+      "id": 17,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Nhúng chìm hoàn toàn một quả cầu sắt vào trong một bình tràn đựng đầy nước. Nước tràn ra từ bình được hứng trọn vẹn vào một cốc chia độ. Độ lớn của lực đẩy Archimedes tác dụng lên quả cầu sắt đúng bằng:",
+      "o": [
+        "trọng lượng của quả cầu sắt.",
+        "trọng lượng của lượng nước tràn ra cốc hứng.",
+        "thể tích của lượng nước tràn ra cốc hứng.",
+        "khối lượng của toàn bộ nước còn lại trong bình tràn."
+      ],
+      "c": 1
+    },
+    {
+      "id": 18,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Hai vật đặc có cùng thể tích V = 100 cm³, một vật làm bằng sắt và một vật làm bằng nhôm, được nhúng chìm hoàn toàn trong cùng một cốc nước. So sánh lực đẩy Archimedes tác dụng lên hai vật:",
+      "o": [
+        "Lực đẩy tác dụng lên vật bằng sắt lớn hơn vì sắt có khối lượng riêng lớn hơn nhôm.",
+        "Lực đẩy tác dụng lên vật bằng nhôm lớn hơn vì nhôm nhẹ hơn nên dễ nổi hơn.",
+        "Lực đẩy tác dụng lên hai vật bằng nhau vì chúng chiếm cùng một thể tích trong cùng một chất lỏng.",
+        "Không thể so sánh được nếu chưa biết độ sâu đặt hai vật."
+      ],
+      "c": 2
+    },
+    {
+      "id": 19,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Người làm vườn thường vót nhọn đầu chiếc cọc gỗ trước khi đóng xuống đất. Mục đích của việc làm này là:",
+      "o": [
+        "tăng diện tích tiếp xúc để cọc đứng vững hơn.",
+        "giảm diện tích bị ép để tăng áp suất, giúp đóng cọc dễ dàng hơn.",
+        "giảm áp lực của búa tác dụng lên đầu cọc.",
+        "giảm ma sát giữa búa và đầu cọc."
+      ],
+      "c": 1
+    },
+    {
+      "id": 20,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Treo một vật nặng vào một lực kế ngoài không khí, lực kế chỉ P = 5 N. Khi nhúng vật chìm hoàn toàn trong nước, số chỉ của lực kế giảm xuống còn F₁ = 3,8 N. Lực đẩy Archimedes do nước tác dụng lên vật có độ lớn là:",
+      "o": [
+        "5,0 N.",
+        "8,8 N.",
+        "3,8 N.",
+        "1,2 N."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 21,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Móc một quả nặng vào lực kế ngoài không khí, lực kế chỉ giá trị P. Khi nhúng quả nặng vào bình nước, lực kế chỉ giá trị F₁. Độ lớn của lực đẩy Archimedes Fₐ tác dụng lên quả nặng được xác định bằng biểu thức nào sau đây?",
+      "o": [
+        "Fₐ = P + F₁",
+        "Fₐ = P − F₁",
+        "Fₐ = F₁ − P",
+        "Fₐ = (P + F₁) / 2"
+      ],
+      "c": 1
+    },
+    {
+      "id": 22,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Một khối nhôm đặc được nhúng chìm hoàn toàn trong nước ở độ sâu 0,5 m, sau đó người ta hạ khối nhôm xuống độ sâu 1,5 m (khối nhôm không chạm đáy bình). Lực đẩy Archimedes tác dụng lên khối nhôm tại độ sâu 1,5 m so với tại độ sâu 0,5 m sẽ:",
+      "o": [
+        "không thay đổi vì thể tích khối nhôm và trọng lượng riêng của nước không đổi.",
+        "tăng gấp 3 lần vì độ sâu tăng gấp 3 lần.",
+        "giảm đi 3 lần vì áp suất ở độ sâu lớn nén chặt khối nhôm lại.",
+        "tăng nhẹ do áp suất chất lỏng ở đáy lớn hơn ở mặt thoáng."
+      ],
+      "c": 0
+    },
+    {
+      "id": 23,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Thả cùng một viên bi sắt đặc lần lượt vào 3 cốc chứa 3 chất lỏng khác nhau: cốc (1) đựng nước muối (d₁ = 10 300 N/m³), cốc (2) đựng nước nguyên chất (d₂ = 10 000 N/m³) và cốc (3) đựng dầu hỏa (d₃ = 8 000 N/m³). Biết viên bi đều chìm hoàn toàn xuống đáy ở cả 3 cốc. Gọi Fₐ₁, Fₐ₂, Fₐ₃ lần lượt là độ lớn lực đẩy Archimedes tác dụng lên viên bi trong 3 cốc. Mối quan hệ nào sau đây là đúng?",
+      "o": [
+        "Fₐ₁ = Fₐ₂ = Fₐ₃",
+        "Fₐ₁ > Fₐ₂ > Fₐ₃",
+        "Fₐ₃ > Fₐ₂ > Fₐ₁",
+        "Fₐ₂ > Fₐ₁ > Fₐ₃"
+      ],
+      "c": 1
+    },
+    {
+      "id": 24,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Một viên đất nặn hình tròn nặng khoảng 100 g khi thả vào nước sẽ chìm xuống đáy. Tuy nhiên, nếu tạo hình viên đất nặn đó thành một chiếc thuyền nhỏ thì nó lại nổi được trên mặt nước. Nguyên nhân là do khi tạo hình thành chiếc thuyền:",
+      "o": [
+        "khối lượng của viên đất nặn đã bị giảm đi đáng kể.",
+        "trọng lượng riêng của chất liệu đất nặn giảm xuống nhỏ hơn nước.",
+        "chiếc thuyền chiếm một thể tích nước lớn hơn nhiều, làm lực đẩy Archimedes tăng lên thắng trọng lực.",
+        "không khí bên trong lòng thuyền kéo chiếc thuyền bay lên."
+      ],
+      "c": 2
+    },
+    {
+      "id": 25,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Nhiều loài cá xương (như cá chép) có bong bóng khí giúp điều chỉnh trạng thái chìm, nổi. Khi cá muốn nổi lên mặt nước, cơ thể cá đưa không khí vào làm phồng to bong bóng khí. Điều này giúp cá nổi lên là vì:",
+      "o": [
+        "thể tích cơ thể cá tăng lên, làm tăng thể tích nước bị chiếm chỗ nên lực đẩy Archimedes tăng.",
+        "khối lượng của cá giảm đi nên trọng lực tác dụng lên cá giảm.",
+        "không khí trong bong bóng khí tự kéo cá bay lên trên.",
+        "lực cản của nước tác dụng lên thân cá bị triệt tiêu hoàn toàn."
+      ],
+      "c": 0
+    },
+    {
+      "id": 26,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Một xe tải có tổng trọng lượng cả xe và hàng là P = 48 000 N. Xe có 6 bánh xe tiếp xúc với mặt đường nằm ngang, diện tích tiếp xúc của mỗi bánh xe với mặt đường là S₀ = 0,02 m². Áp suất của xe tải tác dụng lên mặt đường là:",
+      "o": [
+        "400 000 Pa.",
+        "2 400 000 Pa.",
+        "48 000 Pa.",
+        "40 000 Pa."
+      ],
+      "c": 0,
+      "calc": true,
+      "explain": "S = 6 × 0,02 = 0,12 m² → p = 48 000 / 0,12 = 400 000 Pa."
+    },
+    {
+      "id": 27,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Một xe ô tô có trọng lượng 25 000 N, tổng diện tích các bánh xe tiếp xúc với mặt đường nằm ngang là 250 cm². Áp suất của ô tô tác dụng lên mặt đường là:",
+      "o": [
+        "100 Pa.",
+        "10 000 Pa.",
+        "1 000 000 Pa.",
+        "100 000 Pa."
+      ],
+      "c": 2,
+      "calc": true,
+      "explain": "S = 250 cm² = 0,025 m² → p = 25 000 / 0,025 = 1 000 000 Pa."
+    },
+    {
+      "id": 28,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Một vật bằng kim loại có thể tích V = 0,0004 m³ được thả nhúng chìm hoàn toàn trong nước (d_nước = 10 000 N/m³). Lực đẩy Archimedes tác dụng lên vật có độ lớn là:",
+      "o": [
+        "40 N.",
+        "4 N.",
+        "25 N.",
+        "0,04 N."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 29,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Thả một khối gỗ có thể tích V = 500 cm³ vào chậu nước (d_nước = 10 000 N/m³). Khi khối gỗ nổi cân bằng trên mặt thoáng, thể tích phần chìm trong nước đo được là V_chìm = 350 cm³. Trọng lượng của khối gỗ này bằng bao nhiêu?",
+      "o": [
+        "5,0 N.",
+        "3,5 N.",
+        "1,5 N.",
+        "35 000 N."
+      ],
+      "c": 1,
+      "calc": true,
+      "explain": "Vật nổi: P = Fₐ = d_nước · V_chìm = 10 000 × 350×10⁻⁶ = 3,5 N."
+    },
+    {
+      "id": 30,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Một khối gỗ hình hộp chữ nhật có thể tích V = 0,002 m³ được thả vào một chậu nước. Biết trọng lượng riêng của gỗ là d_g = 7 000 N/m³ và trọng lượng riêng của nước là d_n = 10 000 N/m³. Thể tích phần gỗ bị ngập trong nước khi khối gỗ ở trạng thái cân bằng là:",
+      "o": [
+        "0,002 m³.",
+        "0,0014 m³.",
+        "0,0006 m³.",
+        "0,0028 m³."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 31,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Một tảng băng trôi có thể tích tổng cộng là V. Cho biết trọng lượng riêng của nước đá là d_đ = 9 200 N/m³, trọng lượng riêng của nước biển là d_nb = 10 300 N/m³. Khi tảng băng nổi cân bằng trên mặt biển, tỉ lệ phần trăm (%) giữa thể tích phần nhô lên khỏi mặt nước (V_nổi) và thể tích toàn bộ tảng băng (V) xấp xỉ bằng:",
+      "o": [
+        "89,3%.",
+        "10,7%.",
+        "11,9%.",
+        "92,0%."
+      ],
+      "c": 1,
+      "calc": true,
+      "explain": "V_chìm/V = 9200/10300 ≈ 89,3% → V_nổi/V ≈ 10,7%."
+    },
+    {
+      "id": 32,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 3: Khối lượng riêng và áp suất",
+      "q": "Một khối kim loại đặc đồng nhất có dạng hình lập phương cạnh a = 10 cm. Khi treo khối kim loại vào lực kế rồi nhúng ngập hoàn toàn trong nước (d_n = 10 000 N/m³) thì lực kế chỉ 68 N. Nếu đem khối kim loại này thả vào một bể chứa thủy ngân có trọng lượng riêng d_tn = 136 000 N/m³ thì hiện tượng nào sẽ xảy ra và chiều cao phần chìm của khối kim loại trong thủy ngân là?",
+      "o": [
+        "Khối kim loại chìm hoàn toàn xuống đáy bể thủy ngân.",
+        "Khối kim loại nổi một phần, chiều cao phần chìm trong thủy ngân là 5,74 cm.",
+        "Khối kim loại nổi một phần, chiều cao phần chìm trong thủy ngân là 5,0 cm.",
+        "Khối kim loại chìm sát mặt thoáng thủy ngân, chiều cao phần chìm là 10 cm."
+      ],
+      "c": 1,
+      "calc": true,
+      "explain": "V = 0,1³ = 10⁻³ m³; Fₐ(nước) = 10 N → P = 68 + 10 = 78 N. Trong thủy ngân: h_chìm = 78 / (136 000 × 0,01) ≈ 0,0574 m = 5,74 cm."
+    },
+    {
+      "id": 33,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 4: Tác dụng làm quay của lực",
+      "q": "Đại lượng nào đặc trưng cho tác dụng làm quay của lực lên một vật quanh một điểm hoặc một trục?",
+      "o": [
+        "Áp suất.",
+        "Moment lực.",
+        "Trọng lượng riêng.",
+        "Lực đẩy Archimedes."
+      ],
+      "c": 1
+    },
+    {
+      "id": 34,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 4: Tác dụng làm quay của lực",
+      "q": "Tác dụng làm quay của lực (moment lực) phụ thuộc vào những yếu tố nào?",
+      "o": [
+        "Chỉ phụ thuộc vào độ lớn của lực.",
+        "Chỉ phụ thuộc vào khối lượng của vật.",
+        "Độ lớn của lực và khoảng cách từ giá của lực đến trục quay.",
+        "Diện tích tiếp xúc của vật."
+      ],
+      "c": 2
+    },
+    {
+      "id": 35,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 4: Tác dụng làm quay của lực",
+      "q": "Khi lực tác dụng vào một thanh nhựa cứng gắn trên giá thí nghiệm có giá đi qua đúng trục quay O thì thanh sẽ:",
+      "o": [
+        "quay theo chiều kim đồng hồ.",
+        "quay ngược chiều kim đồng hồ.",
+        "không quay.",
+        "quay nhanh dần rồi dừng lại."
+      ],
+      "c": 2
+    },
+    {
+      "id": 36,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 4: Tác dụng làm quay của lực",
+      "q": "Khi chịu tác dụng của lực làm quay quanh một trục đi qua điểm tựa O, đòn bẩy có thể có tác dụng nào sau đây?",
+      "o": [
+        "Làm thay đổi hướng tác dụng của lực.",
+        "Làm giảm khối lượng của vật cần nâng.",
+        "Làm triệt tiêu hoàn toàn trọng lực tác dụng lên vật.",
+        "Làm tăng trọng lượng riêng của vật."
+      ],
+      "c": 0
+    },
+    {
+      "id": 37,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 4: Tác dụng làm quay của lực",
+      "q": "Tại sao khi mở cửa, ta đặt tay đẩy ở mép ngoài (xa bản lề) sẽ dễ mở hơn nhiều so với đẩy ở vị trí gần bản lề?",
+      "o": [
+        "Vì ở xa bản lề khối lượng cánh cửa nhẹ hơn.",
+        "Vì khoảng cách từ trục quay (bản lề) đến giá của lực lớn hơn, tạo ra moment lực lớn hơn.",
+        "Vì bản lề chỉ có thể quay khi đẩy ở mép ngoài.",
+        "Vì lực ma sát ở trục bản lề nhỏ hơn khi đẩy xa."
+      ],
+      "c": 1
+    },
+    {
+      "id": 38,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 4: Tác dụng làm quay của lực",
+      "q": "Một thanh nhựa cứng nhẹ có các lỗ cách đều, gắn cân bằng theo phương ngang tại trục quay O ở chính giữa. Treo một quả nặng vào bên trái cách O một đoạn 20 cm. Muốn thanh cân bằng nằm ngang trở lại khi treo một quả nặng giống hệt vào bên phải, ta phải treo nó cách O:",
+      "o": [
+        "10 cm.",
+        "20 cm.",
+        "40 cm.",
+        "30 cm."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 39,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 4: Tác dụng làm quay của lực",
+      "q": "Khi dùng cờ lê để vặn một chiếc đai ốc bị kẹt chặt, biện pháp nào sau đây giúp tạo ra moment lực lớn hơn để vặn ốc dễ dàng hơn?",
+      "o": [
+        "Dùng cờ lê có cán ngắn hơn và cầm sát vào đầu ốc.",
+        "Tác dụng lực dọc theo phương của cán cờ lê hướng thẳng vào tâm ốc.",
+        "Giảm lực ấn của tay nhưng xoay thật chậm.",
+        "Dùng cờ lê có cán dài hơn, cầm ở đầu ngoài cán và tác dụng lực lớn hơn theo phương vuông góc với cán."
+      ],
+      "c": 3,
+      "img": "/onbai/images/ly/ck1_c39.jpg"
+    },
+    {
+      "id": 40,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Chương 4: Tác dụng làm quay của lực",
+      "q": "Theo cách phân loại trong SGK KHTN 8 (đòn bẩy loại 1 có điểm tựa O nằm trong khoảng giữa điểm đặt của hai lực), nhóm dụng cụ nào dưới đây thuộc đòn bẩy loại 1?",
+      "o": [
+        "Kéo cắt giấy, mái chèo thuyền, cái bập bênh.",
+        "Kẹp làm vỡ vỏ hạt, đồ bật nắp chai, xe cút kít.",
+        "Đôi đũa gắp thức ăn, cần câu cá, cái nhíp.",
+        "Kẹp làm vỡ vỏ hạt, đôi đũa gắp thức ăn, cần câu cá."
+      ],
+      "c": 0
+    },
+    {
+      "id": 41,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Cho biết 13,5 kg nhôm có thể tích là 5 dm³. Khối lượng riêng của nhôm bằng bao nhiêu?",
+      "o": [
+        "2700 kg/m³.",
+        "2700 kg/dm³.",
+        "260 kg/m³.",
+        "270 kg/m³."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 42,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Mỗi hòn gạch \"hai lỗ\" có khối lượng 1,6 kg. Hòn gạch có thể tích 1200 cm³. Mỗi lỗ có thể tích 192 cm³. Tính trọng lượng riêng của gạch.",
+      "o": [
+        "13270 N/m³.",
+        "12654 N/m³.",
+        "42608 N/m³.",
+        "19608 N/m³."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 43,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Cho biết 1kg nước có thể tích 1 lít còn 1kg dầu hỏa có thể tích 5/4 lít. Phát biểu nào sau đây là đúng?",
+      "o": [
+        "1 lít dầu hỏa có khối lượng lớn hơn 1 lít nước.",
+        "1 lít nước có thể tích lớn hơn 1 lít dầu hỏa.",
+        "Khối lượng riêng của nước bằng 5/4 khối lượng riêng của dầu hỏa.",
+        "Khối lượng riêng của dầu hỏa bằng 5/4 khối lượng riêng của dầu hỏa."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 44,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Người ta thường nói đồng nặng hơn nhôm. Câu giải thích nào sau đây là không đúng?",
+      "o": [
+        "Vì trọng lượng của đồng lớn hơn trọng lượng của nhôm.",
+        "Vì khối lượng riêng của đồng lớn hơn khối lượng riêng của nhôm.",
+        "Vì trọng lượng riêng của miếng đồng lớn hơn trọng lượng của miếng nhôm có cùng thể tích.",
+        "Vì trọng lượng riêng của đồng lớn hơn trọng lượng riêng của nhôm."
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 45,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Một hộp sữa Ông Thọ có khối lượng 397g và có thể tích 320cm³. Hãy tính khối lượng riêng của sữa trong hộp theo đơn vị kg/m³.",
+      "o": [
+        "1240,6 kg/m³.",
+        "1740,6 kg/m³.",
+        "1440,6 kg/m³.",
+        "1300,6 kg/m³."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 46,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Một vật bằng sắt có khối lượng riêng là 7800 kg/m³; thể tích 50 dm³. Khối lượng của vật là:",
+      "o": [
+        "312 kg.",
+        "390 kg.",
+        "390000 kg.",
+        "156 kg."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 47,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Muốn đo khối lượng riêng của các hòn bi thủy tinh, ta cần dùng những dụng cụ gì? Hãy chọn câu trả lời đúng.",
+      "o": [
+        "Cần dùng một cái cân và một cái bình chia độ.",
+        "Chỉ cần dùng một cái bình chia độ.",
+        "Chỉ cần dùng một cái lực kế.",
+        "Chỉ cần dùng một cái cân."
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 48,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Biết 10 lít cát có khối lượng 15 kg. Tính trọng lượng của một đống cát 3 m³.",
+      "o": [
+        "60000 N.",
+        "30000 N.",
+        "50000 N.",
+        "45000 N."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 49,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Biết 10 lít cát có khối lượng 15 kg. Tính thể tích của 1 tấn cát.",
+      "o": [
+        "0,667 m⁴.",
+        "0,778 m³.",
+        "0,667 m³.",
+        "0,778 m⁴."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 50,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "1kg kem giặt VISO có thể tích 900cm³. Tính khối lượng riêng của kem giặt VISO và so sánh với khối lượng riêng của nước.",
+      "o": [
+        "1240 kg/m³.",
+        "1200 kg/m³.",
+        "1111,1 kg/m³.",
+        "1000 kg/m³."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 51,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Khối lượng riêng của sắt là 7800 kg/m³. Vậy, 1kg sắt sẽ có thể tích vào khoảng",
+      "o": [
+        "12,8 cm³.",
+        "128 cm³.",
+        "1.280 cm³.",
+        "12.800 cm³."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 52,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Công thức nào dưới đây tính trọng lượng riêng của một chất theo trọng lượng và thể tích?",
+      "o": [
+        "d = V.D.",
+        "D = V.P.",
+        "D = P.V.",
+        "d = P/V."
+      ],
+      "c": 3,
+      "calc": false
+    },
+    {
+      "id": 53,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Khối lượng riêng của nhôm là bao nhiêu?",
+      "o": [
+        "1300,6 kg/m³.",
+        "2700 N.",
+        "2700 kg/m³.",
+        "2700 N/m³."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 54,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Khối lượng riêng của dầu ăn vào khoảng 800 kg/m³. Do đó, 2 lít dầu ăn sẽ có trọng lượng khoảng",
+      "o": [
+        "1,6 N.",
+        "16 N.",
+        "160 N.",
+        "1600 N."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 55,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Để xác định khối lượng riêng của các viên sỏi, ba bạn Sử, Sen, Anh đưa ra ý kiến như sau:\nSử: Mình chỉ cần một cái cân là đủ.\nSen: Theo mình, cần một bình chia độ mới đúng.\nAnh: Sai bét, phải cần một cái cân và một bình chia độ mới xác định được chứ.\nTheo em, ý kiến nào đúng.",
+      "o": [
+        "Sử đúng.",
+        "Sen đúng.",
+        "Anh đúng.",
+        "Cả ba bạn cùng sai."
+      ],
+      "c": 2,
+      "calc": false
+    },
+    {
+      "id": 56,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Đun nóng một lượng nước đá từ 0°C đến 100°C. Khối lượng của lượng nước đó thay đổi như thế nào?",
+      "o": [
+        "tăng lên.",
+        "giảm xuống.",
+        "tăng/giảm 50%.",
+        "không đổi."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 57,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Quan sát cân như hình vẽ sau:",
+      "img": "https://i.postimg.cc/L87HLt6g/image.png",
+      "o": [
+        "Khối lượng riêng của nước nặng hơn dầu.",
+        "Khối lượng riêng của dầu nặng hơn nước.",
+        "Khối lượng riêng của nước và của dầu bằng nhau.",
+        "Chưa đủ yếu tố để xác định."
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 58,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Cho 3 thỏi đồng, nhôm, thủy tinh có thể tích bằng nhau. Khối lượng của chúng được sắp xếp theo khối lượng giảm dần như sau: (chọn câu đúng). Cho biết D(đồng) = 8900 kg/m³; D(nhôm) = 2700 kg/m³; D(thủy tinh) = 2500 kg/m³.",
+      "o": [
+        "m(đồng) > m(nhôm) > m(thủy tinh).",
+        "m(thủy tinh) > m(nhôm) > m(đồng).",
+        "m(nhôm) > m(đồng) > m(thủy tinh).",
+        "m(nhôm) > m(thủy tinh) > m(đồng)."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 59,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Đơn vị đo khối lượng hợp pháp của nước Việt Nam là",
+      "o": [
+        "tấn (kí hiệu: t).",
+        "miligram (kí hiệu: mg).",
+        "kilogram (kí hiệu: kg).",
+        "gram (kí hiệu: g)."
+      ],
+      "c": 2,
+      "calc": false
+    },
+    {
+      "id": 60,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Để đo khối lượng người ta dùng dụng cụ gì?",
+      "o": [
+        "Thước.",
+        "Bình chia độ.",
+        "Cân.",
+        "Ca đong."
+      ],
+      "c": 2,
+      "calc": false
+    },
+    {
+      "id": 61,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Khối lượng riêng của nước là",
+      "o": [
+        "998 kg/m³.",
+        "996 kg/m³.",
+        "997 kg/m³.",
+        "995 kg/m³."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 62,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Trên vỏ các chai nước giải khát có ghi các số liệu (ví dụ 330ml). Số liệu đó chỉ",
+      "o": [
+        "thể tích của cả chai nước.",
+        "thể tích của nước trong chai.",
+        "khối lượng của cả chai nước.",
+        "khối lượng của nước trong chai."
+      ],
+      "c": 1,
+      "calc": false
+    },
+    {
+      "id": 63,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Bức tượng phật Di Lạc tại chùa Vĩnh Tràng (Mỹ Tho, Tiền Giang) là một trong những bức tượng phật khổng lồ nổi tiếng trên thế giới. Tượng cao 20 m, nặng 250 tấn. Thể tích đồng được dùng để đúc bức tượng trên có giá trị là bao nhiêu? Biết khối lượng riêng của đồng là 8900 kg/m³.",
+      "o": [
+        "28,08 m³.",
+        "2808 m³.",
+        "2,808 m³.",
+        "280,8 m³."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 64,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Gọi d và D lần lượt là trọng lượng riêng và khối lượng riêng. Mối liên hệ giữa d và D là:",
+      "o": [
+        "D = 10d.",
+        "d = 10D.",
+        "d = 10/D.",
+        "D + d = 10."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 65,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Đổi đơn vị nào dưới đây đúng?",
+      "o": [
+        "100 kg/m³ = 1 g/cm³.",
+        "10 kg/m³ = 0,01 g/cm³.",
+        "100 kg/m³ = 10 g/mL.",
+        "1 kg/m³ = 0,01 g/mL."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 66,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Một khối hình hộp chữ nhật có kích thước 3 cm × 4 cm × 5 cm, khối lượng 48g. Khối lượng riêng của vật liệu làm khối hình hộp là",
+      "o": [
+        "0,8 g/cm³.",
+        "0,48 g/cm³.",
+        "0,6 g/cm³.",
+        "2,88 g/cm³."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 67,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Một người khiêng một khúc gỗ tròn dài 1 m đường kính 20 cm. Khối lượng riêng của gỗ vào khoảng 800 kg/m³. Trọng lượng khối gỗ đặt lên vai người đó là khoảng",
+      "o": [
+        "250 N.",
+        "300 N.",
+        "400 N.",
+        "500 N."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 68,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Người ta đo được khối lượng của 200 ml nước là 200 g. Khối lượng riêng của nước tính theo đơn vị g/L là",
+      "o": [
+        "D = 1 000 g/L.",
+        "D = 1 g/L.",
+        "D = 4 g/L.",
+        "D = 4 000 g/L."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 69,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Dầu nổi trên mặt nước vì",
+      "o": [
+        "khối lượng riêng của dầu bằng khối lượng riêng của nước.",
+        "khối lượng riêng của dầu nhỏ hơn khối lượng riêng của nước.",
+        "khối lượng riêng của dầu lớn hơn khối lượng riêng của nước.",
+        "thể tích của dầu nhỏ hơn thể tích của nước."
+      ],
+      "c": 1,
+      "calc": false
+    },
+    {
+      "id": 70,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Muốn đo khối lượng riêng của quả cầu bằng sắt người ta dùng dụng cụ gì?",
+      "o": [
+        "Chỉ cần dùng một cái cân.",
+        "Chỉ cần dùng một lực kế.",
+        "Cần dùng một cái cân và bình chia độ.",
+        "Chỉ cần dùng một bình chia độ."
+      ],
+      "c": 2,
+      "calc": false
+    },
+    {
+      "id": 71,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Biết rằng trọng lượng của vật càng giảm khi đưa vật lên càng cao so với mặt đất. Khi đưa một vật lên cao dần, kết luận nào sau đây là đúng? Coi trong suốt quá trình đó vật không bị biến dạng.",
+      "o": [
+        "Khối lượng riêng của vật càng tăng.",
+        "Trọng lượng riêng của vật giảm dần.",
+        "Trọng lượng riêng của vật càng tăng.",
+        "Khối lượng riêng của vật càng giảm."
+      ],
+      "c": 1,
+      "calc": false
+    },
+    {
+      "id": 72,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Cho khối lượng riêng của nhôm, sắt, chì, đá lần lượt là 2700 kg/m³, 7800 kg/m³, 11300 kg/m³, 2600 kg/m³. Một khối đồng chất có thể tích 300 cm³, nặng 810g đó là",
+      "o": [
+        "nhôm.",
+        "sắt.",
+        "chì.",
+        "đá."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 73,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Cho hai khối kim loại chì và sắt. Sắt có khối lượng gấp đôi chì. Biết khối lượng riêng của sắt và chì lần lượt là D₁ = 7800 kg/m³, D₂ = 11300 kg/m³. Tỉ lệ thể tích giữa sắt và chì gần nhất với giá trị nào sau đây?",
+      "o": [
+        "0,69.",
+        "2,9.",
+        "1,38.",
+        "3,2."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 74,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Nếu sữa trong một hộp sữa có khối lượng tịnh 387 g và thể tích 0,314 lít thì trọng lượng riêng của sữa gần nhất với giá trị nào sau đây?",
+      "o": [
+        "1,264 N/m³.",
+        "0,791 N/m³.",
+        "12643 N/m³.",
+        "1264 N/m³."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 75,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Xét hiện tượng sau: Nước đựng trong khay làm đá có bề mặt thoáng phẳng. Khi nước đông lại thành đá trong tủ lạnh, nước đá có mặt khum vồng cao lên. Như vậy khối lượng riêng của nước đá nhỏ hơn khối lượng riêng của nước ở nhiệt độ thường.\nGiải thích: Vì bề mặt nước đá bị khum lên, nên chứng tỏ thể tích của nó tăng mà khối lượng của nước thì không đổi. Vậy theo công thức D = m/V ta suy ra khối lượng riêng của nước đá giảm đi (bé hơn) khối lượng riêng của nước ở nhiệt bình thường.",
+      "o": [
+        "Hiện tượng đúng; Lời giải thích đúng.",
+        "Hiện tượng đúng; Lời giải thích sai.",
+        "Hiện tượng sai; Lời giải thích đúng.",
+        "Hiện tượng sai; Lời giải thích sai."
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 76,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Khối lượng riêng của dầu ăn vào khoảng 800 kg/m³. Do đó, 2 lít dầu ăn sẽ có trọng lượng khoảng bao nhiêu?",
+      "o": [
+        "16N.",
+        "160N.",
+        "1,6N.",
+        "61N."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 77,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Cho biết 1kg nước có thể tích 1 lít còn 1kg dầu hỏa có thể tích 5/4 lít. Phát biểu nào sau đây đúng?",
+      "o": [
+        "1 lít nước có thể tích lớn hơn 1 lít dầu hỏa.",
+        "1 lít dầu hỏa có khối lượng hơn 1 khối nước.",
+        "khối lượng của dầu hỏa bằng 5/4 thể tích của dầu hỏa.",
+        "khối lượng riêng của nước bằng 5/4 khối lượng riêng của dầu hỏa."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 78,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Tính khối lượng của một khối đá hoa cương dạng hình hộp chữ nhật có kích thước 2,0 m x 3,0 m x 1,5 m. Biết khối lượng riêng của đá hoa cương là ρ = 2750 kg/m³.",
+      "o": [
+        "2475 kg.",
+        "24750 kg.",
+        "275 kg.",
+        "2750 kg."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 79,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Khi nói \"Khối lượng riêng của sắt là 7800 kg/m³\" có nghĩa là",
+      "o": [
+        "7800 kg sắt bằng 1 m³ sắt.",
+        "1 m³ sắt có khối lượng riêng là 7800 kg.",
+        "1 m³ sắt có khối lượng là 7800 kg.",
+        "1 m³ sắt có trọng lượng là 7800 kg."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 80,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Điền vào chỗ trống cụm từ thích hợp: Để xác định khối lượng riêng của một chất, ta cần đo …(1)… và …(2)… vật làm bằng chất đó, sau đó chia …(3)…",
+      "o": [
+        "(1) khối lượng; (2) thể tích; (3) khối lượng cho thể tích.",
+        "(1) thể tích; (2) khối lượng riêng; (3) thể tích cho khối lượng.",
+        "(1) khối lượng riêng; (2) thể tích; (3) khối lượng cho thể tích.",
+        "(1) thể tích; (2) khối lượng; (3) thể tích cho khối lượng."
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 81,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Khi sử dụng lực kế để đo trọng lượng của một vật, kim trên lực kế chỉ 5,4N. Khi đó khối lượng của vật nặng là",
+      "o": [
+        "5,4g.",
+        "54 kg.",
+        "0,54 kg.",
+        "0,054 kg."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 82,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Khối lượng riêng của chì vào khoảng 11300 kg/m³. Do đó 2 lít chì sẽ có khối lượng bằng",
+      "o": [
+        "2,26 kg.",
+        "22,6 kg.",
+        "226 kg.",
+        "2260 kg."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 83,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Đơn vị của trọng lượng là",
+      "o": [
+        "N.",
+        "m².",
+        "kg/m³.",
+        "N/cm³."
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 84,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Trong các đơn vị sau đơn vị nào không phải là đơn vị của khối lượng riêng?",
+      "o": [
+        "g/cm³.",
+        "dag/cm³.",
+        "N/cm³.",
+        "kg/m³."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 85,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Ở thể lỏng dưới áp suất thường, khối lượng riêng của nước có giá trị lớn nhất ở nhiệt độ:",
+      "o": [
+        "0 °C.",
+        "100 °C.",
+        "20 °C.",
+        "4 °C."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 86,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Đọc đoạn thông tin sau:\nTrong cuộc sống, việc hiểu và xác định khối lượng riêng của các vật liệu là rất quan trọng. Khối lượng riêng cho biết mức độ \"nặng nhẹ\" của một vật chất trong cùng một thể tích. Ví dụ, khối lượng riêng của nước ở 4°C là khoảng 1.000 kg/m³, trong khi khối lượng riêng của sắt khoảng 7.800 kg/m³. Điều này lý giải vì sao cùng một thể tích, sắt nặng hơn nước rất nhiều.\nTrong thực tế, kỹ thuật viên xây dựng cần biết khối lượng riêng của các vật liệu như bê tông, thép, gỗ để tính toán tải trọng công trình. Hoặc trong ngành dầu khí, việc xác định khối lượng riêng giúp phân biệt dầu thô với nước lẫn trong giếng khoan. Để đo khối lượng riêng, ta cần đo khối lượng (m) và thể tích (V) của vật thể, sau đó áp dụng công thức: D = m/V.\nVới chất rắn có hình dạng đều như khối hộp chữ nhật, thể tích được tính bằng tích ba chiều dài, rộng, cao. Đối với vật có hình dạng bất kỳ, ta có thể dùng phương pháp đo dịch chuyển thể tích nước trong ống đong. Còn với chất lỏng, người ta đo khối lượng của ống đong rỗng và ống đong chứa chất lỏng, rồi trừ đi để tìm ra khối lượng của chất lỏng. Khối lượng riêng sau đó là khối lượng chia cho thể tích đã đo được. Việc xác định đúng khối lượng riêng giúp ứng dụng trong sản xuất, xây dựng, vận chuyển và nghiên cứu khoa học một cách chính xác và hiệu quả.\n\nKhối lượng riêng cho biết điều gì về một chất?",
+      "o": [
+        "Thể tích của chất đó",
+        "Khối lượng chất đó",
+        "Khả năng dẫn điện của chất đó",
+        "Khối lượng của một đơn vị thể tích chất đó"
+      ],
+      "c": 3,
+      "calc": false
+    },
+    {
+      "id": 87,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Đọc đoạn thông tin sau:\nTrong cuộc sống, việc hiểu và xác định khối lượng riêng của các vật liệu là rất quan trọng. Khối lượng riêng cho biết mức độ \"nặng nhẹ\" của một vật chất trong cùng một thể tích. Ví dụ, khối lượng riêng của nước ở 4°C là khoảng 1.000 kg/m³, trong khi khối lượng riêng của sắt khoảng 7.800 kg/m³. Điều này lý giải vì sao cùng một thể tích, sắt nặng hơn nước rất nhiều.\nTrong thực tế, kỹ thuật viên xây dựng cần biết khối lượng riêng của các vật liệu như bê tông, thép, gỗ để tính toán tải trọng công trình. Hoặc trong ngành dầu khí, việc xác định khối lượng riêng giúp phân biệt dầu thô với nước lẫn trong giếng khoan. Để đo khối lượng riêng, ta cần đo khối lượng (m) và thể tích (V) của vật thể, sau đó áp dụng công thức: D = m/V.\nVới chất rắn có hình dạng đều như khối hộp chữ nhật, thể tích được tính bằng tích ba chiều dài, rộng, cao. Đối với vật có hình dạng bất kỳ, ta có thể dùng phương pháp đo dịch chuyển thể tích nước trong ống đong. Còn với chất lỏng, người ta đo khối lượng của ống đong rỗng và ống đong chứa chất lỏng, rồi trừ đi để tìm ra khối lượng của chất lỏng. Khối lượng riêng sau đó là khối lượng chia cho thể tích đã đo được. Việc xác định đúng khối lượng riêng giúp ứng dụng trong sản xuất, xây dựng, vận chuyển và nghiên cứu khoa học một cách chính xác và hiệu quả.\n\nVì sao sắt cùng thể tích với nước lại có khối lượng lớn hơn?",
+      "o": [
+        "Sắt có thể tích lớn hơn nước",
+        "Sắt có khối lượng riêng lớn hơn nước",
+        "Nước nặng hơn sắt",
+        "Sắt có diện tích tiếp xúc lớn hơn nước"
+      ],
+      "c": 1,
+      "calc": false
+    },
+    {
+      "id": 88,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Đọc đoạn thông tin sau:\nTrong cuộc sống, việc hiểu và xác định khối lượng riêng của các vật liệu là rất quan trọng. Khối lượng riêng cho biết mức độ \"nặng nhẹ\" của một vật chất trong cùng một thể tích. Ví dụ, khối lượng riêng của nước ở 4°C là khoảng 1.000 kg/m³, trong khi khối lượng riêng của sắt khoảng 7.800 kg/m³. Điều này lý giải vì sao cùng một thể tích, sắt nặng hơn nước rất nhiều.\nTrong thực tế, kỹ thuật viên xây dựng cần biết khối lượng riêng của các vật liệu như bê tông, thép, gỗ để tính toán tải trọng công trình. Hoặc trong ngành dầu khí, việc xác định khối lượng riêng giúp phân biệt dầu thô với nước lẫn trong giếng khoan. Để đo khối lượng riêng, ta cần đo khối lượng (m) và thể tích (V) của vật thể, sau đó áp dụng công thức: D = m/V.\nVới chất rắn có hình dạng đều như khối hộp chữ nhật, thể tích được tính bằng tích ba chiều dài, rộng, cao. Đối với vật có hình dạng bất kỳ, ta có thể dùng phương pháp đo dịch chuyển thể tích nước trong ống đong. Còn với chất lỏng, người ta đo khối lượng của ống đong rỗng và ống đong chứa chất lỏng, rồi trừ đi để tìm ra khối lượng của chất lỏng. Khối lượng riêng sau đó là khối lượng chia cho thể tích đã đo được. Việc xác định đúng khối lượng riêng giúp ứng dụng trong sản xuất, xây dựng, vận chuyển và nghiên cứu khoa học một cách chính xác và hiệu quả.\n\nĐể đo khối lượng riêng của một viên đá hình dạng bất kỳ, phương pháp hợp lí nhất là:",
+      "o": [
+        "Đo thể tích của viên đá bằng thước kẹp",
+        "Đo thể tích nước thay đổi khi thả viên đá vào ống đong",
+        "Đo trọng lượng viên đá bằng cân lò xo",
+        "Tính diện tích bề mặt của viên đá"
+      ],
+      "c": 1,
+      "calc": false
+    },
+    {
+      "id": 89,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Đọc đoạn thông tin sau:\nTrong cuộc sống, việc hiểu và xác định khối lượng riêng của các vật liệu là rất quan trọng. Khối lượng riêng cho biết mức độ \"nặng nhẹ\" của một vật chất trong cùng một thể tích. Ví dụ, khối lượng riêng của nước ở 4°C là khoảng 1.000 kg/m³, trong khi khối lượng riêng của sắt khoảng 7.800 kg/m³. Điều này lý giải vì sao cùng một thể tích, sắt nặng hơn nước rất nhiều.\nTrong thực tế, kỹ thuật viên xây dựng cần biết khối lượng riêng của các vật liệu như bê tông, thép, gỗ để tính toán tải trọng công trình. Hoặc trong ngành dầu khí, việc xác định khối lượng riêng giúp phân biệt dầu thô với nước lẫn trong giếng khoan. Để đo khối lượng riêng, ta cần đo khối lượng (m) và thể tích (V) của vật thể, sau đó áp dụng công thức: D = m/V.\nVới chất rắn có hình dạng đều như khối hộp chữ nhật, thể tích được tính bằng tích ba chiều dài, rộng, cao. Đối với vật có hình dạng bất kỳ, ta có thể dùng phương pháp đo dịch chuyển thể tích nước trong ống đong. Còn với chất lỏng, người ta đo khối lượng của ống đong rỗng và ống đong chứa chất lỏng, rồi trừ đi để tìm ra khối lượng của chất lỏng. Khối lượng riêng sau đó là khối lượng chia cho thể tích đã đo được. Việc xác định đúng khối lượng riêng giúp ứng dụng trong sản xuất, xây dựng, vận chuyển và nghiên cứu khoa học một cách chính xác và hiệu quả.\n\nNếu bạn rót dầu ăn vào một ống đong và thấy thể tích là 200 mL, đồng thời cân nặng tăng thêm 184 g, thì khối lượng riêng của dầu ăn (theo g/mL) là gần đúng:",
+      "o": [
+        "0,92 g/mL",
+        "1,10 g/mL",
+        "1,08 g/mL",
+        "0,82 g/mL"
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 90,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Đọc đoạn thông tin sau:\nTrong cuộc sống, việc hiểu và xác định khối lượng riêng của các vật liệu là rất quan trọng. Khối lượng riêng cho biết mức độ \"nặng nhẹ\" của một vật chất trong cùng một thể tích. Ví dụ, khối lượng riêng của nước ở 4°C là khoảng 1.000 kg/m³, trong khi khối lượng riêng của sắt khoảng 7.800 kg/m³. Điều này lý giải vì sao cùng một thể tích, sắt nặng hơn nước rất nhiều.\nTrong thực tế, kỹ thuật viên xây dựng cần biết khối lượng riêng của các vật liệu như bê tông, thép, gỗ để tính toán tải trọng công trình. Hoặc trong ngành dầu khí, việc xác định khối lượng riêng giúp phân biệt dầu thô với nước lẫn trong giếng khoan. Để đo khối lượng riêng, ta cần đo khối lượng (m) và thể tích (V) của vật thể, sau đó áp dụng công thức: D = m/V.\nVới chất rắn có hình dạng đều như khối hộp chữ nhật, thể tích được tính bằng tích ba chiều dài, rộng, cao. Đối với vật có hình dạng bất kỳ, ta có thể dùng phương pháp đo dịch chuyển thể tích nước trong ống đong. Còn với chất lỏng, người ta đo khối lượng của ống đong rỗng và ống đong chứa chất lỏng, rồi trừ đi để tìm ra khối lượng của chất lỏng. Khối lượng riêng sau đó là khối lượng chia cho thể tích đã đo được. Việc xác định đúng khối lượng riêng giúp ứng dụng trong sản xuất, xây dựng, vận chuyển và nghiên cứu khoa học một cách chính xác và hiệu quả.\n\nMột chiếc bè gỗ nổi trên mặt nước. Nguyên nhân chính nào sau đây giải thích đúng hiện tượng này?",
+      "o": [
+        "Khối lượng của gỗ nhỏ hơn khối lượng của nước.",
+        "Lực đẩy Ác-si-mét tác dụng lên bè lớn hơn trọng lượng của bè.",
+        "Bè gỗ được buộc cố định vào bờ nên không chìm.",
+        "Diện tích bè gỗ lớn nên làm tăng lực hấp dẫn của nước."
+      ],
+      "c": 1,
+      "calc": false
+    },
+    {
+      "id": 91,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Công thức suy ra để tính thể tích V của một vật khi biết khối lượng m và khối lượng riêng D là:",
+      "o": [
+        "V = m/D.",
+        "V = m.D.",
+        "V = D/m.",
+        "V = 10.m/D."
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 92,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Phát biểu nào sau đây đúng khi nói về khối lượng riêng?",
+      "o": [
+        "Khối lượng riêng thay đổi theo khối lượng của vật.",
+        "Khối lượng riêng là đại lượng đặc trưng cho từng chất ở điều kiện xác định.",
+        "Vật có thể tích càng lớn thì khối lượng riêng càng lớn.",
+        "Đơn vị của khối lượng riêng giống hệt đơn vị trọng lượng."
+      ],
+      "c": 1,
+      "calc": false
+    },
+    {
+      "id": 93,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Giá trị khối lượng riêng 1 kg/m³ tương ứng bằng bao nhiêu g/cm³?",
+      "o": [
+        "0,001 g/cm³.",
+        "1000 g/cm³.",
+        "100 g/cm³.",
+        "0,01 g/cm³."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 94,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Trọng lượng của một vật có khối lượng m được tính theo công thức gần đúng ở bề mặt Trái Đất là:",
+      "o": [
+        "P = 10.m.",
+        "P = m/10.",
+        "P = D/m.",
+        "P = 10.D.m."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 95,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Để đo thể tích một vật rắn không thấm nước có hình dạng bất kỳ chìm trong nước, người ta thả vật vào bình chia độ đựng nước. Thể tích của vật bằng:",
+      "o": [
+        "Thể tích nước có sẵn trong bình chia độ.",
+        "Mực nước dâng lên sau khi thả vật.",
+        "Hiệu số giữa mực nước sau khi thả vật chìm hoàn toàn và mực nước ban đầu.",
+        "Tổng mực nước ban đầu và mực nước sau khi thả vật."
+      ],
+      "c": 2,
+      "calc": false
+    },
+    {
+      "id": 96,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Cho khối lượng riêng của xăng là D = 700 kg/m³. Trọng lượng riêng của xăng là:",
+      "o": [
+        "70 N/m³.",
+        "700 N/m³.",
+        "7000 N/m³.",
+        "70000 N/m³."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 97,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Hai khối đặc, một khối bằng chì (D = 11300 kg/m³) và một khối bằng nhôm (D = 2700 kg/m³) có cùng khối lượng m. So sánh thể tích V₁ của chì và V₂ của nhôm:",
+      "o": [
+        "V₁ > V₂.",
+        "V₁ < V₂.",
+        "V₁ = V₂.",
+        "Không đủ dữ kiện để so sánh."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 98,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Một quả cầu bằng sắt đặc có khối lượng m. Nếu đem đúc thành quả cầu sắt rỗng bên trong có cùng bán kính ngoài thì khối lượng riêng trung bình của quả cầu rỗng sẽ:",
+      "o": [
+        "Tăng lên.",
+        "Giảm đi.",
+        "Không đổi.",
+        "Bằng 0."
+      ],
+      "c": 1,
+      "calc": false
+    },
+    {
+      "id": 99,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 13, 14: KLR và TLR",
+      "type": "mcq",
+      "q": "Một hòn đá có khối lượng m = 260 g. Khi thả vào bình chia độ làm nước dâng lên 100 cm³. Khối lượng riêng của đá là:",
+      "o": [
+        "2600 kg/m³.",
+        "26 g/cm³.",
+        "0,26 g/cm³.",
+        "260 g/cm³."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 100,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Đơn vị đo áp suất là",
+      "o": [
+        "N/m².",
+        "N/m³.",
+        "kg/m³.",
+        "N."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 101,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Đơn vị của áp lực là",
+      "o": [
+        "N/m².",
+        "Pa.",
+        "N.",
+        "N/cm²."
+      ],
+      "c": 2,
+      "calc": false
+    },
+    {
+      "id": 102,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Lực nào dưới đây đóng vai trò là áp lực?",
+      "o": [
+        "Lực kéo của con ngựa lên xe.",
+        "Trọng lượng của người ngồi trên giường.",
+        "Lực ma sát tác dụng lên vật.",
+        "Trọng lượng của đèn treo trên sợi dây."
+      ],
+      "c": 1,
+      "calc": false
+    },
+    {
+      "id": 103,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Đơn vị đo áp suất là",
+      "o": [
+        "niuton (N).",
+        "mét vuông (m²).",
+        "kilô paxcan (kPa).",
+        "kilôgam trên mét khối (kg/m³)."
+      ],
+      "c": 2,
+      "calc": false
+    },
+    {
+      "id": 104,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Áp suất tăng khi",
+      "o": [
+        "Áp lực tăng còn diện tích lực tác dụng được giữ nguyên không đổi.",
+        "Diện tích tăng và áp lực không đổi.",
+        "Áp lực và diện tích tăng theo cùng tỉ lệ.",
+        "Áp lực và diện tích giảm theo cùng tỉ lệ."
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 105,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Chọn phương án sai.",
+      "o": [
+        "Áp suất tỉ lệ với diện tích bị ép (khi áp lực không đổi).",
+        "Áp lực là lực ép có phương vuông góc với mặt bị ép.",
+        "Áp suất tỉ lệ với áp lực (khi diện tích bị ép là không đổi).",
+        "Áp suất là độ lớn áp lực trên một đơn vị diện tích bị ép."
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 106,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Chọn câu đúng.",
+      "o": [
+        "Áp suất có số đo bằng độ lớn của áp lực trên một đơn vị diện tích.",
+        "Áp suất và áp lực có cùng đơn vị đo.",
+        "Áp lực là lực ép vuông góc với mặt bị ép, áp suất là lực ép không vuông góc với mặt bị ép.",
+        "Giữa áp suất và áp lực không có mối quan hệ nào."
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 107,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Đơn vị của áp suất là",
+      "o": [
+        "niu tơn (N).",
+        "paxcan (Pa).",
+        "mét/giây (m/s).",
+        "kilôgam (kg)."
+      ],
+      "c": 1,
+      "calc": false
+    },
+    {
+      "id": 108,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Độ lớn áp lực của nước biển tác dụng lên một người thợ lặn đang lặn ở đáy biển được tính theo đơn vị",
+      "o": [
+        "niu tơn (N).",
+        "paxcan (Pa).",
+        "kilôgam (kg).",
+        "mét (m)."
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 109,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Mối liên hệ giữa áp lực F, diện tích bị ép S và áp suất p là",
+      "o": [
+        "p = F.S.",
+        "S = p.F.",
+        "p = F/S.",
+        "F = p/S."
+      ],
+      "c": 2,
+      "calc": false
+    },
+    {
+      "id": 110,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Áp lực là",
+      "o": [
+        "lực ép có phương vuông góc với mặt bị ép.",
+        "lực ép có phương song song với mặt bị ép.",
+        "lực ép có phương tạo với mặt bị ép một góc bất kì.",
+        "lực ép có phương trùng với mặt bị ép."
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 111,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Cùng một lực như nhau tác dụng lên hai vật khác nhau. Diện tích tác dụng của lực lên vật A lớn gấp đôi diện tích lực tác dụng lên vật B. Phát biểu nào sau đây là đúng?",
+      "o": [
+        "Áp suất tác dụng lên vật A lớn gấp đôi áp suất tác dụng lên vật B.",
+        "Áp suất tác dụng lên vật B lớn gấp đôi áp suất tác dụng lên vật A.",
+        "Áp suất tác dụng lên hai vật bằng nhau.",
+        "Áp suất tác dụng lên vật A bằng bình phương áp suất tác dụng lên vật B."
+      ],
+      "c": 1,
+      "calc": false
+    },
+    {
+      "id": 112,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Cách làm thay đổi áp suất nào sau đây là không đúng?",
+      "o": [
+        "Tăng áp suất bằng cách tăng áp lực và giảm diện tích bị ép.",
+        "Tăng áp suất bằng cách giảm áp lực và tăng diện tích bị ép.",
+        "Giảm áp suất bằng cách giảm áp lực và giữ nguyên diện tích bị ép.",
+        "Giảm áp suất bằng cách tăng diện tích bị ép."
+      ],
+      "c": 1,
+      "calc": false
+    },
+    {
+      "id": 113,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Muốn tăng áp suất thì",
+      "o": [
+        "giảm diện tích mặt bị ép và giảm áp lực theo cùng tỉ lệ.",
+        "giảm diện tích mặt bị ép và tăng áp lực.",
+        "tăng diện tích mặt bị ép và tăng áp lực theo cùng tỉ lệ.",
+        "tăng diện tích mặt bị ép và giảm áp lực."
+      ],
+      "c": 1,
+      "calc": false
+    },
+    {
+      "id": 114,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Chọn câu không đúng. Để tăng áp suất lên một mặt tiếp xúc, ta có thể:",
+      "o": [
+        "Giữ nguyên áp lực, giảm diện tích mặt bị ép.",
+        "Giữ nguyên diện tích mặt bị ép, tăng áp lực.",
+        "Đồng thời tăng áp lực và giảm diện tích mặt bị ép.",
+        "Tăng diện tích mặt bị ép, giảm áp lực."
+      ],
+      "c": 3,
+      "explain": "Tăng diện tích bị ép và giảm áp lực thì áp suất giảm, nên đây là câu không đúng.<br>Đề in phương án D là “Giảm diện tích mặt bị ép, tăng áp lực.”, cũng là một cách tăng áp suất (giống C), nên cả 4 phương án đều đúng. Đã sửa D để câu hỏi có đáp án.",
+      "calc": false
+    },
+    {
+      "id": 115,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Để tăng áp suất tác dụng lên một mặt tiếp xúc, ta có thể:",
+      "o": [
+        "Giữ nguyên áp lực, giảm diện tích mặt bị ép.",
+        "Tăng diện tích mặt bị ép, tăng áp lực.",
+        "Đồng thời giảm áp lực và giảm diện tích mặt bị ép.",
+        "Tăng diện tích mặt bị ép, giảm áp lực."
+      ],
+      "c": 0,
+      "explain": "Giữ nguyên áp lực F mà giảm diện tích bị ép S thì p = F/S tăng.<br>Đề in phương án D là “Giảm diện tích mặt bị ép, tăng áp lực.”, cũng đúng (trùng đáp án với A). Đã sửa D để câu hỏi chỉ có 1 đáp án.",
+      "calc": false
+    },
+    {
+      "id": 116,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Để tăng áp suất tác dụng lên một mặt tiếp xúc, ta có thể:",
+      "o": [
+        "Giữ nguyên áp lực, tăng diện tích mặt bị ép.",
+        "Giữ nguyên diện tích mặt bị ép, tăng áp lực.",
+        "Đồng thời tăng áp lực và tăng diện tích mặt bị ép.",
+        "Tăng diện tích mặt bị ép, tăng áp lực."
+      ],
+      "c": 1,
+      "calc": false
+    },
+    {
+      "id": 117,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Để đo áp suất người ta có thể dùng",
+      "o": [
+        "Áp kế.",
+        "Ampe kế.",
+        "Vôn kế.",
+        "Nhiệt kế."
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 118,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Trong các trường hợp sau, trường hợp nào áp suất lớn nhất?",
+      "o": [
+        "Khi bạn Hoa xách cặp đứng bằng hai chân trên bục giảng.",
+        "Khi bạn Hoa xách cặp đứng co một chân.",
+        "Khi bạn Hoa không xách cặp đứng co một chân và nhón chân còn lại.",
+        "Khi bạn Hoa xách cặp đứng co một chân và nhón chân còn lại."
+      ],
+      "c": 3,
+      "calc": false
+    },
+    {
+      "id": 119,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Tác dụng của áp lực phụ thuộc vào:",
+      "o": [
+        "phương của lực.",
+        "chiều của lực.",
+        "điểm đặt của lực.",
+        "độ lớn của áp lực và diện tích mặt bị ép."
+      ],
+      "c": 3,
+      "calc": false
+    },
+    {
+      "id": 120,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Trường hợp nào sau đây áp lực của người lên mặt sàn là lớn nhất?",
+      "o": [
+        "Người đứng cả hai chân.",
+        "Người đứng bằng một chân.",
+        "Người đứng bằng cả hai chân nhưng tay cầm quả tạ.",
+        "Người đứng cả hai chân nhưng cúi gập xuống."
+      ],
+      "c": 2,
+      "calc": false
+    },
+    {
+      "id": 121,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Điền vào chỗ trống cụm từ thích hợp: Học sinh đứng trên sân trường, ô tô trong bãi đỗ xe, bàn ghế đặt trong lớp học, máy móc trong nhà xưởng... đều tác dụng lực ép có phương vuông góc với mặt sàn. Những lực này gọi là ………",
+      "o": [
+        "Áp suất.",
+        "Áp lực.",
+        "Hiệu áp.",
+        "Trọng lực."
+      ],
+      "c": 1,
+      "calc": false
+    },
+    {
+      "id": 122,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Điền vào chỗ trống cụm từ thích hợp: Trên cùng một diện tích mặt bị ép, áp lực …(1)… thì tác dụng của áp lực lên mặt bị ép …(2)…",
+      "o": [
+        "(1) càng lớn; (2) càng lớn.",
+        "(1) càng lớn; (2) càng nhỏ.",
+        "(1) càng nhỏ; (2) không đổi.",
+        "(1) không đổi; (2) càng lớn."
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 123,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Điền vào chỗ trống cụm từ thích hợp: Tác dụng của áp lực lên mặt bị ép phụ thuộc vào độ lớn của áp lực tác dụng lên một đơn vị diện tích mặt bị ép, giá trị này được gọi là ………",
+      "o": [
+        "Áp suất.",
+        "Lực đẩy.",
+        "Hiệu áp.",
+        "Trọng lực."
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 124,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Điền vào chỗ trống cụm từ thích hợp: Áp lực là …(1)… có phương …(2)… với mặt bị ép.",
+      "o": [
+        "(1) trọng lực; (2) vuông góc.",
+        "(1) lực ép; (2) vuông góc.",
+        "(1) lực ép; (2) song song.",
+        "(1) lực nâng; (2) trùng."
+      ],
+      "c": 1,
+      "calc": false
+    },
+    {
+      "id": 125,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Cho các hình vẽ sau, trường hợp nào áp suất tác dụng lên sàn lớn nhất?",
+      "img": "https://i.postimg.cc/Sx2rq0kV/image.png",
+      "o": [
+        "Hình 1.",
+        "Hình 2.",
+        "Hình 3.",
+        "Hình 4."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 126,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Khi đóng đinh vào tường ta thường đóng mũi đinh vào tường mà không đóng mũ (tai) đinh vào? Tại sao vậy?",
+      "o": [
+        "Đóng mũi đinh vào tường để tăng áp lực tác dụng nên đinh dễ vào hơn.",
+        "Mũi đinh có diện tích nhỏ nên với cùng áp lực thì có thể gây ra áp suất lớn nên đinh dễ vào hơn.",
+        "Mũ đinh có diện tích lớn nên áp lực nhỏ vì vậy đinh khó vào hơn.",
+        "Đóng mũi đinh vào tường là do thói quen còn đóng đầu nào cũng được."
+      ],
+      "c": 1,
+      "calc": false
+    },
+    {
+      "id": 127,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Khi nằm trên đệm mút ta thấy êm hơn khi nằm trên phản gỗ. Tại sao vậy?",
+      "img": "https://i.postimg.cc/R01wV48H/image.png",
+      "o": [
+        "Vì đệm mút mềm hơn phản gỗ nên áp suất tác dụng lên người giảm.",
+        "Vì đệm mút dầy hơn phản gỗ nên áp suất tác dụng lên người giảm.",
+        "Vì đệm mút dễ biến dạng để tăng diện tích tiếp xúc vì vậy giảm áp suất tác dụng lên thân người.",
+        "Vì lực tác dụng của phản gỗ vào thân người lớn hơn."
+      ],
+      "c": 2,
+      "calc": false
+    },
+    {
+      "id": 128,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Khi nhúng một khối lập phương vào nước, mặt nào của khối lập phương chịu áp lực lớn nhất của nước?",
+      "o": [
+        "Áp lực như nhau ở cả 6 mặt.",
+        "Mặt trên.",
+        "Mặt dưới.",
+        "Các mặt bên."
+      ],
+      "c": 2,
+      "calc": false
+    },
+    {
+      "id": 129,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Trường hợp nào sau đây áp suất của người tác dụng lên mặt sàn là lớn nhất?",
+      "o": [
+        "Đi giày cao gót và đứng cả hai chân.",
+        "Đi giày cao gót và đứng co một chân.",
+        "Đi giày đế bằng và đứng cả hai chân.",
+        "Đi giày đế bằng và đứng co một chân."
+      ],
+      "c": 1,
+      "calc": false
+    },
+    {
+      "id": 130,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Áp suất tăng khi",
+      "o": [
+        "diện tích bị ép S không đổi, áp lực tác dụng lên diện tích bị ép S tăng.",
+        "diện tích bị ép S tăng, áp lực tác dụng lên diện tích bị ép S không đổi.",
+        "diện tích bị ép S không đổi, áp lực tác dụng lên diện tích bị ép S giảm.",
+        "áp lực tăng bao nhiêu lần thì diện tích bị ép S cũng tăng lên bấy nhiêu lần."
+      ],
+      "c": 0,
+      "calc": false
+    },
+    {
+      "id": 131,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Có bốn khối tam giác có khối lượng bằng nhau đặt trên mặt sàn như hình. Khối tam giác ở hình nào tác dụng áp suất lớn nhất lên sàn?",
+      "img": "https://i.postimg.cc/L5GJ3b7W/image.png",
+      "o": [
+        "Hình A.",
+        "Hình B.",
+        "Hình C.",
+        "Hình D."
+      ],
+      "c": 1,
+      "calc": false
+    },
+    {
+      "id": 132,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Một ôtô có khối lượng 1,5 tấn. Xe có bốn bánh. Mỗi bánh có diện tích tiếp xúc với mặt đất bằng 100 cm². Áp suất tác dụng lên mặt đất dưới các lốp xe là",
+      "o": [
+        "6 000 Pa.",
+        "375 Pa.",
+        "375 000 Pa.",
+        "1 462 Pa."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 133,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Người ta tác dụng một áp lực có độ lớn 600 N vào một thiết bị đo áp suất thì đo được áp suất là 3 000 N/m². Diện tích bị ép có độ lớn là bao nhiêu?",
+      "o": [
+        "0,2 m².",
+        "0,4 m².",
+        "0,1 m².",
+        "2 m²."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 134,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Một người tác dụng lên mặt sàn một áp suất 1,9.10⁴ N/m². Diện tích của hai bàn chân tiếp xúc với mặt sàn là 0,03 m². Hỏi khối lượng của người đó là bao nhiêu?",
+      "o": [
+        "45 kg.",
+        "57 kg.",
+        "67 kg.",
+        "75 kg."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 135,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Chiếc tủ lạnh gây ra một áp suất 1 400 Pa lên sàn nhà. Biết diện tích tiếp xúc của tủ và sàn nhà là 0,5 m². Hãy tính khối lượng của chiếc tủ lạnh?",
+      "o": [
+        "45 kg.",
+        "70 kg.",
+        "67 kg.",
+        "75 kg."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 136,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Một áp lực 9 N tác dụng lên một diện tích 3 m² gây ra áp suất là",
+      "o": [
+        "12 N/m².",
+        "3 N/m².",
+        "27 N/m².",
+        "0,33 N/m²."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 137,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Một áp lực 500 N gây ra áp suất 2 500 N/m² lên diện tích bị ép. Diện tích mặt bị ép là",
+      "o": [
+        "200 cm².",
+        "2 000 cm².",
+        "500 cm².",
+        "125 cm²."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 138,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Hai người có khối lượng lần lượt là m₁ và m₂. Người thứ nhất đứng trên tấm ván diện tích S₁, người thứ hai đứng trên tấm ván diện tích S₂. Nếu m₂ = 1,2m₁ và S₁ = 1,2S₂ thì khi so sánh áp suất hai người tác dụng lên mặt đất, ta có:",
+      "o": [
+        "p₁ = p₂.",
+        "p₁ = 1,2p₂.",
+        "p₂ = 1,44p₁.",
+        "p₂ = 1,2p₁."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 139,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Người ta dùng một cái đột để đục lỗ trên một tấm tôn. Nếu diện tích của mũi đột là 0,4 mm², áp lực búa tác dụng vào đột là 60 N, thì áp suất do mũi đột tác dụng lên tấm tôn là",
+      "o": [
+        "15 N/m².",
+        "15.10⁷ N/m².",
+        "15.10³ N/m².",
+        "15.10⁴ N/m²."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 140,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Đặt một bao gạo 60 kg lên một ghế 4 chân có khối lượng 4 kg. Diện tích tiếp xúc với mặt đất của mỗi chân ghế là 8 cm². Áp suất mà gạo và ghế tác dụng lên mặt đất là",
+      "o": [
+        "p = 20 000 N/m².",
+        "p = 2 000 000 N/m².",
+        "p = 200 000 N/m².",
+        "Là một giá trị khác."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 141,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Một bao gạo nặng 50 kg được đặt lên một cái bàn ghế 5 kg, ghế có 4 chân. Diện tích tiếp xúc của mỗi chân với mặt đất là 2 cm². Tính áp lực mà bao gạo và ghế tác dụng lên mặt đất?",
+      "img": "https://i.postimg.cc/L6dffqpC/image.png",
+      "o": [
+        "550 N.",
+        "350 N.",
+        "500 N.",
+        "650 N."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 142,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Biết thầy An có khối lượng 60 kg, diện tích một bàn chân là 30 cm². Tính áp suất thầy An tác dụng lên sàn khi đứng cả hai chân?",
+      "o": [
+        "1 Pa.",
+        "2 Pa.",
+        "10 Pa.",
+        "100 000 Pa."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 143,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Một khối sắt đặc hình hộp chữ nhật, có kích thước các cạnh tương ứng là 50 cm × 30 cm × 15 cm. Hỏi người ta phải đặt khối sắt đó như thế nào để áp suất của nó gây lên mặt sàn là 39 000 N/m². Biết khối lượng riêng của sắt là 7 800 kg/m³.",
+      "o": [
+        "Đặt thẳng đứng với mặt đáy có các cạnh là 30 cm × 15 cm.",
+        "Đặt nằm ngang với mặt đáy có các cạnh là 50 cm × 30 cm.",
+        "Đặt nằm ngang với mặt đáy có các cạnh là 50 cm × 15 cm.",
+        "Không có cách nào thỏa mãn."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 144,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Một máy cày ruộng có khối lượng 1 tấn, để máy chạy được trên nền đất ruộng thì áp suất máy tác dụng lên đất là 10 000 Pa. Hỏi diện tích bánh của máy cày phải tiếp xúc với ruộng là",
+      "o": [
+        "1 m².",
+        "0,5 m².",
+        "10 000 cm.",
+        "10 m²."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 145,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Một viên gạch dạng hình hộp chữ nhật có kích thước các chiều dài, rộng, cao lần lượt là 20 cm; 10 cm; 5 cm. Biết viên gạch nặng 1,2 kg. Đặt viên gạch trên mặt bàn nằm ngang thì áp suất nhỏ nhất mà viên gạch tác dụng vào mặt bàn là:",
+      "o": [
+        "12 N/m².",
+        "240 N/m².",
+        "600 N/m².",
+        "840 N/m²."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 146,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Một bao gạo nặng 50 kg được đặt lên một cái bàn ghế 5 kg, ghế có 4 chân. Diện tích tiếp xúc của mỗi chân với mặt đất là 2 cm². Tính áp suất của các chân ghế đặt lên mặt đất?",
+      "o": [
+        "687 500 N/m².",
+        "65 780 N/m².",
+        "567 800 N/m².",
+        "785 600 N/m²."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 147,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Một cái nhà gạch có khối lượng 120 tấn. Mặt đất ở nơi cất nhà chỉ chịu được áp suất tối đa là 10⁵ N/m². Diện tích tối thiểu của móng là",
+      "o": [
+        "0,083 m².",
+        "0,83 m².",
+        "1,2 m².",
+        "12 m²."
+      ],
+      "c": 3,
+      "explain": "F = 10.m = 1 200 000 N; S = F : p = 1 200 000 : 100 000 = 12 m².<br>Đề in ghi áp suất tối đa là “10 N/m” (in thiếu số mũ và đơn vị). Bài gốc là 100 000 N/m² = 10⁵ N/m², khớp với đáp án 12 m².",
+      "calc": true
+    },
+    {
+      "id": 148,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Một mặt đất có thể chịu được một áp suất tối đa là 2.10⁴ N/m². Hỏi một ô tô có khối lượng 1 000 kg, diện tích bánh xe là 0,025 m² có thể đi qua được hay không?",
+      "o": [
+        "Không qua được vì áp suất do ô tô tạo ra lớn hơn áp suất tối đa mà mặt đất có thể chịu được.",
+        "Đi qua được vì áp suất do ô tô tạo ra nhỏ hơn áp suất tối đa mà mặt đất có thể chịu được.",
+        "Không qua được vì áp suất do ô tô tạo ra nhỏ hơn áp suất tối đa mà mặt đất có thể chịu được.",
+        "Đi qua được vì áp suất do ô tô tạo ra lớn hơn áp suất tối đa mà mặt đất có thể chịu được."
+      ],
+      "c": 0,
+      "explain": "p = 10 000 : 0,025 = 400 000 N/m² > 2.10⁴ N/m² nên ô tô không qua được.<br>Đề in ghi “2.104 N/m²” và “0,025 m” (in lỗi số mũ, thiếu ²).",
+      "calc": true
+    },
+    {
+      "id": 149,
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 15: Áp suất trên 1 bề mặt",
+      "type": "mcq",
+      "q": "Biết trọng lượng riêng trung bình của gạch và vữa là 2.10⁴ N/m³. Chiều cao giới hạn của một tường gạch nếu áp suất lớn nhất mà móng có thể chịu được là 10⁶ N/m² là",
+      "o": [
+        "50 m.",
+        "0,02 m.",
+        "5 m.",
+        "0,2 m."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 150,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Công thức tính áp suất chất lỏng là:",
+      "o": [
+        "p = d·S.",
+        "p = d·h.",
+        "p = d·V.",
+        "p = V·h."
+      ],
+      "c": 1
+    },
+    {
+      "id": 151,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Công thức tính áp suất gây ra bởi chất lỏng có trọng lượng riêng d tại một điểm cách mặt thoáng có độ sâu h là:",
+      "o": [
+        "p = d·h.",
+        "p = h/d.",
+        "p = d/h.",
+        "Một công thức khác."
+      ],
+      "c": 0
+    },
+    {
+      "id": 152,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Áp suất mà chất lỏng tác dụng lên một điểm phụ thuộc",
+      "o": [
+        "khối lượng lớp chất lỏng phía trên.",
+        "trọng lượng lớp chất lỏng phía trên.",
+        "thể tích lớp chất lỏng phía trên.",
+        "độ cao lớp chất lỏng phía trên."
+      ],
+      "c": 3
+    },
+    {
+      "id": 153,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Trong các kết luận sau, kết luận nào không đúng đối với bình thông nhau?",
+      "o": [
+        "Bình thông nhau là bình có 2 hoặc nhiều nhánh thông nhau.",
+        "Tiết diện của các nhánh bình thông nhau phải bằng nhau.",
+        "Trong bình thông nhau có thể chứa 1 hoặc nhiều chất lỏng khác nhau.",
+        "Trong bình thông nhau chứa cùng 1 chất lỏng đứng yên, các mực chất lỏng ở các nhánh luôn ở cùng 1 độ cao."
+      ],
+      "c": 1
+    },
+    {
+      "id": 154,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Điều nào sau đây đúng khi nói về bình thông nhau?",
+      "o": [
+        "Trong bình thông nhau chứa cùng một chất lỏng đứng yên, lượng chất lỏng ở hai nhánh luôn khác nhau.",
+        "Trong bình thông nhau chứa cùng một chất lỏng đứng yên, không tồn tại áp suất của chất lỏng.",
+        "Trong bình thông nhau chứa cùng một chất lỏng đứng yên, mực chất lỏng ở hai nhánh có thể khác nhau.",
+        "Trong bình thông nhau chứa cùng một chất lỏng đứng yên, các mực chất lỏng ở hai nhánh luôn có cùng một độ cao."
+      ],
+      "c": 3
+    },
+    {
+      "id": 155,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Áp suất tác dụng lên thành trong của một hộp đồ hộp chưa mở là 780 mmHg. Người ta đánh rơi nó xuống đáy biển ở độ sâu 320 m. Hiện tượng gì sẽ xảy ra với nó? Biết trọng lượng riêng của thủy ngân là 136 000 N/m³, của nước biển là 10 300 N/m³.",
+      "o": [
+        "Hộp bị bẹp lại.",
+        "Hộp nở phồng lên.",
+        "Hộp không bị làm sao.",
+        "Hộp bị bật nắp."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 156,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Bốn bình 1, 2, 3, 4 cùng đựng nước như dưới. Áp suất của nước lên đáy bình nào lớn nhất?",
+      "o": [
+        "Bình 1.",
+        "Bình 2.",
+        "Bình 3.",
+        "Bình 4."
+      ],
+      "c": 1,
+      "img": "/onbai/images/ly/b16_c7.jpg"
+    },
+    {
+      "id": 157,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Bốn bình 1, 2, 3, 4 cùng đựng nước như dưới. Áp suất của nước lên đáy bình nào nhỏ nhất?",
+      "o": [
+        "Bình 1.",
+        "Bình 2.",
+        "Bình 3.",
+        "Bình 4."
+      ],
+      "c": 3,
+      "img": "/onbai/images/ly/b16_c8.jpg"
+    },
+    {
+      "id": 158,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Trong hình bên, mực chất lỏng ở 3 bình ngang nhau. Bình 1 đựng nước, bình 2 đựng rượu, bình 3 đựng thủy ngân. Gọi p₁, p₂, p₃ là áp suất của các chất lỏng tác dụng lên đáy bình 1, 2 và 3. Chọn phương án đúng:",
+      "o": [
+        "p₁ > p₂ > p₃.",
+        "p₂ > p₃ > p₁.",
+        "p₃ > p₁ > p₂.",
+        "p₂ > p₁ > p₃."
+      ],
+      "c": 2,
+      "img": "/onbai/images/ly/b16_c9.jpg"
+    },
+    {
+      "id": 159,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Cứ cao lên 12 m áp suất khí quyển lại giảm khoảng 1 mmHg. Trên một máy bay, cột thủy ngân có độ cao 400 mm. Khi đó máy bay cách mặt đất bao nhiêu? Biết tại mặt đất áp suất khí quyển là 760 mmHg.",
+      "o": [
+        "8 km.",
+        "4,8 km.",
+        "4320 m.",
+        "3600 m."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 160,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Một tàu ngầm đang di chuyển dưới biển. Áp kế đặt ở ngoài vỏ tàu chỉ 875 000 N/m², một lúc sau áp kế chỉ 1 165 000 N/m². Nhận xét nào sau đây là đúng?",
+      "o": [
+        "Tàu đang lặn xuống.",
+        "Tàu đang chuyển động về phía trước theo phương ngang.",
+        "Tàu đang từ từ nổi lên.",
+        "Tàu đang chuyển động lùi về phía sau theo phương ngang."
+      ],
+      "c": 0
+    },
+    {
+      "id": 161,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Điều nào sau đây đúng khi nói về áp suất chất lỏng?",
+      "o": [
+        "Chất lỏng gây áp suất theo mọi phương.",
+        "Áp suất tác dụng lên thành bình không phụ thuộc diện tích bị ép.",
+        "Áp suất gây ra do trọng lượng của chất lỏng tác dụng lên một điểm tỉ lệ nghịch với độ sâu.",
+        "Nếu cùng độ sâu thì áp suất như nhau trong mọi chất lỏng khác nhau."
+      ],
+      "c": 0
+    },
+    {
+      "id": 162,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Điều nào sau đây sai khi nói về áp suất chất lỏng?",
+      "o": [
+        "Chất lỏng gây áp suất theo mọi phương.",
+        "Áp suất tác dụng lên thành bình phụ thuộc diện tích bị ép.",
+        "Áp suất do trọng lượng của chất lỏng tác dụng lên một điểm tỉ lệ với độ sâu.",
+        "Áp suất tại những điểm trên một mặt phẳng nằm ngang trong chất lỏng đứng yên là khác nhau."
+      ],
+      "c": 3
+    },
+    {
+      "id": 163,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Điều nào sau đây là đúng khi nói về áp suất của chất lỏng?",
+      "o": [
+        "Chất lỏng gây ra áp suất theo mọi phương lên đáy bình, thành bình và các vật ở trong lòng nó.",
+        "Chất lỏng gây ra áp suất theo phương ngang.",
+        "Chất lỏng gây ra áp suất theo phương thẳng đứng, hướng từ dưới lên trên.",
+        "Chất lỏng chỉ gây ra áp suất tại những điểm ở đáy bình chứa."
+      ],
+      "c": 0
+    },
+    {
+      "id": 164,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Phát biểu nào sau đây đúng về áp suất chất lỏng?",
+      "o": [
+        "Chất lỏng chỉ gây áp suất lên đáy bình.",
+        "Chất lỏng chỉ gây áp suất lên đáy bình và thành bình.",
+        "Chất lỏng gây áp suất lên cả đáy bình, thành bình và các vật ở trong chất lỏng.",
+        "Chất lỏng chỉ gây áp suất lên các vật nhúng trong nó."
+      ],
+      "c": 2
+    },
+    {
+      "id": 165,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Càng lên cao không khí càng loãng nên áp suất càng giảm. Cứ lên cao 12 m thì áp suất khí quyển (tại mặt đất thường mặc định là 760 mmHg) giảm khoảng 1 mmHg. Áp suất khí quyển ở độ cao 800 m là",
+      "o": [
+        "748 mmHg.",
+        "753,3 mmHg.",
+        "693,3 mmHg.",
+        "826,7 mmHg."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 166,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Ba bình chứa cùng 1 lượng nước ở 4°C. Đun nóng cả 3 bình lên cùng 1 nhiệt độ. So sánh áp suất của nước tác dụng lên đáy bình ta thấy:",
+      "o": [
+        "p₁ = p₂ = p₃.",
+        "p₁ > p₂ > p₃.",
+        "p₃ > p₂ > p₁.",
+        "p₂ > p₃ > p₁."
+      ],
+      "c": 2,
+      "img": "/onbai/images/ly/b16_c17.jpg"
+    },
+    {
+      "id": 167,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Ba bình 1, 2, 3 cùng đựng nước như hình. Áp suất của nước lên đáy bình nào lớn nhất?",
+      "o": [
+        "Bình 1.",
+        "Bình 2.",
+        "Bình 3.",
+        "Đáp án khác."
+      ],
+      "c": 1,
+      "img": "/onbai/images/ly/b16_c18.jpg"
+    },
+    {
+      "id": 168,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Một bình đựng chất lỏng như bên. Áp suất tại điểm nào nhỏ nhất?",
+      "o": [
+        "Tại M.",
+        "Tại N.",
+        "Tại P.",
+        "Tại Q."
+      ],
+      "c": 0,
+      "img": "/onbai/images/ly/b16_c19.jpg"
+    },
+    {
+      "id": 169,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Một bình hình trụ cao 2,5 m đựng đầy nước. Biết khối lượng riêng của nước là 1000 kg/m³. Áp suất của nước tác dụng lên đáy bình là:",
+      "o": [
+        "2500 Pa.",
+        "400 Pa.",
+        "250 Pa.",
+        "25 000 Pa."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 170,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Một bình hình trụ cao 1 m đựng đầy nước. Biết khối lượng riêng của nước là 1000 kg/m³. Áp suất của nước tác dụng lên đáy bình là:",
+      "o": [
+        "10 000 Pa.",
+        "400 Pa.",
+        "250 Pa.",
+        "25 000 Pa."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 171,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Một bình hình trụ cao 1,8 m đựng đầy rượu. Biết khối lượng riêng của rượu là 800 kg/m³. Áp suất của rượu tác dụng lên điểm M cách đáy bình 20 cm là:",
+      "o": [
+        "1440 Pa.",
+        "1280 Pa.",
+        "12 800 Pa.",
+        "1600 Pa."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 172,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Một thùng đựng đầy nước cao 80 cm. Áp suất tại điểm A cách đáy 20 cm là bao nhiêu? Biết trọng lượng riêng của nước là 10 000 N/m³.",
+      "o": [
+        "8000 N/m².",
+        "2000 N/m².",
+        "6000 N/m².",
+        "60 000 N/m²."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 173,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Cho khối lượng riêng của thủy ngân là 13 600 kg/m³. Trọng lượng riêng của nước là 10 000 N/m³. Ở cùng một độ sâu, áp suất của thủy ngân lớn hơn áp suất của nước bao nhiêu lần?",
+      "o": [
+        "13,6 lần.",
+        "1,36 lần.",
+        "136 lần.",
+        "Không xác định được vì thiếu yếu tố."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 174,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Cho khối lượng riêng của dầu là 800 kg/m³. Trọng lượng riêng của nước là 10 000 N/m³. Ở cùng 1 độ sâu, áp suất của nước lớn hơn áp suất của dầu bao nhiêu lần?",
+      "o": [
+        "1,25 lần.",
+        "1,36 lần.",
+        "14,6 lần.",
+        "Không xác định được vì thiếu yếu tố."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 175,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Cho hình vẽ bên. Kết luận nào sau đây đúng khi so sánh áp suất tại các điểm A, B, C, D.",
+      "o": [
+        "pA > pB > pC > pD.",
+        "pA > pB > pC = pD.",
+        "pA < pB < pC = pD.",
+        "pA < pB < pC < pD."
+      ],
+      "c": 0,
+      "img": "/onbai/images/ly/b16_c26.jpg"
+    },
+    {
+      "id": 176,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Dựa vào 4 hình vẽ dưới, hãy chọn cách sắp xếp đúng theo thứ tự từ nhỏ đến lớn về áp suất của nước trong bình tác dụng lên đáy bình:",
+      "o": [
+        "C - A - D - B.",
+        "C - A - B - D.",
+        "B - D - A - C.",
+        "D - C - A - B."
+      ],
+      "c": 2,
+      "img": "/onbai/images/ly/b16_c27.jpg"
+    },
+    {
+      "id": 177,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Trong một bình thông nhau chứa thủy ngân, người ta đổ thêm vào một nhánh axit sunfuric và nhánh còn lại đổ thêm nước. Khi cột nước trong nhánh thứ hai là 64 cm thì mực thủy ngân ở hai nhánh ngang nhau. Hỏi độ cao của cột axit sunfuric là giá trị nào? Biết trọng lượng riêng của axit sunfuric và của nước lần lượt là d₁ = 18 000 N/m³ và d₂ = 10 000 N/m³.",
+      "o": [
+        "64 cm.",
+        "42,5 cm.",
+        "35,6 cm.",
+        "32 cm."
+      ],
+      "c": 2,
+      "calc": true,
+      "explain": "d₁·h₁ = d₂·h₂ → h₁ = (10 000 × 64) / 18 000 ≈ 35,6 cm."
+    },
+    {
+      "id": 178,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Áp suất mà chất lỏng tác dụng lên một điểm phụ thuộc",
+      "o": [
+        "khối lượng lớp chất lỏng phía trên.",
+        "trọng lượng lớp chất lỏng phía trên.",
+        "thể tích lớp chất lỏng phía trên.",
+        "độ cao lớp chất lỏng phía trên."
+      ],
+      "c": 3
+    },
+    {
+      "id": 179,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Trong các kết luận sau, kết luận nào không đúng về bình thông nhau?",
+      "o": [
+        "Bình thông nhau là bình có 2 hoặc nhiều nhánh thông nhau.",
+        "Tiết diện của các nhánh bình thông nhau phải bằng nhau.",
+        "Trong bình thông nhau có thể chứa 1 hoặc nhiều chất lỏng khác nhau.",
+        "Trong bình thông nhau chứa cùng 1 chất lỏng đứng yên, các mực chất lỏng ở các nhánh luôn ở cùng một độ cao."
+      ],
+      "c": 1
+    },
+    {
+      "id": 180,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Một cục nước đá đang nổi trong bình nước. Mực nước trong bình thay đổi như thế nào khi cục nước đá tan hết?",
+      "o": [
+        "Tăng.",
+        "Giảm.",
+        "Không đổi.",
+        "Không xác định được."
+      ],
+      "c": 2
+    },
+    {
+      "id": 181,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Một tàu ngầm đang di chuyển dưới biển. Áp kế đặt ở ngoài vỏ tàu chỉ áp suất 2 020 000 N/m². Một lúc sau áp kế chỉ 860 000 N/m². Tính độ sâu của tàu ngầm ở hai thời điểm trên biết trọng lượng riêng của nước biển bằng 10 300 N/m³.",
+      "o": [
+        "196 m; 83,5 m.",
+        "160 m; 83,5 m.",
+        "169 m; 85 m.",
+        "85 m; 169 m."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 182,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Hai bình có tiết diện bằng nhau. Bình thứ nhất chứa chất lỏng có trọng lượng riêng d₁, chiều cao h₁, bình thứ hai chứa chất lỏng có trọng lượng riêng d₂ = 1,5·d₁, chiều cao h₂ = 0,6·h₁. Nếu gọi áp suất chất lỏng tác dụng lên đáy bình 1 là p₁, đáy bình 2 là p₂ thì",
+      "o": [
+        "p₂ = 3p₁.",
+        "p₂ = 0,9p₁.",
+        "p₂ = 9p₁.",
+        "p₂ = 0,4p₁."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 183,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Trong bình thông nhau gồm hai nhánh, nhánh lớn có tiết diện gấp đôi nhánh nhỏ. Khi chưa mở khóa T, chiều cao của cột nước ở nhánh lớn là 30 cm. Tìm chiều cao cột nước ở hai nhánh sau khi đã mở khóa T và khi nước đã đứng yên. Bỏ qua thể tích của ống nối hai nhánh.",
+      "o": [
+        "10 cm.",
+        "20 cm.",
+        "30 cm.",
+        "40 cm."
+      ],
+      "c": 1,
+      "calc": true,
+      "explain": "V = S₁·30 = (S₁ + S₂)·h = 1,5·S₁·h → h = 20 cm."
+    },
+    {
+      "id": 184,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Hình dưới đây vẽ mặt cắt của một con đê chắn nước, cho thấy mặt đê bao giờ cũng hẹp hơn chân đê. Đê được cấu tạo như thế nhằm",
+      "o": [
+        "tiết kiệm đất đắp đê.",
+        "làm thành mặt phẳng nghiêng, tạo điều kiện thuận lợi cho người muốn đi lên mặt đê.",
+        "có thể trồng cỏ lên trên đê, giữ cho đê khỏi bị lở.",
+        "chân đê có thể chịu được áp suất nhiều hơn mặt đê."
+      ],
+      "c": 3,
+      "img": "/onbai/images/ly/b16_c35.jpg"
+    },
+    {
+      "id": 185,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Khi đặt ống Tôrixenli ở chân một quả núi, cột thủy ngân có độ cao 752 mm. Khi đặt nó ở ngọn núi, cột thủy ngân cao 708 mm. Tính độ cao của ngọn núi so với chân núi. Biết rằng cứ lên cao 12 m thì áp suất khí quyển giảm 1 mmHg.",
+      "o": [
+        "440 m.",
+        "648 m.",
+        "366 m.",
+        "Một đáp số khác."
+      ],
+      "c": 3,
+      "img": "/onbai/images/ly/b16_c36.jpg",
+      "calc": true,
+      "explain": "h = (752 − 708) × 12 = 44 × 12 = 528 m."
+    },
+    {
+      "id": 186,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Hút bớt không khí trong một vỏ hộp đựng sữa bằng giấy, ta thấy vỏ hộp giấy bị bẹp lại là vì",
+      "o": [
+        "việc hút mạnh đã làm bẹp hộp.",
+        "áp suất bên trong hộp tăng lên làm cho hộp bị biến dạng.",
+        "áp suất bên trong hộp giảm, áp suất khí quyển ở bên ngoài lớn hơn làm nó bẹp.",
+        "khi hút mạnh làm yếu các thành hộp làm hộp bẹp đi."
+      ],
+      "c": 2,
+      "img": "/onbai/images/ly/b16_c37.jpg"
+    },
+    {
+      "id": 187,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Câu nhận xét nào sau đây là SAI khi nói về áp suất khí quyển?",
+      "o": [
+        "Độ lớn của áp suất khí quyển có thể được tính bằng công thức p = h/d.",
+        "Độ lớn của áp suất khí quyển có thể được tính bằng chiều cao của cột thủy ngân trong ống Tôrixenli.",
+        "Càng lên cao áp suất khí quyển càng giảm.",
+        "Ta có thể dùng mmHg làm đơn vị đo áp suất khí quyển."
+      ],
+      "c": 0
+    },
+    {
+      "id": 188,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Trong các hiện tượng sau đây hiện tượng nào KHÔNG do áp suất khí quyển gây ra?",
+      "o": [
+        "Một cốc đựng đầy nước được đậy bằng miếng bìa khi lộn ngược cốc thì nước không chảy ra ngoài.",
+        "Con người có thể hít không khí vào phổi.",
+        "Chúng ta khó rút chân ra khỏi bùn.",
+        "Vật rơi từ trên cao xuống."
+      ],
+      "c": 3
+    },
+    {
+      "id": 189,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Điều nào sau đây là đúng khi nói về sự tạo thành áp suất khí quyển?",
+      "o": [
+        "Áp suất khí quyển có được là do không khí tạo thành khí quyển có trọng lượng.",
+        "Áp suất khí quyển có được là do không khí tạo thành khí quyển có độ cao so với mặt đất.",
+        "Áp suất khí quyển có được là do không khí tạo thành khí quyển rất nhẹ.",
+        "Áp suất khí quyển có được là do không khí tạo thành khí quyển có chứa nhiều loại nguyên tố hóa học khác nhau."
+      ],
+      "c": 0
+    },
+    {
+      "id": 190,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Phát biểu nào sau đây là đúng khi nói về áp suất khí quyển?",
+      "o": [
+        "Áp suất khí quyển tác dụng theo mọi phương.",
+        "Áp suất khí quyển bằng áp suất thủy ngân.",
+        "Áp suất khí quyển chỉ tác dụng theo phương thẳng đứng hướng từ dưới lên trên.",
+        "Áp suất khí quyển chỉ tác dụng theo phương thẳng đứng hướng từ trên xuống."
+      ],
+      "c": 0
+    },
+    {
+      "id": 191,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Hãy cho biết câu nào dưới đây là không đúng khi nói về áp suất khí quyển?",
+      "o": [
+        "Áp suất khí quyển được gây ra do áp lực của các lớp không khí bao bọc xung quanh Trái Đất.",
+        "Trái Đất và mọi vật trên Trái Đất đều chịu tác dụng của áp suất khí quyển theo mọi hướng.",
+        "Áp suất khí quyển chỉ có ở Trái Đất, các thiên thể khác trong vũ trụ không có.",
+        "Càng lên cao áp suất khí quyển càng giảm."
+      ],
+      "c": 2
+    },
+    {
+      "id": 192,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Áp suất khí quyển thay đổi như thế nào khi độ cao càng tăng?",
+      "o": [
+        "Càng tăng.",
+        "Càng giảm.",
+        "Không thay đổi.",
+        "Có thể vừa tăng, vừa giảm."
+      ],
+      "c": 1
+    },
+    {
+      "id": 193,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Áp suất khí quyển bằng 76 cmHg đổi ra là:",
+      "o": [
+        "76 N/m².",
+        "760 N/m².",
+        "103 360 N/m².",
+        "10 336 000 N/m²."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 194,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Áp suất do khí quyển tác dụng lên cơ thể bạn ở mực nước biển có độ lớn gần đúng bằng",
+      "o": [
+        "100 Pa.",
+        "1 000 Pa.",
+        "10 000 Pa.",
+        "100 000 Pa."
+      ],
+      "c": 3
+    },
+    {
+      "id": 195,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Hiện tượng nào sau đây không do áp suất khí quyển gây ra?",
+      "o": [
+        "Quả bóng bàn bị bẹp thả vào nước nóng lại phồng lên như cũ.",
+        "Lấy thuốc vào xi lanh để tiêm.",
+        "Hút xăng từ bình chứa của xe bằng vòi.",
+        "Uống nước trong cốc bằng ống hút."
+      ],
+      "c": 0
+    },
+    {
+      "id": 196,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Vật nào sau đây không chịu tác dụng của áp suất khí quyển?",
+      "o": [
+        "Vật ở trong một căn phòng đóng kín cửa.",
+        "Vật ở trên bề mặt của Mặt Trăng.",
+        "Vật ở trên đỉnh núi cao.",
+        "Vật ở dưới đáy hồ nước."
+      ],
+      "c": 1
+    },
+    {
+      "id": 197,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Áp suất khí quyển không được tính bằng công thức p = d·h là do",
+      "o": [
+        "không xác định được chính xác độ cao của cột không khí.",
+        "trọng lượng riêng của khí quyển thay đổi theo độ cao.",
+        "công thức p = d·h dùng để tính áp suất của chất lỏng.",
+        "cả lý do không xác định chính xác độ cao lẫn trọng lượng riêng thay đổi theo độ cao."
+      ],
+      "c": 3
+    },
+    {
+      "id": 198,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 16: Áp suất chất lỏng & khí quyển",
+      "q": "Trường hợp nào sau đây áp suất khí quyển lớn nhất?",
+      "o": [
+        "tại đỉnh núi.",
+        "tại chân núi.",
+        "tại đáy hầm mỏ.",
+        "trên bãi biển."
+      ],
+      "c": 2
+    },
+    {
+      "id": 199,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Lực đẩy Archimedes phụ thuộc vào các yếu tố nào?",
+      "o": [
+        "Trọng lượng riêng của vật và thể tích phần chất lỏng bị chiếm chỗ.",
+        "Trọng lượng riêng của chất lỏng và thể tích toàn bộ của vật.",
+        "Trọng lượng của chất lỏng và thể tích phần chất lỏng bị chiếm chỗ.",
+        "Trọng lượng riêng của chất lỏng và thể tích phần chất lỏng bị vật chiếm chỗ."
+      ],
+      "c": 3
+    },
+    {
+      "id": 200,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Phát biểu nào sau đây đúng về lực đẩy Archimedes?",
+      "o": [
+        "Lực đẩy Archimedes cùng chiều với trọng lực.",
+        "Lực đẩy Archimedes tác dụng theo mọi phương vì chất lỏng gây áp suất theo mọi phương.",
+        "Lực đẩy Archimedes có điểm đặt ở vật.",
+        "Lực đẩy Archimedes luôn có độ lớn bằng trọng lượng của vật."
+      ],
+      "c": 2
+    },
+    {
+      "id": 201,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Nhúng chìm một thỏi nhôm và một thỏi thép có cùng thể tích vào nước. Nhận xét nào đúng?",
+      "o": [
+        "Thỏi nào ở sâu hơn chịu lực đẩy Archimedes lớn hơn.",
+        "Thỏi thép chịu lực đẩy lớn hơn vì có trọng lượng riêng lớn hơn.",
+        "Hai thỏi chịu lực đẩy bằng nhau vì cùng nhúng trong nước.",
+        "Hai thỏi chịu lực đẩy bằng nhau vì chiếm thể tích trong nước như nhau."
+      ],
+      "c": 3
+    },
+    {
+      "id": 202,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Một vật nằm trong nước chịu tác dụng của những lực nào?",
+      "o": [
+        "Lực đẩy Archimedes.",
+        "Lực đẩy Archimedes và lực ma sát.",
+        "Trọng lực.",
+        "Trọng lực và lực đẩy Archimedes."
+      ],
+      "c": 3
+    },
+    {
+      "id": 203,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Độ lớn lực đẩy Archimedes tác dụng lên vật nhúng trong chất lỏng bằng:",
+      "o": [
+        "trọng lượng của vật.",
+        "trọng lượng của chất lỏng.",
+        "trọng lượng phần chất lỏng bị vật chiếm chỗ.",
+        "trọng lượng phần vật nằm dưới mặt chất lỏng."
+      ],
+      "c": 2
+    },
+    {
+      "id": 204,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Hai thỏi đồng cùng thể tích, một thỏi nhúng vào nước và một thỏi nhúng vào dầu. Thỏi nào chịu lực đẩy Archimedes lớn hơn và vì sao?",
+      "o": [
+        "Thỏi ở trong dầu lớn hơn vì d_dầu > d_nước.",
+        "Thỏi ở trong nước nhỏ hơn vì d_nước > d_dầu.",
+        "Thỏi ở trong nước lớn hơn vì trọng lượng riêng của nước lớn hơn trọng lượng riêng của dầu.",
+        "Hai thỏi chịu lực đẩy bằng nhau vì cùng thể tích."
+      ],
+      "c": 2
+    },
+    {
+      "id": 205,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Khi ôm một tảng đá ở trong nước ta thấy nhẹ hơn trong không khí vì:",
+      "o": [
+        "khối lượng tảng đá thay đổi.",
+        "khối lượng nước thay đổi.",
+        "lực đẩy của nước.",
+        "lực đẩy của tảng đá."
+      ],
+      "c": 2
+    },
+    {
+      "id": 206,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Công thức tính lực đẩy Archimedes là:",
+      "o": [
+        "Fₐ = D + V.",
+        "Fₐ = P_vật.",
+        "Fₐ = d · V.",
+        "Fₐ = d · h."
+      ],
+      "c": 2
+    },
+    {
+      "id": 207,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Thả 1 cm³ nhôm (d = 27 000 N/m³) và 1 cm³ chì (d = 113 000 N/m³) vào bể nước. Lực đẩy Archimedes tác dụng lên khối nào lớn hơn?",
+      "o": [
+        "Nhôm.",
+        "Chì.",
+        "Bằng nhau.",
+        "Không đủ dữ liệu kết luận."
+      ],
+      "c": 2,
+      "explain": "Hai khối đều chìm và có cùng thể tích 1 cm³ nên lực đẩy Archimedes bằng nhau."
+    },
+    {
+      "id": 208,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Thả 1 kg nhôm (d = 27 000 N/m³) và 1 kg chì (d = 113 000 N/m³) vào bể nước. Lực đẩy Archimedes tác dụng lên khối nào lớn hơn?",
+      "o": [
+        "Nhôm.",
+        "Chì.",
+        "Bằng nhau.",
+        "Không đủ dữ liệu kết luận."
+      ],
+      "c": 0,
+      "explain": "Cùng khối lượng nhưng nhôm có trọng lượng riêng nhỏ hơn chì nên thể tích lớn hơn → chịu lực đẩy Archimedes lớn hơn."
+    },
+    {
+      "id": 209,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Khi vật nổi trên chất lỏng thì lực đẩy Archimedes có cường độ:",
+      "o": [
+        "nhỏ hơn trọng lượng của vật.",
+        "lớn hơn trọng lượng của vật.",
+        "bằng trọng lượng của vật.",
+        "nhỏ hơn hoặc bằng trọng lượng của vật."
+      ],
+      "c": 2
+    },
+    {
+      "id": 210,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Treo quả cầu sắt vào lực kế ngoài không khí chỉ 1,7 N; khi nhúng chìm vào nước chỉ 1,2 N. Lực đẩy Archimedes có độ lớn là:",
+      "o": [
+        "1,7 N.",
+        "1,2 N.",
+        "2,9 N.",
+        "0,5 N."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 211,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Ba quả cầu cùng thể tích bằng nhôm, đồng, sắt được nhúng chìm trong nước. So sánh lực đẩy Archimedes F₁ₐ, F₂ₐ, F₃ₐ:",
+      "o": [
+        "F₁ₐ > F₂ₐ > F₃ₐ.",
+        "F₁ₐ = F₂ₐ = F₃ₐ.",
+        "F₃ₐ > F₂ₐ > F₁ₐ.",
+        "F₂ₐ > F₃ₐ > F₁ₐ."
+      ],
+      "c": 1
+    },
+    {
+      "id": 212,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Một vật treo vào lực kế ngoài không khí chỉ 2,13 N; khi nhúng chìm vào nước (d = 10 000 N/m³) chỉ 1,83 N. Thể tích vật là:",
+      "o": [
+        "213 cm³.",
+        "183 cm³.",
+        "30 cm³.",
+        "396 cm³."
+      ],
+      "c": 2,
+      "calc": true,
+      "explain": "Fₐ = 2,13 − 1,83 = 0,3 N → V = 0,3 / 10 000 = 3×10⁻⁵ m³ = 30 cm³."
+    },
+    {
+      "id": 213,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Móc quả nặng vào lực kế ngoài không khí chỉ 30 N. Khi nhúng chìm vào nước, số chỉ lực kế thay đổi thế nào?",
+      "o": [
+        "Tăng lên.",
+        "Giảm đi.",
+        "Không thay đổi.",
+        "Chỉ số 0."
+      ],
+      "c": 1,
+      "img": "/onbai/images/ly/b17_c15.jpg"
+    },
+    {
+      "id": 214,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Quả cầu đồng treo lực kế ngoài không khí chỉ 4,45 N. Nhúng chìm vào rượu (d_rượu = 8 000 N/m³; d_đồng = 89 000 N/m³) thì lực kế chỉ bao nhiêu?",
+      "o": [
+        "0,45 N.",
+        "4,45 N.",
+        "4,15 N.",
+        "4,05 N."
+      ],
+      "c": 3,
+      "calc": true,
+      "explain": "V = 4,45 / 89 000 = 5×10⁻⁵ m³; Fₐ = 8 000 × 5×10⁻⁵ = 0,4 N → số chỉ = 4,45 − 0,4 = 4,05 N."
+    },
+    {
+      "id": 215,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Quả cầu sắt thể tích 4 dm³ nhúng chìm trong nước (D = 1 000 kg/m³). Lực đẩy Archimedes tác dụng lên quả cầu là:",
+      "o": [
+        "4 000 N.",
+        "40 000 N.",
+        "2 500 N.",
+        "40 N."
+      ],
+      "c": 3,
+      "calc": true,
+      "explain": "V = 0,004 m³, d = 10 000 N/m³ → Fₐ = 40 N."
+    },
+    {
+      "id": 216,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Một vật đặc treo vào lực kế ngoài không khí chỉ 3,56 N. Nhúng chìm vào nước số chỉ giảm 0,4 N. Vật đó làm bằng chất gì?",
+      "o": [
+        "Đồng.",
+        "Sắt.",
+        "Chì.",
+        "Nhôm."
+      ],
+      "c": 0,
+      "calc": true,
+      "explain": "V = 0,4 / 10 000 = 4×10⁻⁵ m³ → d = 3,56 / 4×10⁻⁵ = 89 000 N/m³ (đồng)."
+    },
+    {
+      "id": 217,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Ống chữ U chứa nước, hai nhánh được hút hết không khí và hàn kín hai đầu. Nếu nghiêng ống về phía phải thì:",
+      "o": [
+        "mực nước nhánh M thấp hơn nhánh N.",
+        "mực nước nhánh M cao hơn nhánh N.",
+        "mực nước nhánh M bằng mực nước nhánh N.",
+        "không so sánh được mực nước ở 2 nhánh."
+      ],
+      "c": 1,
+      "img": "/onbai/images/ly/b17_c20.jpg",
+      "explain": "Do hai nhánh tạo thành bình thông nhau nên mặt thoáng nằm ngang; khi nghiêng sang phải, phần nước ở nhánh M nằm cao hơn nhánh N theo thân ống."
+    },
+    {
+      "id": 218,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Ba vật bằng sứ (2 300 kg/m³), nhôm (2 700 kg/m³), sắt (7 800 kg/m³) có khối lượng bằng nhau, nhúng ngập trong nước. So sánh lực đẩy của nước:",
+      "o": [
+        "Sắt lớn nhất, sứ nhỏ nhất.",
+        "Ba vật như nhau.",
+        "Sứ lớn nhất, sắt nhỏ nhất.",
+        "Sắt lớn nhất, nhôm nhỏ nhất."
+      ],
+      "c": 2,
+      "explain": "Cùng khối lượng: D càng nhỏ thì V càng lớn → Fₐ càng lớn."
+    },
+    {
+      "id": 219,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Ba vật bằng sứ (2 300 kg/m³), nhôm (2 700 kg/m³), sắt (7 800 kg/m³) có thể tích bằng nhau, nhúng ngập trong nước. So sánh lực đẩy của nước:",
+      "o": [
+        "Sắt lớn nhất, sứ nhỏ nhất.",
+        "Ba vật như nhau.",
+        "Sứ lớn nhất, sắt nhỏ nhất.",
+        "Sắt lớn nhất, nhôm nhỏ nhất."
+      ],
+      "c": 1
+    },
+    {
+      "id": 220,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Một vật nặng 3 600 g có khối lượng riêng 1 800 kg/m³ thả chìm hoàn toàn trong chất lỏng có khối lượng riêng 850 kg/m³. Thể tích chất lỏng bị chiếm chỗ là:",
+      "o": [
+        "2 m³.",
+        "2·10⁻¹ m³.",
+        "2·10⁻² m³.",
+        "2·10⁻³ m³."
+      ],
+      "c": 3,
+      "calc": true,
+      "explain": "m = 3,6 kg → V = 3,6 / 1 800 = 2·10⁻³ m³."
+    },
+    {
+      "id": 221,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Một vật nặng 50 kg đang nổi trên mặt chất lỏng. Lực đẩy Archimedes tác dụng lên vật bằng:",
+      "o": [
+        "> 500 N.",
+        "500 N.",
+        "< 500 N.",
+        "Không đủ dữ liệu xác định."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 222,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Hai quả cầu đồng cùng thể tích, một đặc và một rỗng kín, cùng nhúng chìm trong dầu. Quả nào chịu lực đẩy Archimedes lớn hơn?",
+      "o": [
+        "Quả cầu đặc.",
+        "Quả cầu rỗng.",
+        "Hai quả chịu lực đẩy như nhau.",
+        "Không so sánh được."
+      ],
+      "c": 2
+    },
+    {
+      "id": 223,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Một hòn bi ở trong nước chịu tác dụng của những lực nào?",
+      "o": [
+        "Chỉ chịu lực đẩy Archimedes.",
+        "Chịu lực đẩy Archimedes và lực ma sát.",
+        "Chỉ chịu trọng lực.",
+        "Chịu trọng lực và lực đẩy Archimedes."
+      ],
+      "c": 3
+    },
+    {
+      "id": 224,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Phát biểu nào sau đây đúng?",
+      "o": [
+        "Lực đẩy Archimedes bằng trọng lượng của vật.",
+        "Lực đẩy Archimedes bằng trọng lượng của chất lỏng.",
+        "Lực đẩy Archimedes bằng trọng lượng phần chất lỏng bị vật chiếm chỗ.",
+        "Lực đẩy Archimedes bằng trọng lượng phần vật dưới mặt chất lỏng."
+      ],
+      "c": 2
+    },
+    {
+      "id": 225,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Vật kim loại chìm trong bình nước làm mực nước dâng thêm 100 cm³, treo vào lực kế chỉ 7,8 N (d_nước = 10 000 N/m³). Lực đẩy Archimedes và trọng lượng riêng của vật lần lượt là:",
+      "o": [
+        "1 N; 8 900 N/m³.",
+        "1,5 N; 8 900 N/m³.",
+        "1 N; 78 000 N/m³.",
+        "1,5 N; 78 000 N/m³."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 226,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Vật có khối lượng 598,5 g, khối lượng riêng 10,5 g/cm³ nhúng chìm hoàn toàn trong nước (d = 10 000 N/m³). Lực đẩy Archimedes là:",
+      "o": [
+        "0,37 N.",
+        "0,57 N.",
+        "0,47 N.",
+        "0,67 N."
+      ],
+      "c": 1,
+      "calc": true,
+      "explain": "V = 598,5 / 10,5 = 57 cm³ = 5,7×10⁻⁵ m³ → Fₐ = 0,57 N."
+    },
+    {
+      "id": 227,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Vật M (sắt) và N (nhôm) cùng khối lượng treo ở hai đầu thanh CD (CO = OD). Nếu nhúng ngập cả hai vào rượu thì thanh CD sẽ:",
+      "o": [
+        "vẫn cân bằng.",
+        "nghiêng về bên trái (phía M).",
+        "nghiêng về bên phải (phía N).",
+        "nghiêng về phía vật nhúng sâu hơn."
+      ],
+      "c": 1,
+      "img": "/onbai/images/ly/b17_c30.jpg",
+      "explain": "Nhôm có thể tích lớn hơn sắt nên chịu lực đẩy Archimedes lớn hơn → đầu bên phải nhẹ hơn → thanh nghiêng sang trái."
+    },
+    {
+      "id": 228,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Ba vật đồng (8 900 kg/m³), sắt (7 800 kg/m³), nhôm (2 700 kg/m³) cùng khối lượng, nhúng ngập trong nước. Thứ tự lực đẩy Archimedes từ lớn nhất đến bé nhất là:",
+      "o": [
+        "Nhôm - sắt - đồng.",
+        "Sắt - nhôm - đồng.",
+        "Nhôm - đồng - sắt.",
+        "Đồng - nhôm - sắt."
+      ],
+      "c": 0
+    },
+    {
+      "id": 229,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Treo vật ngoài không khí lực kế chỉ 2,1 N; nhúng chìm vào nước (d = 10 000 N/m³) số chỉ giảm 0,2 N. Trọng lượng riêng của vật gấp bao nhiêu lần trọng lượng riêng của nước?",
+      "o": [
+        "6 lần.",
+        "10 lần.",
+        "10,5 lần.",
+        "8 lần."
+      ],
+      "c": 2,
+      "calc": true,
+      "explain": "d_vật / d_nước = P / Fₐ = 2,1 / 0,2 = 10,5."
+    },
+    {
+      "id": 230,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Ba quả cầu thép nhúng trong nước như hình vẽ. Quả nào chịu lực đẩy Archimedes lớn nhất?",
+      "o": [
+        "Quả 1 vì nhỏ nhất.",
+        "Quả 2 vì lớn nhất.",
+        "Bằng nhau vì đều bằng thép.",
+        "Quả 3 vì ở sâu nhất."
+      ],
+      "c": 1,
+      "img": "/onbai/images/ly/b17_c33.jpg"
+    },
+    {
+      "id": 231,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Thỏi sắt và thỏi đồng cùng thể tích nhúng chìm trong nước. Nhận xét nào đúng?",
+      "o": [
+        "Chịu lực đẩy như nhau vì cùng nhúng trong nước.",
+        "Thỏi nào sâu hơn chịu lực đẩy lớn hơn.",
+        "Chịu lực đẩy như nhau vì chiếm thể tích trong nước như nhau.",
+        "Thỏi đồng chịu lực đẩy lớn hơn vì d_đồng > d_sắt."
+      ],
+      "c": 2
+    },
+    {
+      "id": 232,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Lực đẩy Archimedes có phương và chiều:",
+      "o": [
+        "thẳng đứng lên trên.",
+        "thẳng đứng xuống dưới.",
+        "theo mọi hướng.",
+        "một hướng khác."
+      ],
+      "c": 0
+    },
+    {
+      "id": 233,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Trong công thức Fₐ = d · V, V là:",
+      "o": [
+        "thể tích của vật.",
+        "thể tích chất lỏng chứa vật.",
+        "thể tích phần chất lỏng không bị vật chiếm chỗ.",
+        "thể tích phần chất lỏng bị vật chiếm chỗ."
+      ],
+      "c": 3
+    },
+    {
+      "id": 234,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Vật móc vào lực kế ngoài không khí chỉ 4,8 N; khi chìm trong nước (d = 10⁴ N/m³) chỉ 3,6 N. Thể tích vật là:",
+      "o": [
+        "480 cm³.",
+        "360 cm³.",
+        "120 cm³.",
+        "20 cm³."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 235,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Thả viên bi sắt vào cốc nước, khi viên bi càng xuống sâu thì:",
+      "o": [
+        "lực đẩy Archimedes không đổi, áp suất nước càng tăng.",
+        "lực đẩy Archimedes giảm, áp suất nước càng tăng.",
+        "lực đẩy Archimedes tăng, áp suất nước càng tăng.",
+        "lực đẩy Archimedes không đổi, áp suất nước không đổi."
+      ],
+      "c": 0
+    },
+    {
+      "id": 236,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Lực đẩy Archimedes có thể tác dụng lên vật nào dưới đây?",
+      "o": [
+        "Vật chìm hoàn toàn trong chất lỏng.",
+        "Vật lơ lửng trong chất lỏng.",
+        "Vật nổi trên chất lỏng.",
+        "Cả ba trường hợp trên."
+      ],
+      "c": 3
+    },
+    {
+      "id": 237,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Miếng sắt thể tích 2 dm³ nhúng chìm trong nước (d = 10 000 N/m³) chịu lực đẩy Archimedes là:",
+      "o": [
+        "15 N.",
+        "20 N.",
+        "25 N.",
+        "10 N."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 238,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Trường hợp nào sau đây không tính được cường độ lực đẩy Archimedes tác dụng lên một vật nổi trên mặt chất lỏng?",
+      "o": [
+        "Biết trọng lượng riêng của vật và phần thể tích chìm trong chất lỏng.",
+        "Biết thể tích vật và trọng lượng riêng của vật.",
+        "Biết trọng lượng riêng chất lỏng và thể tích phần chất lỏng bị vật chiếm chỗ.",
+        "Biết khối lượng của vật."
+      ],
+      "c": 0,
+      "explain": "Khi vật nổi, Fₐ = P = m·10 = d_vật·V_vật = d_lỏng·V_chìm. Biết d_vật và V_chìm chưa đủ để tính."
+    },
+    {
+      "id": 239,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Hai hòn bi sắt và chì có trọng lượng bằng nhau treo ở hai bên cân treo thăng bằng. Nhúng đồng thời cả hai vào nước thì:",
+      "o": [
+        "cân vẫn thăng bằng.",
+        "cân lệch về phía bi sắt.",
+        "cân lệch về phía bi chì.",
+        "lúc đầu lệch về bi chì, sau đó lệch về bi sắt."
+      ],
+      "c": 2,
+      "explain": "Sắt có d nhỏ hơn chì nên V_sắt > V_chì → Fₐ(sắt) > Fₐ(chì) → bên sắt nhẹ hơn → cân lệch về phía bi chì."
+    },
+    {
+      "id": 240,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Trong công thức Fₐ = d · V ứng với hình vẽ vật nổi trên mặt nước, V là:",
+      "o": [
+        "thể tích toàn bộ vật.",
+        "thể tích chất lỏng.",
+        "thể tích phần chìm của vật.",
+        "thể tích phần nổi của vật."
+      ],
+      "c": 2,
+      "img": "/onbai/images/ly/b17_c44.jpg"
+    },
+    {
+      "id": 241,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Cùng một vật nổi trong hai chất lỏng có trọng lượng riêng d₁ và d₂ như hình vẽ. So sánh nào sai?",
+      "o": [
+        "d₁ > d₂.",
+        "d₁ < d₂.",
+        "Lực đẩy Archimedes trong hai trường hợp là như nhau.",
+        "Trọng lượng phần chất lỏng bị chiếm chỗ trong hai trường hợp là như nhau."
+      ],
+      "c": 0,
+      "img": "/onbai/images/ly/b17_c45.jpg",
+      "explain": "Phần chìm ở chất lỏng 1 lớn hơn → d₁ < d₂ (nên d₁ > d₂ là sai)."
+    },
+    {
+      "id": 242,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Vật gỗ nổi trên mặt nước, phần chìm khoảng 2 dm³. Biết d_nước = 10 000 N/m³, d_gỗ = 8 000 N/m³. Thể tích miếng gỗ là:",
+      "o": [
+        "2 dm³.",
+        "2,5 dm³.",
+        "1,6 dm³.",
+        "4 dm³."
+      ],
+      "c": 1,
+      "calc": true,
+      "explain": "d_gỗ·V = d_nước·V_chìm → V = 10 000 × 2 / 8 000 = 2,5 dm³."
+    },
+    {
+      "id": 243,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Vật gỗ thể tích 5 dm³ nổi trên mặt nước. Biết d_gỗ = 6 000 N/m³, d_nước = 10 000 N/m³. Lực đẩy Archimedes tác dụng lên vật gỗ là:",
+      "o": [
+        "50 000 N.",
+        "30 000 N.",
+        "50 N.",
+        "30 N."
+      ],
+      "c": 3,
+      "calc": true,
+      "explain": "Vật nổi: Fₐ = P = d_gỗ·V = 6 000 × 0,005 = 30 N."
+    },
+    {
+      "id": 244,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Thả một vật vào dầu, khi trọng lượng của vật lớn hơn lực đẩy Archimedes thì:",
+      "o": [
+        "vật nổi trên mặt thoáng.",
+        "vật bị chìm.",
+        "vật lúc nổi lúc chìm.",
+        "vật lơ lửng."
+      ],
+      "c": 1
+    },
+    {
+      "id": 245,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Bỏ đinh sắt (d = 78 000 N/m³) vào ly rỗng rồi rót thủy ngân (d = 136 000 N/m³) vào. Hiện tượng gì xảy ra?",
+      "o": [
+        "Đinh sắt chìm dưới đáy ly.",
+        "Đinh sắt nổi lên.",
+        "Đinh sắt lơ lửng trong thủy ngân.",
+        "Lúc đầu nổi lên sau đó chìm xuống."
+      ],
+      "c": 1
+    },
+    {
+      "id": 246,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 17: Lực đẩy Archimedes",
+      "q": "Thả quả cầu đặc bằng đồng vào chậu thủy ngân. Nhận xét nào đúng?",
+      "o": [
+        "Quả cầu chìm vì d_đồng > d_thủy ngân.",
+        "Quả cầu nổi vì d_đồng > d_thủy ngân.",
+        "Quả cầu nổi vì d_đồng < d_thủy ngân.",
+        "Quả cầu chìm vì d_đồng < d_thủy ngân."
+      ],
+      "c": 2
+    },
+    {
+      "id": 247,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Thanh đồng chất trọng lượng P gắn vào tường qua bản lề, giữ nằm ngang bằng dây treo thẳng đứng. Xét moment lực đối với bản lề, chọn câu đúng:",
+      "o": [
+        "Moment lực căng > moment trọng lực.",
+        "Moment lực căng < moment trọng lực.",
+        "Moment lực căng = moment trọng lực.",
+        "Lực căng của dây = trọng lượng của thanh."
+      ],
+      "c": 2
+    },
+    {
+      "id": 248,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Điền vào chỗ trống: \"Khi lực tác dụng càng xa trục quay, moment lực … và tác dụng làm quay càng mạnh.\"",
+      "o": [
+        "càng lớn.",
+        "càng bé.",
+        "không bị ảnh hưởng.",
+        "thay đổi."
+      ],
+      "c": 0
+    },
+    {
+      "id": 249,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Dùng búa nhổ đinh, tác dụng lực F = 100 N vào đầu búa (cánh tay đòn gấp 10 lần cánh tay đòn lực cản). Lực cản của gỗ tác dụng vào đinh bằng:",
+      "o": [
+        "500 N.",
+        "1 000 N.",
+        "1 500 N.",
+        "2 000 N."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 250,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Đơn vị của moment lực M = F · d là:",
+      "o": [
+        "m/s",
+        "N·m",
+        "kg·m",
+        "N·kg"
+      ],
+      "c": 1
+    },
+    {
+      "id": 251,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Khi chế tạo bánh đà, bánh ô tô..., người ta đặt trục quay đi qua trọng tâm nhằm:",
+      "o": [
+        "tăng độ chắc chắn, kiên cố.",
+        "làm trục quay ít bị biến dạng.",
+        "làm cho chúng quay dễ dàng, ổn định hơn.",
+        "dừng chúng nhanh khi cần."
+      ],
+      "c": 2
+    },
+    {
+      "id": 252,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Moment lực tác dụng lên vật là đại lượng:",
+      "o": [
+        "đặc trưng cho tác dụng làm quay vật của lực.",
+        "dùng để xác định khối lượng vật.",
+        "đặc trưng cho độ lớn của lực tác dụng.",
+        "luôn có giá trị dương."
+      ],
+      "c": 0
+    },
+    {
+      "id": 253,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Cánh tay đòn của lực bằng:",
+      "o": [
+        "khoảng cách từ trục quay đến điểm đặt của lực.",
+        "khoảng cách từ trục quay đến trọng tâm của vật.",
+        "khoảng cách từ trục quay đến giá của lực.",
+        "khoảng cách từ trọng tâm vật đến trục quay."
+      ],
+      "c": 2
+    },
+    {
+      "id": 254,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Moment lực tác dụng lên vật có trục quay cố định là đại lượng:",
+      "o": [
+        "đặc trưng cho tác dụng làm quay và đo bằng tích của lực với cánh tay đòn.",
+        "đo bằng tích lực với cánh tay đòn, đơn vị N/m.",
+        "đặc trưng cho độ mạnh yếu của lực.",
+        "luôn có giá trị âm."
+      ],
+      "c": 0
+    },
+    {
+      "id": 255,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Lực có tác dụng làm vật rắn quay quanh một trục khi:",
+      "o": [
+        "giá lực nằm trong mặt phẳng vuông góc và cắt trục quay.",
+        "giá lực song song với trục quay.",
+        "giá lực cắt trục quay.",
+        "giá lực nằm trong mặt phẳng vuông góc với trục quay và không cắt trục quay."
+      ],
+      "c": 3
+    },
+    {
+      "id": 256,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Chọn câu sai:",
+      "o": [
+        "Moment lực đặc trưng cho tác dụng làm quay của lực.",
+        "Moment lực đo bằng nửa tích của lực với cánh tay đòn.",
+        "Moment lực đặc trưng cho tác dụng làm quay của vật.",
+        "Cánh tay đòn là khoảng cách từ trục quay đến giá của lực."
+      ],
+      "c": 1
+    },
+    {
+      "id": 257,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Khi một vật rắn quay quanh một trục (tăng tốc hoặc giảm tốc), tổng moment lực tác dụng lên vật có giá trị:",
+      "o": [
+        "bằng không.",
+        "luôn dương.",
+        "luôn âm.",
+        "khác không."
+      ],
+      "c": 3
+    },
+    {
+      "id": 258,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Phát biểu nào đúng với quy tắc moment lực?",
+      "o": [
+        "Để vật có trục quay cố định cân bằng, tổng moment các lực làm quay theo một chiều bằng tổng moment các lực làm quay ngược lại.",
+        "Tổng moment các lực phải bằng hằng số khác 0.",
+        "Tổng moment các lực phải khác 0.",
+        "Tổng moment các lực phải là vectơ đi qua trục quay."
+      ],
+      "c": 0
+    },
+    {
+      "id": 259,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Điều kiện cân bằng của vật có trục quay cố định còn gọi là:",
+      "o": [
+        "Quy tắc hợp lực đồng quy.",
+        "Quy tắc hợp lực song song.",
+        "Quy tắc hình bình hành.",
+        "Quy tắc moment lực."
+      ],
+      "c": 3
+    },
+    {
+      "id": 260,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Thanh AB dài 2 m đồng chất khối lượng m = 2 kg. Treo m₁ = 5 kg ở A và m₂ = 1 kg ở B. Đặt giá đỡ tại O cách A bao nhiêu để thanh cân bằng?",
+      "o": [
+        "1 m.",
+        "0,5 m.",
+        "2 m.",
+        "1,5 m."
+      ],
+      "c": 1,
+      "calc": true,
+      "explain": "50·x = 20·(1 − x) + 10·(2 − x) → 80x = 40 → x = 0,5 m. (Bản in ghi nhầm đơn vị N thay vì m.)"
+    },
+    {
+      "id": 261,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Lực 10 N tác dụng lên vật rắn quanh trục cố định, cánh tay đòn 20 cm. Moment lực có giá trị là:",
+      "o": [
+        "200 N·m.",
+        "20 N·m.",
+        "2 N·m.",
+        "0,2 N·m."
+      ],
+      "c": 2,
+      "calc": true,
+      "explain": "d = 0,2 m → M = 10 × 0,2 = 2 N·m."
+    },
+    {
+      "id": 262,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Người nông dân gánh 2 thúng: gạo 30 kg, ngô 20 kg bằng đòn gánh dài 1,5 m (bỏ qua khối lượng đòn). Vai người chịu lực bao nhiêu (g = 10 m/s²)?",
+      "o": [
+        "500 N.",
+        "50 N.",
+        "300 N.",
+        "560 N."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 263,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Hợp lực của hai lực song song cùng chiều là lực (1) … với hai lực và có độ lớn bằng (2) … độ lớn hai lực thành phần.",
+      "o": [
+        "(1) song song, cùng chiều; (2) tổng.",
+        "(1) song song, ngược chiều; (2) tổng.",
+        "(1) song song, cùng chiều; (2) hiệu.",
+        "(1) song song, ngược chiều; (2) hiệu."
+      ],
+      "c": 0
+    },
+    {
+      "id": 264,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Khi một vật rắn bắt đầu quay nhanh dần quanh trục, tổng moment lực tác dụng lên vật:",
+      "o": [
+        "bằng không.",
+        "luôn dương.",
+        "luôn âm.",
+        "khác không."
+      ],
+      "c": 3
+    },
+    {
+      "id": 265,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Moment của lực 5,5 N với cánh tay đòn 2 m là:",
+      "o": [
+        "10 N.",
+        "10 N·m.",
+        "11 N.",
+        "11 N·m."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 266,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Moment lực càng lớn thì:",
+      "o": [
+        "lực luôn nhỏ hơn.",
+        "cánh tay đòn luôn bằng 0.",
+        "tác dụng làm quay càng lớn.",
+        "tác dụng làm quay càng nhỏ."
+      ],
+      "c": 2
+    },
+    {
+      "id": 267,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Lực làm vật rắn quay quanh trục khi:",
+      "o": [
+        "giá lực vuông góc và cắt trục quay.",
+        "giá lực song song với trục quay.",
+        "giá lực cắt trục quay.",
+        "giá lực nằm trong mặt phẳng vuông góc với trục quay và không cắt trục quay."
+      ],
+      "c": 3
+    },
+    {
+      "id": 268,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Tác dụng của một lực lên vật rắn không đổi khi:",
+      "o": [
+        "dịch chuyển lực song song.",
+        "quay giá lực một góc 90°.",
+        "lực đó trượt trên giá của nó.",
+        "giảm độ lớn của lực."
+      ],
+      "c": 2
+    },
+    {
+      "id": 269,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Muốn vật có trục quay cố định nằm cân bằng thì:",
+      "o": [
+        "tổng moment các lực làm quay một chiều bằng tổng moment các lực làm quay chiều ngược lại.",
+        "tổng moment các lực bằng hằng số khác 0.",
+        "tổng moment các lực khác 0.",
+        "giá các lực đều phải song song."
+      ],
+      "c": 0
+    },
+    {
+      "id": 270,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Để mở cánh cửa dễ dàng, lực tác dụng vào cửa cần có giá:",
+      "o": [
+        "đi qua bản lề.",
+        "nằm trong mặt phẳng cửa.",
+        "xa trục quay và vuông góc với trục quay.",
+        "song song với trục quay."
+      ],
+      "c": 2
+    },
+    {
+      "id": 271,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Khi đi xe đạp, lực nào sau đây không gây ra moment lực làm quay ghi-đông hoặc bàn đạp?",
+      "o": [
+        "Lực tay bóp phanh.",
+        "Lực chân đạp bàn đạp.",
+        "Lực cản của không khí lên người và xe.",
+        "Lực tay tác dụng lên ghi-đông để lái xe."
+      ],
+      "c": 2
+    },
+    {
+      "id": 272,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Khi nói về moment lực đối với một trục quay, điều nào dưới đây sai?",
+      "o": [
+        "Đặc trưng cho tác dụng làm quay của lực.",
+        "Có đơn vị là N·m.",
+        "Đo bằng tích độ lớn lực với cánh tay đòn.",
+        "Không phụ thuộc vào vị trí trục quay."
+      ],
+      "c": 3,
+      "explain": "Moment lực phụ thuộc vào vị trí trục quay (vì cánh tay đòn d phụ thuộc khoảng cách tới trục quay)."
+    },
+    {
+      "id": 273,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Hai người khiêng vật nặng 1 200 N bằng đòn tre dài 1 m, điểm treo cách vai người thứ nhất 40 cm (bỏ qua trọng lượng đòn). Lực mỗi người chịu là:",
+      "o": [
+        "480 N, 720 N.",
+        "450 N, 630 N.",
+        "385 N, 720 N.",
+        "545 N, 825 N."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 274,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Người gánh thúng gạo 300 N và thúng ngô 200 N trên đòn dài 1,5 m (bỏ qua trọng lượng đòn). Vai đặt ở đâu và chịu lực bao nhiêu?",
+      "o": [
+        "Cách thúng gạo 60 cm, vai chịu 500 N.",
+        "Cách thúng gạo 30 cm, vai chịu 300 N.",
+        "Cách thúng gạo 20 cm, vai chịu 400 N.",
+        "Cách thúng gạo 50 cm, vai chịu 600 N."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 275,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Tấm ván nặng 240 N bắc qua mương, trọng tâm cách bờ A 2,4 m và cách bờ B 1,2 m. Lực ván tác dụng lên hai bờ mương là:",
+      "o": [
+        "80 N, 160 N.",
+        "70 N, 150 N.",
+        "50 N, 100 N.",
+        "60 N, 130 N."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 276,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Lực làm vật rắn quay quanh trục khi:",
+      "o": [
+        "giá lực nằm trong mặt phẳng vuông góc với trục quay và không cắt trục quay.",
+        "giá lực vuông góc và cắt trục quay.",
+        "giá lực cắt trục quay.",
+        "giá lực song song với trục quay."
+      ],
+      "c": 0
+    },
+    {
+      "id": 277,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Đối với vật quay quanh trục cố định, phát biểu nào đúng?",
+      "o": [
+        "Khi tốc độ quay thay đổi thì chắc chắn có moment lực tác dụng lên vật.",
+        "Khi ngừng tác dụng moment lực, vật quay lập tức dừng lại.",
+        "Không có moment lực thì vật chắc chắn đứng yên.",
+        "Vật đang quay đều nhờ có moment lực khác 0."
+      ],
+      "c": 0
+    },
+    {
+      "id": 278,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Moment của lực 5,5 N có cánh tay đòn 2 m bằng:",
+      "o": [
+        "11 N·m.",
+        "11 N.",
+        "10 N.",
+        "10 N·m."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 279,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Moment lực tác dụng lên vật là đại lượng:",
+      "o": [
+        "dùng để xác định khối lượng vật.",
+        "đặc trưng cho tác dụng làm quay vật của lực.",
+        "không phụ thuộc vào lực tác dụng.",
+        "luôn lớn hơn 0."
+      ],
+      "c": 1
+    },
+    {
+      "id": 280,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Mức quán tính quay của vật quanh trục cố định không phụ thuộc vào:",
+      "o": [
+        "khối lượng và sự phân bố khối lượng quanh trục.",
+        "kích thước vật.",
+        "tốc độ góc của vật.",
+        "vật liệu tạo nên vật."
+      ],
+      "c": 2
+    },
+    {
+      "id": 281,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Vật rắn quay quanh trục cố định. Các điểm không thuộc trục quay:",
+      "o": [
+        "quay được những góc khác nhau trong cùng thời gian.",
+        "có cùng gia tốc dài tại cùng thời điểm.",
+        "có cùng vận tốc dài tại cùng thời điểm.",
+        "có cùng tốc độ góc tại cùng thời điểm."
+      ],
+      "c": 3
+    },
+    {
+      "id": 282,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Vật quay quanh trục cố định với tốc độ góc ω = 2,8 rad/s (bỏ qua ma sát). Nếu moment lực tác dụng mất đi thì:",
+      "o": [
+        "vật đổi chiều quay.",
+        "vật quay chậm dần rồi dừng.",
+        "vật quay đều với tốc độ góc 2,8 rad/s.",
+        "vật dừng ngay."
+      ],
+      "c": 2
+    },
+    {
+      "id": 283,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Vật rắn có trục quay cố định chịu tác dụng của moment ngẫu lực sẽ quay quanh:",
+      "o": [
+        "trục qua trọng tâm.",
+        "trục cố định đó.",
+        "trục xiên bất kì.",
+        "trục bất kì."
+      ],
+      "c": 1
+    },
+    {
+      "id": 284,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Ngẫu lực có độ lớn mỗi lực F = 40 N, moment ngẫu lực M = 12 N·m. Cánh tay đòn của ngẫu lực là:",
+      "o": [
+        "30 cm.",
+        "3 cm.",
+        "3 m.",
+        "0,3 mm."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 285,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Ngẫu lực có độ lớn mỗi lực F = 5 N, cánh tay đòn d = 20 cm. Moment của ngẫu lực là:",
+      "o": [
+        "100 N·m.",
+        "2 N·m.",
+        "0,5 N·m.",
+        "1 N·m."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 286,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Moment lực đối với một trục quay đặc trưng cho:",
+      "o": [
+        "tác dụng kéo.",
+        "tác dụng làm quay.",
+        "tác dụng uốn.",
+        "tác dụng nén."
+      ],
+      "c": 1
+    },
+    {
+      "id": 287,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Chuyển động của đinh vít khi vặn vào gỗ là:",
+      "o": [
+        "thẳng và xiên.",
+        "chuyển động đều.",
+        "không phải chuyển động.",
+        "chuyển động quay (kết hợp tiến)."
+      ],
+      "c": 3
+    },
+    {
+      "id": 288,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Công thức tính moment lực là:",
+      "o": [
+        "F = m·a.",
+        "M = F/d.",
+        "P = m·g.",
+        "M = F·d."
+      ],
+      "c": 3
+    },
+    {
+      "id": 289,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Phát biểu nào sau đây sai?",
+      "o": [
+        "Vật rắn có khoảng cách giữa hai điểm bất kì không đổi.",
+        "Trọng tâm là điểm đặt của trọng lực.",
+        "Tác dụng của lực lên vật rắn thay đổi khi điểm đặt trượt trên giá của nó.",
+        "Khi vật rắn cân bằng thì mọi điểm của nó đứng yên."
+      ],
+      "c": 2
+    },
+    {
+      "id": 290,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Đơn vị moment lực là:",
+      "o": [
+        "kg·m/s².",
+        "N·m.",
+        "kg·m/s.",
+        "N/m²."
+      ],
+      "c": 1
+    },
+    {
+      "id": 291,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Cánh tay đòn của lực là đoạn thẳng chỉ:",
+      "o": [
+        "khoảng cách từ trục quay đến giá của lực.",
+        "khoảng cách từ trục quay đến điểm đặt lực.",
+        "khoảng cách từ vật đến giá lực.",
+        "khoảng cách từ trục quay đến vật."
+      ],
+      "c": 0
+    },
+    {
+      "id": 292,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Quy tắc moment lực có thể dùng cho:",
+      "o": [
+        "chỉ vật có trục quay cố định.",
+        "chỉ vật không có trục quay cố định.",
+        "không dùng cho vật nào.",
+        "cả vật có trục quay cố định và không cố định."
+      ],
+      "c": 3
+    },
+    {
+      "id": 293,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Điền vào chỗ trống: \"Lực tác dụng lên một vật có thể làm vật … quanh một trục hay điểm cố định.\"",
+      "o": [
+        "quay.",
+        "đứng yên.",
+        "biến đổi.",
+        "thay đổi."
+      ],
+      "c": 0
+    },
+    {
+      "id": 294,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Điền vào chỗ trống: \"Tác dụng làm quay của lực phụ thuộc vào điểm đặt, … và hướng của lực.\"",
+      "o": [
+        "độ thẳng.",
+        "độ to.",
+        "độ lớn.",
+        "độ nhỏ."
+      ],
+      "c": 2
+    },
+    {
+      "id": 295,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Điền vào chỗ trống: \"Tác dụng làm quay của lực quanh trục cố định được đặc trưng bằng …\"",
+      "o": [
+        "lực ma sát.",
+        "moment lực.",
+        "lực đẩy.",
+        "lực hút."
+      ],
+      "c": 1
+    },
+    {
+      "id": 296,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Điền vào chỗ trống: \"Lực càng lớn thì moment lực càng …, tác dụng làm quay càng lớn.\"",
+      "o": [
+        "nhỏ.",
+        "lớn.",
+        "bằng nhau.",
+        "kém hơn."
+      ],
+      "c": 1
+    },
+    {
+      "id": 297,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Điền vào chỗ trống: \"Giá của lực càng … trục quay thì moment lực càng lớn.\"",
+      "o": [
+        "xa.",
+        "gần.",
+        "nhỏ.",
+        "lớn."
+      ],
+      "c": 0
+    },
+    {
+      "id": 298,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Hoạt động nào sau đây không xuất hiện moment lực?",
+      "o": [
+        "Dùng tay kéo thẳng ngăn kéo bàn.",
+        "Dùng tay xoay bánh lái tàu thủy.",
+        "Dùng tay vặn khóa vòi nước.",
+        "Dùng cờ lê vặn bu-lông."
+      ],
+      "c": 0
+    },
+    {
+      "id": 299,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 18: Lực có thể làm quay vật",
+      "q": "Cách dễ nhất để mở cánh cửa sắt nặng là tác dụng lực ở:",
+      "o": [
+        "gần bản lề.",
+        "giữa cửa.",
+        "ngay tại bản lề.",
+        "mép cửa cách xa bản lề."
+      ],
+      "c": 3
+    },
+    {
+      "id": 300,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Dụng cụ nào không phải là ứng dụng của đòn bẩy?",
+      "o": [
+        "Cái kéo.",
+        "Cái kìm.",
+        "Cái cưa.",
+        "Cái mở nút chai."
+      ],
+      "c": 2
+    },
+    {
+      "id": 301,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Quan sát công nhân đẩy xe cút kít: Bình nói đòn bẩy loại 1, Lan nói loại 2, Chi nói loại 3. Ai đúng?",
+      "o": [
+        "Chỉ Bình đúng.",
+        "Chỉ Lan đúng.",
+        "Chỉ Chi đúng.",
+        "Cả 3 đều sai."
+      ],
+      "c": 1
+    },
+    {
+      "id": 302,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Hai quả cầu đặc bằng đồng và sắt cùng kích thước treo hai đầu đòn bẩy (OA = OB). Đòn bẩy sẽ:",
+      "o": [
+        "cân bằng.",
+        "nghiêng về phía sắt.",
+        "nghiêng về phía đồng.",
+        "chưa khẳng định được."
+      ],
+      "c": 2,
+      "explain": "Đồng có khối lượng riêng lớn hơn sắt (8900 > 7800 kg/m³) nên nặng hơn."
+    },
+    {
+      "id": 303,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Vật nào là ứng dụng của đòn bẩy?",
+      "o": [
+        "Cầu trượt.",
+        "Tấm ván đẩy xe.",
+        "Ròng rọc đỉnh cột cờ.",
+        "Cây bấm giấy."
+      ],
+      "c": 3
+    },
+    {
+      "id": 304,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Máy cơ đơn giản nào không cho lợi về lực?",
+      "o": [
+        "Đòn bẩy.",
+        "Mặt phẳng nghiêng.",
+        "Ròng rọc cố định.",
+        "Ròng rọc động."
+      ],
+      "c": 2
+    },
+    {
+      "id": 305,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Dao cắt giấy (bàn cắt giấy) ở tiệm photocopy: Bình bảo không phải máy cơ đơn giản, Lan bảo đòn bẩy loại 1, Chi bảo loại 2. Ai đúng?",
+      "o": [
+        "Chỉ Bình đúng.",
+        "Chỉ Lan đúng.",
+        "Chỉ Chi đúng.",
+        "Cả 3 đều sai."
+      ],
+      "c": 2
+    },
+    {
+      "id": 306,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Đòn bẩy loại 1 có OO₁ < OO₂. Hai lực F₁, F₂ tác dụng ở O₁, O₂. Để đòn cân bằng thì:",
+      "o": [
+        "F₂ > F₁.",
+        "F₂ < F₁.",
+        "F₁ = F₂.",
+        "Không thể cân bằng."
+      ],
+      "c": 1
+    },
+    {
+      "id": 307,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Để bẩy hòn đá nặng sang bên cạnh, người ta thường dùng:",
+      "o": [
+        "ròng rọc cố định.",
+        "mặt phẳng nghiêng.",
+        "đòn bẩy.",
+        "mặt phẳng nghiêng và đòn bẩy."
+      ],
+      "c": 2
+    },
+    {
+      "id": 308,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Dùng đòn bẩy được lợi về lực khi:",
+      "o": [
+        "OO₁ = OO₂.",
+        "OO₁ > OO₂ (O₁ là điểm đặt lực cản).",
+        "OO₁ < OO₂ (O₁ là điểm đặt lực cản, O₂ là lực tác dụng).",
+        "Tất cả đều sai."
+      ],
+      "c": 2
+    },
+    {
+      "id": 309,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Đòn bẩy loại 2 có điểm tựa O nằm ngoài khoảng giữa O₁, O₂; vị trí lực tác dụng F₂ nằm … điểm tựa O hơn vị trí lực cản F₁.",
+      "o": [
+        "xa.",
+        "gần.",
+        "chính giữa.",
+        "bất kì."
+      ],
+      "c": 0
+    },
+    {
+      "id": 310,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Đòn bẩy loại 1 là loại đòn bẩy có điểm tựa O nằm … điểm đặt O₁, O₂ của hai lực F₁ và F₂.",
+      "o": [
+        "xa.",
+        "chính giữa.",
+        "trong khoảng.",
+        "bất kì."
+      ],
+      "c": 2
+    },
+    {
+      "id": 311,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Đòn bẩy không cho lợi về lực (đòn bẩy loại 3) có điểm tựa O nằm ngoài khoảng giữa O₁, O₂; vị trí lực tác dụng F₂ nằm … điểm tựa O hơn vị trí lực cản F₁.",
+      "o": [
+        "xa.",
+        "gần.",
+        "chính giữa.",
+        "bất kì."
+      ],
+      "c": 1
+    },
+    {
+      "id": 312,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Khớp cổ giữ đầu người là đòn bẩy loại mấy?",
+      "o": [
+        "Loại 1.",
+        "Loại 2.",
+        "Vừa loại 1, vừa loại 2.",
+        "Không phải đòn bẩy."
+      ],
+      "c": 0
+    },
+    {
+      "id": 313,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Thước gỗ trong hình bên đóng vai trò gì?",
+      "o": [
+        "Dụng cụ đo chiều dài.",
+        "Đòn bẩy.",
+        "Dụng cụ chêm.",
+        "Dụng cụ học tập."
+      ],
+      "c": 1,
+      "img": "/onbai/images/ly/b19_c14.jpg"
+    },
+    {
+      "id": 314,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Hình bên ứng dụng nguyên tắc đòn bẩy loại mấy?",
+      "o": [
+        "Đòn bẩy loại 1.",
+        "Đòn bẩy loại 2.",
+        "Đòn bẩy loại 3.",
+        "Đòn bẩy loại 1 và 2."
+      ],
+      "c": 0,
+      "img": "/onbai/images/ly/b19_c15.jpg"
+    },
+    {
+      "id": 315,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Cái kéo cắt giấy thuộc đòn bẩy loại mấy?",
+      "o": [
+        "Đòn bẩy loại 1.",
+        "Đòn bẩy loại 2.",
+        "Đòn bẩy loại 3.",
+        "Đòn bẩy loại 1 và 2."
+      ],
+      "c": 0
+    },
+    {
+      "id": 316,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Xe cút kít thuộc đòn bẩy loại mấy?",
+      "o": [
+        "Đòn bẩy loại 1.",
+        "Đòn bẩy loại 2.",
+        "Đòn bẩy loại 3.",
+        "Đòn bẩy loại 1 và 2."
+      ],
+      "c": 1,
+      "img": "/onbai/images/ly/b19_c17.jpg"
+    },
+    {
+      "id": 317,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Cái kẹp vỏ hạt thuộc đòn bẩy loại mấy?",
+      "o": [
+        "Đòn bẩy loại 1.",
+        "Đòn bẩy loại 2.",
+        "Đòn bẩy loại 3.",
+        "Đòn bẩy loại 1 và 2."
+      ],
+      "c": 1,
+      "img": "/onbai/images/ly/b19_c18.jpg"
+    },
+    {
+      "id": 318,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Đòn bẩy loại nào có thể cho lợi về lực và thay đổi hướng tác dụng lực?",
+      "o": [
+        "Đòn bẩy loại 1.",
+        "Đòn bẩy loại 2.",
+        "Đòn bẩy loại 3.",
+        "Đòn bẩy loại 1 và 2."
+      ],
+      "c": 0
+    },
+    {
+      "id": 319,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Đòn bẩy loại nào luôn cho lợi về lực giúp nâng vật nặng dễ hơn (cùng chiều lực nâng)?",
+      "o": [
+        "Đòn bẩy loại 1.",
+        "Đòn bẩy loại 2.",
+        "Đòn bẩy loại 3.",
+        "Đòn bẩy loại 1 và 2."
+      ],
+      "c": 1
+    },
+    {
+      "id": 320,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Đòn bẩy loại nào không cho lợi về lực nhưng giúp di chuyển vật nhanh và linh hoạt hơn?",
+      "o": [
+        "Đòn bẩy loại 1.",
+        "Đòn bẩy loại 2.",
+        "Đòn bẩy loại 3.",
+        "Đòn bẩy loại 1 và 2."
+      ],
+      "c": 2
+    },
+    {
+      "id": 321,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Mái chèo thuộc ứng dụng đòn bẩy loại mấy (theo SGK KHTN 8)?",
+      "o": [
+        "Đòn bẩy loại 1.",
+        "Đòn bẩy loại 2.",
+        "Đòn bẩy loại 3.",
+        "Đòn bẩy loại 1 và 2."
+      ],
+      "c": 0,
+      "img": "/onbai/images/ly/b19_c22.jpg"
+    },
+    {
+      "id": 322,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Cái bấm kim (ghim giấy) là ứng dụng đòn bẩy loại mấy?",
+      "o": [
+        "Đòn bẩy loại 1.",
+        "Đòn bẩy loại 2.",
+        "Đòn bẩy loại 3.",
+        "Đòn bẩy loại 1 và 2."
+      ],
+      "c": 1
+    },
+    {
+      "id": 323,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Cần câu cá là ứng dụng đòn bẩy loại mấy?",
+      "o": [
+        "Đòn bẩy loại 1.",
+        "Đòn bẩy loại 2.",
+        "Đòn bẩy loại 3.",
+        "Đòn bẩy loại 1 và 2."
+      ],
+      "c": 2
+    },
+    {
+      "id": 324,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Hình bên (cổ và đầu người) mô tả đòn bẩy loại mấy?",
+      "o": [
+        "Đòn bẩy loại 1.",
+        "Đòn bẩy loại 2.",
+        "Đòn bẩy loại 3.",
+        "Đòn bẩy loại 1 và 2."
+      ],
+      "c": 0,
+      "img": "/onbai/images/ly/b19_c25.jpg"
+    },
+    {
+      "id": 325,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Hình bên (bàn chân kiễng gót) mô tả đòn bẩy loại mấy?",
+      "o": [
+        "Đòn bẩy loại 1.",
+        "Đòn bẩy loại 2.",
+        "Đòn bẩy loại 3.",
+        "Đòn bẩy loại 1 và 2."
+      ],
+      "c": 1,
+      "img": "/onbai/images/ly/b19_c26.jpg"
+    },
+    {
+      "id": 326,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Hình bên (cái nhíp) mô tả đòn bẩy loại mấy?",
+      "o": [
+        "Đòn bẩy loại 1.",
+        "Đòn bẩy loại 2.",
+        "Đòn bẩy loại 3.",
+        "Đòn bẩy loại 1 và 2."
+      ],
+      "c": 2,
+      "img": "/onbai/images/ly/b19_c27.jpg"
+    },
+    {
+      "id": 327,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Hình bên (xe cút kít) mô tả đòn bẩy loại mấy?",
+      "o": [
+        "Đòn bẩy loại 1.",
+        "Đòn bẩy loại 2.",
+        "Đòn bẩy loại 3.",
+        "Đòn bẩy loại 1 và 2."
+      ],
+      "c": 1,
+      "img": "/onbai/images/ly/b19_c28.jpg"
+    },
+    {
+      "id": 328,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Hình bên (cánh tay ném bóng) mô tả đòn bẩy loại mấy?",
+      "o": [
+        "Đòn bẩy loại 1.",
+        "Đòn bẩy loại 2.",
+        "Đòn bẩy loại 3.",
+        "Đòn bẩy loại 1 và 2."
+      ],
+      "c": 2,
+      "img": "/onbai/images/ly/b19_c29.jpg"
+    },
+    {
+      "id": 329,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Hình bên (nâng gót chân) mô tả đòn bẩy loại mấy?",
+      "o": [
+        "Đòn bẩy loại 1.",
+        "Đòn bẩy loại 2.",
+        "Đòn bẩy loại 3.",
+        "Đòn bẩy loại 1 và 2."
+      ],
+      "c": 1,
+      "img": "/onbai/images/ly/b19_c30.jpg"
+    },
+    {
+      "id": 330,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Hình bên (gấp khuỷu tay) mô tả đòn bẩy loại mấy?",
+      "o": [
+        "Đòn bẩy loại 1.",
+        "Đòn bẩy loại 2.",
+        "Đòn bẩy loại 3.",
+        "Đòn bẩy loại 1 và 2."
+      ],
+      "c": 2,
+      "img": "/onbai/images/ly/b19_c31.jpg"
+    },
+    {
+      "id": 331,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Đòn bẩy là dụng cụ dùng để:",
+      "o": [
+        "làm thay đổi tính chất hóa học của vật.",
+        "làm biến đổi màu sắc của vật.",
+        "làm đổi hướng (hoặc độ lớn) của lực tác dụng vào vật.",
+        "làm thay đổi khối lượng của vật."
+      ],
+      "c": 2
+    },
+    {
+      "id": 332,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Hoạt động nào dưới đây không dùng vật dụng như một đòn bẩy?",
+      "o": [
+        "Dùng kéo cắt giấy.",
+        "Dùng búa đóng đinh.",
+        "Dùng kìm cắt sắt.",
+        "Dùng búa nhổ đinh."
+      ],
+      "c": 1
+    },
+    {
+      "id": 333,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Khi hoạt động, đòn bẩy sẽ quay quanh:",
+      "o": [
+        "điểm tựa.",
+        "đầu chịu lực.",
+        "điểm giữa của đòn.",
+        "điểm tác dụng lực."
+      ],
+      "c": 0
+    },
+    {
+      "id": 334,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Bộ phận nào ở xe đạp hoạt động như đòn bẩy?",
+      "o": [
+        "Yên xe.",
+        "Khung xe.",
+        "Má phanh.",
+        "Tay phanh."
+      ],
+      "c": 3
+    },
+    {
+      "id": 335,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Vật nào không thể dùng làm đòn bẩy?",
+      "o": [
+        "Thanh sắt.",
+        "Cây gậy.",
+        "Bút chì.",
+        "Quả bóng."
+      ],
+      "c": 3
+    },
+    {
+      "id": 336,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Trong hình bên, người Ai Cập cổ đại dùng dụng cụ hoạt động theo nguyên tắc nào?",
+      "o": [
+        "Mặt phẳng nghiêng.",
+        "Đòn bẩy.",
+        "Đòn bẩy và ròng rọc.",
+        "Mặt phẳng nghiêng và đòn bẩy."
+      ],
+      "c": 1,
+      "img": "/onbai/images/ly/b19_c37.jpg"
+    },
+    {
+      "id": 337,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Trong hình bên, lực bẩy nào có lợi nhất (nhỏ nhất)?",
+      "o": [
+        "Lực F₁.",
+        "Lực F₂.",
+        "Lực F₃.",
+        "Lực F₄."
+      ],
+      "c": 3,
+      "img": "/onbai/images/ly/b19_c38.jpg",
+      "explain": "Điểm đặt D xa điểm tựa O nhất nên cần lực nhỏ nhất (F₄ có mũi tên ngắn nhất)."
+    },
+    {
+      "id": 338,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Hệ thống đòn bẩy như hình vẽ. O₁ cách O 20 cm, treo vật 250 g ở O₁. Để cân bằng, treo vật 100 g ở O₂ cách O bao nhiêu?",
+      "o": [
+        "20 cm.",
+        "25 cm.",
+        "40 cm.",
+        "50 cm."
+      ],
+      "c": 3,
+      "img": "/onbai/images/ly/b19_c39.jpg",
+      "calc": true,
+      "explain": "250 × 20 = 100 × d₂ → d₂ = 50 cm."
+    },
+    {
+      "id": 339,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 19: Đòn bẩy",
+      "q": "Bấm móng tay là sự kết hợp của bao nhiêu loại đòn bẩy?",
+      "o": [
+        "2 loại: I và II.",
+        "3 loại.",
+        "2 loại: I và III.",
+        "2 loại: II và III."
+      ],
+      "c": 3
+    }
+  ]
+}

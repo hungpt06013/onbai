@@ -538,8 +538,12 @@ body.dark .apply-btn:hover { background-color: #475569 !important; }
         </div>
 
         <div class="p-8">
+          <div id="partFilterBar" class="hidden mb-5">
+            <p class="text-sm font-semibold text-gray-500 text-center mb-3">Chọn phần muốn học</p>
+            <div id="partFilterBtns" class="flex flex-wrap justify-center gap-2"></div>
+          </div>
           <div id="lessonFilterBar" class="hidden mb-6">
-            <p class="text-sm font-semibold text-gray-500 text-center mb-3">Chọn bài muốn học</p>
+            <p id="lessonFilterLabel" class="text-sm font-semibold text-gray-500 text-center mb-3">Chọn bài muốn học</p>
             <div id="lessonFilterBtns" class="flex flex-wrap justify-center gap-2"></div>
           </div>
           <div id="typeFilterBar" class="hidden mb-6">
@@ -1361,7 +1365,9 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
       currentSubject = subjectKey;
       const d = subjectData[subjectKey];
       questionTypeFilter = 'all';
+      questionPartFilter = 'all';
       questionLessonFilter = 'all';
+      renderPartFilterBar();
       renderLessonFilterBar();
       renderTypeFilterBar();
       const totalQuestions = d.questions.length;
@@ -1385,40 +1391,97 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
     const TYPE_FILTER_LABELS = { mcq: 'Học trắc nghiệm', tf: 'Học đúng sai', text: 'Học điền' };
     let questionTypeFilter = 'all'; // 'all' | 'mcq' | 'tf' | 'text'
     // Môn có "lessonFilter": true trong index.json và câu hỏi có trường "bai" (vd. "Bài 4")
-    // hiện thanh chọn bài. 'all' = tất cả các bài.
+    // hiện thanh chọn bài; nếu có thêm trường "phan" (từ 2 phần trở lên) hiện thanh chọn 2 cấp (Phần → Bài/Đề/Chương).
+    let questionPartFilter = 'all';
     let questionLessonFilter = 'all';
 
-    // Danh sách câu đang học (đã lọc theo dạng câu)
+    // Danh sách câu đang học (đã lọc theo dạng câu, phần và bài)
     function activeQuestions() {
       return subjectData[currentSubject].questions.filter(q =>
         (questionTypeFilter === 'all' || q.type === questionTypeFilter) &&
+        (questionPartFilter === 'all' || q.phan === questionPartFilter) &&
         (questionLessonFilter === 'all' || q.bai === questionLessonFilter));
     }
 
-    function lessonList() {
+    function partList() {
       const all = (subjectData[currentSubject] && subjectData[currentSubject].questions) || [];
       const out = [];
-      all.forEach(q => { if (q.bai && !out.includes(q.bai)) out.push(q.bai); });
+      all.forEach(q => { if (q.phan && !out.includes(q.phan)) out.push(q.phan); });
       return out;
+    }
+
+    function lessonList(partFilter = questionPartFilter) {
+      const all = (subjectData[currentSubject] && subjectData[currentSubject].questions) || [];
+      const out = [];
+      all.forEach(q => {
+        if (partFilter !== 'all' && q.phan !== partFilter) return;
+        if (q.bai && !out.includes(q.bai)) out.push(q.bai);
+      });
+      return out;
+    }
+
+    function renderPartFilterBar() {
+      const bar = document.getElementById('partFilterBar');
+      const btns = document.getElementById('partFilterBtns');
+      const entry = subjectsIndex.find(s => s.id === currentSubject);
+      const all = (subjectData[currentSubject] && subjectData[currentSubject].questions) || [];
+      const parts = partList();
+      if (!entry || !entry.lessonFilter || parts.length < 2) {
+        questionPartFilter = 'all';
+        bar.classList.add('hidden');
+        btns.innerHTML = '';
+        return;
+      }
+      if (questionPartFilter !== 'all' && !parts.includes(questionPartFilter)) questionPartFilter = 'all';
+      const typed = all.filter(q => questionTypeFilter === 'all' || q.type === questionTypeFilter);
+      const opts = [['all', 'Tất cả các phần', typed.length]]
+        .concat(parts.map(p => [p, p, typed.filter(q => q.phan === p).length]));
+      btns.innerHTML = opts.map(([key, label, n]) =>
+        `<button type="button" data-part="${escapeHtml(key)}" class="type-filter-btn${key === questionPartFilter ? ' active' : ''}">${escapeHtml(label)}<span class="type-filter-count">${n}</span></button>`
+      ).join('');
+      btns.querySelectorAll('button').forEach(b => b.addEventListener('click', () => setQuestionPartFilter(b.dataset.part)));
+      bar.classList.remove('hidden');
+    }
+
+    function setQuestionPartFilter(part) {
+      if (part === questionPartFilter) return;
+      questionPartFilter = part;
+      const availableLessons = lessonList(part);
+      if (questionLessonFilter !== 'all' && !availableLessons.includes(questionLessonFilter)) {
+        questionLessonFilter = 'all';
+      }
+      afterFilterChange();
     }
 
     function renderLessonFilterBar() {
       const bar = document.getElementById('lessonFilterBar');
       const btns = document.getElementById('lessonFilterBtns');
+      const labelEl = document.getElementById('lessonFilterLabel');
       const entry = subjectsIndex.find(s => s.id === currentSubject);
       const all = (subjectData[currentSubject] && subjectData[currentSubject].questions) || [];
-      const lessons = lessonList();
+      const hasParts = partList().length >= 2;
+      const lessons = lessonList(questionPartFilter);
       if (!entry || !entry.lessonFilter || lessons.length < 2) {
-        questionLessonFilter = 'all';
+        if (!hasParts || lessons.length === 0) questionLessonFilter = 'all';
         bar.classList.add('hidden');
         btns.innerHTML = '';
         return;
       }
       if (questionLessonFilter !== 'all' && !lessons.includes(questionLessonFilter)) questionLessonFilter = 'all';
-      // Số câu hiển thị theo dạng câu đang chọn
-      const typed = all.filter(q => questionTypeFilter === 'all' || q.type === questionTypeFilter);
-      const opts = [['all', 'Tất cả các bài', typed.length]]
-        .concat(lessons.map(b => [b, b, typed.filter(q => q.bai === b).length]));
+      if (labelEl) {
+        labelEl.textContent = hasParts
+          ? (questionPartFilter === 'all' ? 'Chọn chương / đề / bài muốn học' : `Chọn mục trong ${questionPartFilter}`)
+          : 'Chọn bài muốn học';
+      }
+      // Số câu hiển thị theo dạng câu và phần đang chọn
+      const scoped = all.filter(q =>
+        (questionTypeFilter === 'all' || q.type === questionTypeFilter) &&
+        (questionPartFilter === 'all' || q.phan === questionPartFilter));
+      const allLabel = hasParts
+        ? (questionPartFilter === 'all' ? 'Tất cả' : 'Cả phần này')
+        : 'Tất cả các bài';
+      const opts = [['all', allLabel, scoped.length]]
+        .concat(lessons.map(b => [b, b, scoped.filter(q => q.bai === b).length]));
       btns.innerHTML = opts.map(([key, label, n]) =>
         `<button type="button" data-lesson="${escapeHtml(key)}" class="type-filter-btn${key === questionLessonFilter ? ' active' : ''}">${escapeHtml(label)}<span class="type-filter-count">${n}</span></button>`
       ).join('');
@@ -1430,6 +1493,7 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
       // Hàng đợi câu ngẫu nhiên giữ chỉ số theo danh sách cũ → làm lại từ đầu
       randomQueue = []; randomQueuePos = 0; randomHistory = []; randomHistoryPos = null;
       randomModeStats = { totalAnswered: 0, totalCorrect: 0 };
+      renderPartFilterBar();
       renderLessonFilterBar();
       renderTypeFilterBar();
       const totalQuestions = activeQuestions().length;
@@ -1459,7 +1523,9 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
         return;
       }
       if (questionTypeFilter !== 'all' && !types.includes(questionTypeFilter)) questionTypeFilter = 'all';
-      const inLesson = all.filter(q => questionLessonFilter === 'all' || q.bai === questionLessonFilter);
+      const inLesson = all.filter(q =>
+        (questionPartFilter === 'all' || q.phan === questionPartFilter) &&
+        (questionLessonFilter === 'all' || q.bai === questionLessonFilter));
       const opts = [['all', 'Tất cả', inLesson.length]]
         .concat(types.map(t => [t, TYPE_FILTER_LABELS[t], inLesson.filter(q => q.type === t).length]));
       btns.innerHTML = opts.map(([key, label, n]) =>
@@ -1929,6 +1995,7 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
       const state = {
         currentSubject,
         questionTypeFilter,
+        questionPartFilter,
         questionLessonFilter,
         quizMode,
         quizStarted,
@@ -1974,7 +2041,9 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
         // Phục hồi tất cả biến
         currentSubject = state.currentSubject;
         questionTypeFilter = state.questionTypeFilter || 'all';
+        questionPartFilter = state.questionPartFilter || 'all';
         questionLessonFilter = state.questionLessonFilter || 'all';
+        renderPartFilterBar();
         renderLessonFilterBar();
         renderTypeFilterBar();
         quizMode = state.quizMode;

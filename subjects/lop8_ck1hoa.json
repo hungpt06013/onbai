@@ -1,0 +1,2437 @@
+{
+  "fullName": "CK1 HÓA - Bài 3 đến 7 KHTN 8",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 1",
+      "q": "Sự biến đổi nào sau đây không phải là biến đổi hóa học?",
+      "o": [
+        "Hơi nến cháy trong không khí tạo thành khí carbon dioxide và hơi nước.",
+        "Hòa tan muối ăn vào nước tạo thành dung dịch muối.",
+        "Sắt (iron) cháy trong lưu huỳnh (sulfur) tạo thành muối iron(II) sulfide.",
+        "Khí hydrogen cháy trong oxygen tạo thành hơi nước."
+      ],
+      "c": 1
+    },
+    {
+      "id": 2,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 1",
+      "q": "Cho các dấu hiệu sau:\n(1) Có chất kết tủa (chất không tan).\n(2) Có chất khí thoát ra (sủi bọt).\n(3) Có sự thay đổi màu sắc.\n(4) Tỏa nhiệt hoặc phát sáng.\n(5) Có sự thay đổi trạng thái.\nSố dấu hiệu giúp ta nhận biết có phản ứng hóa học xảy ra là",
+      "o": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "c": 3,
+      "explain": "Bốn dấu hiệu giúp nhận biết có phản ứng hóa học xảy ra là (1), (2), (3), (4). Thay đổi trạng thái đơn thuần (như nước đá tan, nước bay hơi) có thể chỉ là biến đổi vật lí."
+    },
+    {
+      "id": 3,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 1",
+      "q": "Trong 0,5 mol H₂O có chứa bao nhiêu nguyên tử H?",
+      "o": [
+        "3,055.10¹⁶.",
+        "9,033.10²³.",
+        "12,044.10²³.",
+        "6,022.10²³."
+      ],
+      "c": 3,
+      "calc": true,
+      "explain": "0,5 mol H₂O có 0,5 × 2 = 1 mol nguyên tử H → 1 × 6,022.10²³ = 6,022.10²³ nguyên tử H."
+    },
+    {
+      "id": 4,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 1",
+      "q": "Trong phản ứng hóa học, chất phản ứng dư là",
+      "o": [
+        "chất còn lại sau khi phản ứng kết thúc.",
+        "chất không còn khi phản ứng xảy ra được một thời gian.",
+        "chất không còn sau khi phản ứng kết thúc.",
+        "chất tạo thành sau phản ứng."
+      ],
+      "c": 0
+    },
+    {
+      "id": 5,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 1",
+      "q": "Cho phản ứng hóa học: Mg + H₂SO₄ → MgSO₄ + H₂. Số mol H₂SO₄ phản ứng hết với 3 mol Mg là",
+      "o": [
+        "3 mol.",
+        "2 mol.",
+        "1,5 mol.",
+        "6 mol."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 6,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 1",
+      "q": "Dung dịch là hỗn hợp",
+      "o": [
+        "của chất rắn trong chất lỏng.",
+        "của chất khí trong chất lỏng.",
+        "đồng nhất của chất tan và dung môi.",
+        "đồng nhất của chất rắn và dung môi."
+      ],
+      "c": 2
+    },
+    {
+      "id": 7,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 1",
+      "q": "Tốc độ phản ứng là đại lượng đặc trưng cho",
+      "o": [
+        "khả năng phản ứng hoàn toàn của một phản ứng hóa học.",
+        "khả năng cháy nổ của một phản ứng hóa học.",
+        "số lượng chất phản ứng và sản phẩm của một phản ứng hóa học.",
+        "sự nhanh chậm của một phản ứng hóa học."
+      ],
+      "c": 3
+    },
+    {
+      "id": 8,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 1",
+      "q": "Yếu tố nào dưới đây đã được sử dụng để làm tăng tốc độ của phản ứng khi rắc men vào tinh bột đã được nấu chín (cơm, ngô, khoai, sắn) để ủ rượu?",
+      "o": [
+        "Nhiệt độ.",
+        "Chất xúc tác.",
+        "Nồng độ.",
+        "Áp suất."
+      ],
+      "c": 1
+    },
+    {
+      "id": 9,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 2",
+      "q": "Sự biến đổi nào sau đây không phải là biến đổi hóa học?",
+      "o": [
+        "Hơi nến cháy trong không khí tạo thành khí carbonic và hơi nước.",
+        "Hòa tan muối ăn vào nước tạo thành dung dịch muối.",
+        "Sắt (iron) cháy trong lưu huỳnh (sulfur) tạo thành muối iron(II) sulfide.",
+        "Khí hydrogen cháy trong oxygen tạo thành nước."
+      ],
+      "c": 1
+    },
+    {
+      "id": 10,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 2",
+      "q": "Phản ứng hóa học là",
+      "o": [
+        "quá trình biến đổi hợp chất thành đơn chất.",
+        "quá trình biến đổi trạng thái của chất.",
+        "quá trình biến đổi chất này thành chất khác.",
+        "quá trình biến đổi một chất thành nhiều chất."
+      ],
+      "c": 2
+    },
+    {
+      "id": 11,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 2",
+      "q": "Tỉ khối của khí X đối với khí hydrogen bằng 16. Khí X có khối lượng mol bằng",
+      "o": [
+        "16 gam.",
+        "32 gam.",
+        "64 gam.",
+        "8 gam."
+      ],
+      "c": 1,
+      "calc": true,
+      "explain": "Mₓ = dₓ/H₂ × 2 = 16 × 2 = 32 (g/mol)."
+    },
+    {
+      "id": 12,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 2",
+      "q": "Trong phản ứng hóa học, chất phản ứng dư là chất",
+      "o": [
+        "còn lại sau khi phản ứng kết thúc.",
+        "không còn khi phản ứng xảy ra một thời gian.",
+        "không còn sau khi phản ứng kết thúc.",
+        "tạo thành sau phản ứng."
+      ],
+      "c": 0
+    },
+    {
+      "id": 13,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 2",
+      "q": "Zn phản ứng với H₂SO₄ loãng theo phản ứng: Zn + H₂SO₄ → ZnSO₄ + H₂. Hòa tan hoàn toàn 6,5 gam Zn bằng dung dịch H₂SO₄ loãng, thu được V lít H₂ (ở đkc). Giá trị của V là",
+      "o": [
+        "2,479.",
+        "1,2395.",
+        "4,958.",
+        "3,7185."
+      ],
+      "c": 0,
+      "calc": true,
+      "explain": "nZn = 6,5/65 = 0,1 mol → nH₂ = 0,1 mol → V = 0,1 × 24,79 = 2,479 L."
+    },
+    {
+      "id": 14,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 2",
+      "q": "Nồng độ phần trăm là nồng độ cho biết",
+      "o": [
+        "số gam chất tan có trong 100 gam dung dịch.",
+        "số gam chất tan có trong 100 gam dung dịch bão hòa.",
+        "số gam chất tan có trong 100 gam nước.",
+        "số gam chất tan có trong 1 lít dung dịch."
+      ],
+      "c": 0
+    },
+    {
+      "id": 15,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 2",
+      "q": "Tốc độ của một phản ứng hóa học",
+      "o": [
+        "chỉ phụ thuộc vào nồng độ các chất tham gia.",
+        "tăng khi nhiệt độ phản ứng tăng.",
+        "xảy ra chậm khi có mặt xúc tác.",
+        "không phụ thuộc vào diện tích bề mặt."
+      ],
+      "c": 1
+    },
+    {
+      "id": 16,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 2",
+      "q": "Yếu tố nào dưới đây đã được sử dụng để làm tăng tốc độ của phản ứng rắc men vào tinh bột đã được nấu chín (cơm, ngô, khoai, sắn) để ủ rượu?",
+      "o": [
+        "Nhiệt độ.",
+        "Chất xúc tác.",
+        "Nồng độ.",
+        "Áp suất."
+      ],
+      "c": 1
+    },
+    {
+      "id": 17,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 3",
+      "q": "Yếu tố nào dưới đây đã được sử dụng để làm tăng tốc độ của phản ứng khi rắc men vào tinh bột đã được nấu chín (cơm, ngô, khoai, sắn) để ủ rượu?",
+      "o": [
+        "Nhiệt độ.",
+        "Chất xúc tác.",
+        "Nồng độ.",
+        "Áp suất."
+      ],
+      "c": 1
+    },
+    {
+      "id": 18,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 3",
+      "q": "Hòa tan 4 gam NaOH vào nước để được 400 mL dung dịch. Cần thêm bao nhiêu mL nước vào 100 mL dung dịch này để được dung dịch có nồng độ 0,1M?",
+      "o": [
+        "150.",
+        "160.",
+        "170.",
+        "180."
+      ],
+      "c": 0,
+      "calc": true,
+      "explain": "nNaOH = 4/40 = 0,1 mol → CM = 0,1/0,4 = 0,25M. Trong 100 mL có 0,025 mol NaOH → V sau = 0,025/0,1 = 0,25 L = 250 mL → cần thêm 250 − 100 = 150 mL nước."
+    },
+    {
+      "id": 19,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 3",
+      "q": "Cho các phát biểu sau:\n(a) Trong 2 mol khí oxygen có chứa 12,044.10²⁴ phân tử oxygen.\n(b) 12,044.10²³ nguyên tử đồng (copper) có khối lượng bằng 4,958 lít khí SO₂ (đkc).\n(c) Ở điều kiện chuẩn 1,5 mol khí O₂ có khối lượng bằng 1,5 mol khí N₂.\n(d) Ở cùng điều kiện về nhiệt độ và áp suất, 2 mol khí Cl₂ có thể tích bằng 2 mol khí CO₂.\n(e) 7,2 gam magnesium có số mol gấp hai lần số mol của 6,1975 lít khí H₂ (đkc).\nSố phát biểu sai là",
+      "o": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "c": 3,
+      "calc": true,
+      "explain": "Chỉ có (d) đúng. Bốn phát biểu sai là (a), (b), (c), (e)."
+    },
+    {
+      "id": 20,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 3",
+      "q": "Hòa tan 50 gam NaCl vào 450 gam nước thì thu được dung dịch có nồng độ là",
+      "o": [
+        "15%.",
+        "20%.",
+        "10%.",
+        "5%."
+      ],
+      "c": 2,
+      "calc": true,
+      "explain": "mdd = 50 + 450 = 500 g → C% = (50/500) × 100% = 10%."
+    },
+    {
+      "id": 21,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 3",
+      "q": "Ethyl alcohol (C₂H₅OH) cháy trong khí oxygen tạo ra khí carbon dioxide và nước. Phương trình hóa học biểu diễn phản ứng trên là",
+      "o": [
+        "C₂H₅OH + 3O₂ →(t°) 2CO₂ + 3H₂O",
+        "C₂H₅OH + O₂ →(t°) 2CO₂ + H₂O",
+        "C₂H₅OH + O₂ →(t°) CO₂ + 3H₂O",
+        "C₂H₅OH + 3O₂ →(t°) CO₂ + H₂O"
+      ],
+      "c": 0
+    },
+    {
+      "id": 22,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 3",
+      "q": "Tỉ khối của khí X đối với khí hydrogen bằng 14. Khí X có khối lượng mol bằng",
+      "o": [
+        "16 gam.",
+        "32 gam.",
+        "64 gam.",
+        "28 gam."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 23,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 3",
+      "q": "Tốc độ phản ứng là đại lượng đặc trưng cho",
+      "o": [
+        "khả năng phản ứng hoàn toàn của một phản ứng hóa học.",
+        "khả năng cháy nổ của một phản ứng hóa học.",
+        "số lượng chất phản ứng và sản phẩm của một phản ứng hóa học.",
+        "sự nhanh chậm của một phản ứng hóa học."
+      ],
+      "c": 3
+    },
+    {
+      "id": 24,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 3",
+      "q": "Fe phản ứng với HCl theo phản ứng: Fe + HCl → FeCl₂ + H₂. Hòa tan hoàn toàn 8,4 gam Fe vào dung dịch HCl dư, thu được dung dịch X và khí Y. Cô cạn dung dịch X thu được m gam muối khan (FeCl₂). Giá trị của m là",
+      "o": [
+        "24,375.",
+        "19,05.",
+        "12,70.",
+        "16,25."
+      ],
+      "c": 1,
+      "calc": true,
+      "explain": "nFe = 8,4/56 = 0,15 mol → mFeCl₂ = 0,15 × 127 = 19,05 g."
+    },
+    {
+      "id": 25,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 3",
+      "q": "Phản ứng hóa học là",
+      "o": [
+        "quá trình biến đổi hợp chất thành đơn chất.",
+        "quá trình biến đổi trạng thái của chất.",
+        "quá trình biến đổi chất này thành chất khác.",
+        "quá trình biến đổi một chất thành nhiều chất."
+      ],
+      "c": 2
+    },
+    {
+      "id": 26,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 3",
+      "q": "Trong các hiện tượng sau, hiện tượng nào không phải là hiện tượng hóa học?",
+      "o": [
+        "Khi nung nóng đá vôi (calcium carbonate) thì thấy khối lượng giảm đi.",
+        "Rượu để lâu trong không khí bị chua.",
+        "Thủy tinh nóng chảy được thổi thành bình cầu.",
+        "Một lá đồng bị nung nóng, trên mặt đồng phủ một lớp màu đen."
+      ],
+      "c": 2
+    },
+    {
+      "id": 27,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 4",
+      "q": "Điền vào chỗ trống: \"Khối lượng mol (g/mol) và khối lượng nguyên tử hoặc phân tử của chất đó (amu) bằng nhau về …, khác về đơn vị đo.\"",
+      "o": [
+        "khối lượng.",
+        "trị số.",
+        "nguyên tử.",
+        "phân tử."
+      ],
+      "c": 1
+    },
+    {
+      "id": 28,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 4",
+      "q": "Phải lấy bao nhiêu mol phân tử CO₂ để có 1,5055.10²³ phân tử CO₂?",
+      "o": [
+        "0,20 mol",
+        "0,25 mol",
+        "0,30 mol",
+        "0,35 mol"
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 29,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 4",
+      "q": "Hãy cho biết 64 g khí oxygen ở đkc có thể tích là:",
+      "o": [
+        "99,16 lít.",
+        "49,58 lít.",
+        "24,79 lít.",
+        "12,395 lít."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 30,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 4",
+      "q": "Khí NO₂ nặng hơn hay nhẹ hơn không khí bao nhiêu lần? (Cho N = 14; O = 16)",
+      "o": [
+        "Nặng hơn không khí 1,6 lần.",
+        "Nhẹ hơn không khí 2,1 lần.",
+        "Nặng hơn không khí 3 lần.",
+        "Nhẹ hơn không khí 4,20 lần."
+      ],
+      "c": 0,
+      "calc": true,
+      "explain": "dNO₂/kk = 46/29 ≈ 1,59 ≈ 1,6 lần."
+    },
+    {
+      "id": 31,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 4",
+      "q": "Nồng độ phần trăm của một dung dịch cho ta biết",
+      "o": [
+        "số mol chất tan trong một lít dung dịch.",
+        "số gam chất tan có trong 100 gam dung dịch.",
+        "số mol chất tan có trong 150 gam dung dịch.",
+        "số mol chất tan có trong dung dịch."
+      ],
+      "c": 1
+    },
+    {
+      "id": 32,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 4",
+      "q": "Hòa tan 40g đường với nước được dung dịch đường 20%. Tính khối lượng dung dịch đường thu được",
+      "o": [
+        "150 gam.",
+        "170 gam.",
+        "200 gam.",
+        "250 gam."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 33,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 4",
+      "q": "Trong 200 ml dung dịch có hòa tan 8,5 gam sodium nitrate (NaNO₃). Nồng độ mol của dung dịch là (Cho N = 14; O = 16; Na = 23)",
+      "o": [
+        "0,2M.",
+        "0,3M.",
+        "0,4M.",
+        "0,5M."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 34,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 4",
+      "q": "Quá trình nung đá vôi diễn ra theo phương trình: CaCO₃ → CaO + CO₂. Tiến hành nung 10 gam đá vôi thì lượng khí CO₂ thu được là (Cho C = 12; O = 16; Ca = 40)",
+      "o": [
+        "1 mol.",
+        "0,1 mol.",
+        "0,001 mol.",
+        "2 mol."
+      ],
+      "c": 1,
+      "calc": true,
+      "explain": "nCaCO₃ = 10/100 = 0,1 mol → nCO₂ = 0,1 mol. (Bản in trên giấy ghi nhầm sản phẩm H₂O thay vì CaO.)"
+    },
+    {
+      "id": 35,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 4",
+      "q": "Lưu huỳnh cháy theo sơ đồ phản ứng: Sulfur + khí oxygen → sulfur dioxide.\nNếu đốt cháy 48 gam sulfur và thu được 96 gam sulfur dioxide thì khối lượng oxygen đã tham gia vào phản ứng là:",
+      "o": [
+        "40 gam",
+        "44 gam",
+        "48 gam",
+        "52 gam"
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 36,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 4",
+      "q": "Cho sơ đồ phản ứng sau. Hãy cho biết tỉ lệ số mol giữa các chất tham gia phản ứng:\nNaOH + CuSO₄ → Cu(OH)₂ + Na₂SO₄",
+      "o": [
+        "1:1",
+        "1:2",
+        "2:1",
+        "2:3"
+      ],
+      "c": 2,
+      "explain": "PTHH: 2NaOH + CuSO₄ → Cu(OH)₂↓ + Na₂SO₄."
+    },
+    {
+      "id": 37,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 4",
+      "q": "Nung đá vôi thu được sản phẩm là vôi sống và khí carbon dioxide. Kết luận nào sau đây là đúng?",
+      "o": [
+        "Khối lượng đá vôi đem nung bằng khối lượng vôi sống tạo thành.",
+        "Khối lượng đá vôi bằng khối lượng khí carbon dioxide sinh ra.",
+        "Khối lượng đá vôi bằng khối lượng khí carbon dioxide cộng với khối lượng vôi sống.",
+        "Sau phản ứng khối lượng đá vôi tăng lên."
+      ],
+      "c": 2
+    },
+    {
+      "id": 38,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 4",
+      "q": "Cho mẩu magie phản ứng với dung dịch hydrochloric acid thấy tạo thành muối magnesium chloride và khí hydrogen. Khẳng định nào dưới đây đúng?",
+      "o": [
+        "Tổng khối lượng chất phản ứng bằng khối lượng khí hydrogen sinh ra.",
+        "Khối lượng của magnesium chloride bằng tổng khối lượng chất phản ứng.",
+        "Khối lượng magnesium bằng khối lượng khí hydrogen.",
+        "Tổng khối lượng của magnesium và hydrochloric acid bằng tổng khối lượng muối magnesium chloride và khí hydrogen."
+      ],
+      "c": 3
+    },
+    {
+      "id": 39,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 4",
+      "q": "Khi cho hydrochloric acid tác dụng với potassium permanganate (rắn) để điều chế chlorine, khí chlorine sẽ thoát ra nhanh hơn khi dùng",
+      "o": [
+        "hydrochloric acid đặc và đun nhẹ hỗn hợp.",
+        "hydrochloric acid đặc và làm lạnh hỗn hợp.",
+        "hydrochloric acid loãng và đun nhẹ hỗn hợp.",
+        "hydrochloric acid loãng và làm lạnh hỗn hợp."
+      ],
+      "c": 0
+    },
+    {
+      "id": 40,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 4",
+      "q": "Ở cùng một nồng độ, phản ứng nào dưới đây có tốc độ phản ứng xảy ra chậm nhất?",
+      "o": [
+        "Al + dung dịch NaOH ở 25°C",
+        "Al + dung dịch NaOH ở 30°C",
+        "Al + dung dịch NaOH ở 40°C",
+        "Al + dung dịch NaOH ở 50°C"
+      ],
+      "c": 0
+    },
+    {
+      "id": 41,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 4",
+      "q": "Dùng không khí nén thổi vào lò cao để đốt cháy than cốc (trong sản xuất gang), yếu tố nào đã được sử dụng để làm tăng tốc độ phản ứng?",
+      "o": [
+        "Nhiệt độ, áp suất.",
+        "diện tích tiếp xúc.",
+        "Nồng độ.",
+        "xúc tác."
+      ],
+      "c": 2
+    },
+    {
+      "id": 42,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 4",
+      "q": "Tốc độ phản ứng không phụ thuộc yếu tố nào sau đây?",
+      "o": [
+        "Thời gian xảy ra phản ứng.",
+        "Bề mặt tiếp xúc giữa các chất phản ứng.",
+        "Nồng độ các chất tham gia phản ứng.",
+        "Chất xúc tác."
+      ],
+      "c": 0
+    },
+    {
+      "id": 43,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 4",
+      "q": "Chất xúc tác là chất",
+      "o": [
+        "làm tăng tốc độ phản ứng và không bị mất đi sau phản ứng",
+        "làm tăng tốc độ phản ứng và bị mất đi sau phản ứng",
+        "làm giảm tốc độ phản ứng và không bị mất đi sau phản ứng",
+        "làm giảm tốc độ phản ứng và bị mất đi sau phản ứng"
+      ],
+      "c": 0
+    },
+    {
+      "id": 44,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 4",
+      "q": "Than (carbon) cháy trong bình khí oxygen nhanh hơn cháy trong không khí. Yếu tố nào ảnh hưởng đến tốc độ của phản ứng đốt cháy than?",
+      "o": [
+        "Nồng độ.",
+        "Không khí.",
+        "Vật liệu.",
+        "Hóa chất."
+      ],
+      "c": 0
+    },
+    {
+      "id": 45,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 4",
+      "q": "Độ tan của NaCl trong nước ở 20°C là 36 gam. Khi hòa tan 14 gam NaCl vào 100 gam nước thì thu được dung dịch loại nào?",
+      "o": [
+        "Chưa bão hòa.",
+        "Quá bão hòa.",
+        "Huyền phù.",
+        "Bão hòa."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 46,
+      "type": "mcq",
+      "phan": "Phần 1: Đề cương ôn tập CK1",
+      "bai": "Đề 4",
+      "q": "Trong quá trình phản ứng, lượng chất phản ứng …., lượng sản phẩm …",
+      "o": [
+        "tăng dần, giảm dần",
+        "giảm dần, tăng dần",
+        "tăng dần, tăng dần",
+        "giảm dần, giảm dần"
+      ],
+      "c": 1
+    },
+    {
+      "id": 47,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Số Avogadro có giá trị là",
+      "o": [
+        "6,022.10²².",
+        "6,022.10²³.",
+        "6,022.10²⁴.",
+        "6,022.10²⁵."
+      ],
+      "c": 1
+    },
+    {
+      "id": 48,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Trong 2 mol CO₂ có bao nhiêu phân tử?",
+      "o": [
+        "6,022.10²³.",
+        "9,033.10²³.",
+        "12,044.10²³.",
+        "18,055.10²³."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 49,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Có bao nhiêu mol phân tử oxygen có trong 1,5055.10²⁴ phân tử oxygen?",
+      "o": [
+        "2 mol.",
+        "3 mol.",
+        "2,5 mol.",
+        "3,5 mol."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 50,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Ở đkc, 1 mol của bất kì chất khí nào đều chiếm một thể tích là",
+      "o": [
+        "27,49 lít.",
+        "24,79 lít.",
+        "24,2 lít.",
+        "24,97 lít."
+      ],
+      "c": 1
+    },
+    {
+      "id": 51,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Nếu 2 chất khí khác nhau nhưng ở cùng nhiệt độ và áp suất, có thể tích bằng nhau thì",
+      "o": [
+        "cùng khối lượng.",
+        "cùng số mol.",
+        "cùng tính chất hóa học.",
+        "cùng tính chất vật lí."
+      ],
+      "c": 1
+    },
+    {
+      "id": 52,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Thể tích (đkc) của 280 gam khí nitrogen là",
+      "o": [
+        "991,6 lít.",
+        "734,7 lít.",
+        "619,75 lít.",
+        "247,9 lít."
+      ],
+      "c": 3,
+      "calc": true,
+      "explain": "nN₂ = 280/28 = 10 mol → V = 10 × 24,79 = 247,9 L."
+    },
+    {
+      "id": 53,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Ở điều kiện chuẩn 7,437 lít khí CO₂ có số mol là",
+      "o": [
+        "0,1 mol.",
+        "0,2 mol.",
+        "0,3 mol.",
+        "0,4 mol."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 54,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Cho các phát biểu sau:\n(a) Trong 2 mol khí oxygen có chứa 12,044.10²⁴ phân tử oxygen.\n(b) 12,044.10²³ nguyên tử đồng (copper) có khối lượng bằng 4,958 L khí SO₂ (đkc).\n(c) Ở điều kiện chuẩn 1,5 mol khí O₂ có khối lượng bằng 1,5 mol khí N₂.\n(d) Ở cùng điều kiện về nhiệt độ và áp suất, 2 mol khí Cl₂ có thể tích bằng 2 mol khí CO₂.\n(e) 7,2 gam magnesium có số mol gấp hai lần số mol của 6,1975 L khí H₂ (đkc).\nSố phát biểu sai là",
+      "o": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 55,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Khối lượng của 0,01 mol khí SO₂ là",
+      "o": [
+        "3,3 gam.",
+        "0,35 gam.",
+        "6,4 gam.",
+        "0,64 gam."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 56,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "0,2 mol chất nào sau đây có khối lượng bằng 8 gam?",
+      "o": [
+        "KOH.",
+        "Mg(OH)₂.",
+        "HCl.",
+        "NaOH."
+      ],
+      "c": 3,
+      "calc": true,
+      "explain": "M = 8/0,2 = 40 g/mol → NaOH."
+    },
+    {
+      "id": 57,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Số mol ứng với 6,4 gam khí sulfurous (SO₂) là",
+      "o": [
+        "0,2 mol.",
+        "0,5 mol.",
+        "0,01 mol.",
+        "0,1 mol."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 58,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Trong 1 mol H₂O có chứa bao nhiêu nguyên tử hydrogen?",
+      "o": [
+        "3,055.10⁶.",
+        "9,033.10²³.",
+        "12,044.10²³.",
+        "6,022.10²³."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 59,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Trong 1 mol AlCl₃ có chứa bao nhiêu nguyên tử chlorine?",
+      "o": [
+        "18,066.10²³.",
+        "9,033.10²³.",
+        "12,044.10²³.",
+        "6,022.10²³."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 60,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Ở điều kiện chuẩn, hỗn hợp gồm 12,395 L H₂ và 6,1975 L O₂ có khối lượng là",
+      "o": [
+        "8 gam.",
+        "9 gam.",
+        "10 gam.",
+        "12 gam."
+      ],
+      "c": 1,
+      "calc": true,
+      "explain": "nH₂ = 0,5 mol (1 g); nO₂ = 0,25 mol (8 g) → tổng = 9 g."
+    },
+    {
+      "id": 61,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Ở cùng điều kiện nhiệt độ và áp suất, so sánh thể tích của 4 gam CH₄ và 1 gam H₂ ta có:",
+      "o": [
+        "thể tích của CH₄ lớn hơn.",
+        "thể tích của H₂ lớn hơn.",
+        "bằng nhau.",
+        "không thể so sánh được."
+      ],
+      "c": 1,
+      "calc": true,
+      "explain": "nCH₄ = 0,25 mol < nH₂ = 0,5 mol → VH₂ > VCH₄."
+    },
+    {
+      "id": 62,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Thể tích (đkc) của các chất tương ứng với 4 gam H₂; 2,8 gam N₂; 6,4 gam O₂; 22 gam CO₂ là",
+      "o": [
+        "49,58 L H₂; 24,79 L N₂; 4,958 L O₂; 12,395 L CO₂.",
+        "49,58 L H₂; 2,4 L N₂; 4,958 L O₂; 12,395 L CO₂.",
+        "4,8 L H₂; 24,79 L N₂; 4,958 L O₂; 12,395 L CO₂.",
+        "49,58 L H₂; 2,479 L N₂; 4,958 L O₂; 12,395 L CO₂."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 63,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Số mol của các chất tương ứng với 15 gam CaCO₃; 9,125 gam HCl; 100 gam CuO là:",
+      "o": [
+        "0,35 mol CaCO₃; 0,25 mol HCl; 1,25 mol CuO.",
+        "0,25 mol CaCO₃; 0,25 mol HCl; 1,25 mol CuO.",
+        "0,15 mol CaCO₃; 0,75 mol HCl; 1,25 mol CuO.",
+        "0,15 mol CaCO₃; 0,25 mol HCl; 1,25 mol CuO."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 64,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Khối lượng của các chất tương ứng với 0,1 mol S; 0,25 mol C; 0,6 mol Mg; 0,3 mol P là:",
+      "o": [
+        "3,2 gam S; 3 gam C; 14,4 gam Mg; 9,3 gam P.",
+        "3,2 gam S; 3 gam C; 14,4 gam Mg; 8,3 gam P.",
+        "3,4 gam S; 3 gam C; 14,4 gam Mg; 9,3 gam P.",
+        "3,2 gam S; 3,6 gam C; 14,4 gam Mg; 9,3 gam P."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 65,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Lấy cùng một lượng m gam mỗi chất sau, chất nào có số mol lớn nhất?",
+      "o": [
+        "Mg.",
+        "Ca.",
+        "Cl₂.",
+        "N₂."
+      ],
+      "c": 0,
+      "explain": "n = m/M, cùng khối lượng thì chất có M nhỏ nhất (Mg = 24) có số mol lớn nhất."
+    },
+    {
+      "id": 66,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Lấy cùng một lượng m gam mỗi chất sau, chất nào có số mol nhỏ nhất?",
+      "o": [
+        "KNO₃.",
+        "Ba.",
+        "Cl₂.",
+        "CuSO₄."
+      ],
+      "c": 3,
+      "explain": "M lớn nhất là CuSO₄ = 160 g/mol."
+    },
+    {
+      "id": 67,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Trong các khí CO₂, H₂S, N₂, H₂, SO₂, số khí nhẹ hơn không khí là",
+      "o": [
+        "5.",
+        "4.",
+        "3.",
+        "2."
+      ],
+      "c": 3,
+      "explain": "Hai khí nhẹ hơn không khí (M < 29) là N₂ (28) và H₂ (2)."
+    },
+    {
+      "id": 68,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Trong các khí CO₂, H₂S, N₂, H₂, SO₂, N₂O, số khí nặng hơn không khí là",
+      "o": [
+        "1.",
+        "3.",
+        "4.",
+        "5."
+      ],
+      "c": 2,
+      "explain": "Bốn khí nặng hơn không khí (M > 29) là CO₂ (44), H₂S (34), SO₂ (64), N₂O (44)."
+    },
+    {
+      "id": 69,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Dãy các chất khí đều nặng hơn không khí là:",
+      "o": [
+        "SO₂, Cl₂, H₂S.",
+        "N₂, CO₂, H₂.",
+        "CH₄, H₂S, O₂.",
+        "Cl₂, SO₂, N₂."
+      ],
+      "c": 0
+    },
+    {
+      "id": 70,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Dãy các chất khí đều nhẹ hơn không khí là:",
+      "o": [
+        "CO₂, O₂, H₂S, N₂.",
+        "N₂, CH₄, H₂, C₂H₂.",
+        "CH₄, H₂S, CO₂, C₂H₄.",
+        "Cl₂, SO₂, N₂, CH₄."
+      ],
+      "c": 1
+    },
+    {
+      "id": 71,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Tỉ khối của khí X đối với khí hydrogen bằng 16. Khí X có khối lượng mol bằng:",
+      "o": [
+        "16 gam.",
+        "32 gam.",
+        "64 gam.",
+        "8 gam."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 72,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Một chất khí có phân tử khối bằng 14 lần khí hydrogen, khí đó là",
+      "o": [
+        "nitrogen.",
+        "oxygen.",
+        "chlorine.",
+        "carbonic."
+      ],
+      "c": 0,
+      "calc": true,
+      "explain": "M = 14 × 2 = 28 g/mol → nitrogen (N₂)."
+    },
+    {
+      "id": 73,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Dãy nào gồm các khí đều có thể thu được vào lọ bằng phương pháp đẩy không khí như mô tả hình bên?",
+      "o": [
+        "NH₃, H₂, CH₄.",
+        "H₂, CH₄, Cl₂.",
+        "NH₃, CH₄, O₂.",
+        "H₂, NH₃, Cl₂."
+      ],
+      "c": 0,
+      "img": "/onbai/images/hoa/bai3_c27.png",
+      "explain": "Đặt úp bình để thu khí nhẹ hơn không khí (M < 29): NH₃, H₂, CH₄."
+    },
+    {
+      "id": 74,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Dãy nào gồm các khí đều có thể thu được vào lọ bằng phương pháp đẩy không khí như mô tả hình bên?",
+      "o": [
+        "H₂, N₂, NH₃, CO₂, H₂S, SO₂.",
+        "O₂, Cl₂, H₂S, CO₂, HCl, NH₃.",
+        "O₂, Cl₂, H₂S, SO₂, CO₂, HCl.",
+        "H₂, NH₃, N₂, HCl, CO₂, O₂."
+      ],
+      "c": 2,
+      "img": "/onbai/images/hoa/bai3_c28.png",
+      "explain": "Đặt ngửa bình để thu khí nặng hơn không khí (M > 29): O₂, Cl₂, H₂S, SO₂, CO₂, HCl."
+    },
+    {
+      "id": 75,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Trong phòng thí nghiệm, bộ dụng cụ vẽ dưới đây có thể dùng để điều chế những chất khí nào trong các chất khí sau: Cl₂, O₂, NH₃, SO₂, CO₂, H₂, C₂H₄?",
+      "o": [
+        "Cl₂, NH₃, CO₂, O₂.",
+        "Cl₂, SO₂, H₂, O₂.",
+        "Cl₂, SO₂, NH₃, C₂H₄.",
+        "Cl₂, SO₂, CO₂, O₂."
+      ],
+      "c": 3,
+      "img": "/onbai/images/hoa/bai3_c29.png",
+      "explain": "Bộ dụng cụ điều chế khí từ chất rắn + dung dịch (không đun nóng) và thu bằng cách đẩy không khí ngửa bình (khí nặng hơn không khí): Cl₂, SO₂, CO₂, O₂."
+    },
+    {
+      "id": 76,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 3: Mol và tỉ khối chất khí",
+      "q": "Cho các phát biểu sau:\n(a) Mol là lượng chất có chứa 6,022.10²³ nguyên tử hoặc phân tử chất đó.\n(b) Ở điều kiện chuẩn, 1 mol khí bất kì đều có thể tích là 24,79 L.\n(c) Ở điều kiện chuẩn, thể tích của 6,4 gam khí oxygen bằng thể tích của 2,8 gam khí nitrogen.\n(d) Khối lượng của 0,25 mol khí CO₂ là 11 gam.\n(e) Khối lượng của 9,033.10²³ phân tử nước lớn hơn 2,7 gam nhôm (aluminium).\nSố phát biểu đúng là",
+      "o": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "c": 3,
+      "calc": true,
+      "explain": "Các phát biểu đúng là (a), (b), (d), (e). Phát biểu (c) sai vì nO₂ = 0,2 mol ≠ nN₂ = 0,1 mol."
+    },
+    {
+      "id": 77,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Dung dịch là hỗn hợp",
+      "o": [
+        "của chất rắn trong chất lỏng.",
+        "của chất khí trong chất lỏng.",
+        "đồng nhất của chất rắn và dung môi.",
+        "đồng nhất của dung môi và chất tan."
+      ],
+      "c": 3
+    },
+    {
+      "id": 78,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Độ tan của một chất trong nước ở nhiệt độ xác định là",
+      "o": [
+        "số gam chất đó có thể tan trong 100 gam dung dịch.",
+        "số gam chất đó có thể tan trong 100 gam nước.",
+        "số gam chất đó có thể tan trong 100 gam dung môi để tạo thành dung dịch bão hòa.",
+        "số gam chất đó có thể tan trong 100 gam nước để tạo thành dung dịch bão hòa."
+      ],
+      "c": 3
+    },
+    {
+      "id": 79,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Khi tăng nhiệt độ thì độ tan của các chất rắn trong nước",
+      "o": [
+        "đều tăng.",
+        "đều giảm.",
+        "phần lớn là tăng.",
+        "phần lớn là giảm."
+      ],
+      "c": 2,
+      "explain": "Phần lớn chất rắn có độ tan tăng khi nhiệt độ tăng (một số ít như Na₂SO₄ giảm). (Lưu ý: file PDF gốc tô nhầm sang ý \"phần lớn là giảm\".)"
+    },
+    {
+      "id": 80,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Khi giảm nhiệt độ và tăng áp suất thì độ tan của chất khí trong nước",
+      "o": [
+        "đều tăng.",
+        "đều giảm.",
+        "hầu hết tăng.",
+        "không đổi."
+      ],
+      "c": 0
+    },
+    {
+      "id": 81,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Nồng độ phần trăm là nồng độ cho biết",
+      "o": [
+        "số gam chất tan có trong 100 gam dung dịch.",
+        "số gam chất tan có trong 100 gam dung dịch bão hòa.",
+        "số gam chất tan có trong 100 gam nước.",
+        "số gam chất tan có trong 1 lít dung dịch."
+      ],
+      "c": 0
+    },
+    {
+      "id": 82,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Nồng độ mol/L của dung dịch là",
+      "o": [
+        "số gam chất tan trong 1 lít dung dịch.",
+        "số gam chất tan trong 1 lít dung môi.",
+        "số mol chất tan trong 1 lít dung dịch.",
+        "số mol chất tan trong 1 lít dung môi."
+      ],
+      "c": 2
+    },
+    {
+      "id": 83,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Công thức tính nồng độ phần trăm của dung dịch là",
+      "o": [
+        "$C\\% = \\dfrac{m_{ct}}{m_{H_2O}} \\cdot 100\\%$",
+        "$C\\% = \\dfrac{m_{dd}}{m_{ct}} \\cdot 100\\%$",
+        "$C\\% = \\dfrac{m_{ct}}{m_{dd}} \\cdot 100\\%$",
+        "$C\\% = \\dfrac{m_{H_2O}}{m_{ct}} \\cdot 100\\%$"
+      ],
+      "c": 2
+    },
+    {
+      "id": 84,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Công thức tính nồng độ mol của dung dịch là",
+      "o": [
+        "$C_M = \\dfrac{m}{V}$",
+        "$C_M = \\dfrac{n}{V} \\cdot 100$",
+        "$C_M = \\dfrac{V}{m}$",
+        "$C_M = \\dfrac{n}{V}$"
+      ],
+      "c": 3
+    },
+    {
+      "id": 85,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Độ tan của NaCl trong nước ở 20°C là 36 gam. Khi hòa tan 14 gam NaCl vào 40 gam nước thì thu được dung dịch loại nào?",
+      "o": [
+        "Chưa bão hòa.",
+        "Không xác định được.",
+        "Bão hòa.",
+        "Quá bão hòa."
+      ],
+      "c": 0,
+      "calc": true,
+      "explain": "Ở 20°C, 40 g nước hòa tan tối đa (36/100)×40 = 14,4 g NaCl > 14 g → dung dịch chưa bão hòa."
+    },
+    {
+      "id": 86,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Ở 20°C, 45 gam muối K₂CO₃ hòa tan hết trong 150 gam nước thì dung dịch bão hòa. Độ tan của K₂CO₃ ở nhiệt độ này là",
+      "o": [
+        "20 gam.",
+        "30 gam.",
+        "45 gam.",
+        "12 gam."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 87,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Hòa tan 14,36 gam NaCl vào 40 gam nước ở nhiệt độ 20°C thì được dung dịch bão hòa. Độ tan của NaCl ở nhiệt độ đó là",
+      "o": [
+        "35,5 gam.",
+        "35,9 gam.",
+        "36,5 gam.",
+        "37,2 gam."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 88,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Ở 20°C hòa tan 40 gam KNO₃ vào trong 95 gam nước thì được dung dịch bão hòa. Độ tan của KNO₃ ở nhiệt độ 20°C là",
+      "o": [
+        "40,1 gam.",
+        "44,2 gam.",
+        "42,1 gam.",
+        "43,5 gam."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 89,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Khi hòa tan 50 gam đường glucose (C₆H₁₂O₆) vào 250 gam nước ở 20°C thì thu được dung dịch bão hòa. Độ tan của đường ở 20°C là",
+      "o": [
+        "20 gam.",
+        "10 gam.",
+        "15 gam.",
+        "30 gam."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 90,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Nồng độ của dung dịch tăng nhanh nhất khi nào?",
+      "o": [
+        "Tăng lượng chất tan đồng thời tăng lượng dung môi.",
+        "Tăng lượng chất tan đồng thời giảm lượng dung môi.",
+        "Tăng lượng chất tan đồng thời giữ nguyên lượng dung môi.",
+        "Giảm lượng chất tan đồng thời giảm lượng dung môi."
+      ],
+      "c": 1
+    },
+    {
+      "id": 91,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Hòa tan 50 gam NaCl vào 450 gam nước thì thu được dung dịch có nồng độ là",
+      "o": [
+        "15%.",
+        "20%.",
+        "10%.",
+        "5%."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 92,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Để có 100 gam dung dịch CuSO₄ 4% thì khối lượng nước cần lấy là",
+      "o": [
+        "95 gam.",
+        "96 gam.",
+        "97 gam.",
+        "98 gam."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 93,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Số gam H₂SO₄ và H₂O cần dùng để pha 200 gam dung dịch H₂SO₄ 15% là",
+      "o": [
+        "170 gam H₂SO₄ và 30 gam H₂O.",
+        "15 gam H₂SO₄ và 185 gam H₂O.",
+        "185 gam H₂SO₄ và 15 gam H₂O.",
+        "30 gam H₂SO₄ và 170 gam H₂O."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 94,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Số gam chất tan cần dùng để pha chế 250 mL dung dịch MgSO₄ 0,1M là",
+      "o": [
+        "2 gam.",
+        "1 gam.",
+        "4 gam.",
+        "3 gam."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 95,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Hòa tan 4 gam NaOH vào nước được 400 mL dung dịch. Nồng độ mol dung dịch thu được là",
+      "o": [
+        "0,22M.",
+        "0,23M.",
+        "0,24M.",
+        "0,25M."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 96,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Trong 400 mL dung dịch có chứa 19,6 gam H₂SO₄. Nồng độ mol của dung dịch thu được là",
+      "o": [
+        "0,2M.",
+        "0,3M.",
+        "0,4M.",
+        "0,5M."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 97,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Muốn pha 400 mL dung dịch CuSO₄ 0,2M thì khối lượng CuSO₄ cần lấy là",
+      "o": [
+        "10,8 gam.",
+        "12,8 gam.",
+        "5,04 gam.",
+        "10 gam."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 98,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Muốn pha 100 mL dung dịch H₂SO₄ 3M thì khối lượng H₂SO₄ cần lấy là",
+      "o": [
+        "26,4 gam.",
+        "27,5 gam.",
+        "28,6 gam.",
+        "29,4 gam."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 99,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Số mol NaOH trong 400 mL dung dịch NaOH 6M là",
+      "o": [
+        "1,2 mol.",
+        "2,4 mol.",
+        "1,5 mol.",
+        "4 mol."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 100,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Nước muối sinh lý là dung dịch NaCl 0,9%, khối lượng riêng gần bằng 1 g/mL. Để pha chế 1 lít nước muối sinh lý thì cần dùng bao nhiêu gam NaCl và bao nhiêu mL nước cất (Dnước cất = 1 g/mL)?",
+      "o": [
+        "9 gam NaCl, 1000 mL nước cất.",
+        "9 gam NaCl, 991 mL nước cất.",
+        "0,9 gam NaCl, 1000 mL nước cất.",
+        "0,9 gam NaCl, 991 mL nước cất."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 101,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Độ tan của NaCl trong nước ở 25°C là 36 gam. Khi mới hòa tan 15 gam NaCl vào 50 gam nước thì phải hòa tan thêm bao nhiêu gam NaCl để dung dịch bão hòa?",
+      "o": [
+        "3 gam.",
+        "40 gam.",
+        "5 gam.",
+        "9 gam."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 102,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Độ tan trong nước của NaCl ở 20°C và 80°C lần lượt là 36 gam và 38 gam. Làm lạnh 690 gam dung dịch bão hòa NaCl 80°C xuống 20°C thì có bao nhiêu gam NaCl kết tinh tách ra khỏi dung dịch?",
+      "o": [
+        "3 gam.",
+        "4 gam.",
+        "6 gam.",
+        "2 gam."
+      ],
+      "c": 3,
+      "calc": true,
+      "explain": "Trong 138 g dd bão hòa ở 80°C có 38 g NaCl và 100 g H₂O → 690 g dd (gấp 5 lần) có 190 g NaCl và 500 g H₂O. Ở 20°C, 500 g H₂O hòa tan tối đa 5×36 = 180 g → kết tinh 190 − 180 = 10 g. (PDF gốc đánh dấu đáp án D: 2 gam — lưu ý kiểm tra lại số liệu đề!)"
+    },
+    {
+      "id": 103,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Hòa tan 4 gam NaOH vào nước để được 400 mL dung dịch. Cần thêm bao nhiêu mL nước vào 100 mL dung dịch này để được dung dịch có nồng độ 0,1M?",
+      "o": [
+        "150 mL.",
+        "160 mL.",
+        "170 mL.",
+        "180 mL."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 104,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Muốn pha 150 gam dung dịch CuSO₄ 2% từ dung dịch CuSO₄ 20% thì khối lượng dung dịch CuSO₄ 20% cần lấy là",
+      "o": [
+        "14 gam.",
+        "15 gam.",
+        "16 gam.",
+        "17 gam."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 105,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Có 75 gam dung dịch KOH 30%. Khối lượng KOH cần cho thêm vào dung dịch trên để được dung dịch 56,25% là",
+      "o": [
+        "40 gam.",
+        "45 gam.",
+        "33 gam.",
+        "21 gam."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 106,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 4: Dung dịch và nồng độ",
+      "q": "Hòa tan 200 gam SO₃ vào m₂ gam dung dịch H₂SO₄ 49%, thu được dung dịch H₂SO₄ 78,4%. Giá trị của m₂ là",
+      "o": [
+        "133,3 gam.",
+        "146,9 gam.",
+        "272,2 gam.",
+        "300 gam."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 107,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 5: ĐLBTKL và PTHH",
+      "q": "Cho phản ứng: A + B → C + D. Phương trình bảo toàn khối lượng của phản ứng là",
+      "o": [
+        "mA = mB + mC + mD.",
+        "mA + mB = mC + mD.",
+        "mB = mA + mC + mD.",
+        "mD = mA + mB + mC."
+      ],
+      "c": 1
+    },
+    {
+      "id": 108,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 5: ĐLBTKL và PTHH",
+      "q": "Cho khí oxygen tác dụng với khí hydrogen, sau phản ứng thu được nước (H₂O). Theo định luật bảo toàn khối lượng ta có",
+      "o": [
+        "mH₂ + mO₂ = mH₂O",
+        "mH₂ − mO₂ = mH₂O",
+        "mO₂ = mH₂O + mH₂",
+        "mH₂ = mH₂O + mO₂"
+      ],
+      "c": 0
+    },
+    {
+      "id": 109,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 5: ĐLBTKL và PTHH",
+      "q": "Đốt cháy khí ammonia (NH₃) trong khí oxygen O₂, thu được khí nitrogen và nước. Phương trình hóa học biểu diễn đúng quá trình trên là",
+      "o": [
+        "4NH₃ + 3O₂ →(t°) 2N₂ + 6H₂O",
+        "2NH₃ + O₂ →(t°) N₂ + H₂O",
+        "2NH₃ + 3O₂ →(t°) N₂ + 3H₂O",
+        "4NH₃ + O₂ →(t°) 2N₂ + 6H₂O"
+      ],
+      "c": 0
+    },
+    {
+      "id": 110,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 5: ĐLBTKL và PTHH",
+      "q": "Ethylic alcohol (C₂H₅OH) cháy trong khí oxygen tạo ra khí carbon dioxide và nước. Phương trình hóa học biểu diễn phản ứng trên là",
+      "o": [
+        "C₂H₅OH + 3O₂ →(t°) 2CO₂ + 3H₂O",
+        "C₂H₅OH + O₂ →(t°) 2CO₂ + H₂O",
+        "C₂H₅OH + O₂ →(t°) CO₂ + 3H₂O",
+        "C₂H₅OH + 3O₂ →(t°) CO₂ + H₂O"
+      ],
+      "c": 0
+    },
+    {
+      "id": 111,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 5: ĐLBTKL và PTHH",
+      "q": "Trong một phản ứng hóa học, các chất phản ứng và chất tạo thành phải chứa cùng",
+      "o": [
+        "số nguyên tử của mỗi nguyên tố.",
+        "số nguyên tử trong mỗi chất.",
+        "số phân tử trong mỗi chất.",
+        "số nguyên tố tạo ra chất."
+      ],
+      "c": 0
+    },
+    {
+      "id": 112,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 5: ĐLBTKL và PTHH",
+      "q": "Khối lượng trước và sau một phản ứng hóa học được bảo toàn vì",
+      "o": [
+        "số lượng các chất không thay đổi.",
+        "số lượng nguyên tử không thay đổi.",
+        "liên kết giữa các nguyên tử không đổi.",
+        "không có tạo thành chất mới."
+      ],
+      "c": 1
+    },
+    {
+      "id": 113,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 5: ĐLBTKL và PTHH",
+      "q": "Khẳng định sau đây gồm 2 ý: \"Trong phản ứng hóa học, chỉ có phân tử bị biến đổi còn các nguyên tử vẫn giữ nguyên, nên tổng khối lượng trước phản ứng luôn bằng tổng khối lượng sau phản ứng\". Hãy chọn phương án đúng dưới đây:",
+      "o": [
+        "Ý 1 đúng, ý 2 sai.",
+        "Ý 1 sai, ý 2 đúng.",
+        "Cả hai ý đều đúng nhưng ý 1 không giải thích cho ý 2.",
+        "Cả hai ý đều đúng và ý 1 giải thích cho ý 2."
+      ],
+      "c": 3
+    },
+    {
+      "id": 114,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 5: ĐLBTKL và PTHH",
+      "q": "Phương trình hóa học nào sau đây đúng?",
+      "o": [
+        "Mg + O₂ →(t°) MgO₂",
+        "Mg + O →(t°) MgO",
+        "2Mg + O₂ →(t°) MgO",
+        "2Mg + O₂ →(t°) 2MgO"
+      ],
+      "c": 3
+    },
+    {
+      "id": 115,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 5: ĐLBTKL và PTHH",
+      "q": "Phương trình hóa học nào sau đây đúng?",
+      "o": [
+        "CH₄ + O₂ →(t°) 2CO₂ + H₂O.",
+        "2C₂H₂ + 5O₂ →(t°) 4CO₂ + 2H₂O.",
+        "Ba + O₂ → BaO.",
+        "2KClO₃ →(t°) 2KCl + O₂."
+      ],
+      "c": 1
+    },
+    {
+      "id": 116,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 5: ĐLBTKL và PTHH",
+      "q": "Cho phương trình hóa học: 3Fe + X →(t°) Fe₃O₄. Công thức hóa học và hệ số của X là",
+      "o": [
+        "O₄.",
+        "O₂.",
+        "2O₂.",
+        "3O₂."
+      ],
+      "c": 2
+    },
+    {
+      "id": 117,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 5: ĐLBTKL và PTHH",
+      "q": "Cho phương trình hóa học: CaCO₃ + 2X → CaCl₂ + CO₂ + H₂O. Công thức của X là",
+      "o": [
+        "HCl.",
+        "Cl₂.",
+        "H₂.",
+        "O₂."
+      ],
+      "c": 0
+    },
+    {
+      "id": 118,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 5: ĐLBTKL và PTHH",
+      "q": "Cho sơ đồ phản ứng hóa học sau: Al + HCl → AlCl₃ + H₂. Sau khi cân bằng phản ứng trên với các hệ số nguyên, tối giản thì tỉ lệ hệ số giữa HCl và AlCl₃ là",
+      "o": [
+        "3 : 1.",
+        "6 : 2.",
+        "1 : 2.",
+        "3 : 2."
+      ],
+      "c": 0,
+      "explain": "PTHH: 2Al + 6HCl → 2AlCl₃ + 3H₂ → tỉ lệ HCl : AlCl₃ = 6 : 2 = 3 : 1."
+    },
+    {
+      "id": 119,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 5: ĐLBTKL và PTHH",
+      "q": "Phương trình hóa học nào dưới đây viết sai?",
+      "o": [
+        "Fe + 2HCl → FeCl₂ + H₂.",
+        "Al + 6HCl → 2AlCl₃ + 3H₂.",
+        "Fe₂O₃ + 3H₂ →(t°) 2Fe + 3H₂O.",
+        "2H₂S + SO₂ → 3S + 2H₂O."
+      ],
+      "c": 1,
+      "explain": "Thiếu hệ số 2 trước Al; phương trình đúng là 2Al + 6HCl → 2AlCl₃ + 3H₂."
+    },
+    {
+      "id": 120,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 5: ĐLBTKL và PTHH",
+      "q": "Cho sơ đồ phản ứng: FeS₂ + O₂ →(t°) Fe₂O₃ + SO₂. Hệ số cân bằng tối giản của các chất trong phương trình hóa học lần lượt là:",
+      "o": [
+        "4, 11, 2, 8.",
+        "4, 8, 2, 8.",
+        "2, 11, 2, 4.",
+        "2, 4, 1, 4."
+      ],
+      "c": 0
+    },
+    {
+      "id": 121,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 5: ĐLBTKL và PTHH",
+      "q": "Cho sơ đồ phản ứng: Al + H₂SO₄ → Al₂(SO₄)₃ + H₂. Sau khi cân bằng với các hệ số nguyên tối giản thì tổng hệ số trong phương trình hóa học là:",
+      "o": [
+        "9.",
+        "8.",
+        "5.",
+        "6."
+      ],
+      "c": 0,
+      "calc": true,
+      "explain": "2Al + 3H₂SO₄ → Al₂(SO₄)₃ + 3H₂ → tổng hệ số = 2 + 3 + 1 + 3 = 9."
+    },
+    {
+      "id": 122,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 5: ĐLBTKL và PTHH",
+      "q": "Than cháy tạo ra khí carbonic (CO₂) theo phương trình: carbon + oxygen → khí carbonic. Biết rằng khối lượng carbon đã cháy là 4,5 kg và khối lượng oxygen đã phản ứng là 12 kg. Khối lượng CO₂ tạo ra là",
+      "o": [
+        "16,2 kg.",
+        "16,3 kg.",
+        "16,4 kg.",
+        "16,5 kg."
+      ],
+      "c": 3,
+      "calc": true
+    },
+    {
+      "id": 123,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 5: ĐLBTKL và PTHH",
+      "q": "Đốt cháy hoàn toàn m gam hợp chất (A) cần 6,4 gam khí oxygen thu được 4,4 gam khí CO₂ và 3,6 gam hơi nước. Giá trị của m là",
+      "o": [
+        "1,5.",
+        "1,6.",
+        "1,7.",
+        "1,8."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 124,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 5: ĐLBTKL và PTHH",
+      "q": "Một cốc đựng dung dịch hydrochloric acid và 1 viên kẽm (zinc) được đặt ở đĩa cân X. Trên đĩa cân Y đặt các quả cân sao cho kim cân ở vị trí cân bằng. Bỏ viên kẽm vào cốc acid. Biết rằng có phản ứng:\nZn + 2HCl → ZnCl₂ + H₂\nVị trí của kim cân là",
+      "o": [
+        "kim cân lệch về phía đĩa cân Y.",
+        "kim cân lệch về phía đĩa cân X.",
+        "kim cân ở vị trí thăng bằng.",
+        "kim cân không xác định."
+      ],
+      "c": 0,
+      "explain": "Khí H₂ thoát ra ngoài làm khối lượng đĩa X giảm, nên cân lệch về phía đĩa Y."
+    },
+    {
+      "id": 125,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 5: ĐLBTKL và PTHH",
+      "q": "Một chiếc đinh sắt (iron) để lâu ngày ngoài không khí thì bị gỉ. Khối lượng của đinh sắt (iron) thay đổi như thế nào so với khối lượng của chiếc đinh ban đầu?",
+      "o": [
+        "Tăng.",
+        "Giảm.",
+        "Không thay đổi.",
+        "Không xác định được."
+      ],
+      "c": 0
+    },
+    {
+      "id": 126,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 5: ĐLBTKL và PTHH",
+      "q": "Bộ cân như hình bên đang ở vị trí thăng bằng. Trên đĩa A có 2 cốc đựng các dung dịch NaOH và HCl, trên đĩa B có 2 cốc đựng các dung dịch NaHCO₃ và HCl. Trên mỗi đĩa cân ta rót hết lượng dung dịch HCl vào cốc bên cạnh. Giả thiết khối lượng các chiếc cốc bằng nhau và các phản ứng hóa học xảy ra như sau:\nNaOH + HCl → NaCl + H₂O\nNaHCO₃ + HCl → NaCl + H₂O + CO₂\nKết thúc thí nghiệm thì cân lệch về bên đĩa nào?",
+      "o": [
+        "Đĩa B.",
+        "Đĩa A.",
+        "Thăng bằng.",
+        "Đĩa A hoặc đĩa B."
+      ],
+      "c": 1,
+      "img": "/onbai/images/hoa/bai5_c20.png",
+      "explain": "Đĩa B sinh khí CO₂ bay đi làm giảm khối lượng; đĩa A không sinh khí nên nặng hơn → cân lệch về phía đĩa A."
+    },
+    {
+      "id": 127,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 6: Tính theo PTHH",
+      "q": "Trong phản ứng hóa học, chất phản ứng hết là chất",
+      "o": [
+        "còn lại sau khi phản ứng kết thúc.",
+        "còn lại một nửa sau khi phản ứng kết thúc.",
+        "không còn sau khi phản ứng kết thúc.",
+        "tạo thành sau phản ứng."
+      ],
+      "c": 2
+    },
+    {
+      "id": 128,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 6: Tính theo PTHH",
+      "q": "Trong phản ứng hóa học, chất phản ứng dư là chất",
+      "o": [
+        "còn lại sau khi phản ứng kết thúc.",
+        "không còn khi phản ứng xảy ra được một thời gian.",
+        "không còn sau khi phản ứng kết thúc.",
+        "tạo thành sau phản ứng."
+      ],
+      "c": 0
+    },
+    {
+      "id": 129,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 6: Tính theo PTHH",
+      "q": "Phản ứng hoàn toàn là phản ứng có",
+      "o": [
+        "các chất phản ứng đều còn sau khi phản ứng kết thúc.",
+        "các chất phản ứng đều hết sau khi phản ứng kết thúc.",
+        "ít nhất một chất tham gia phản ứng hết sau khi phản ứng kết thúc.",
+        "các chất sản phẩm đều là chất khí."
+      ],
+      "c": 2
+    },
+    {
+      "id": 130,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 6: Tính theo PTHH",
+      "q": "Phản ứng không hoàn toàn là phản ứng có",
+      "o": [
+        "các chất phản ứng đều còn sau khi phản ứng kết thúc.",
+        "các chất phản ứng đều hết sau khi phản ứng kết thúc.",
+        "ít nhất một chất tham gia phản ứng hết sau khi phản ứng kết thúc.",
+        "các chất sản phẩm đều là chất khí."
+      ],
+      "c": 0
+    },
+    {
+      "id": 131,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 6: Tính theo PTHH",
+      "q": "Phản ứng vừa đủ là phản ứng có",
+      "o": [
+        "các chất phản ứng đều còn sau khi phản ứng kết thúc.",
+        "các chất phản ứng đều hết sau khi phản ứng kết thúc.",
+        "ít nhất một chất tham gia phản ứng hết sau khi phản ứng kết thúc.",
+        "các chất sản phẩm đều là chất khí."
+      ],
+      "c": 1
+    },
+    {
+      "id": 132,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 6: Tính theo PTHH",
+      "q": "Hiệu suất phản ứng là",
+      "o": [
+        "tổng giữa lượng sản phẩm thu được theo thực tế và lượng sản phẩm thu được theo lí thuyết.",
+        "hiệu giữa lượng sản phẩm thu được theo thực tế và lượng sản phẩm thu được theo lí thuyết.",
+        "tích giữa lượng sản phẩm thu được theo thực tế và lượng sản phẩm thu được theo lí thuyết.",
+        "tỉ số giữa lượng sản phẩm thu được theo thực tế và lượng sản phẩm thu được theo lí thuyết."
+      ],
+      "c": 3
+    },
+    {
+      "id": 133,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 6: Tính theo PTHH",
+      "q": "Hiệu suất phản ứng có kí hiệu là",
+      "o": [
+        "M.",
+        "H.",
+        "N.",
+        "S."
+      ],
+      "c": 1
+    },
+    {
+      "id": 134,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 6: Tính theo PTHH",
+      "q": "Phản ứng hoàn toàn có",
+      "o": [
+        "H = 100%.",
+        "H = 90%.",
+        "H = 0%.",
+        "H = 50%."
+      ],
+      "c": 0
+    },
+    {
+      "id": 135,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 6: Tính theo PTHH",
+      "q": "Phản ứng không hoàn toàn có",
+      "o": [
+        "H = 100%.",
+        "H < 100%.",
+        "H = 0%.",
+        "H < 50%."
+      ],
+      "c": 1
+    },
+    {
+      "id": 136,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 6: Tính theo PTHH",
+      "q": "Cho phản ứng hóa học sau: Al + H₂SO₄ → Al₂(SO₄)₃ + H₂. Số mol H₂SO₄ phản ứng hết với 6 mol Al là",
+      "o": [
+        "6 mol.",
+        "9 mol.",
+        "3 mol.",
+        "5 mol."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 137,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 6: Tính theo PTHH",
+      "q": "Mg phản ứng với HCl theo phản ứng: Mg + HCl → MgCl₂ + H₂. Sau phản ứng thu được 2,479 L (đkc) khí hydrogen thì khối lượng của Mg đã tham gia phản ứng là",
+      "o": [
+        "2,4 gam.",
+        "12 gam.",
+        "2,3 gam.",
+        "7,2 gam."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 138,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 6: Tính theo PTHH",
+      "q": "Zn phản ứng với H₂SO₄ loãng theo phản ứng: Zn + H₂SO₄ → ZnSO₄ + H₂. Hòa tan hoàn toàn 6,5 gam Zn bằng dung dịch H₂SO₄ loãng, thu được V (L) khí H₂ (đkc). Giá trị của V là",
+      "o": [
+        "2,479.",
+        "1,2395.",
+        "4,958.",
+        "3,7185."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 139,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 6: Tính theo PTHH",
+      "q": "Fe phản ứng với HCl theo phản ứng: Fe + HCl → FeCl₂ + H₂. Hòa tan hoàn toàn 8,4 gam Fe vào dung dịch HCl dư, thu được dung dịch X và khí Y. Cô cạn dung dịch X thu được m gam muối khan (FeCl₂). Giá trị của m là",
+      "o": [
+        "24,375.",
+        "19,05.",
+        "12,70.",
+        "16,25."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 140,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 6: Tính theo PTHH",
+      "q": "Ba tác dụng với H₂O theo phản ứng: Ba + H₂O → Ba(OH)₂ + H₂. Cho 13,7 gam Ba tác dụng với nước dư, sau phản ứng thu được V lít H₂ (ở đkc). Giá trị của V là",
+      "o": [
+        "1,2395 L.",
+        "2,479 L.",
+        "1,792 L.",
+        "3,7185 L."
+      ],
+      "c": 1,
+      "calc": true
+    },
+    {
+      "id": 141,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 6: Tính theo PTHH",
+      "q": "Cho 9,916 L N₂ (đkc) tác dụng với 22,311 L H₂ (đkc), thu được 3,4 gam NH₃. Hiệu suất của phản ứng là",
+      "o": [
+        "20%.",
+        "34%.",
+        "33,3%.",
+        "50%."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 142,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 6: Tính theo PTHH",
+      "q": "Cần lấy bao nhiêu lít N₂ và H₂ (đkc) để thu được 51 gam NH₃ (hiệu suất phản ứng là 25%)?",
+      "o": [
+        "VN₂ = 148,74 L; VH₂ = 446,22 L",
+        "VN₂ = 135,4 L; VH₂ = 403,2 L",
+        "VN₂ = 134,4 L; VH₂ = 405,2 L",
+        "VN₂ = 164,4 L; VH₂ = 413,6 L"
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 143,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 6: Tính theo PTHH",
+      "q": "Đốt cháy 3,2 g sulfur trong một bình chứa 1,2395 lít khí O₂ (đkc). Thể tích khí SO₂ thu được là:",
+      "o": [
+        "4,958 L.",
+        "2,479 L.",
+        "1,2395 L.",
+        "3,7185 L."
+      ],
+      "c": 2,
+      "calc": true
+    },
+    {
+      "id": 144,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 6: Tính theo PTHH",
+      "q": "Cho 13 gam kẽm (zinc) vào dung dịch chứa 16,425 gam HCl đến khi phản ứng hoàn toàn thu được zinc chloride (ZnCl₂) và V (L) khí H₂ (đkc). Giá trị của V là",
+      "o": [
+        "4,958.",
+        "3,7185.",
+        "5,57775.",
+        "11,1555."
+      ],
+      "c": 0,
+      "calc": true
+    },
+    {
+      "id": 145,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 6: Tính theo PTHH",
+      "q": "Đốt cháy 3,1 gam phosphorus trong lọ chứa 2,479 L khí O₂ (đkc) đến khi phản ứng hoàn toàn thu được m gam chất rắn. Giá trị của m là",
+      "o": [
+        "5,68.",
+        "7,10.",
+        "6,30.",
+        "4,97."
+      ],
+      "c": 2,
+      "calc": true,
+      "explain": "nP = 0,1 mol; nO₂ = 0,1 mol → O₂ hết, P dư. Theo ĐLBTKL: m rắn = mP + mO₂ = 3,1 + 0,1×32 = 6,30 g."
+    },
+    {
+      "id": 146,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 6: Tính theo PTHH",
+      "q": "Cho x mol H₂ tác dụng với x mol O₂ đến khi phản ứng xảy ra hoàn toàn, sau phản ứng thu được những chất nào?",
+      "o": [
+        "H₂O.",
+        "H₂O, H₂.",
+        "O₂.",
+        "H₂O, O₂."
+      ],
+      "c": 3,
+      "explain": "2H₂ + O₂ → 2H₂O → H₂ hết, O₂ dư → sau phản ứng còn H₂O và O₂."
+    },
+    {
+      "id": 147,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 7: Tốc độ phản ứng và chất xúc tác",
+      "q": "Tốc độ phản ứng là đại lượng đặc trưng cho",
+      "o": [
+        "khả năng phản ứng hoàn toàn của một phản ứng hóa học.",
+        "khả năng cháy nổ của một phản ứng hóa học.",
+        "số lượng chất phản ứng và sản phẩm của một phản ứng hóa học.",
+        "sự nhanh chậm của một phản ứng hóa học."
+      ],
+      "c": 3
+    },
+    {
+      "id": 148,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 7: Tốc độ phản ứng và chất xúc tác",
+      "q": "Yếu tố nào sau đây không ảnh hưởng đến tốc độ phản ứng?",
+      "o": [
+        "Nồng độ.",
+        "Nhiệt độ.",
+        "Diện tích tiếp xúc.",
+        "Khối lượng."
+      ],
+      "c": 3
+    },
+    {
+      "id": 149,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 7: Tốc độ phản ứng và chất xúc tác",
+      "q": "Khi tăng nồng độ chất tham gia, thì",
+      "o": [
+        "tốc độ phản ứng tăng.",
+        "tốc độ phản ứng giảm.",
+        "không ảnh hưởng đến tốc độ phản ứng.",
+        "có thể tăng hoặc giảm tốc độ phản ứng."
+      ],
+      "c": 0
+    },
+    {
+      "id": 150,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 7: Tốc độ phản ứng và chất xúc tác",
+      "q": "Nhận định nào dưới đây đúng?",
+      "o": [
+        "Nồng độ chất phản ứng tăng thì tốc độ phản ứng tăng.",
+        "Nồng độ chất phản ứng giảm thì tốc độ phản ứng tăng.",
+        "Nồng độ chất phản ứng tăng thì tốc độ phản ứng giảm.",
+        "Sự thay đổi nồng độ chất phản ứng không làm ảnh hưởng đến tốc độ phản ứng."
+      ],
+      "c": 0
+    },
+    {
+      "id": 151,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 7: Tốc độ phản ứng và chất xúc tác",
+      "q": "Tốc độ của một phản ứng hóa học",
+      "o": [
+        "chỉ phụ thuộc vào nồng độ các chất tham gia phản ứng.",
+        "tăng khi nhiệt độ phản ứng tăng.",
+        "xảy ra chậm khi có mặt xúc tác.",
+        "không phụ thuộc vào diện tích bề mặt."
+      ],
+      "c": 1
+    },
+    {
+      "id": 152,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 7: Tốc độ phản ứng và chất xúc tác",
+      "q": "Nhận định nào dưới đây đúng?",
+      "o": [
+        "Khi nhiệt độ tăng thì tốc độ phản ứng tăng.",
+        "Khi nhiệt độ tăng thì tốc độ phản ứng giảm.",
+        "Khi nhiệt độ giảm thì tốc độ phản ứng tăng.",
+        "Sự thay đổi nhiệt độ không làm ảnh hưởng đến tốc độ phản ứng."
+      ],
+      "c": 0
+    },
+    {
+      "id": 153,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 7: Tốc độ phản ứng và chất xúc tác",
+      "q": "Yếu tố nào dưới đây đã được sử dụng để làm tăng tốc độ của phản ứng rắc men vào tinh bột đã được nấu chín (cơm, ngô, khoai, sắn) để ủ rượu?",
+      "o": [
+        "Nhiệt độ.",
+        "Chất xúc tác.",
+        "Nồng độ.",
+        "Áp suất."
+      ],
+      "c": 1
+    },
+    {
+      "id": 154,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 7: Tốc độ phản ứng và chất xúc tác",
+      "q": "Than cháy trong bình khí oxygen nhanh hơn cháy trong không khí. Yếu tố đã làm tăng tốc độ của phản ứng này là",
+      "o": [
+        "tăng nhiệt độ.",
+        "tăng nồng độ.",
+        "tăng diện tích bề mặt tiếp xúc.",
+        "dùng chất xúc tác."
+      ],
+      "c": 1
+    },
+    {
+      "id": 155,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 7: Tốc độ phản ứng và chất xúc tác",
+      "q": "Khi cho cùng một lượng nhôm vào cốc đựng dung dịch acid HCl 0,1M, tốc độ phản ứng sẽ lớn nhất khi dùng nhôm ở dạng nào sau đây?",
+      "o": [
+        "Dạng viên nhỏ.",
+        "Dạng bột mịn, khuấy đều.",
+        "Dạng tấm mỏng.",
+        "Dạng nhôm dây."
+      ],
+      "c": 1
+    },
+    {
+      "id": 156,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 7: Tốc độ phản ứng và chất xúc tác",
+      "q": "Chọn câu đúng trong các câu dưới đây:",
+      "o": [
+        "Bếp than đang cháy trong nhà cho ra ngoài trời sẽ cháy chậm hơn.",
+        "Sục CO₂ vào Na₂CO₃ trong điều kiện áp suất thấp sẽ khiến phản ứng nhanh hơn.",
+        "Nghiền nhỏ vừa phải CaCO₃ giúp phản ứng nung vôi xảy ra dễ dàng hơn.",
+        "Thêm MnO₂ vào quá trình nhiệt phân KClO₃ sẽ làm giảm lượng O₂ thu được."
+      ],
+      "c": 2
+    },
+    {
+      "id": 157,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 7: Tốc độ phản ứng và chất xúc tác",
+      "q": "Cho một mẩu đá vôi nặng 10 gam vào 200 mL dung dịch HCl 2 M. Tốc độ phản ứng ban đầu sẽ giảm khi",
+      "o": [
+        "nghiền nhỏ đá vôi trước khi cho vào.",
+        "thêm 100 mL dung dịch HCl 4 M.",
+        "cho thêm 200 mL dung dịch HCl 2 M vào hệ ban đầu.",
+        "cho thêm 500 mL dung dịch HCl 1 M vào hệ ban đầu."
+      ],
+      "c": 3
+    },
+    {
+      "id": 158,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 7: Tốc độ phản ứng và chất xúc tác",
+      "q": "Trong các cặp phản ứng sau, nếu lượng Fe trong các cặp đều được lấy bằng nhau và có kích thước như nhau thì cặp nào có tốc độ phản ứng lớn nhất?",
+      "o": [
+        "Fe và dung dịch HCl 0,1 M.",
+        "Fe và dung dịch HCl 0,2 M.",
+        "Fe và dung dịch HCl 0,3 M.",
+        "Fe và dung dịch HCl 0,5 M."
+      ],
+      "c": 3
+    },
+    {
+      "id": 159,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 7: Tốc độ phản ứng và chất xúc tác",
+      "q": "Cho 5 gam kẽm viên vào cốc đựng 50 mL dung dịch H₂SO₄ 4M ở nhiệt độ thường (25°C). Tốc độ của phản ứng không đổi khi",
+      "o": [
+        "thay 5 gam kẽm viên bằng 5 gam kẽm bột.",
+        "thêm 50 mL dung dịch H₂SO₄ 4M nữa.",
+        "thay 50 mL dung dịch H₂SO₄ 4M bằng 100 mL dung dịch H₂SO₄ 2M.",
+        "đun nóng dung dịch."
+      ],
+      "c": 1
+    },
+    {
+      "id": 160,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 7: Tốc độ phản ứng và chất xúc tác",
+      "q": "Cho 5,6 gam lá sắt kim loại vào 50 mL dung dịch acid HCl 3M ở nhiệt độ 30°C. Trường hợp nào sau đây sẽ không làm tăng tốc độ phản ứng?",
+      "o": [
+        "thay 5,6 gam lá sắt bằng 2,8 gam lá sắt.",
+        "tăng nhiệt độ phản ứng lên 50°C.",
+        "thay 5,6 gam lá sắt bằng 5,6 gam bột sắt.",
+        "thay acid HCl 3M thành acid HCl 4M."
+      ],
+      "c": 0
+    },
+    {
+      "id": 161,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 7: Tốc độ phản ứng và chất xúc tác",
+      "q": "So sánh tốc độ của 2 phản ứng sau (thực hiện ở cùng nhiệt độ):\n(1) Zn (bột) + dung dịch CuSO₄ 1M\n(2) Zn (hạt) + dung dịch CuSO₄ 1M\nKết quả thu được là",
+      "o": [
+        "(1) nhanh hơn (2).",
+        "(2) nhanh hơn (1).",
+        "(1) và (2) như nhau.",
+        "không xác định được."
+      ],
+      "c": 0
+    },
+    {
+      "id": 162,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 7: Tốc độ phản ứng và chất xúc tác",
+      "q": "Cho ba mẫu đá vôi (100% CaCO₃) có cùng khối lượng: mẫu 1 dạng khối, mẫu 2 dạng viên nhỏ, mẫu 3 dạng bột mịn vào ba cốc đựng cùng thể tích dung dịch HCl (dư, cùng nồng độ, ở điều kiện thường). Thời gian để đá vôi tan hết trong ba cốc tương ứng là t₁, t₂, t₃ giây. So sánh nào sau đây đúng?",
+      "o": [
+        "t₁ < t₂ < t₃.",
+        "t₁ = t₂ = t₃.",
+        "t₃ < t₂ < t₁.",
+        "t₂ < t₁ < t₃."
+      ],
+      "c": 2
+    },
+    {
+      "id": 163,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 7: Tốc độ phản ứng và chất xúc tác",
+      "q": "Cho các yếu tố sau: (1) nồng độ; (2) áp suất; (3) nhiệt độ; (4) diện tích tiếp xúc; (5) chất xúc tác. Nhận định nào dưới đây là đúng?",
+      "o": [
+        "Chỉ có các yếu tố (1), (2), (3), (4) ảnh hưởng đến tốc độ phản ứng.",
+        "Chỉ có các yếu tố (1), (3), (5) ảnh hưởng đến tốc độ phản ứng.",
+        "Chỉ có các yếu tố (2), (3), (4), (5) ảnh hưởng đến tốc độ phản ứng.",
+        "Các yếu tố (1), (2), (3), (4), (5) đều có thể làm ảnh hưởng đến tốc độ phản ứng."
+      ],
+      "c": 3
+    },
+    {
+      "id": 164,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 7: Tốc độ phản ứng và chất xúc tác",
+      "q": "Để điều chế CO₂ trong phòng thí nghiệm, người ta cho đá vôi (rắn) phản ứng với dung dịch hydrochloric acid:\nCaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O\nBiện pháp nào sau đây không làm phản ứng xảy ra nhanh hơn?",
+      "o": [
+        "Đập nhỏ đá vôi.",
+        "Tăng nhiệt độ phản ứng.",
+        "Thêm CaCl₂ vào dung dịch.",
+        "Dùng HCl nồng độ cao hơn."
+      ],
+      "c": 2
+    },
+    {
+      "id": 165,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 7: Tốc độ phản ứng và chất xúc tác",
+      "q": "Trong phản ứng điều chế khí oxygen trong phòng thí nghiệm bằng cách nhiệt phân muối potassium chlorate (KClO₃):\n(a) Dùng chất xúc tác manganese dioxide (MnO₂).\n(b) Nung hỗn hợp potassium chlorate và manganese dioxide ở nhiệt độ cao.\n(c) Dùng phương pháp dời nước để thu khí oxygen.\nNhững biện pháp nào dưới đây được sử dụng để làm tăng tốc độ phản ứng là",
+      "o": [
+        "a, c.",
+        "a, b.",
+        "b, c.",
+        "a, b, c."
+      ],
+      "c": 1
+    },
+    {
+      "id": 166,
+      "type": "mcq",
+      "phan": "Phần 2: Đề cương học tập",
+      "bai": "Bài 7: Tốc độ phản ứng và chất xúc tác",
+      "q": "Cho Fe (hạt) phản ứng với dung dịch HCl 1M. Thay đổi các yếu tố sau:\n(a) Thêm vào hệ một lượng nhỏ dung dịch CuSO₄.\n(b) Thêm dung dịch HCl 1M lên thể tích gấp đôi.\n(c) Nghiền nhỏ hạt sắt thành bột sắt.\n(d) Pha loãng dung dịch HCl bằng nước cất lên thể tích gấp đôi.\nCó bao nhiêu cách thay đổi tốc độ phản ứng?",
+      "o": [
+        "1.",
+        "4.",
+        "3.",
+        "2."
+      ],
+      "c": 2,
+      "explain": "Ba cách làm thay đổi tốc độ phản ứng là (a), (c), (d); riêng (b) giữ nguyên nồng độ nên không đổi tốc độ ban đầu."
+    }
+  ]
+}

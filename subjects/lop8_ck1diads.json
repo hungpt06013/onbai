@@ -1,0 +1,131 @@
+{
+  "fullName": "CK1 ĐỊA Đ/S - Sông ngòi Việt Nam",
+  "questions": [
+    {
+      "id": 1,
+      "type": "tf",
+      "q": "Về hệ thống sông Hồng và sông Mê Công:",
+      "statements": [
+        "Tiêu biểu cho sông ngòi Bắc Bộ là hệ thống sông Hồng.",
+        "Sông Hồng là hệ thống sông lớn nhất nước ta.",
+        "Mê Công là một trong những hệ thống sông lớn trên thế giới, chảy qua 6 quốc gia.",
+        "Chế độ nước của sông Hồng và sông Mê Công đều chia thành mùa lũ và mùa cạn."
+      ],
+      "answers": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "explain": "Ý b sai vì sông Hồng là hệ thống sông lớn thứ hai nước ta (sau sông Mê Công)."
+    },
+    {
+      "id": 2,
+      "type": "tf",
+      "q": "Về mạng lưới sông Hồng:",
+      "statements": [
+        "Dòng chính sông Hồng trên lãnh thổ Việt Nam dài 556 km.",
+        "Hai phụ lưu chính của sông Hồng là sông Đà và sông Mã.",
+        "Các phụ lưu lớn hợp với dòng chính tạo thành mạng lưới hình lông chim.",
+        "Mạng lưới sông Hồng hội tụ tại Thanh Miếu (Phú Thọ)."
+      ],
+      "answers": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "explain": "Ý b sai vì hai phụ lưu chính là sông Đà và sông Lô. Ý c sai vì mạng lưới sông Hồng có dạng hình nan quạt."
+    },
+    {
+      "id": 3,
+      "type": "tf",
+      "q": "Về chế độ nước sông Hồng:",
+      "statements": [
+        "Mùa lũ từ tháng 6 đến tháng 10, phù hợp với mùa mưa.",
+        "Mùa lũ chiếm khoảng 75% tổng lượng nước cả năm.",
+        "Mùa cạn từ tháng 11 đến tháng 5 năm sau, chiếm khoảng 20% lượng nước.",
+        "Do mạng lưới sông dạng nan quạt nên khi mưa lớn, nước tập trung chậm, ít gây lũ lụt."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "explain": "Ý c sai vì mùa cạn chiếm khoảng 25% lượng nước cả năm. Ý d sai vì mạng lưới nan quạt khiến nước tập trung nhanh, dễ gây lũ lụt."
+    },
+    {
+      "id": 4,
+      "type": "tf",
+      "q": "Về mạng lưới sông Mê Công:",
+      "statements": [
+        "Phần sông Mê Công trên lãnh thổ Việt Nam dài hơn 230 km.",
+        "Ở Việt Nam, sông Mê Công có 286 phụ lưu, lớn nhất là sông Srê Pôk.",
+        "Mạng lưới sông Mê Công có hình nan quạt.",
+        "Hai chi lưu lớn ở Việt Nam là sông Tiền và sông Hậu, được chia thành nhiều sông nhỏ cùng hệ thống kênh rạch chằng chịt."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "explain": "Ý c sai vì mạng lưới sông Mê Công có dạng hình lông chim."
+    },
+    {
+      "id": 5,
+      "type": "tf",
+      "q": "Về chế độ nước sông Mê Công:",
+      "statements": [
+        "Mùa lũ từ tháng 7 đến tháng 11, chiếm khoảng 80% lượng nước cả năm.",
+        "Mùa cạn từ tháng 12 đến tháng 6 năm sau, chiếm khoảng 20% lượng nước.",
+        "Sông được điều tiết bởi hồ Tôn-lê Sáp ở Lào.",
+        "Vào mùa lũ, nước sông lên và xuống chậm."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "explain": "Ý c sai vì hồ Tôn-lê Sáp (Biển Hồ) nằm ở Cam-pu-chia."
+    },
+    {
+      "id": 6,
+      "type": "tf",
+      "q": "Về cửa sông Mê Công:",
+      "statements": [
+        "Trước đây, sông Mê Công đổ ra Biển Đông qua chín cửa.",
+        "Các cửa Tiểu, Đại, Ba Lai, Hàm Luông, Cổ Chiên là cửa của sông Mê Công.",
+        "Cửa Thuận An là một trong chín cửa sông Mê Công.",
+        "Hiện nay, cửa Định An không còn do phù sa bồi lấp."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "explain": "Ý c sai vì chín cửa sông Mê Công gồm: Tiểu, Đại, Ba Lai, Hàm Luông, Cổ Chiên, Cung Hầu, Định An, Bát Xắc, Trần Đề. Ý d sai vì cửa không còn do phù sa bồi lấp là cửa Bát Xắc."
+    },
+    {
+      "id": 7,
+      "type": "tf",
+      "q": "Về phân bố hai hệ thống sông Hồng và sông Mê Công:",
+      "statements": [
+        "Sông Đà chảy qua tỉnh Sơn La.",
+        "Sông Hậu chảy qua thành phố Cần Thơ.",
+        "Hồ Hòa Bình thuộc hệ thống sông Mê Công.",
+        "Lưu vực sông Mê Công ở Việt Nam có cả Tây Nguyên và đồng bằng sông Cửu Long."
+      ],
+      "answers": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "explain": "Ý c sai vì hồ Hòa Bình nằm trên sông Đà, thuộc hệ thống sông Hồng."
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "fullName": "CK1 ĐỊA - Đề cương ôn tập Địa lí 8",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mcq",
+      "q": "Nước ta có khoảng bao nhiêu con sông dài trên 10 km?",
+      "o": [
+        "2360 con sông.",
+        "3260 con sông.",
+        "6230 con sông.",
+        "3620 con sông."
+      ],
+      "c": 0
+    },
+    {
+      "id": 2,
+      "type": "mcq",
+      "q": "Phần lớn sông ngòi nước ta chảy theo hai hướng",
+      "o": [
+        "bắc - nam và vòng cung.",
+        "tây - đông và vòng cung.",
+        "tây bắc - đông nam và vòng cung.",
+        "đông bắc - tây nam và vòng cung."
+      ],
+      "c": 2
+    },
+    {
+      "id": 3,
+      "type": "mcq",
+      "q": "Chế độ dòng chảy của sông ngòi nước ta phụ thuộc vào",
+      "o": [
+        "địa hình.",
+        "hướng gió.",
+        "chế độ mưa.",
+        "thảm thực vật."
+      ],
+      "c": 2
+    },
+    {
+      "id": 4,
+      "type": "mcq",
+      "q": "Chiều dài sông Hồng đoạn qua lãnh thổ nước ta là",
+      "o": [
+        "1126 km.",
+        "556 km.",
+        "205 km.",
+        "230 km."
+      ],
+      "c": 1
+    },
+    {
+      "id": 5,
+      "type": "mcq",
+      "q": "Tổng chiều dài dòng chảy chính của hệ thống sông Thu Bồn là",
+      "o": [
+        "1126 km.",
+        "556 km.",
+        "205 km.",
+        "230 km."
+      ],
+      "c": 2
+    },
+    {
+      "id": 6,
+      "type": "mcq",
+      "q": "Phụ lưu lớn nhất của hệ thống sông Mê Công đoạn qua Việt Nam là",
+      "o": [
+        "sông Srê Pôk.",
+        "sông Tiền.",
+        "sông Hậu.",
+        "sông Sê San."
+      ],
+      "c": 0
+    },
+    {
+      "id": 7,
+      "type": "mcq",
+      "q": "Ý nào sau đây đúng với đặc điểm của miền khí hậu phía Bắc?",
+      "o": [
+        "Từ dãy Bạch Mã trở vào.",
+        "Nhiệt độ trung bình năm trên 25°C.",
+        "Biên độ nhiệt năm nhỏ hơn 9°C.",
+        "Mùa hạ nóng, ẩm và mưa nhiều."
+      ],
+      "c": 3
+    },
+    {
+      "id": 8,
+      "type": "mcq",
+      "q": "Ý nào sau đây đúng với đặc điểm của miền khí hậu phía Nam?",
+      "o": [
+        "Từ dãy Bạch Mã trở ra.",
+        "Nhiệt độ trung bình năm trên 25°C.",
+        "Biên độ nhiệt năm lớn hơn 9°C.",
+        "Các tháng mùa đông lạnh, ẩm."
+      ],
+      "c": 1
+    },
+    {
+      "id": 9,
+      "type": "mcq",
+      "q": "Ý nào sau đây không đúng với đặc điểm khí hậu phân hóa theo độ cao?",
+      "o": [
+        "Ở vùng núi, khí hậu nước ta phân hóa thành ba đai khí hậu.",
+        "Ở đai nhiệt đới gió mùa, nhiệt độ trung bình các tháng mùa hạ đều trên 25°C.",
+        "Ở đai cận nhiệt đới gió mùa trên núi, lượng mưa và độ ẩm tăng lên.",
+        "Ở đai ôn đới gió mùa trên núi, nhiệt độ trung bình các tháng đều dưới 10°C."
+      ],
+      "c": 3,
+      "explain": "Ở đai ôn đới gió mùa trên núi (từ 2600 m trở lên), quanh năm nhiệt độ dưới 15°C, mùa đông có thể xuống dưới 5°C (không phải tất cả các tháng đều dưới 10°C)."
+    },
+    {
+      "id": 10,
+      "type": "mcq",
+      "q": "Thời gian hoạt động của gió mùa mùa đông là",
+      "o": [
+        "từ tháng 5 đến tháng 10.",
+        "từ tháng 11 đến tháng 4 năm sau.",
+        "từ tháng 12 đến tháng 6 năm sau.",
+        "từ tháng 1 đến tháng 6."
+      ],
+      "c": 1
+    },
+    {
+      "id": 11,
+      "type": "mcq",
+      "q": "Thời gian hoạt động của gió mùa mùa hạ là",
+      "o": [
+        "từ tháng 5 đến tháng 10.",
+        "từ tháng 11 đến tháng 4 năm sau.",
+        "từ tháng 6 đến tháng 12.",
+        "từ tháng 1 đến tháng 6."
+      ],
+      "c": 0
+    },
+    {
+      "id": 12,
+      "type": "mcq",
+      "q": "Đặc điểm khí hậu của Tây Nguyên và Nam Bộ vào thời điểm hoạt động của gió mùa đông là",
+      "o": [
+        "nóng, khô.",
+        "nóng, ẩm.",
+        "lạnh, khô.",
+        "lạnh, ẩm."
+      ],
+      "c": 0
+    },
+    {
+      "id": 13,
+      "type": "mcq",
+      "q": "Hiệu ứng phơn tác động mạnh đến khu vực nào của nước ta?",
+      "o": [
+        "Tây Bắc và Trung Bộ.",
+        "Tây Bắc và Đông Bắc.",
+        "Tây Nguyên và Nam Bộ.",
+        "Tây Nguyên và Đông Bắc."
+      ],
+      "c": 0
+    },
+    {
+      "id": 14,
+      "type": "mcq",
+      "q": "Khi gió mùa bị suy yếu, gió nào hoạt động mạnh lên?",
+      "o": [
+        "Gió Tây ôn đới.",
+        "Gió Đông cực.",
+        "Gió đất, gió biển.",
+        "Gió Tín phong."
+      ],
+      "c": 3
+    },
+    {
+      "id": 15,
+      "type": "mcq",
+      "q": "Ý nào không phải tác động của khí hậu đến sản xuất nông nghiệp?",
+      "o": [
+        "Dễ phát sinh sâu bệnh, làm giảm năng suất cây trồng, vật nuôi.",
+        "Ít xảy ra thiên tai nên hoạt động nông nghiệp rất thuận lợi.",
+        "Đặc trưng là nền nông nghiệp nhiệt đới.",
+        "Có sự đa dạng về các sản phẩm nông nghiệp."
+      ],
+      "c": 1,
+      "explain": "Nước ta có nhiều thiên tai (bão, lũ lụt, hạn hán, rét đậm, rét hại...) gây khó khăn cho sản xuất nông nghiệp."
+    },
+    {
+      "id": 16,
+      "type": "mcq",
+      "q": "Ý nào không phải đặc điểm của nền nông nghiệp nhiệt đới?",
+      "o": [
+        "Hoạt động trồng trọt diễn ra quanh năm.",
+        "Trồng được các loại cây của vùng nhiệt đới, cận nhiệt và ôn đới.",
+        "Nhiều sản phẩm nông nghiệp có giá trị kinh tế cao.",
+        "Có nhiều thuận lợi để cây trồng, vật nuôi phát triển."
+      ],
+      "c": 1,
+      "explain": "Khả năng trồng cây nhiệt đới, cận nhiệt và ôn đới là do khí hậu phân hóa đa dạng theo độ cao và vĩ độ."
+    },
+    {
+      "id": 17,
+      "type": "mcq",
+      "q": "Khí hậu phân hóa theo đai cao tạo thuận lợi để",
+      "o": [
+        "hoạt động trồng trọt diễn ra quanh năm.",
+        "trồng được các loại cây của vùng nhiệt đới, cận nhiệt và ôn đới.",
+        "tạo ra sản phẩm nông nghiệp có giá trị kinh tế cao.",
+        "tăng năng suất cây trồng, vật nuôi."
+      ],
+      "c": 1
+    },
+    {
+      "id": 18,
+      "type": "mcq",
+      "q": "Hoạt động du lịch biển chỉ diễn ra vào mùa hạ ở",
+      "o": [
+        "Sầm Sơn (Thanh Hóa).",
+        "Nha Trang (Khánh Hòa).",
+        "Mũi Né (Lâm Đồng).",
+        "Phú Quốc (An Giang)."
+      ],
+      "c": 0
+    },
+    {
+      "id": 19,
+      "type": "mcq",
+      "q": "Hoạt động du lịch biển có thể diễn ra gần như quanh năm ở",
+      "o": [
+        "Sầm Sơn (Thanh Hóa).",
+        "Nha Trang (Khánh Hòa).",
+        "Lăng Cô (Huế).",
+        "Cửa Lò (Nghệ An)."
+      ],
+      "c": 1
+    },
+    {
+      "id": 20,
+      "type": "mcq",
+      "q": "Ý nào không phải ý nghĩa của việc sử dụng tổng hợp nguồn nước ở lưu vực sông?",
+      "o": [
+        "Gây ô nhiễm môi trường nước.",
+        "Đảm bảo sử dụng hợp lí nguồn nước.",
+        "Đáp ứng nhu cầu phát triển kinh tế.",
+        "Tạo sự hợp tác giữa các địa phương cùng lưu vực sông."
+      ],
+      "c": 0
+    }
+  ]
+}
