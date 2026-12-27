@@ -1219,10 +1219,10 @@
       "bai": "Bài 4: Dung dịch và nồng độ",
       "q": "Công thức tính nồng độ phần trăm của dung dịch là",
       "o": [
-        "$C\\% = \\dfrac{m_{ct}}{m_{H_2O}} \\cdot 100\\%$",
-        "$C\\% = \\dfrac{m_{dd}}{m_{ct}} \\cdot 100\\%$",
-        "$C\\% = \\dfrac{m_{ct}}{m_{dd}} \\cdot 100\\%$",
-        "$C\\% = \\dfrac{m_{H_2O}}{m_{ct}} \\cdot 100\\%$"
+        "C% = (m<sub>ct</sub> / m<sub>H₂O</sub>) × 100%.",
+        "C% = (m<sub>dd</sub> / m<sub>ct</sub>) × 100%.",
+        "C% = (m<sub>ct</sub> / m<sub>dd</sub>) × 100%.",
+        "C% = (m<sub>H₂O</sub> / m<sub>ct</sub>) × 100%."
       ],
       "c": 2
     },
@@ -1233,10 +1233,10 @@
       "bai": "Bài 4: Dung dịch và nồng độ",
       "q": "Công thức tính nồng độ mol của dung dịch là",
       "o": [
-        "$C_M = \\dfrac{m}{V}$",
-        "$C_M = \\dfrac{n}{V} \\cdot 100$",
-        "$C_M = \\dfrac{V}{m}$",
-        "$C_M = \\dfrac{n}{V}$"
+        "C<sub>M</sub> = m / V.",
+        "C<sub>M</sub> = (n / V) × 100.",
+        "C<sub>M</sub> = V / m.",
+        "C<sub>M</sub> = n / V."
       ],
       "c": 3
     },
