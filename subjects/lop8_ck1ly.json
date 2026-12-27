@@ -389,7 +389,7 @@
       "type": "mcq",
       "phan": "Phần 1: Đề cương ôn tập CK1",
       "bai": "Chương 3: Khối lượng riêng và áp suất",
-      "q": "Một vật bằng kim loại có thể tích V = 0,0004 m³ được thả nhúng chìm hoàn toàn trong nước (d_nước = 10 000 N/m³). Lực đẩy Archimedes tác dụng lên vật có độ lớn là:",
+      "q": "Một vật bằng kim loại có thể tích V = 0,0004 m³ được thả nhúng chìm hoàn toàn trong nước (d<sub>nước</sub> = 10 000 N/m³). Lực đẩy Archimedes tác dụng lên vật có độ lớn là:",
       "o": [
         "40 N.",
         "4 N.",
@@ -404,7 +404,7 @@
       "type": "mcq",
       "phan": "Phần 1: Đề cương ôn tập CK1",
       "bai": "Chương 3: Khối lượng riêng và áp suất",
-      "q": "Thả một khối gỗ có thể tích V = 500 cm³ vào chậu nước (d_nước = 10 000 N/m³). Khi khối gỗ nổi cân bằng trên mặt thoáng, thể tích phần chìm trong nước đo được là V_chìm = 350 cm³. Trọng lượng của khối gỗ này bằng bao nhiêu?",
+      "q": "Thả một khối gỗ có thể tích V = 500 cm³ vào chậu nước (d<sub>nước</sub> = 10 000 N/m³). Khi khối gỗ nổi cân bằng trên mặt thoáng, thể tích phần chìm trong nước đo được là V<sub>chìm</sub> = 350 cm³. Trọng lượng của khối gỗ này bằng bao nhiêu?",
       "o": [
         "5,0 N.",
         "3,5 N.",
@@ -413,14 +413,14 @@
       ],
       "c": 1,
       "calc": true,
-      "explain": "Vật nổi: P = Fₐ = d_nước · V_chìm = 10 000 × 350×10⁻⁶ = 3,5 N."
+      "explain": "Vật nổi: P = Fₐ = d<sub>nước</sub> · V<sub>chìm</sub> = 10 000 × 350×10⁻⁶ = 3,5 N."
     },
     {
       "id": 30,
       "type": "mcq",
       "phan": "Phần 1: Đề cương ôn tập CK1",
       "bai": "Chương 3: Khối lượng riêng và áp suất",
-      "q": "Một khối gỗ hình hộp chữ nhật có thể tích V = 0,002 m³ được thả vào một chậu nước. Biết trọng lượng riêng của gỗ là d_g = 7 000 N/m³ và trọng lượng riêng của nước là d_n = 10 000 N/m³. Thể tích phần gỗ bị ngập trong nước khi khối gỗ ở trạng thái cân bằng là:",
+      "q": "Một khối gỗ hình hộp chữ nhật có thể tích V = 0,002 m³ được thả vào một chậu nước. Biết trọng lượng riêng của gỗ là d<sub>g</sub> = 7 000 N/m³ và trọng lượng riêng của nước là d<sub>n</sub> = 10 000 N/m³. Thể tích phần gỗ bị ngập trong nước khi khối gỗ ở trạng thái cân bằng là:",
       "o": [
         "0,002 m³.",
         "0,0014 m³.",
@@ -435,7 +435,7 @@
       "type": "mcq",
       "phan": "Phần 1: Đề cương ôn tập CK1",
       "bai": "Chương 3: Khối lượng riêng và áp suất",
-      "q": "Một tảng băng trôi có thể tích tổng cộng là V. Cho biết trọng lượng riêng của nước đá là d_đ = 9 200 N/m³, trọng lượng riêng của nước biển là d_nb = 10 300 N/m³. Khi tảng băng nổi cân bằng trên mặt biển, tỉ lệ phần trăm (%) giữa thể tích phần nhô lên khỏi mặt nước (V_nổi) và thể tích toàn bộ tảng băng (V) xấp xỉ bằng:",
+      "q": "Một tảng băng trôi có thể tích tổng cộng là V. Cho biết trọng lượng riêng của nước đá là d<sub>đ</sub> = 9 200 N/m³, trọng lượng riêng của nước biển là d<sub>nb</sub> = 10 300 N/m³. Khi tảng băng nổi cân bằng trên mặt biển, tỉ lệ phần trăm (%) giữa thể tích phần nhô lên khỏi mặt nước (V<sub>nổi</sub>) và thể tích toàn bộ tảng băng (V) xấp xỉ bằng:",
       "o": [
         "89,3%.",
         "10,7%.",
@@ -444,14 +444,14 @@
       ],
       "c": 1,
       "calc": true,
-      "explain": "V_chìm/V = 9200/10300 ≈ 89,3% → V_nổi/V ≈ 10,7%."
+      "explain": "V<sub>chìm</sub>/V = 9200/10300 ≈ 89,3% → V<sub>nổi</sub>/V ≈ 10,7%."
     },
     {
       "id": 32,
       "type": "mcq",
       "phan": "Phần 1: Đề cương ôn tập CK1",
       "bai": "Chương 3: Khối lượng riêng và áp suất",
-      "q": "Một khối kim loại đặc đồng nhất có dạng hình lập phương cạnh a = 10 cm. Khi treo khối kim loại vào lực kế rồi nhúng ngập hoàn toàn trong nước (d_n = 10 000 N/m³) thì lực kế chỉ 68 N. Nếu đem khối kim loại này thả vào một bể chứa thủy ngân có trọng lượng riêng d_tn = 136 000 N/m³ thì hiện tượng nào sẽ xảy ra và chiều cao phần chìm của khối kim loại trong thủy ngân là?",
+      "q": "Một khối kim loại đặc đồng nhất có dạng hình lập phương cạnh a = 10 cm. Khi treo khối kim loại vào lực kế rồi nhúng ngập hoàn toàn trong nước (d<sub>n</sub> = 10 000 N/m³) thì lực kế chỉ 68 N. Nếu đem khối kim loại này thả vào một bể chứa thủy ngân có trọng lượng riêng d<sub>tn</sub> = 136 000 N/m³ thì hiện tượng nào sẽ xảy ra và chiều cao phần chìm của khối kim loại trong thủy ngân là?",
       "o": [
         "Khối kim loại chìm hoàn toàn xuống đáy bể thủy ngân.",
         "Khối kim loại nổi một phần, chiều cao phần chìm trong thủy ngân là 5,74 cm.",
@@ -460,7 +460,7 @@
       ],
       "c": 1,
       "calc": true,
-      "explain": "V = 0,1³ = 10⁻³ m³; Fₐ(nước) = 10 N → P = 68 + 10 = 78 N. Trong thủy ngân: h_chìm = 78 / (136 000 × 0,01) ≈ 0,0574 m = 5,74 cm."
+      "explain": "V = 0,1³ = 10⁻³ m³; Fₐ(nước) = 10 N → P = 68 + 10 = 78 N. Trong thủy ngân: h<sub>chìm</sub> = 78 / (136 000 × 0,01) ≈ 0,0574 m = 5,74 cm."
     },
     {
       "id": 33,
@@ -3012,8 +3012,8 @@
       "bai": "Bài 17: Lực đẩy Archimedes",
       "q": "Hai thỏi đồng cùng thể tích, một thỏi nhúng vào nước và một thỏi nhúng vào dầu. Thỏi nào chịu lực đẩy Archimedes lớn hơn và vì sao?",
       "o": [
-        "Thỏi ở trong dầu lớn hơn vì d_dầu > d_nước.",
-        "Thỏi ở trong nước nhỏ hơn vì d_nước > d_dầu.",
+        "Thỏi ở trong dầu lớn hơn vì d<sub>dầu</sub> > d<sub>nước</sub>.",
+        "Thỏi ở trong nước nhỏ hơn vì d<sub>nước</sub> > d<sub>dầu</sub>.",
         "Thỏi ở trong nước lớn hơn vì trọng lượng riêng của nước lớn hơn trọng lượng riêng của dầu.",
         "Hai thỏi chịu lực đẩy bằng nhau vì cùng thể tích."
       ],
@@ -3041,7 +3041,7 @@
       "q": "Công thức tính lực đẩy Archimedes là:",
       "o": [
         "Fₐ = D + V.",
-        "Fₐ = P_vật.",
+        "Fₐ = P<sub>vật</sub>.",
         "Fₐ = d · V.",
         "Fₐ = d · h."
       ],
@@ -3156,7 +3156,7 @@
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 17: Lực đẩy Archimedes",
-      "q": "Quả cầu đồng treo lực kế ngoài không khí chỉ 4,45 N. Nhúng chìm vào rượu (d_rượu = 8 000 N/m³; d_đồng = 89 000 N/m³) thì lực kế chỉ bao nhiêu?",
+      "q": "Quả cầu đồng treo lực kế ngoài không khí chỉ 4,45 N. Nhúng chìm vào rượu (d<sub>rượu</sub> = 8 000 N/m³; d<sub>đồng</sub> = 89 000 N/m³) thì lực kế chỉ bao nhiêu?",
       "o": [
         "0,45 N.",
         "4,45 N.",
@@ -3322,7 +3322,7 @@
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 17: Lực đẩy Archimedes",
-      "q": "Vật kim loại chìm trong bình nước làm mực nước dâng thêm 100 cm³, treo vào lực kế chỉ 7,8 N (d_nước = 10 000 N/m³). Lực đẩy Archimedes và trọng lượng riêng của vật lần lượt là:",
+      "q": "Vật kim loại chìm trong bình nước làm mực nước dâng thêm 100 cm³, treo vào lực kế chỉ 7,8 N (d<sub>nước</sub> = 10 000 N/m³). Lực đẩy Archimedes và trọng lượng riêng của vật lần lượt là:",
       "o": [
         "1 N; 8 900 N/m³.",
         "1,5 N; 8 900 N/m³.",
@@ -3392,7 +3392,7 @@
       ],
       "c": 2,
       "calc": true,
-      "explain": "d_vật / d_nước = P / Fₐ = 2,1 / 0,2 = 10,5."
+      "explain": "d<sub>vật</sub> / d<sub>nước</sub> = P / Fₐ = 2,1 / 0,2 = 10,5."
     },
     {
       "id": 230,
@@ -3419,7 +3419,7 @@
         "Chịu lực đẩy như nhau vì cùng nhúng trong nước.",
         "Thỏi nào sâu hơn chịu lực đẩy lớn hơn.",
         "Chịu lực đẩy như nhau vì chiếm thể tích trong nước như nhau.",
-        "Thỏi đồng chịu lực đẩy lớn hơn vì d_đồng > d_sắt."
+        "Thỏi đồng chịu lực đẩy lớn hơn vì d<sub>đồng</sub> > d<sub>sắt</sub>."
       ],
       "c": 2
     },
@@ -3522,7 +3522,7 @@
         "Biết khối lượng của vật."
       ],
       "c": 0,
-      "explain": "Khi vật nổi, Fₐ = P = m·10 = d_vật·V_vật = d_lỏng·V_chìm. Biết d_vật và V_chìm chưa đủ để tính."
+      "explain": "Khi vật nổi, Fₐ = P = m·10 = d<sub>vật</sub>·V<sub>vật</sub> = d<sub>lỏng</sub>·V<sub>chìm</sub>. Biết d<sub>vật</sub> và V<sub>chìm</sub> chưa đủ để tính."
     },
     {
       "id": 239,
@@ -3537,7 +3537,7 @@
         "lúc đầu lệch về bi chì, sau đó lệch về bi sắt."
       ],
       "c": 2,
-      "explain": "Sắt có d nhỏ hơn chì nên V_sắt > V_chì → Fₐ(sắt) > Fₐ(chì) → bên sắt nhẹ hơn → cân lệch về phía bi chì."
+      "explain": "Sắt có d nhỏ hơn chì nên V<sub>sắt</sub> > V<sub>chì</sub> → Fₐ(sắt) > Fₐ(chì) → bên sắt nhẹ hơn → cân lệch về phía bi chì."
     },
     {
       "id": 240,
@@ -3575,7 +3575,7 @@
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 17: Lực đẩy Archimedes",
-      "q": "Vật gỗ nổi trên mặt nước, phần chìm khoảng 2 dm³. Biết d_nước = 10 000 N/m³, d_gỗ = 8 000 N/m³. Thể tích miếng gỗ là:",
+      "q": "Vật gỗ nổi trên mặt nước, phần chìm khoảng 2 dm³. Biết d<sub>nước</sub> = 10 000 N/m³, d<sub>gỗ</sub> = 8 000 N/m³. Thể tích miếng gỗ là:",
       "o": [
         "2 dm³.",
         "2,5 dm³.",
@@ -3584,14 +3584,14 @@
       ],
       "c": 1,
       "calc": true,
-      "explain": "d_gỗ·V = d_nước·V_chìm → V = 10 000 × 2 / 8 000 = 2,5 dm³."
+      "explain": "d<sub>gỗ</sub>·V = d<sub>nước</sub>·V<sub>chìm</sub> → V = 10 000 × 2 / 8 000 = 2,5 dm³."
     },
     {
       "id": 243,
       "type": "mcq",
       "phan": "Phần 2: Đề cương học tập",
       "bai": "Bài 17: Lực đẩy Archimedes",
-      "q": "Vật gỗ thể tích 5 dm³ nổi trên mặt nước. Biết d_gỗ = 6 000 N/m³, d_nước = 10 000 N/m³. Lực đẩy Archimedes tác dụng lên vật gỗ là:",
+      "q": "Vật gỗ thể tích 5 dm³ nổi trên mặt nước. Biết d<sub>gỗ</sub> = 6 000 N/m³, d<sub>nước</sub> = 10 000 N/m³. Lực đẩy Archimedes tác dụng lên vật gỗ là:",
       "o": [
         "50 000 N.",
         "30 000 N.",
@@ -3600,7 +3600,7 @@
       ],
       "c": 3,
       "calc": true,
-      "explain": "Vật nổi: Fₐ = P = d_gỗ·V = 6 000 × 0,005 = 30 N."
+      "explain": "Vật nổi: Fₐ = P = d<sub>gỗ</sub>·V = 6 000 × 0,005 = 30 N."
     },
     {
       "id": 244,
@@ -3637,10 +3637,10 @@
       "bai": "Bài 17: Lực đẩy Archimedes",
       "q": "Thả quả cầu đặc bằng đồng vào chậu thủy ngân. Nhận xét nào đúng?",
       "o": [
-        "Quả cầu chìm vì d_đồng > d_thủy ngân.",
-        "Quả cầu nổi vì d_đồng > d_thủy ngân.",
-        "Quả cầu nổi vì d_đồng < d_thủy ngân.",
-        "Quả cầu chìm vì d_đồng < d_thủy ngân."
+        "Quả cầu chìm vì d<sub>đồng</sub> > d<sub>thủy ngân</sub>.",
+        "Quả cầu nổi vì d<sub>đồng</sub> > d<sub>thủy ngân</sub>.",
+        "Quả cầu nổi vì d<sub>đồng</sub> < d<sub>thủy ngân</sub>.",
+        "Quả cầu chìm vì d<sub>đồng</sub> < d<sub>thủy ngân</sub>."
       ],
       "c": 2
     },
