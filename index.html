@@ -641,6 +641,14 @@ body.dark .apply-btn:hover { background-color: #475569 !important; }
             💡 <span id="btnHintLabel">Gợi ý</span>
           </button>
 
+          <button id="btnDoomscroll" class="hidden items-center gap-1.5 px-3 py-2 rounded-lg font-semibold text-sm text-white whitespace-nowrap transition-all shadow-sm hover:shadow-md hover:scale-[1.03] active:scale-95" style="background:linear-gradient(135deg,#9333ea,#ec4899);" title="Mở chế độ lướt câu hỏi dọc kiểu Shorts">
+            ⚡ <span>Doomscroll</span>
+          </button>
+
+          <button id="btnRandomCode" class="hidden items-center gap-1 px-2.5 py-2 rounded-lg border border-purple-200 text-purple-700 hover:bg-purple-50 font-medium text-sm whitespace-nowrap transition-colors" title="Copy hoặc nhập mã phiên làm bài để đồng bộ qua thiết bị khác">
+            🔑 <span>Mã phiên</span>
+          </button>
+
           <!-- Right-side button group: nav toggle + single question toggle -->
           <div class="ml-auto flex items-center gap-1 flex-shrink-0">
             <!-- Single question filter button: only in full mode -->
@@ -1728,7 +1736,8 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
         hint: question.hint || null,
         explain: question.explain || null,
         table: question.table || null,
-        img: question.img || null
+        img: question.img || null,
+        _perm: sh.map(x => x.idx)
       };
       return newQ;
     }
@@ -1879,7 +1888,7 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
     function shuffleStatementsForTF(question) {
       // returns a copy with shuffled statements and corresponding answers
       if (question.type !== 'tf') return JSON.parse(JSON.stringify(question));
-      const pairs = question.statements.map((s, i) => ({ s, a: question.answers[i] }));
+      const pairs = question.statements.map((s, i) => ({ s, a: question.answers[i], idx: i }));
       const sh = shuffleArray(pairs);
       return {
         type: 'tf',
@@ -1889,7 +1898,8 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
         hint: question.hint || null,
         explain: question.explain || null,
         table: question.table || null,
-        img: question.img || null
+        img: question.img || null,
+        _perm: sh.map(p => p.idx)
       };
     }
 
@@ -2144,11 +2154,14 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
         randomHistoryPos = null;
         randomHistory.push({
           questionIndex: randomHistory.length,
+          sourceIdx: pickedIdx,
           question: shuffledQuestions[0],
           userAnswer: null,
           isCorrect: null,
           pts: null,
-          answered: false
+          answered: false,
+          idk: false,
+          hintUsed: false
         });
       }
       quizMode = mode;
@@ -2257,6 +2270,12 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
       } else {
         btnHintEl.style.display = 'none';
       }
+
+      // Hiện/ẩn nút Doomscroll & Mã phiên (chỉ ở chế độ random)
+      const btnDoomEl = document.getElementById('btnDoomscroll');
+      const btnCodeEl = document.getElementById('btnRandomCode');
+      if (btnDoomEl) btnDoomEl.style.display = (quizMode === 'random') ? 'flex' : 'none';
+      if (btnCodeEl) btnCodeEl.style.display = (quizMode === 'random') ? 'flex' : 'none';
 
       // header info
       const totalQuestions = shuffledQuestions.length;
@@ -2570,6 +2589,12 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
               const grid = window.buildTFGridReview(qObj, entry.userAnswer);
               questionArea.appendChild(grid);
             }
+            if (entry.idk) {
+              const idkBadge = document.createElement('div');
+              idkBadge.className = 'ds-idk-badge mb-3 text-xs font-semibold px-3 py-1.5 rounded-lg inline-block';
+              idkBadge.textContent = '🤷 Đã bỏ qua (Tôi không biết)';
+              questionArea.appendChild(idkBadge);
+            }
             if (qObj.explain) {
               const exDiv = document.createElement('div');
               exDiv.className = 'explain-box';
@@ -2642,6 +2667,13 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
               hw.className = 'mb-3 text-xs text-red-500 font-semibold';
               hw.textContent = '⚠️ Câu này đã dùng gợi ý — không tính điểm.';
               questionArea.appendChild(hw);
+            }
+            const _curHist = randomHistory[randomHistory.length - 1];
+            if (_curHist && _curHist.idk) {
+              const idkBadge = document.createElement('div');
+              idkBadge.className = 'ds-idk-badge mb-3 text-xs font-semibold px-3 py-1.5 rounded-lg inline-block';
+              idkBadge.textContent = '🤷 Đã bỏ qua (Tôi không biết)';
+              questionArea.appendChild(idkBadge);
             }
             if (qObj.explain) {
               const exDiv = document.createElement('div');
@@ -2988,6 +3020,8 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
           lastEntry.isCorrect = isCorrect;
           lastEntry.pts = score;
           lastEntry.answered = true;
+          lastEntry.idk = false;
+          lastEntry.hintUsed = !!randomHintUsed;
 
           quizCompleted = true;
           document.getElementById('btnHint').style.display = 'none';
@@ -3012,6 +3046,8 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
           lastEntry.isCorrect = correctCount === q.answers.length ? true : (correctCount === 0 ? false : null);
           lastEntry.pts = pts;
           lastEntry.answered = true;
+          lastEntry.idk = false;
+          lastEntry.hintUsed = !!randomHintUsed;
 
           quizCompleted = true;
           document.getElementById('btnHint').style.display = 'none';
@@ -3100,6 +3136,10 @@ body.dark .bug-fixline mark { background:#7f1d1d; }
         return;
       }
       if (!document.getElementById('mobileNavOverlay').classList.contains('hidden')) return;
+      const _dsOv = document.getElementById('doomscrollOverlay');
+      if (_dsOv && !_dsOv.classList.contains('hidden')) return;
+      const _rcMod = document.getElementById('randomCodeModal');
+      if (_rcMod && !_rcMod.classList.contains('hidden')) return;
 
       const key = e.key;
       const stop = () => {
@@ -5410,6 +5450,2384 @@ window.bugDebug = function (sample) {
   if (sample) for (let i = 0; i < 5; i++) { const d = bugMakeDossier(bugPool, Math.random, { lines: 4, bugs: 1, subjectName: bugSubjectName() }); console.log(d && d.lines.map(l => (l.bug ? '✘ ' : '✔ ') + l.text).join('\n')); }
 };
 
+})();
+</script>
+
+<!-- ===== DOOMSCROLL MODE (SHORTS) + SESSION CODE ===== -->
+<style>
+  body.dark #btnRandomCode {
+    border-color: #6d28d9;
+    color: #d8b4fe;
+    background: rgba(109, 40, 217, 0.14);
+  }
+  body.dark #btnRandomCode:hover {
+    background: rgba(109, 40, 217, 0.28);
+  }
+
+  .ds-idk-badge {
+    background: #fffbeb;
+    border: 1px solid #fcd34d;
+    color: #92400e;
+  }
+  body.dark .ds-idk-badge {
+    background: rgba(168, 85, 247, 0.2);
+    border-color: rgba(192, 132, 252, 0.55);
+    color: #e9d5ff;
+  }
+
+  /* Overlay (above global onlineCount/darkModeToggle z-index:9999) */
+  #doomscrollOverlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10010;
+    background: radial-gradient(circle at top right, #f5e1ff 0%, #eef2ff 45%, #e0f2fe 100%);
+    color: #111827;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  #doomscrollOverlay.hidden { display: none !important; }
+  body.dark #doomscrollOverlay {
+    background: radial-gradient(circle at top right, #1e1435 0%, #0d1323 48%, #09131c 100%);
+    color: #f1f5f9;
+  }
+
+  /* Top floating bar */
+  .ds-topbar {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 10015;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 10px 14px;
+    background: linear-gradient(to bottom, rgba(255,255,255,0.88), rgba(255,255,255,0));
+    pointer-events: none;
+  }
+  body.dark .ds-topbar {
+    background: linear-gradient(to bottom, rgba(11,15,25,0.9), rgba(11,15,25,0));
+  }
+  .ds-topbar > * { pointer-events: auto; }
+  .ds-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 9999px;
+    font-size: 13px;
+    font-weight: 700;
+    background: rgba(255,255,255,0.88);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(148,163,184,0.35);
+    color: #1e293b;
+    box-shadow: 0 4px 14px rgba(15,23,42,0.08);
+    transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+    white-space: nowrap;
+  }
+  .ds-pill:hover { background: #ffffff; }
+  body.dark .ds-pill {
+    background: rgba(30,41,59,0.84);
+    border-color: rgba(148,163,184,0.22);
+    color: #e2e8f0;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.35);
+  }
+  body.dark .ds-pill:hover { background: rgba(51,65,85,0.95); }
+  .ds-pill-btn { cursor: pointer; }
+  .ds-pill-btn:active { transform: scale(0.94); }
+  .ds-streak-hot {
+    background: linear-gradient(135deg, #f97316, #ec4899) !important;
+    color: #fff !important;
+    border-color: transparent !important;
+    box-shadow: 0 0 18px rgba(249,115,22,0.45) !important;
+  }
+  .ds-streak-pop { animation: dsPop 0.42s cubic-bezier(.17,.89,.32,1.49); }
+  @keyframes dsPop {
+    0% { transform: scale(1); }
+    45% { transform: scale(1.28) rotate(-4deg); }
+    100% { transform: scale(1); }
+  }
+  .ds-mode-tag {
+    font-size: 10px;
+    padding: 1px 6px;
+    border-radius: 999px;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    background: #dbeafe;
+    color: #1d4ed8;
+  }
+  .ds-mode-tag.separate { background: #fce7f3; color: #be185d; }
+  body.dark .ds-mode-tag { background: rgba(59,130,246,0.25); color: #93c5fd; }
+  body.dark .ds-mode-tag.separate { background: rgba(236,72,153,0.25); color: #f9a8d4; }
+
+  /* Vertical snap feed */
+  #dsFeed {
+    flex: 1;
+    height: 100dvh;
+    width: 100%;
+    overflow-y: auto;
+    scroll-snap-type: y mandatory;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-y: contain;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+  }
+  #dsFeed::-webkit-scrollbar { display: none; }
+
+  .ds-slide {
+    position: relative;
+    height: 100dvh;
+    min-height: 100dvh;
+    width: 100%;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 58px 14px 16px 14px;
+    box-sizing: border-box;
+  }
+
+  .ds-stage {
+    position: relative;
+    width: 100%;
+    max-width: 760px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    max-height: calc(100dvh - 82px);
+  }
+
+  /* Main card */
+  .ds-card {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    max-width: 670px;
+    max-height: calc(100dvh - 96px);
+    overflow-y: auto;
+    background: rgba(255,255,255,0.95);
+    border: 1.5px solid rgba(148,163,184,0.28);
+    border-radius: 24px;
+    padding: 20px 20px 18px 20px;
+    box-shadow: 0 18px 46px rgba(15,23,42,0.12);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    overscroll-behavior: contain;
+  }
+  body.dark .ds-card {
+    background: rgba(22,29,45,0.95);
+    border-color: rgba(148,163,184,0.18);
+    box-shadow: 0 22px 54px rgba(0,0,0,0.45);
+  }
+  .ds-card.ds-state-correct {
+    border-color: #22c55e;
+    box-shadow: 0 18px 46px rgba(34,197,94,0.22);
+  }
+  .ds-card.ds-state-wrong {
+    border-color: #ef4444;
+    box-shadow: 0 18px 46px rgba(239,68,68,0.2);
+  }
+  .ds-card.ds-state-partial {
+    border-color: #f59e0b;
+    box-shadow: 0 18px 46px rgba(245,158,11,0.2);
+  }
+  .ds-card.ds-state-idk {
+    border-color: #a855f7;
+    box-shadow: 0 18px 46px rgba(168,85,247,0.18);
+  }
+
+  .ds-card-shake { animation: dsShake 0.38s ease; }
+  @keyframes dsShake {
+    0%, 100% { transform: translateX(0); }
+    20% { transform: translateX(-8px); }
+    40% { transform: translateX(7px); }
+    60% { transform: translateX(-5px); }
+    80% { transform: translateX(4px); }
+  }
+
+  /* Auto-scroll countdown bar */
+  .ds-countdown-wrap {
+    margin: -6px 0 12px 0;
+    padding: 6px 10px;
+    border-radius: 12px;
+    background: #ecfdf5;
+    border: 1px solid #86efac;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  body.dark .ds-countdown-wrap {
+    background: rgba(20,83,45,0.45);
+    border-color: rgba(34,197,94,0.45);
+  }
+  .ds-countdown-bar-bg {
+    height: 4px;
+    border-radius: 999px;
+    background: rgba(34,197,94,0.2);
+    overflow: hidden;
+  }
+  .ds-countdown-bar {
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(90deg, #22c55e, #10b981);
+    transform-origin: left center;
+  }
+
+  /* Badges row */
+  .ds-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 10px;
+  }
+  .ds-chip {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: #eef2ff;
+    color: #4338ca;
+  }
+  body.dark .ds-chip { background: #263149; color: #a5b4fc; }
+  .ds-chip-num { background: linear-gradient(135deg,#6366f1,#ec4899); color: #fff; }
+  body.dark .ds-chip-num { background: linear-gradient(135deg,#7c3aed,#db2777); color: #fff; }
+  .ds-chip-calc { background: #fef3c7; color: #92400e; }
+  body.dark .ds-chip-calc { background: rgba(245,158,11,0.22); color: #fde68a; }
+  .ds-chip-bai { background: #e0f2fe; color: #0369a1; }
+  body.dark .ds-chip-bai { background: rgba(14,165,233,0.22); color: #7dd3fc; }
+
+  .ds-qtext {
+    font-size: 1.15rem;
+    line-height: 1.48;
+    font-weight: 700;
+    margin-bottom: 14px;
+    color: #0f172a;
+    user-select: text;
+  }
+  body.dark .ds-qtext { color: #f8fafc; }
+
+  /* MCQ options */
+  .ds-opts { display: flex; flex-direction: column; gap: 9px; }
+  .ds-opt {
+    width: 100%;
+    text-align: left;
+    padding: 12px 14px;
+    border-radius: 14px;
+    border: 2px solid #e2e8f0;
+    background: #f8fafc;
+    color: #0f172a;
+    font-weight: 600;
+    font-size: 0.96rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: transform 0.12s ease, border-color 0.15s ease, background 0.15s ease;
+    cursor: pointer;
+  }
+  body.dark .ds-opt {
+    border-color: #334155;
+    background: #1e293b;
+    color: #f1f5f9;
+  }
+  .ds-opt:not(:disabled):hover {
+    border-color: #8b5cf6;
+    background: #f5f3ff;
+    transform: translateY(-1px);
+  }
+  body.dark .ds-opt:not(:disabled):hover {
+    border-color: #a78bfa;
+    background: #2b2349;
+  }
+  .ds-opt:not(:disabled):active { transform: scale(0.98); }
+  .ds-opt-key {
+    width: 24px; height: 24px;
+    border-radius: 8px;
+    background: #e2e8f0;
+    color: #475569;
+    font-size: 12px; font-weight: 800;
+    display: inline-flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  body.dark .ds-opt-key { background: #334155; color: #cbd5e1; }
+  .ds-opt-correct {
+    border-color: #22c55e !important;
+    background: #dcfce7 !important;
+    color: #14532d !important;
+  }
+  body.dark .ds-opt-correct {
+    background: rgba(20,83,45,0.68) !important;
+    color: #bbf7d0 !important;
+  }
+  .ds-opt-correct .ds-opt-key { background: #22c55e; color: #fff; }
+  .ds-opt-wrong {
+    border-color: #ef4444 !important;
+    background: #fee2e2 !important;
+    color: #7f1d1d !important;
+  }
+  body.dark .ds-opt-wrong {
+    background: rgba(127,29,29,0.65) !important;
+    color: #fecaca !important;
+  }
+  .ds-opt-wrong .ds-opt-key { background: #ef4444; color: #fff; }
+  .ds-opt-dim { opacity: 0.58; }
+
+  /* TF & text action buttons */
+  .ds-submit-btn {
+    width: 100%;
+    margin-top: 10px;
+    padding: 11px 16px;
+    border-radius: 14px;
+    font-weight: 700;
+    font-size: 0.96rem;
+    border: none;
+    color: #fff;
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+    cursor: pointer;
+    transition: opacity 0.15s ease, transform 0.12s ease;
+  }
+  .ds-submit-btn:disabled {
+    background: #cbd5e1;
+    color: #64748b;
+    cursor: not-allowed;
+  }
+  body.dark .ds-submit-btn:disabled {
+    background: #334155;
+    color: #94a3b8;
+  }
+  .ds-submit-btn:not(:disabled):active { transform: scale(0.98); }
+
+  /* "Tôi không biết" button */
+  .ds-idk-btn {
+    width: 100%;
+    margin-top: 10px;
+    padding: 9px 14px;
+    border-radius: 12px;
+    border: 1.5px dashed #a855f7;
+    background: rgba(168,85,247,0.06);
+    color: #7e22ce;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background 0.15s ease, transform 0.12s ease;
+  }
+  .ds-idk-btn:hover { background: rgba(168,85,247,0.14); }
+  .ds-idk-btn:active { transform: scale(0.98); }
+  body.dark .ds-idk-btn {
+    border-color: #c084fc;
+    background: rgba(168,85,247,0.14);
+    color: #e9d5ff;
+  }
+  body.dark .ds-idk-btn:hover { background: rgba(168,85,247,0.25); }
+
+  /* Reaction banner */
+  .ds-reaction {
+    margin-top: 12px;
+    padding: 9px 13px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 0.92rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    animation: dsSlideUp 0.25s ease;
+  }
+  @keyframes dsSlideUp {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .ds-react-ok { background: #dcfce7; color: #166534; }
+  .ds-react-bad { background: #fee2e2; color: #991b1b; }
+  .ds-react-part { background: #fef3c7; color: #92400e; }
+  .ds-react-idk { background: #f3e8ff; color: #6b21a8; }
+  body.dark .ds-react-ok { background: rgba(20,83,45,0.65); color: #86efac; }
+  body.dark .ds-react-bad { background: rgba(127,29,29,0.65); color: #fca5a5; }
+  body.dark .ds-react-part { background: rgba(120,53,15,0.65); color: #fde68a; }
+  body.dark .ds-react-idk { background: rgba(88,28,135,0.6); color: #e9d5ff; }
+
+  /* Footer swipe cue inside card */
+  .ds-cue {
+    margin-top: 12px;
+    padding: 7px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+  }
+  .ds-cue-lock {
+    background: #f1f5f9;
+    color: #64748b;
+  }
+  body.dark .ds-cue-lock { background: #1e293b; color: #94a3b8; }
+  .ds-cue-next {
+    background: linear-gradient(135deg, #dcfce7, #dbeafe);
+    color: #065f46;
+    cursor: pointer;
+    animation: dsBounceHint 1.8s ease-in-out infinite;
+  }
+  body.dark .ds-cue-next {
+    background: linear-gradient(135deg, rgba(20,83,45,0.7), rgba(30,58,138,0.7));
+    color: #a7f3d0;
+  }
+  @keyframes dsBounceHint {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(3px); }
+  }
+
+  /* Shorts action rail */
+  .ds-rail {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+  }
+  .ds-rail-btn {
+    width: 48px;
+    height: 48px;
+    border-radius: 999px;
+    border: 1.5px solid rgba(148,163,184,0.35);
+    background: rgba(255,255,255,0.92);
+    color: #334155;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(15,23,42,0.1);
+    transition: transform 0.14s ease, background 0.15s ease, border-color 0.15s ease;
+    position: relative;
+  }
+  body.dark .ds-rail-btn {
+    background: rgba(30,41,59,0.9);
+    border-color: rgba(148,163,184,0.22);
+    color: #e2e8f0;
+  }
+  .ds-rail-btn:hover { transform: scale(1.08); }
+  .ds-rail-btn:active { transform: scale(0.92); }
+  .ds-rail-label {
+    font-size: 9px;
+    font-weight: 800;
+    line-height: 1;
+    margin-top: 2px;
+    color: #64748b;
+  }
+  body.dark .ds-rail-label { color: #94a3b8; }
+  .ds-rail-btn.liked {
+    background: #ffe4e6 !important;
+    border-color: #f43f5e !important;
+    color: #e11d48 !important;
+  }
+  body.dark .ds-rail-btn.liked { background: rgba(225,29,72,0.28) !important; }
+  .ds-rail-btn.saved {
+    background: #fef3c7 !important;
+    border-color: #f59e0b !important;
+    color: #b45309 !important;
+  }
+  body.dark .ds-rail-btn.saved { background: rgba(245,158,11,0.28) !important; }
+  .ds-rail-btn.next-ready {
+    background: linear-gradient(135deg, #22c55e, #0ea5e9) !important;
+    border-color: transparent !important;
+    color: #fff !important;
+    box-shadow: 0 8px 22px rgba(16,185,129,0.4) !important;
+  }
+  .ds-rail-btn.next-locked {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+  .ds-rail-btn.pop { animation: dsPop 0.36s cubic-bezier(.17,.89,.32,1.49); }
+
+  /* Mobile layout: full-width card + bottom horizontal pill action rail */
+  @media (max-width: 639px) {
+    .ds-slide { padding: 54px 10px 12px 10px; }
+    .ds-stage {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 8px;
+      max-height: calc(100dvh - 68px);
+    }
+    .ds-card {
+      max-height: calc(100dvh - 134px);
+      padding: 15px 14px 14px 14px;
+      border-radius: 20px;
+    }
+    .ds-qtext { font-size: 1.03rem; }
+    .ds-rail {
+      flex-direction: row;
+      justify-content: center;
+      gap: 10px;
+      padding: 4px 0;
+    }
+    .ds-rail-btn {
+      width: 44px;
+      height: 44px;
+      font-size: 18px;
+    }
+    .ds-rail-label { display: none; }
+    .ds-pill { padding: 5px 10px; font-size: 12px; }
+  }
+
+  /* Heart burst & confetti */
+  .ds-heart-burst {
+    position: absolute;
+    left: 50%; top: 50%;
+    transform: translate(-50%, -50%) scale(0.2);
+    font-size: 76px;
+    pointer-events: none;
+    z-index: 10035;
+    animation: dsHeartBurst 0.72s ease-out forwards;
+  }
+  @keyframes dsHeartBurst {
+    0% { opacity: 0; transform: translate(-50%, -50%) scale(0.2) rotate(-12deg); }
+    35% { opacity: 1; transform: translate(-50%, -55%) scale(1.18) rotate(8deg); }
+    100% { opacity: 0; transform: translate(-50%, -90%) scale(1.4) rotate(-6deg); }
+  }
+  .ds-confetti {
+    position: fixed;
+    width: 9px; height: 9px;
+    border-radius: 2px;
+    pointer-events: none;
+    z-index: 10040;
+    animation: dsConfetti 0.95s ease-out forwards;
+  }
+  @keyframes dsConfetti {
+    0% { opacity: 1; transform: translate(0, 0) rotate(0deg) scale(1); }
+    100% { opacity: 0; transform: translate(var(--dx), var(--dy)) rotate(var(--rot)) scale(0.4); }
+  }
+
+  /* Modals */
+  .ds-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 10030;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px;
+  }
+  .ds-modal.hidden { display: none !important; }
+  .ds-modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(15,23,42,0.58);
+    backdrop-filter: blur(4px);
+  }
+  .ds-modal-panel {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 480px;
+    max-height: 88dvh;
+    overflow-y: auto;
+    background: #fff;
+    color: #0f172a;
+    border-radius: 22px;
+    padding: 20px;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.3);
+  }
+  body.dark .ds-modal-panel {
+    background: #1e2535;
+    color: #f1f5f9;
+    border: 1px solid #334155;
+  }
+  .ds-switch {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    width: 44px; height: 24px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+  .ds-switch input { opacity: 0; width: 0; height: 0; }
+  .ds-switch-track {
+    position: absolute; inset: 0;
+    background: #cbd5e1;
+    border-radius: 999px;
+    transition: background 0.18s ease;
+  }
+  body.dark .ds-switch-track { background: #475569; }
+  .ds-switch-thumb {
+    position: absolute;
+    width: 18px; height: 18px;
+    left: 3px; top: 3px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.25);
+    transition: transform 0.18s ease;
+  }
+  .ds-switch input:checked + .ds-switch-track { background: #8b5cf6; }
+  .ds-switch input:checked + .ds-switch-track .ds-switch-thumb { transform: translateX(20px); }
+
+  .ds-code-box {
+    width: 100%;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 11.5px;
+    line-height: 1.4;
+    padding: 9px 10px;
+    border-radius: 10px;
+    border: 1.5px solid #cbd5e1;
+    background: #f8fafc;
+    color: #0f172a;
+    resize: none;
+    word-break: break-all;
+  }
+  body.dark .ds-code-box {
+    border-color: #475569;
+    background: #0f172a;
+    color: #e2e8f0;
+  }
+  .ds-saved-item {
+    border: 1.5px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 12px;
+    background: #f8fafc;
+    margin-bottom: 10px;
+  }
+  body.dark .ds-saved-item {
+    border-color: #334155;
+    background: #252d3d;
+  }
+  .ds-tab-btn {
+    flex: 1;
+    padding: 8px 10px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    border: 1.5px solid transparent;
+    background: #f1f5f9;
+    color: #475569;
+    cursor: pointer;
+  }
+  body.dark .ds-tab-btn { background: #0f172a; color: #94a3b8; }
+  .ds-tab-btn.active {
+    background: #ede9fe;
+    border-color: #8b5cf6;
+    color: #6d28d9;
+  }
+  body.dark .ds-tab-btn.active {
+    background: rgba(139,92,246,0.25);
+    border-color: #a78bfa;
+    color: #ddd6fe;
+  }
+  #dsToast {
+    position: fixed;
+    bottom: 22px;
+    left: 50%;
+    transform: translateX(-50%) translateY(16px);
+    z-index: 10050;
+    padding: 9px 16px;
+    border-radius: 999px;
+    background: #0f172a;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    box-shadow: 0 10px 26px rgba(0,0,0,0.25);
+  }
+  #dsToast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+</style>
+
+<!-- Doomscroll fullscreen overlay -->
+<div id="doomscrollOverlay" class="hidden" aria-label="Chế độ Doomscroll">
+  <div class="ds-topbar">
+    <div class="flex items-center gap-1.5 min-w-0">
+      <button type="button" id="dsExitBtn" class="ds-pill ds-pill-btn" title="Thoát về chế độ Ngẫu nhiên">
+        ← <span class="hidden sm:inline">Thoát</span>
+      </button>
+      <div id="dsSubjectBadge" class="ds-pill hidden md:inline-flex truncate max-w-[200px]"></div>
+    </div>
+    <div class="flex items-center gap-1.5">
+      <div id="dsStreakPill" class="ds-pill" title="Chuỗi trả lời đúng liên tiếp">🔥 <span id="dsStreakVal">0</span></div>
+      <div id="dsScorePill" class="ds-pill" title="Điểm đúng / tổng số câu">
+        <span id="dsScoreVal">0/0</span>
+        <span id="dsSyncTag" class="ds-mode-tag">Chung</span>
+      </div>
+      <button type="button" id="dsSavedBtn" class="ds-pill ds-pill-btn" title="Xem câu đã thả tim & câu khó">
+        ❤️ <span id="dsSavedCount">0</span>
+      </button>
+      <button type="button" id="dsSettingsBtn" class="ds-pill ds-pill-btn" title="Cài đặt Doomscroll & Mã phiên">⚙️</button>
+    </div>
+  </div>
+  <div id="dsFeed" tabindex="0"></div>
+</div>
+
+<!-- Doomscroll Settings Modal -->
+<div id="dsSettingsModal" class="ds-modal hidden" role="dialog" aria-modal="true">
+  <div class="ds-modal-backdrop" id="dsSettingsBackdrop"></div>
+  <div class="ds-modal-panel">
+    <div class="flex items-center justify-between mb-1">
+      <h3 class="text-lg font-bold">⚙️ Cài đặt Doomscroll</h3>
+      <button type="button" id="dsSettingsClose" class="w-8 h-8 rounded-full flex items-center justify-center bg-gray-100 hover:bg-gray-200 dark:bg-slate-700 text-sm font-bold" style="color:inherit;">✕</button>
+    </div>
+    <p class="text-xs opacity-70 mb-4">Tất cả cài đặt được áp dụng chung cho mọi môn học.</p>
+
+    <div class="space-y-4">
+      <!-- Auto scroll -->
+      <div class="p-3 rounded-xl border border-gray-200 dark:border-slate-600">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <div class="font-bold text-sm">Tự động lướt khi trả lời đúng</div>
+            <div class="text-xs opacity-75">Mặc định: Tắt (tự vuốt sang câu tiếp)</div>
+          </div>
+          <label class="ds-switch">
+            <input type="checkbox" id="dsSetAutoScroll">
+            <span class="ds-switch-track"><span class="ds-switch-thumb"></span></span>
+          </label>
+        </div>
+        <div id="dsAutoDelayRow" class="mt-3 flex items-center gap-2 text-sm">
+          <label for="dsSetAutoDelay" class="opacity-85">Chờ trước khi lướt:</label>
+          <input type="number" id="dsSetAutoDelay" min="0.5" max="30" step="0.5" value="1.5" class="w-20 px-2.5 py-1 rounded-lg border border-gray-300 dark:border-slate-500 bg-transparent font-bold text-center">
+          <span class="opacity-85">giây</span>
+        </div>
+      </div>
+
+      <!-- Sync score -->
+      <div class="p-3 rounded-xl border border-gray-200 dark:border-slate-600">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <div class="font-bold text-sm">Cộng chung điểm với chế độ Ngẫu nhiên</div>
+            <div id="dsSyncDesc" class="text-xs opacity-75">Dùng chung điểm, lịch sử & mã phiên với Ngẫu nhiên.</div>
+          </div>
+          <label class="ds-switch">
+            <input type="checkbox" id="dsSetSyncScore" checked>
+            <span class="ds-switch-track"><span class="ds-switch-thumb"></span></span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Sound -->
+      <div class="p-3 rounded-xl border border-gray-200 dark:border-slate-600">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <div class="font-bold text-sm">Hiệu ứng âm thanh</div>
+            <div class="text-xs opacity-75">Tiếng ding, buzzer, thả tim & chuỗi streak.</div>
+          </div>
+          <label class="ds-switch">
+            <input type="checkbox" id="dsSetSound" checked>
+            <span class="ds-switch-track"><span class="ds-switch-thumb"></span></span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Dark mode quick toggle -->
+      <div class="p-3 rounded-xl border border-gray-200 dark:border-slate-600">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <div class="font-bold text-sm">Giao diện tối (Dark Mode)</div>
+            <div class="text-xs opacity-75">Chuyển nhanh giữa Sáng / Tối ngay trong Doomscroll.</div>
+          </div>
+          <button type="button" id="dsThemeToggleBtn" class="px-3 py-1.5 rounded-lg border border-gray-300 dark:border-slate-500 text-xs font-bold">🌙 Tối</button>
+        </div>
+      </div>
+
+      <!-- Session code inside Doomscroll settings -->
+      <div class="p-3 rounded-xl border border-purple-300 dark:border-purple-700" style="background:rgba(139,92,246,0.06);">
+        <div class="flex items-center justify-between gap-2 mb-1.5">
+          <div class="font-bold text-sm">🔑 Mã phiên làm bài</div>
+          <span id="dsCodeScopeBadge" class="ds-mode-tag">Chung</span>
+        </div>
+        <p class="text-xs opacity-75 mb-2">Copy mã này để tiếp tục trên thiết bị khác (lưu mọi câu đã trả lời, đúng/sai/bỏ qua).</p>
+        <textarea id="dsCodeOutput" class="ds-code-box" rows="2" readonly></textarea>
+        <div class="flex gap-2 mt-2">
+          <button type="button" id="dsCodeCopyBtn" class="flex-1 py-1.5 px-3 rounded-lg bg-purple-600 hover:bg-purple-700 text-white text-xs font-bold transition-colors">📋 Copy mã</button>
+          <button type="button" id="dsCodeRefreshBtn" class="py-1.5 px-3 rounded-lg border border-purple-300 dark:border-purple-600 text-xs font-bold">↻ Làm mới</button>
+        </div>
+        <div class="mt-3 pt-2.5 border-t border-purple-200/70 dark:border-purple-800">
+          <label class="text-xs font-bold opacity-85 block mb-1">Nhập mã từ thiết bị khác:</label>
+          <div class="flex gap-2">
+            <input type="text" id="dsCodeInput" placeholder="Dán mã ONB-R1-... hoặc ONB-D1-..." class="ds-code-box flex-1">
+            <button type="button" id="dsCodeImportBtn" class="py-1.5 px-3 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold whitespace-nowrap">📥 Nhập</button>
+          </div>
+          <div id="dsCodeMsg" class="text-xs font-semibold mt-1.5 min-h-[16px]"></div>
+        </div>
+      </div>
+
+      <div id="dsResetSeparateWrap" class="hidden text-center pt-1">
+        <button type="button" id="dsResetSeparateBtn" class="text-xs font-bold text-red-600 hover:underline">🗑 Đặt lại tiến độ riêng Doomscroll của môn này</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Saved & Liked Drawer -->
+<div id="dsSavedModal" class="ds-modal hidden" role="dialog" aria-modal="true">
+  <div class="ds-modal-backdrop" id="dsSavedBackdrop"></div>
+  <div class="ds-modal-panel">
+    <div class="flex items-center justify-between mb-3">
+      <h3 class="text-lg font-bold">Bộ sưu tập câu hỏi</h3>
+      <button type="button" id="dsSavedClose" class="w-8 h-8 rounded-full flex items-center justify-center bg-gray-100 hover:bg-gray-200 dark:bg-slate-700 text-sm font-bold" style="color:inherit;">✕</button>
+    </div>
+    <div class="flex gap-2 mb-3">
+      <button type="button" id="dsTabLiked" class="ds-tab-btn active">❤️ Đã thả tim (<span id="dsLikedCount">0</span>)</button>
+      <button type="button" id="dsTabHard" class="ds-tab-btn">🔖 Câu khó (<span id="dsHardCount">0</span>)</button>
+    </div>
+    <div id="dsSavedList" class="max-h-[58dvh] overflow-y-auto pr-1"></div>
+  </div>
+</div>
+
+<!-- Random Mode Session Code Modal -->
+<div id="randomCodeModal" class="ds-modal hidden" role="dialog" aria-modal="true">
+  <div class="ds-modal-backdrop" id="rcBackdrop"></div>
+  <div class="ds-modal-panel">
+    <div class="flex items-center justify-between mb-1">
+      <h3 class="text-lg font-bold">🔑 Mã phiên Ngẫu nhiên</h3>
+      <button type="button" id="rcClose" class="w-8 h-8 rounded-full flex items-center justify-center bg-gray-100 hover:bg-gray-200 dark:bg-slate-700 text-sm font-bold" style="color:inherit;">✕</button>
+    </div>
+    <p class="text-xs opacity-75 mb-3">Lưu toàn bộ câu đã trả lời, đúng/sai và thứ tự hàng đợi. Nếu Doomscroll đang bật <b>Cộng chung điểm</b>, mã ở đây và mã trong Doomscroll là giống hệt nhau.</p>
+    <div class="flex items-center justify-between mb-1.5">
+      <span class="text-xs font-bold opacity-80">Mã phiên hiện tại:</span>
+      <span class="ds-mode-tag">Chung (ONB-R1)</span>
+    </div>
+    <textarea id="rcOutput" class="ds-code-box" rows="3" readonly></textarea>
+    <div class="flex gap-2 mt-2">
+      <button type="button" id="rcCopyBtn" class="flex-1 py-2 px-3 rounded-lg bg-purple-600 hover:bg-purple-700 text-white text-sm font-bold transition-colors">📋 Copy mã</button>
+      <button type="button" id="rcRefreshBtn" class="py-2 px-3 rounded-lg border border-gray-300 dark:border-slate-500 text-sm font-bold">↻ Làm mới</button>
+    </div>
+    <div class="mt-4 pt-3 border-t border-gray-200 dark:border-slate-600">
+      <label class="text-xs font-bold opacity-85 block mb-1.5">Nhập mã từ thiết bị khác:</label>
+      <div class="flex gap-2">
+        <input type="text" id="rcInput" placeholder="Dán mã ONB-R1-... hoặc ONB-D1-..." class="ds-code-box flex-1">
+        <button type="button" id="rcImportBtn" class="py-2 px-3 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold whitespace-nowrap">📥 Nhập</button>
+      </div>
+      <div id="rcMsg" class="text-xs font-semibold mt-1.5 min-h-[16px]"></div>
+    </div>
+  </div>
+</div>
+
+<div id="dsToast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  'use strict';
+
+  const LS_SETTINGS = 'doomscrollSettings';
+  const LS_SEPARATE = 'doomscrollSeparateState';
+  const LS_SAVED = 'doomscrollSaved';
+  const LS_SHARED_STREAK = 'doomscrollSharedStreak';
+
+  const DEFAULT_SETTINGS = {
+    autoScroll: false,
+    autoScrollSeconds: 1.5,
+    syncScore: true,
+    soundEnabled: true
+  };
+
+  function lsGet(key, fallback) {
+    try {
+      const raw = localStorage.getItem(key);
+      return raw == null ? fallback : JSON.parse(raw);
+    } catch (e) { return fallback; }
+  }
+  function lsSet(key, val) {
+    try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
+  }
+
+  let dsSettings = Object.assign({}, DEFAULT_SETTINGS, lsGet(LS_SETTINGS, {}));
+  // Sanitize delay
+  dsSettings.autoScrollSeconds = clampDelay(dsSettings.autoScrollSeconds);
+  dsSettings.autoScroll = !!dsSettings.autoScroll;
+  dsSettings.syncScore = dsSettings.syncScore !== false;
+  dsSettings.soundEnabled = dsSettings.soundEnabled !== false;
+
+  function clampDelay(v) {
+    const n = parseFloat(v);
+    if (!Number.isFinite(n) || n < 0.5) return 1.5;
+    return Math.min(30, Math.round(n * 10) / 10);
+  }
+  function saveSettings() {
+    lsSet(LS_SETTINGS, dsSettings);
+  }
+
+  // ===== Toast =====
+  let _toastTimer = null;
+  function showToast(msg) {
+    const el = document.getElementById('dsToast');
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.add('show');
+    if (_toastTimer) clearTimeout(_toastTimer);
+    _toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
+  }
+
+  // ===== Web Audio Sound Engine =====
+  let _audioCtx = null;
+  function getAudioCtx() {
+    if (!dsSettings.soundEnabled) return null;
+    try {
+      if (!_audioCtx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return null;
+        _audioCtx = new AC();
+      }
+      if (_audioCtx.state === 'suspended') _audioCtx.resume().catch(() => {});
+      return _audioCtx;
+    } catch (e) { return null; }
+  }
+  function tone(ctx, freq, startOffset, duration, type = 'sine', gainVal = 0.11, slideTo = null) {
+    const now = ctx.currentTime + startOffset;
+    const osc = ctx.createOscillator();
+    const g = ctx.createGain();
+    osc.type = type;
+    osc.frequency.setValueAtTime(freq, now);
+    if (slideTo) osc.frequency.exponentialRampToValueAtTime(slideTo, now + duration);
+    g.gain.setValueAtTime(0.0001, now);
+    g.gain.linearRampToValueAtTime(gainVal, now + 0.012);
+    g.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+    osc.connect(g);
+    g.connect(ctx.destination);
+    osc.start(now);
+    osc.stop(now + duration + 0.02);
+  }
+  function playSound(kind, streak = 0) {
+    const ctx = getAudioCtx();
+    if (!ctx) return;
+    if (kind === 'correct') {
+      const boost = Math.min(streak, 10) * 18;
+      tone(ctx, 523 + boost, 0, 0.14, 'triangle', 0.13);
+      tone(ctx, 659 + boost, 0.07, 0.22, 'triangle', 0.13);
+    } else if (kind === 'streak') {
+      [523, 659, 784, 1046].forEach((f, i) => tone(ctx, f, i * 0.065, 0.24, 'triangle', 0.12));
+    } else if (kind === 'wrong') {
+      tone(ctx, 240, 0, 0.18, 'sawtooth', 0.08, 175);
+      tone(ctx, 185, 0.12, 0.22, 'sawtooth', 0.07, 130);
+    } else if (kind === 'idk') {
+      tone(ctx, 390, 0, 0.14, 'sine', 0.09, 310);
+    } else if (kind === 'heart') {
+      tone(ctx, 580, 0, 0.09, 'sine', 0.09, 860);
+    } else if (kind === 'save') {
+      tone(ctx, 480, 0, 0.08, 'triangle', 0.09, 640);
+    } else if (kind === 'lock') {
+      tone(ctx, 180, 0, 0.06, 'square', 0.04, 120);
+    }
+  }
+
+  // ===== Hashing & Stable Question Key =====
+  function fnv1a(str) {
+    let h = 0x811c9dc5;
+    for (let i = 0; i < str.length; i++) {
+      h ^= str.charCodeAt(i);
+      h = Math.imul(h, 0x01000193) >>> 0;
+    }
+    return h.toString(36).padStart(7, '0').slice(-6);
+  }
+  function questionStableKey(q) {
+    if (!q) return '';
+    if (q.id !== undefined && q.id !== null && String(q.id).trim() !== '') {
+      return 'id:' + String(q.id).trim();
+    }
+    return 'h:' + fnv1a(String(q.type || '') + '|' + String(q.q || ''));
+  }
+
+  // ===== Saved & Liked Store =====
+  function getSavedBucket(subjectId) {
+    const all = lsGet(LS_SAVED, {});
+    if (!all[subjectId]) all[subjectId] = { liked: [], hard: [] };
+    if (!Array.isArray(all[subjectId].liked)) all[subjectId].liked = [];
+    if (!Array.isArray(all[subjectId].hard)) all[subjectId].hard = [];
+    return all;
+  }
+  function isSavedKey(listName, subjectId, qKey) {
+    const all = getSavedBucket(subjectId);
+    return all[subjectId][listName].includes(qKey);
+  }
+  function toggleSavedKey(listName, subjectId, qKey, forceOn = false) {
+    const all = getSavedBucket(subjectId);
+    const arr = all[subjectId][listName];
+    const idx = arr.indexOf(qKey);
+    let added = false;
+    if (idx >= 0 && !forceOn) {
+      arr.splice(idx, 1);
+      added = false;
+    } else if (idx < 0) {
+      arr.push(qKey);
+      added = true;
+    } else {
+      added = true;
+    }
+    lsSet(LS_SAVED, all);
+    updateSavedBadge();
+    return added;
+  }
+  function updateSavedBadge() {
+    if (!currentSubject) return;
+    const all = getSavedBucket(currentSubject);
+    const b = all[currentSubject];
+    const total = b.liked.length + b.hard.length;
+    const el = document.getElementById('dsSavedCount');
+    if (el) el.textContent = String(total);
+    const lk = document.getElementById('dsLikedCount');
+    if (lk) lk.textContent = String(b.liked.length);
+    const hd = document.getElementById('dsHardCount');
+    if (hd) hd.textContent = String(b.hard.length);
+  }
+
+  // ===== Session Store Helpers (Shared vs Separate) =====
+  function currentFilterTuple() {
+    return [questionTypeFilter || 'all', questionPartFilter || 'all', questionLessonFilter || 'all'];
+  }
+  function currentFilterKey() {
+    return currentFilterTuple().join('|');
+  }
+  function findSourceIdx(entry, allQ) {
+    if (entry && typeof entry.sourceIdx === 'number' && entry.sourceIdx >= 0 && entry.sourceIdx < allQ.length) {
+      return entry.sourceIdx;
+    }
+    if (!entry || !entry.question) return -1;
+    const t = entry.question.type;
+    const qt = entry.question.q;
+    return allQ.findIndex(q => q.type === t && q.q === qt);
+  }
+  function getPermForQuestion(qObj, rawQ) {
+    if (qObj && Array.isArray(qObj._perm)) return qObj._perm;
+    if (!rawQ || !qObj) return null;
+    if (qObj.type === 'mcq' && Array.isArray(qObj.o) && Array.isArray(rawQ.o) && qObj.o.length === rawQ.o.length) {
+      const used = new Set();
+      const perm = qObj.o.map(opt => {
+        const idx = rawQ.o.findIndex((r, i) => r === opt && !used.has(i));
+        if (idx >= 0) used.add(idx);
+        return idx;
+      });
+      return perm.every(i => i >= 0) ? perm : null;
+    }
+    if (qObj.type === 'tf' && Array.isArray(qObj.statements) && Array.isArray(rawQ.statements) && qObj.statements.length === rawQ.statements.length) {
+      const used = new Set();
+      const perm = qObj.statements.map(s => {
+        const idx = rawQ.statements.findIndex((r, i) => r === s && !used.has(i));
+        if (idx >= 0) used.add(idx);
+        return idx;
+      });
+      return perm.every(i => i >= 0) ? perm : null;
+    }
+    return null;
+  }
+  function prepareQuestionWithPerm(rawQ, perm) {
+    if (!rawQ) return null;
+    if (rawQ.type === 'mcq' && Array.isArray(perm) && perm.length === rawQ.o.length) {
+      return {
+        type: 'mcq',
+        q: rawQ.q,
+        o: perm.map(i => rawQ.o[i]),
+        c: Array.isArray(rawQ.c) ? rawQ.c.map(ci => perm.indexOf(ci)) : perm.indexOf(rawQ.c),
+        hint: rawQ.hint || null,
+        explain: rawQ.explain || null,
+        table: rawQ.table || null,
+        img: rawQ.img || null,
+        _perm: perm.slice()
+      };
+    }
+    if (rawQ.type === 'tf' && Array.isArray(perm) && perm.length === rawQ.statements.length) {
+      return {
+        type: 'tf',
+        q: rawQ.q,
+        statements: perm.map(i => rawQ.statements[i]),
+        answers: perm.map(i => rawQ.answers[i]),
+        hint: rawQ.hint || null,
+        explain: rawQ.explain || null,
+        table: rawQ.table || null,
+        img: rawQ.img || null,
+        _perm: perm.slice()
+      };
+    }
+    return prepareQuestion(rawQ);
+  }
+
+  function loadSeparateBucket(subjectId) {
+    const all = lsGet(LS_SEPARATE, {});
+    const fKey = currentFilterKey();
+    let b = all[subjectId];
+    if (!b || b.filterKey !== fKey || !Array.isArray(b.queue)) {
+      b = {
+        filterKey: fKey,
+        filters: currentFilterTuple(),
+        queue: [],
+        queuePos: 0,
+        stats: { totalAnswered: 0, totalCorrect: 0 },
+        streak: 0,
+        bestStreak: 0,
+        history: []
+      };
+      all[subjectId] = b;
+      lsSet(LS_SEPARATE, all);
+    }
+    return b;
+  }
+  function saveSeparateBucket(subjectId, b) {
+    const all = lsGet(LS_SEPARATE, {});
+    all[subjectId] = b;
+    lsSet(LS_SEPARATE, all);
+  }
+
+  function loadSharedStreak(subjectId) {
+    const all = lsGet(LS_SHARED_STREAK, {});
+    return all[subjectId] || { streak: 0, bestStreak: 0 };
+  }
+  function saveSharedStreak(subjectId, obj) {
+    const all = lsGet(LS_SHARED_STREAK, {});
+    all[subjectId] = obj;
+    lsSet(LS_SHARED_STREAK, all);
+  }
+
+  // ===== DETERMINISTIC SESSION CODE (ONB-R1-... / ONB-D1-...) =====
+  function utf8ToBase64Url(str) {
+    const bytes = new TextEncoder().encode(str);
+    let bin = '';
+    for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+  function base64UrlToUtf8(b64) {
+    let s = b64.replace(/-/g, '+').replace(/_/g, '/');
+    while (s.length % 4) s += '=';
+    const bin = atob(s);
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return new TextDecoder().decode(bytes);
+  }
+
+  function serializeHistoryEntry(entry, allQ) {
+    const srcIdx = findSourceIdx(entry, allQ);
+    if (srcIdx < 0) return null;
+    const rawQ = allQ[srcIdx];
+    const perm = getPermForQuestion(entry.question, rawQ);
+    let status = -1;
+    if (entry.answered) {
+      if (entry.idk) status = 3;
+      else if (entry.isCorrect === true) status = 1;
+      else if (entry.isCorrect === false) status = 0;
+      else status = 2; // partial TF
+    }
+    let ansCompact = null;
+    if (rawQ.type === 'mcq') {
+      if (typeof entry.userAnswer === 'number') {
+        ansCompact = perm ? perm[entry.userAnswer] : entry.userAnswer;
+      }
+    } else if (rawQ.type === 'tf') {
+      if (Array.isArray(entry.userAnswer)) {
+        const origArr = new Array(rawQ.statements.length).fill(-1);
+        entry.userAnswer.forEach((v, dispIdx) => {
+          const oi = perm ? perm[dispIdx] : dispIdx;
+          if (oi >= 0 && oi < origArr.length) origArr[oi] = v === true ? 1 : (v === false ? 0 : -1);
+        });
+        ansCompact = origArr;
+      }
+    } else if (rawQ.type === 'text') {
+      ansCompact = typeof entry.userAnswer === 'string' ? entry.userAnswer : '';
+    }
+    const pts = (entry.pts === null || entry.pts === undefined) ? 0 : entry.pts;
+    const hint = entry.hintUsed ? 1 : 0;
+    return [srcIdx, status, ansCompact, pts, hint, perm || 0];
+  }
+
+  function deserializeHistory(compactList, allQ) {
+    const out = [];
+    if (!Array.isArray(compactList)) return out;
+    compactList.forEach((row, i) => {
+      if (!Array.isArray(row)) return;
+      const [srcIdx, status, ansCompact, pts, hint, permRaw] = row;
+      if (typeof srcIdx !== 'number' || srcIdx < 0 || srcIdx >= allQ.length) return;
+      const rawQ = allQ[srcIdx];
+      const perm = Array.isArray(permRaw) ? permRaw : null;
+      const qObj = prepareQuestionWithPerm(rawQ, perm);
+      let userAnswer = emptyAnswer(qObj);
+      if (rawQ.type === 'mcq') {
+        if (typeof ansCompact === 'number' && ansCompact >= 0) {
+          userAnswer = perm ? perm.indexOf(ansCompact) : ansCompact;
+          if (userAnswer < 0) userAnswer = null;
+        } else userAnswer = null;
+      } else if (rawQ.type === 'tf') {
+        if (Array.isArray(ansCompact)) {
+          userAnswer = new Array(qObj.statements.length).fill(null);
+          const actualPerm = qObj._perm || qObj.statements.map((_, idx) => idx);
+          actualPerm.forEach((origIdx, dispIdx) => {
+            const v = ansCompact[origIdx];
+            userAnswer[dispIdx] = v === 1 ? true : (v === 0 ? false : null);
+          });
+        }
+      } else if (rawQ.type === 'text') {
+        userAnswer = typeof ansCompact === 'string' ? ansCompact : '';
+      }
+      const answered = status >= 0;
+      const idk = status === 3;
+      const isCorrect = !answered ? null : (status === 1 ? true : (status === 2 ? null : false));
+      out.push({
+        questionIndex: i,
+        sourceIdx: srcIdx,
+        question: qObj,
+        userAnswer,
+        isCorrect,
+        pts: answered ? (Number(pts) || 0) : null,
+        answered,
+        idk,
+        hintUsed: !!hint
+      });
+    });
+    return out;
+  }
+
+  function buildSessionCode(scope) {
+    if (!currentSubject || !subjectData[currentSubject]) return '';
+    const allQ = activeQuestions();
+    const isDoom = scope === 'doom';
+    let queue, queuePos, stats, history, streakPair;
+    if (isDoom) {
+      const b = loadSeparateBucket(currentSubject);
+      queue = b.queue;
+      queuePos = b.queuePos;
+      stats = b.stats;
+      history = b.history;
+      streakPair = [b.streak || 0, b.bestStreak || 0];
+    } else {
+      queue = randomQueue;
+      queuePos = randomQueuePos;
+      stats = randomModeStats;
+      history = randomHistory;
+    }
+    const payload = {
+      v: 1,
+      m: isDoom ? 'D' : 'R',
+      s: currentSubject,
+      f: currentFilterTuple(),
+      q: Array.isArray(queue) ? queue.slice() : [],
+      p: Number(queuePos) || 0,
+      st: [Number(stats.totalAnswered) || 0, Number(stats.totalCorrect) || 0],
+      h: (history || []).map(e => serializeHistoryEntry(e, allQ)).filter(Boolean)
+    };
+    if (isDoom) payload.sk = streakPair;
+    const json = JSON.stringify(payload);
+    const b64 = utf8ToBase64Url(json);
+    const chk = fnv1a(json);
+    return `ONB-${payload.m}1-${b64}-${chk}`;
+  }
+
+  async function applySessionCode(rawCode, calledFrom) {
+    const cleaned = String(rawCode || '').replace(/\s+/g, '').trim();
+    const m = /^ONB-([RD])1-([A-Za-z0-9_-]+)-([a-z0-9]{6})$/i.exec(cleaned);
+    if (!m) {
+      return { ok: false, msg: 'Mã không đúng định dạng (cần bắt đầu bằng ONB-R1- hoặc ONB-D1-).' };
+    }
+    const modeChar = m[1].toUpperCase();
+    const b64 = m[2];
+    const chk = m[3].toLowerCase();
+    let json, payload;
+    try {
+      json = base64UrlToUtf8(b64);
+      if (fnv1a(json) !== chk) {
+        return { ok: false, msg: 'Mã bị lỗi hoặc thiếu ký tự (checksum không khớp).' };
+      }
+      payload = JSON.parse(json);
+    } catch (e) {
+      return { ok: false, msg: 'Không giải mã được mã phiên.' };
+    }
+    if (!payload || payload.v !== 1 || payload.m !== modeChar) {
+      return { ok: false, msg: 'Phiên bản mã không hợp lệ.' };
+    }
+    if (!payload.s || !subjectsIndex.some(s => s.id === payload.s)) {
+      return { ok: false, msg: `Không tìm thấy môn "${payload.s}" trong hệ thống.` };
+    }
+
+    // Load target subject if needed
+    await loadSubjectData(payload.s);
+    if (!subjectData[payload.s]) {
+      return { ok: false, msg: 'Không tải được dữ liệu môn học.' };
+    }
+
+    currentSubject = payload.s;
+    const d = subjectData[currentSubject];
+    subjectTitle.textContent = d.fullName;
+    if (Array.isArray(payload.f) && payload.f.length === 3) {
+      questionTypeFilter = payload.f[0] || 'all';
+      questionPartFilter = payload.f[1] || 'all';
+      questionLessonFilter = payload.f[2] || 'all';
+    } else {
+      questionTypeFilter = 'all';
+      questionPartFilter = 'all';
+      questionLessonFilter = 'all';
+    }
+    renderPartFilterBar();
+    renderLessonFilterBar();
+    renderTypeFilterBar();
+    syncSubjectUrl(false);
+
+    const allQ = activeQuestions();
+    const totalQ = allQ.length;
+    fullModeDesc.textContent = `Chọn từ 1 đến ${totalQ} câu hỏi`;
+    const restoredHist = deserializeHistory(payload.h, allQ);
+    const restoredQueue = Array.isArray(payload.q) ? payload.q.filter(i => typeof i === 'number' && i >= 0 && i < totalQ) : [];
+    const restoredPos = Math.max(0, Math.min(Number(payload.p) || 0, restoredQueue.length));
+    const restoredStats = {
+      totalAnswered: Array.isArray(payload.st) ? (Number(payload.st[0]) || 0) : 0,
+      totalCorrect: Array.isArray(payload.st) ? (Number(payload.st[1]) || 0) : 0
+    };
+
+    if (modeChar === 'R') {
+      randomQueue = restoredQueue;
+      randomQueuePos = restoredPos;
+      randomModeStats = restoredStats;
+      randomHistory = restoredHist;
+      randomHistoryPos = null;
+      quizMode = 'random';
+      quizStarted = true;
+      if (randomHistory.length > 0) {
+        const last = randomHistory[randomHistory.length - 1];
+        shuffledQuestions = [last.question];
+        userAnswers = [last.userAnswer === null ? emptyAnswer(last.question) : (Array.isArray(last.userAnswer) ? last.userAnswer.slice() : last.userAnswer)];
+        quizCompleted = !!last.answered;
+        randomHintUsed = !!last.hintUsed;
+        score = last.pts || 0;
+      } else {
+        quizCompleted = false;
+      }
+      saveQuizState();
+      if (calledFrom === 'doom') {
+        dsSettings.syncScore = true;
+        saveSettings();
+        syncSettingsUI();
+        rebuildDoomFeed(true);
+      } else {
+        renderQuiz();
+      }
+      return { ok: true, msg: `Đã khôi phục phiên chung (${restoredStats.totalCorrect}/${restoredStats.totalAnswered} đúng, ${restoredHist.length} câu)!` };
+    } else {
+      const sk = Array.isArray(payload.sk) ? payload.sk : [0, 0];
+      const bucket = {
+        filterKey: currentFilterKey(),
+        filters: currentFilterTuple(),
+        queue: restoredQueue,
+        queuePos: restoredPos,
+        stats: restoredStats,
+        streak: Number(sk[0]) || 0,
+        bestStreak: Number(sk[1]) || 0,
+        history: restoredHist
+      };
+      saveSeparateBucket(currentSubject, bucket);
+      dsSettings.syncScore = false;
+      saveSettings();
+      if (calledFrom === 'doom') {
+        syncSettingsUI();
+        rebuildDoomFeed(true);
+        return { ok: true, msg: `Đã khôi phục phiên Doomscroll riêng (${restoredStats.totalCorrect}/${restoredStats.totalAnswered} đúng, ${restoredHist.length} câu)!` };
+      } else {
+        closeRandomCodeModal();
+        openDoomscroll();
+        showToast('Đã nhập mã phiên riêng — mở Doomscroll!');
+        return { ok: true, msg: 'Đã nhập mã phiên riêng của Doomscroll!' };
+      }
+    }
+  }
+
+  async function copyTextSafe(text) {
+    try {
+      await navigator.clipboard.writeText(text);
+      return true;
+    } catch (e) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.cssText = 'position:fixed;opacity:0;top:-999px;';
+      document.body.appendChild(ta);
+      ta.focus(); ta.select();
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch (e2) {}
+      ta.remove();
+      return ok;
+    }
+  }
+
+  // ===== Doomscroll Runtime State =====
+  let dsActive = false;
+  let dsAutoTimer = null;
+  let dsAutoCountdownEl = null;
+  let dsCurrentSavedTab = 'liked';
+  const dsFeed = document.getElementById('dsFeed');
+  const dsOverlay = document.getElementById('doomscrollOverlay');
+
+  function cancelAutoScroll() {
+    if (dsAutoTimer) {
+      clearTimeout(dsAutoTimer);
+      dsAutoTimer = null;
+    }
+    if (dsAutoCountdownEl) {
+      dsAutoCountdownEl.remove();
+      dsAutoCountdownEl = null;
+    }
+  }
+
+  function getActiveStore() {
+    if (dsSettings.syncScore) {
+      const st = loadSharedStreak(currentSubject);
+      return {
+        isShared: true,
+        queue: randomQueue,
+        queuePos: randomQueuePos,
+        stats: randomModeStats,
+        history: randomHistory,
+        streak: st.streak || 0,
+        bestStreak: st.bestStreak || 0,
+        commit(obj) {
+          randomQueue = obj.queue;
+          randomQueuePos = obj.queuePos;
+          randomModeStats = obj.stats;
+          randomHistory = obj.history;
+          randomHistoryPos = null;
+          if (randomHistory.length > 0) {
+            const last = randomHistory[randomHistory.length - 1];
+            shuffledQuestions = [last.question];
+            userAnswers = [last.userAnswer === null ? emptyAnswer(last.question) : (Array.isArray(last.userAnswer) ? last.userAnswer.slice() : last.userAnswer)];
+            quizCompleted = !!last.answered;
+            randomHintUsed = !!last.hintUsed;
+            score = last.pts || 0;
+          }
+          saveSharedStreak(currentSubject, { streak: obj.streak, bestStreak: obj.bestStreak });
+          saveQuizState();
+        }
+      };
+    } else {
+      const b = loadSeparateBucket(currentSubject);
+      return {
+        isShared: false,
+        queue: b.queue,
+        queuePos: b.queuePos,
+        stats: b.stats,
+        history: b.history,
+        streak: b.streak || 0,
+        bestStreak: b.bestStreak || 0,
+        commit(obj) {
+          b.queue = obj.queue;
+          b.queuePos = obj.queuePos;
+          b.stats = obj.stats;
+          b.history = obj.history;
+          b.streak = obj.streak;
+          b.bestStreak = obj.bestStreak;
+          saveSeparateBucket(currentSubject, b);
+        }
+      };
+    }
+  }
+
+  function ensureNextQuestion(store) {
+    const allQ = activeQuestions();
+    if (!allQ.length) return false;
+    // If history already ends with an unanswered question, keep it!
+    if (store.history.length > 0 && !store.history[store.history.length - 1].answered) return true;
+    if (!Array.isArray(store.queue) || store.queue.length === 0 || store.queuePos >= store.queue.length) {
+      store.queue = shuffleArray([...Array(allQ.length).keys()]);
+      store.queuePos = 0;
+    }
+    const pickedIdx = store.queue[store.queuePos++];
+    const qObj = prepareQuestion(allQ[pickedIdx]);
+    store.history.push({
+      questionIndex: store.history.length,
+      sourceIdx: pickedIdx,
+      question: qObj,
+      userAnswer: null,
+      isCorrect: null,
+      pts: null,
+      answered: false,
+      idk: false,
+      hintUsed: false
+    });
+    store.commit(store);
+    return true;
+  }
+
+  function updateHeaderStats(store, popStreak = false) {
+    const sv = document.getElementById('dsStreakVal');
+    const sp = document.getElementById('dsStreakPill');
+    const sc = document.getElementById('dsScoreVal');
+    const tg = document.getElementById('dsSyncTag');
+    const sb = document.getElementById('dsSubjectBadge');
+    if (sb && currentSubject && subjectData[currentSubject]) sb.textContent = subjectData[currentSubject].fullName;
+    if (sv) sv.textContent = String(store.streak || 0);
+    if (sp) {
+      sp.classList.toggle('ds-streak-hot', (store.streak || 0) >= 3);
+      if (popStreak) {
+        sp.classList.remove('ds-streak-pop');
+        void sp.offsetWidth;
+        sp.classList.add('ds-streak-pop');
+      }
+    }
+    if (sc) sc.textContent = `${store.stats.totalCorrect}/${store.stats.totalAnswered}`;
+    if (tg) {
+      tg.textContent = store.isShared ? 'Chung' : 'Riêng';
+      tg.classList.toggle('separate', !store.isShared);
+    }
+    updateSavedBadge();
+  }
+
+  function spawnConfetti(originEl) {
+    const rect = originEl ? originEl.getBoundingClientRect() : { left: window.innerWidth / 2, top: window.innerHeight / 3, width: 0, height: 0 };
+    const cx = rect.left + rect.width / 2;
+    const cy = rect.top + rect.height / 2;
+    const colors = ['#f43f5e', '#f97316', '#facc15', '#22c55e', '#3b82f6', '#a855f7', '#ec4899'];
+    for (let i = 0; i < 22; i++) {
+      const p = document.createElement('div');
+      p.className = 'ds-confetti';
+      const angle = (Math.PI * 2 * i) / 22 + (Math.random() - 0.5) * 0.3;
+      const dist = 70 + Math.random() * 120;
+      p.style.left = cx + 'px';
+      p.style.top = cy + 'px';
+      p.style.background = colors[i % colors.length];
+      p.style.setProperty('--dx', Math.round(Math.cos(angle) * dist) + 'px');
+      p.style.setProperty('--dy', Math.round(Math.sin(angle) * dist - 40) + 'px');
+      p.style.setProperty('--rot', Math.round((Math.random() - 0.5) * 720) + 'deg');
+      document.body.appendChild(p);
+      setTimeout(() => p.remove(), 1000);
+    }
+  }
+
+  function spawnHeartBurst(container) {
+    const h = document.createElement('div');
+    h.className = 'ds-heart-burst';
+    h.textContent = '❤️';
+    container.appendChild(h);
+    setTimeout(() => h.remove(), 750);
+  }
+
+  const REACT_OK = ['Chuẩn không cần chỉnh! 🎯', 'Quá mượt! ✨', 'Dễ ẹt luôn! 😎', '10 điểm về chỗ! 💯', 'Đỉnh của chóp! 🌟'];
+  const REACT_BAD = ['Suýt trúng rồi! 😅', 'Ối dồi ôi, xem lại nha! 🤔', 'Không sao, gỡ câu sau! 💪', 'Bị lừa tí xíu thôi! 👀'];
+  function pickReaction(entry, streak) {
+    if (entry.idk) return { cls: 'ds-react-idk', text: '🤷 Trung thực là đức tính tốt! Xem đáp án nè:' };
+    if (entry.hintUsed && entry.isCorrect === true) return { cls: 'ds-react-part', text: '💡 Đúng rồi nhưng có dùng gợi ý nha (không cộng điểm)!' };
+    if (entry.isCorrect === true) {
+      if (streak >= 10) return { cls: 'ds-react-ok', text: `👑 TRÙM CUỐI! ${streak} câu liên tiếp!` };
+      if (streak >= 5) return { cls: 'ds-react-ok', text: `🚀 Đang vào form! ${streak} câu liền!` };
+      if (streak >= 3) return { cls: 'ds-react-ok', text: `🔥 Hết nước chấm! Streak ${streak}!` };
+      return { cls: 'ds-react-ok', text: REACT_OK[entry.questionIndex % REACT_OK.length] };
+    }
+    if (entry.isCorrect === null) {
+      return { cls: 'ds-react-part', text: `👌 Khá ổn! Đạt ${entry.pts}/1 điểm câu này.` };
+    }
+    return { cls: 'ds-react-bad', text: REACT_BAD[entry.questionIndex % REACT_BAD.length] };
+  }
+
+  function scheduleAutoScroll(cardEl, nextIdx) {
+    cancelAutoScroll();
+    if (!dsSettings.autoScroll) return;
+    const delay = clampDelay(dsSettings.autoScrollSeconds);
+    const wrap = document.createElement('div');
+    wrap.className = 'ds-countdown-wrap';
+    wrap.innerHTML = `
+      <div class="flex items-center justify-between text-xs font-bold text-green-700 dark:text-green-300">
+        <span>⏩ Tự lướt sau ${delay}s...</span>
+        <button type="button" class="underline cursor-pointer" data-cancel-auto>Hủy</button>
+      </div>
+      <div class="ds-countdown-bar-bg"><div class="ds-countdown-bar"></div></div>
+    `;
+    cardEl.insertBefore(wrap, cardEl.firstChild);
+    const bar = wrap.querySelector('.ds-countdown-bar');
+    bar.style.transition = `transform ${delay}s linear`;
+    requestAnimationFrame(() => requestAnimationFrame(() => { bar.style.transform = 'scaleX(0)'; }));
+    wrap.querySelector('[data-cancel-auto]').addEventListener('click', (e) => {
+      e.stopPropagation();
+      cancelAutoScroll();
+    });
+    dsAutoCountdownEl = wrap;
+    dsAutoTimer = setTimeout(() => {
+      cancelAutoScroll();
+      scrollToSlide(nextIdx);
+    }, delay * 1000);
+  }
+
+  function scrollToSlide(idx) {
+    const el = dsFeed.querySelector(`.ds-slide[data-ds-idx="${idx}"]`);
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  function getCurrentSlideIdx() {
+    const h = dsFeed.clientHeight || window.innerHeight || 1;
+    return Math.max(0, Math.round(dsFeed.scrollTop / h));
+  }
+
+  function buildSlide(entry, idx, allQ) {
+    const slide = document.createElement('section');
+    slide.className = 'ds-slide';
+    slide.dataset.dsIdx = String(idx);
+
+    const rawQ = allQ[findSourceIdx(entry, allQ)] || entry.question;
+    const qObj = entry.question;
+    const qKey = questionStableKey(rawQ);
+
+    const stage = document.createElement('div');
+    stage.className = 'ds-stage';
+
+    const card = document.createElement('article');
+    card.className = 'ds-card';
+    if (entry.answered) {
+      if (entry.idk) card.classList.add('ds-state-idk');
+      else if (entry.isCorrect === true) card.classList.add('ds-state-correct');
+      else if (entry.isCorrect === false) card.classList.add('ds-state-wrong');
+      else card.classList.add('ds-state-partial');
+    }
+
+    // Meta chips
+    const meta = document.createElement('div');
+    meta.className = 'ds-meta';
+    const typeLabel = qObj.type === 'mcq' ? 'Trắc nghiệm' : (qObj.type === 'tf' ? 'Đúng / Sai' : 'Điền đáp án');
+    meta.innerHTML = `<span class="ds-chip ds-chip-num">#${idx + 1}</span><span class="ds-chip">${typeLabel}</span>`;
+    if (rawQ.calc) meta.innerHTML += `<span class="ds-chip ds-chip-calc">🧮 Tính toán</span>`;
+    if (rawQ.bai) meta.innerHTML += `<span class="ds-chip ds-chip-bai">${escapeHtml(rawQ.bai)}</span>`;
+    card.appendChild(meta);
+
+    // Question title (double-tap to heart!)
+    const qTitle = document.createElement('h2');
+    qTitle.className = 'ds-qtext';
+    qTitle.innerHTML = processQuestionText(qObj.q);
+    qTitle.title = 'Nhấn đúp để thả tim';
+    qTitle.addEventListener('dblclick', () => {
+      const liked = toggleSavedKey('liked', currentSubject, qKey, true);
+      if (liked) {
+        playSound('heart');
+        spawnHeartBurst(card);
+        const lb = slide.querySelector('[data-action="like"]');
+        if (lb) { lb.classList.add('liked', 'pop'); setTimeout(() => lb.classList.remove('pop'), 380); }
+      }
+    });
+    card.appendChild(qTitle);
+
+    // Extras (images / tables)
+    card.appendChild(buildQuestionExtras(rawQ));
+
+    // Hint box
+    let hintBox = null;
+    if (qObj.hint) {
+      hintBox = document.createElement('div');
+      hintBox.className = 'hint-box';
+      hintBox.style.display = entry.hintUsed ? 'block' : 'none';
+      hintBox.innerHTML = `💡 <strong>Gợi ý:</strong> ${qObj.hint} &nbsp;<span style="color:#ef4444;font-size:11px">(câu này không tính điểm)</span>`;
+      card.appendChild(hintBox);
+    }
+
+    // Answer body + Explain container
+    const bodyWrap = document.createElement('div');
+    card.appendChild(bodyWrap);
+
+    let explainBox = null;
+    if (qObj.explain) {
+      explainBox = document.createElement('div');
+      explainBox.className = 'explain-box';
+      explainBox.style.display = (entry.answered && (entry.idk || entry.isCorrect !== true)) ? 'block' : 'none';
+      explainBox.innerHTML = `📝 <strong>Giải thích:</strong> ${qObj.explain}`;
+    }
+
+    function resolveCard(resultObj) {
+      if (entry.answered) return;
+      const store = getActiveStore();
+      // Find corresponding entry in active store
+      const target = store.history[idx];
+      if (!target || target.answered) return;
+
+      target.userAnswer = resultObj.userAnswer;
+      target.isCorrect = resultObj.isCorrect;
+      target.pts = resultObj.pts;
+      target.answered = true;
+      target.idk = !!resultObj.idk;
+      target.hintUsed = !!entry.hintUsed;
+
+      store.stats.totalAnswered++;
+      if (!target.idk && !target.hintUsed) {
+        if (qObj.type === 'tf') {
+          store.stats.totalCorrect = Math.round((store.stats.totalCorrect + target.pts) * 100) / 100;
+        } else if (target.isCorrect === true) {
+          store.stats.totalCorrect++;
+        }
+      }
+
+      let hitMilestone = false;
+      let popStreak = false;
+      if (target.isCorrect === true && !target.idk) {
+        store.streak = (store.streak || 0) + 1;
+        store.bestStreak = Math.max(store.bestStreak || 0, store.streak);
+        popStreak = true;
+        if (store.streak === 3 || store.streak === 5 || (store.streak >= 10 && store.streak % 5 === 0)) {
+          hitMilestone = true;
+        }
+      } else {
+        store.streak = 0;
+      }
+
+      // Unlock next card right away!
+      ensureNextQuestion(store);
+      store.commit(store);
+
+      // Update local entry & replace slide cleanly
+      const freshSlide = buildSlide(target, idx, allQ);
+      slide.replaceWith(freshSlide);
+
+      // Append the newly unlocked next slide if not already rendered
+      const nextIdx = idx + 1;
+      if (store.history[nextIdx] && !dsFeed.querySelector(`.ds-slide[data-ds-idx="${nextIdx}"]`)) {
+        dsFeed.appendChild(buildSlide(store.history[nextIdx], nextIdx, allQ));
+      }
+
+      updateHeaderStats(store, popStreak);
+      refreshCodePreviewIfOpen();
+
+      // Effects & audio
+      const freshCard = freshSlide.querySelector('.ds-card');
+      if (target.idk) {
+        playSound('idk');
+      } else if (hitMilestone) {
+        playSound('streak', store.streak);
+        spawnConfetti(freshCard);
+      } else if (target.isCorrect === true) {
+        playSound('correct', store.streak);
+      } else if (target.isCorrect === false) {
+        playSound('wrong');
+        if (freshCard) { freshCard.classList.add('ds-card-shake'); }
+      } else {
+        playSound('correct', 0);
+      }
+
+      // Keep viewport snapped to this card after replacing DOM
+      freshSlide.scrollIntoView({ behavior: 'instant', block: 'start' });
+
+      // Auto-scroll ONLY when answered correctly (not idk, not wrong)
+      if (target.isCorrect === true && !target.idk && dsSettings.autoScroll && freshCard) {
+        scheduleAutoScroll(freshCard, nextIdx);
+      }
+    }
+
+    if (entry.answered) {
+      // Review UI
+      if (qObj.type === 'mcq') {
+        const opts = document.createElement('div');
+        opts.className = 'ds-opts';
+        qObj.o.forEach((opt, oi) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.disabled = true;
+          btn.className = 'ds-opt';
+          if (mcqIsCorrect(qObj, oi)) btn.classList.add('ds-opt-correct');
+          else if (entry.userAnswer === oi) btn.classList.add('ds-opt-wrong');
+          else btn.classList.add('ds-opt-dim');
+          const icon = mcqIsCorrect(qObj, oi) ? '✓' : (entry.userAnswer === oi ? '✗' : '');
+          btn.innerHTML = `<span class="ds-opt-key">${oi + 1}</span><span class="flex-1">${opt}</span><span class="font-extrabold">${icon}</span>`;
+          opts.appendChild(btn);
+        });
+        bodyWrap.appendChild(opts);
+      } else if (qObj.type === 'text') {
+        bodyWrap.appendChild(buildTextAnswerReview(qObj, entry.userAnswer));
+      } else {
+        bodyWrap.appendChild(window.buildTFGridReview(qObj, entry.userAnswer || emptyAnswer(qObj)));
+      }
+
+      // Reaction banner
+      const storeNow = getActiveStore();
+      const react = pickReaction(entry, storeNow.streak);
+      const rEl = document.createElement('div');
+      rEl.className = `ds-reaction ${react.cls}`;
+      rEl.innerHTML = `<span>${react.text}</span>`;
+      card.appendChild(rEl);
+
+      if (explainBox) card.appendChild(explainBox);
+
+      const cue = document.createElement('button');
+      cue.type = 'button';
+      cue.className = 'ds-cue ds-cue-next w-full border-0';
+      cue.innerHTML = '↓ Vuốt xuống hoặc nhấn để sang câu tiếp theo';
+      cue.addEventListener('click', () => {
+        cancelAutoScroll();
+        scrollToSlide(idx + 1);
+      });
+      card.appendChild(cue);
+    } else {
+      // Interactive UI
+      if (qObj.type === 'mcq') {
+        const opts = document.createElement('div');
+        opts.className = 'ds-opts';
+        qObj.o.forEach((opt, oi) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'ds-opt';
+          btn.dataset.oi = String(oi);
+          btn.innerHTML = `<span class="ds-opt-key">${oi + 1}</span><span class="flex-1">${opt}</span>`;
+          btn.addEventListener('click', () => {
+            const ok = mcqIsCorrect(qObj, oi);
+            resolveCard({ userAnswer: oi, isCorrect: ok, pts: ok ? 1 : 0, idk: false });
+          });
+          opts.appendChild(btn);
+        });
+        bodyWrap.appendChild(opts);
+      } else if (qObj.type === 'text') {
+        let curVal = '';
+        const submitBtn = document.createElement('button');
+        submitBtn.type = 'button';
+        submitBtn.className = 'ds-submit-btn';
+        submitBtn.textContent = 'Kiểm tra đáp án';
+        submitBtn.disabled = true;
+        const doCheck = () => {
+          if (!hasAnswer(curVal)) return;
+          const ok = textAnswerMatch(qObj, curVal) >= 0;
+          resolveCard({ userAnswer: curVal, isCorrect: ok, pts: ok ? 1 : 0, idk: false });
+        };
+        const inp = buildTextAnswerInput('', (val) => {
+          curVal = val;
+          submitBtn.disabled = !hasAnswer(val);
+        }, doCheck);
+        submitBtn.addEventListener('click', doCheck);
+        bodyWrap.appendChild(inp);
+        bodyWrap.appendChild(submitBtn);
+      } else {
+        const ansArr = emptyAnswer(qObj);
+        const submitBtn = document.createElement('button');
+        submitBtn.type = 'button';
+        submitBtn.className = 'ds-submit-btn';
+        submitBtn.textContent = 'Kiểm tra đáp án';
+        submitBtn.disabled = true;
+        const grid = window.buildTFGrid(qObj, 'ds-' + idx, ansArr, () => {
+          submitBtn.disabled = !ansArr.some(v => v !== null);
+        });
+        submitBtn.addEventListener('click', () => {
+          let cc = 0;
+          for (let j = 0; j < qObj.statements.length; j++) {
+            if (ansArr[j] !== null && ansArr[j] === qObj.answers[j]) cc++;
+          }
+          const pts = tfPointsForCorrectCount(cc, qObj.statements.length);
+          const isC = cc === qObj.answers.length ? true : (cc === 0 ? false : null);
+          resolveCard({ userAnswer: ansArr.slice(), isCorrect: isC, pts, idk: false });
+        });
+        bodyWrap.appendChild(grid);
+        bodyWrap.appendChild(submitBtn);
+      }
+
+      // "Tôi không biết" button directly below answer area
+      const idkBtn = document.createElement('button');
+      idkBtn.type = 'button';
+      idkBtn.className = 'ds-idk-btn';
+      idkBtn.textContent = '🤷 Tôi không biết — xem đáp án & giải thích';
+      idkBtn.addEventListener('click', () => {
+        resolveCard({ userAnswer: emptyAnswer(qObj), isCorrect: false, pts: 0, idk: true });
+      });
+      bodyWrap.appendChild(idkBtn);
+
+      const lockCue = document.createElement('div');
+      lockCue.className = 'ds-cue ds-cue-lock';
+      lockCue.textContent = '🔒 Trả lời hoặc bấm "Tôi không biết" để lướt tiếp';
+      card.appendChild(lockCue);
+    }
+
+    // Shorts-style Action Rail
+    const rail = document.createElement('div');
+    rail.className = 'ds-rail';
+
+    const likeBtn = document.createElement('button');
+    likeBtn.type = 'button';
+    likeBtn.dataset.action = 'like';
+    likeBtn.className = 'ds-rail-btn' + (isSavedKey('liked', currentSubject, qKey) ? ' liked' : '');
+    likeBtn.title = 'Thả tim (phím H)';
+    likeBtn.innerHTML = '<span>❤️</span><span class="ds-rail-label">Tim</span>';
+    likeBtn.addEventListener('click', () => {
+      const added = toggleSavedKey('liked', currentSubject, qKey);
+      likeBtn.classList.toggle('liked', added);
+      likeBtn.classList.remove('pop'); void likeBtn.offsetWidth; likeBtn.classList.add('pop');
+      if (added) { playSound('heart'); spawnHeartBurst(card); showToast('Đã thả tim ❤️'); }
+    });
+    rail.appendChild(likeBtn);
+
+    const saveBtn = document.createElement('button');
+    saveBtn.type = 'button';
+    saveBtn.dataset.action = 'save';
+    saveBtn.className = 'ds-rail-btn' + (isSavedKey('hard', currentSubject, qKey) ? ' saved' : '');
+    saveBtn.title = 'Lưu câu hỏi khó (phím B)';
+    saveBtn.innerHTML = '<span>🔖</span><span class="ds-rail-label">Lưu</span>';
+    saveBtn.addEventListener('click', () => {
+      const added = toggleSavedKey('hard', currentSubject, qKey);
+      saveBtn.classList.toggle('saved', added);
+      saveBtn.classList.remove('pop'); void saveBtn.offsetWidth; saveBtn.classList.add('pop');
+      if (added) { playSound('save'); showToast('Đã lưu vào Câu hỏi khó 🔖'); }
+      else showToast('Đã bỏ khỏi Câu hỏi khó');
+    });
+    rail.appendChild(saveBtn);
+
+    if (qObj.hint && !entry.answered) {
+      const hintBtn = document.createElement('button');
+      hintBtn.type = 'button';
+      hintBtn.className = 'ds-rail-btn';
+      hintBtn.title = 'Xem gợi ý (mất điểm câu này)';
+      hintBtn.innerHTML = '<span>💡</span><span class="ds-rail-label">Gợi ý</span>';
+      hintBtn.addEventListener('click', () => {
+        if (!hintBox) return;
+        const showing = hintBox.style.display !== 'none';
+        if (!entry.hintUsed) {
+          entry.hintUsed = true;
+          const store = getActiveStore();
+          if (store.history[idx]) store.history[idx].hintUsed = true;
+          store.commit(store);
+          hintBox.style.display = 'block';
+          showToast('Đã mở gợi ý 💡 (câu này không tính điểm)');
+        } else {
+          hintBox.style.display = showing ? 'none' : 'block';
+        }
+      });
+      rail.appendChild(hintBtn);
+    }
+
+    if (explainBox && entry.answered) {
+      const exBtn = document.createElement('button');
+      exBtn.type = 'button';
+      exBtn.className = 'ds-rail-btn';
+      exBtn.title = 'Hiện / ẩn giải thích';
+      exBtn.innerHTML = '<span>📖</span><span class="ds-rail-label">Giải thích</span>';
+      exBtn.addEventListener('click', () => {
+        cancelAutoScroll();
+        explainBox.style.display = explainBox.style.display === 'none' ? 'block' : 'none';
+        if (explainBox.style.display === 'block') explainBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
+      rail.appendChild(exBtn);
+    }
+
+    const muteBtn = document.createElement('button');
+    muteBtn.type = 'button';
+    muteBtn.className = 'ds-rail-btn ds-mute-btn';
+    muteBtn.title = 'Bật/tắt âm thanh (phím M)';
+    muteBtn.innerHTML = `<span>${dsSettings.soundEnabled ? '🔊' : '🔇'}</span><span class="ds-rail-label">Âm</span>`;
+    muteBtn.addEventListener('click', () => {
+      dsSettings.soundEnabled = !dsSettings.soundEnabled;
+      saveSettings();
+      syncAllMuteButtons();
+      syncSettingsUI();
+      showToast(dsSettings.soundEnabled ? 'Đã bật âm thanh 🔊' : 'Đã tắt âm thanh 🔇');
+    });
+    rail.appendChild(muteBtn);
+
+    const nextBtn = document.createElement('button');
+    nextBtn.type = 'button';
+    nextBtn.className = 'ds-rail-btn ' + (entry.answered ? 'next-ready' : 'next-locked');
+    nextBtn.title = entry.answered ? 'Sang câu tiếp theo (↓)' : 'Trả lời hoặc bấm "Tôi không biết" để mở khóa';
+    nextBtn.innerHTML = `<span>${entry.answered ? '↓' : '🔒'}</span><span class="ds-rail-label">${entry.answered ? 'Tiếp' : 'Khóa'}</span>`;
+    nextBtn.addEventListener('click', () => {
+      cancelAutoScroll();
+      if (!entry.answered) {
+        playSound('lock');
+        card.classList.remove('ds-card-shake'); void card.offsetWidth; card.classList.add('ds-card-shake');
+        showToast('Hãy trả lời hoặc bấm "Tôi không biết" nhé!');
+        return;
+      }
+      scrollToSlide(idx + 1);
+    });
+    rail.appendChild(nextBtn);
+
+    stage.appendChild(card);
+    stage.appendChild(rail);
+    slide.appendChild(stage);
+    return slide;
+  }
+
+  function syncAllMuteButtons() {
+    document.querySelectorAll('.ds-mute-btn').forEach(btn => {
+      btn.innerHTML = `<span>${dsSettings.soundEnabled ? '🔊' : '🔇'}</span><span class="ds-rail-label">Âm</span>`;
+    });
+  }
+
+  function rebuildDoomFeed(jumpToLast = true) {
+    cancelAutoScroll();
+    const allQ = activeQuestions();
+    if (!allQ.length) {
+      dsFeed.innerHTML = '<div class="ds-slide"><div class="ds-card text-center"><p class="font-bold text-lg">Không có câu hỏi phù hợp với bộ lọc hiện tại.</p></div></div>';
+      return;
+    }
+    const store = getActiveStore();
+    ensureNextQuestion(store);
+    dsFeed.innerHTML = '';
+    store.history.forEach((entry, idx) => {
+      dsFeed.appendChild(buildSlide(entry, idx, allQ));
+    });
+    updateHeaderStats(store, false);
+    if (jumpToLast) {
+      const lastIdx = store.history.length - 1;
+      requestAnimationFrame(() => {
+        const lastEl = dsFeed.querySelector(`.ds-slide[data-ds-idx="${lastIdx}"]`);
+        if (lastEl) lastEl.scrollIntoView({ behavior: 'instant', block: 'start' });
+      });
+    }
+  }
+
+  function openDoomscroll() {
+    if (!currentSubject || !subjectData[currentSubject]) return;
+    const allQ = activeQuestions();
+    if (!allQ.length) {
+      alert('Không có câu hỏi nào cho bộ lọc hiện tại.');
+      return;
+    }
+    dsActive = true;
+    dsOverlay.classList.remove('hidden');
+    document.body.style.overflow = 'hidden';
+    syncSettingsUI();
+    rebuildDoomFeed(true);
+    dsFeed.focus({ preventScroll: true });
+  }
+
+  function closeDoomscroll() {
+    cancelAutoScroll();
+    dsActive = false;
+    dsOverlay.classList.add('hidden');
+    document.body.style.overflow = '';
+    document.getElementById('dsSettingsModal').classList.add('hidden');
+    document.getElementById('dsSavedModal').classList.add('hidden');
+
+    // Sync back to normal Random Mode UI
+    if (quizMode === 'random' && currentSubject && subjectData[currentSubject]) {
+      if (randomHistory.length > 0) {
+        const last = randomHistory[randomHistory.length - 1];
+        shuffledQuestions = [last.question];
+        userAnswers = [last.userAnswer === null ? emptyAnswer(last.question) : (Array.isArray(last.userAnswer) ? last.userAnswer.slice() : last.userAnswer)];
+        quizCompleted = !!last.answered;
+        randomHintUsed = !!last.hintUsed;
+        score = last.pts || 0;
+        randomHistoryPos = null;
+      }
+      renderQuiz();
+      saveQuizState();
+    }
+  }
+
+  // Cancel auto-scroll if user scrolls manually away
+  let _lastScrollTop = 0;
+  dsFeed.addEventListener('scroll', () => {
+    const st = dsFeed.scrollTop;
+    if (dsAutoTimer && Math.abs(st - _lastScrollTop) > 40) {
+      cancelAutoScroll();
+    }
+    _lastScrollTop = st;
+  }, { passive: true });
+
+  // ===== Settings Modal =====
+  function syncSettingsUI() {
+    const as = document.getElementById('dsSetAutoScroll');
+    const ad = document.getElementById('dsSetAutoDelay');
+    const adRow = document.getElementById('dsAutoDelayRow');
+    const sy = document.getElementById('dsSetSyncScore');
+    const so = document.getElementById('dsSetSound');
+    const syDesc = document.getElementById('dsSyncDesc');
+    const badge = document.getElementById('dsCodeScopeBadge');
+    const resetWrap = document.getElementById('dsResetSeparateWrap');
+
+    if (as) as.checked = !!dsSettings.autoScroll;
+    if (ad) { ad.value = String(clampDelay(dsSettings.autoScrollSeconds)); ad.disabled = !dsSettings.autoScroll; }
+    if (adRow) adRow.style.opacity = dsSettings.autoScroll ? '1' : '0.45';
+    if (sy) sy.checked = !!dsSettings.syncScore;
+    if (so) so.checked = !!dsSettings.soundEnabled;
+    const tb = document.getElementById('dsThemeToggleBtn');
+    if (tb) tb.textContent = document.body.classList.contains('dark') ? '☀️ Sáng' : '🌙 Tối';
+    if (syDesc) syDesc.textContent = dsSettings.syncScore
+      ? 'Dùng chung điểm, lịch sử & mã phiên với chế độ Ngẫu nhiên.'
+      : 'Lưu điểm, streak & mã phiên riêng cho Doomscroll.';
+    if (badge) {
+      badge.textContent = dsSettings.syncScore ? 'Chung (ONB-R1)' : 'Riêng (ONB-D1)';
+      badge.classList.toggle('separate', !dsSettings.syncScore);
+    }
+    if (resetWrap) resetWrap.classList.toggle('hidden', !!dsSettings.syncScore);
+    refreshCodePreviewIfOpen();
+  }
+
+  function refreshCodePreviewIfOpen() {
+    const modal = document.getElementById('dsSettingsModal');
+    const out = document.getElementById('dsCodeOutput');
+    if (modal && !modal.classList.contains('hidden') && out) {
+      out.value = buildSessionCode(dsSettings.syncScore ? 'shared' : 'doom');
+    }
+  }
+
+  function openSettingsModal() {
+    cancelAutoScroll();
+    document.getElementById('dsCodeMsg').textContent = '';
+    document.getElementById('dsSettingsModal').classList.remove('hidden');
+    syncSettingsUI();
+  }
+  function closeSettingsModal() {
+    document.getElementById('dsSettingsModal').classList.add('hidden');
+  }
+
+  // ===== Saved & Liked Drawer =====
+  function renderSavedList() {
+    const listEl = document.getElementById('dsSavedList');
+    if (!listEl || !currentSubject || !subjectData[currentSubject]) return;
+    document.getElementById('dsTabLiked').classList.toggle('active', dsCurrentSavedTab === 'liked');
+    document.getElementById('dsTabHard').classList.toggle('active', dsCurrentSavedTab === 'hard');
+    updateSavedBadge();
+
+    const keys = getSavedBucket(currentSubject)[currentSubject][dsCurrentSavedTab];
+    const allSubQ = subjectData[currentSubject].questions || [];
+    const byKey = new Map();
+    allSubQ.forEach(q => byKey.set(questionStableKey(q), q));
+    const items = keys.map(k => ({ k, q: byKey.get(k) })).filter(x => x.q);
+
+    if (!items.length) {
+      listEl.innerHTML = `<div class="text-center py-8 text-sm opacity-70">${dsCurrentSavedTab === 'liked' ? 'Chưa thả tim câu hỏi nào ❤️' : 'Chưa lưu câu hỏi khó nào 🔖'}</div>`;
+      return;
+    }
+    listEl.innerHTML = '';
+    items.forEach(({ k, q }) => {
+      const box = document.createElement('div');
+      box.className = 'ds-saved-item';
+      const typeLabel = q.type === 'mcq' ? 'Trắc nghiệm' : (q.type === 'tf' ? 'Đúng/Sai' : 'Điền đáp án');
+      const top = document.createElement('div');
+      top.className = 'flex items-start justify-between gap-2';
+      top.innerHTML = `<div class="min-w-0 flex-1">
+        <div class="flex gap-1.5 mb-1"><span class="ds-chip">${typeLabel}</span>${q.bai ? `<span class="ds-chip ds-chip-bai">${escapeHtml(q.bai)}</span>` : ''}</div>
+        <div class="text-sm font-semibold">${processQuestionText(q.q)}</div>
+      </div>`;
+      const rmBtn = document.createElement('button');
+      rmBtn.type = 'button';
+      rmBtn.className = 'text-xs px-2 py-1 rounded-lg bg-red-50 dark:bg-red-900/40 text-red-600 dark:text-red-300 font-bold flex-shrink-0';
+      rmBtn.textContent = 'Xóa';
+      rmBtn.addEventListener('click', () => {
+        toggleSavedKey(dsCurrentSavedTab, currentSubject, k);
+        renderSavedList();
+        // Sync buttons in feed
+        rebuildDoomFeed(false);
+      });
+      top.appendChild(rmBtn);
+      box.appendChild(top);
+
+      // Peek answer toggle
+      const ansWrap = document.createElement('div');
+      ansWrap.className = 'hidden mt-2 pt-2 border-t border-gray-200 dark:border-slate-600 text-xs space-y-1';
+      let ansHtml = '';
+      if (q.type === 'mcq') {
+        const correctOpts = (Array.isArray(q.c) ? q.c : [q.c]).map(ci => q.o[ci]).filter(Boolean);
+        ansHtml = `<div><strong>Đáp án đúng:</strong> ${correctOpts.join(' / ')}</div>`;
+      } else if (q.type === 'text') {
+        ansHtml = `<div><strong>Đáp án:</strong> ${(q.a || []).map(escapeHtml).join(' · ')}</div>`;
+      } else {
+        ansHtml = q.statements.map((s, si) => `<div>• ${s} → <strong>${q.answers[si] ? 'ĐÚNG' : 'SAI'}</strong></div>`).join('');
+      }
+      if (q.explain) ansHtml += `<div class="opacity-85">📝 ${q.explain}</div>`;
+      ansWrap.innerHTML = ansHtml;
+
+      const toggleAns = document.createElement('button');
+      toggleAns.type = 'button';
+      toggleAns.className = 'mt-2 text-xs font-bold text-purple-600 dark:text-purple-300 hover:underline';
+      toggleAns.textContent = 'Xem đáp án';
+      toggleAns.addEventListener('click', () => {
+        const hid = ansWrap.classList.toggle('hidden');
+        toggleAns.textContent = hid ? 'Xem đáp án' : 'Ẩn đáp án';
+      });
+      box.appendChild(toggleAns);
+      box.appendChild(ansWrap);
+      listEl.appendChild(box);
+    });
+  }
+
+  function openSavedModal() {
+    cancelAutoScroll();
+    document.getElementById('dsSavedModal').classList.remove('hidden');
+    renderSavedList();
+  }
+  function closeSavedModal() {
+    document.getElementById('dsSavedModal').classList.add('hidden');
+  }
+
+  // ===== Random Mode Session Code Modal =====
+  function openRandomCodeModal() {
+    if (!currentSubject || !subjectData[currentSubject]) return;
+    document.getElementById('rcOutput').value = buildSessionCode('shared');
+    document.getElementById('rcMsg').textContent = '';
+    document.getElementById('rcInput').value = '';
+    document.getElementById('randomCodeModal').classList.remove('hidden');
+  }
+  function closeRandomCodeModal() {
+    document.getElementById('randomCodeModal').classList.add('hidden');
+  }
+
+  // ===== Event Bindings =====
+  document.getElementById('btnDoomscroll')?.addEventListener('click', openDoomscroll);
+  document.getElementById('btnRandomCode')?.addEventListener('click', openRandomCodeModal);
+  document.getElementById('dsExitBtn').addEventListener('click', closeDoomscroll);
+  document.getElementById('dsSettingsBtn').addEventListener('click', openSettingsModal);
+  document.getElementById('dsSettingsClose').addEventListener('click', closeSettingsModal);
+  document.getElementById('dsSettingsBackdrop').addEventListener('click', closeSettingsModal);
+  document.getElementById('dsSavedBtn').addEventListener('click', openSavedModal);
+  document.getElementById('dsSavedClose').addEventListener('click', closeSavedModal);
+  document.getElementById('dsSavedBackdrop').addEventListener('click', closeSavedModal);
+  document.getElementById('dsTabLiked').addEventListener('click', () => { dsCurrentSavedTab = 'liked'; renderSavedList(); });
+  document.getElementById('dsTabHard').addEventListener('click', () => { dsCurrentSavedTab = 'hard'; renderSavedList(); });
+
+  document.getElementById('dsSetAutoScroll').addEventListener('change', (e) => {
+    dsSettings.autoScroll = !!e.target.checked;
+    saveSettings();
+    syncSettingsUI();
+  });
+  document.getElementById('dsSetAutoDelay').addEventListener('input', (e) => {
+    const n = parseFloat(e.target.value);
+    if (Number.isFinite(n) && n >= 0.5 && n <= 30) {
+      dsSettings.autoScrollSeconds = Math.round(n * 10) / 10;
+      saveSettings();
+    }
+  });
+  document.getElementById('dsSetAutoDelay').addEventListener('blur', (e) => {
+    dsSettings.autoScrollSeconds = clampDelay(e.target.value);
+    e.target.value = String(dsSettings.autoScrollSeconds);
+    saveSettings();
+  });
+  document.getElementById('dsSetSyncScore').addEventListener('change', (e) => {
+    dsSettings.syncScore = !!e.target.checked;
+    saveSettings();
+    syncSettingsUI();
+    rebuildDoomFeed(true);
+    showToast(dsSettings.syncScore ? 'Đã bật cộng chung với Ngẫu nhiên' : 'Đã chuyển sang điểm riêng Doomscroll');
+  });
+  document.getElementById('dsSetSound').addEventListener('change', (e) => {
+    dsSettings.soundEnabled = !!e.target.checked;
+    saveSettings();
+    syncAllMuteButtons();
+  });
+  document.getElementById('dsThemeToggleBtn').addEventListener('click', () => {
+    if (typeof toggleDarkMode === 'function') toggleDarkMode();
+    syncSettingsUI();
+  });
+  document.getElementById('dsResetSeparateBtn').addEventListener('click', () => {
+    if (!currentSubject || dsSettings.syncScore) return;
+    if (!confirm('Đặt lại toàn bộ điểm, streak và lịch sử riêng của Doomscroll cho môn này?')) return;
+    const all = lsGet(LS_SEPARATE, {});
+    delete all[currentSubject];
+    lsSet(LS_SEPARATE, all);
+    rebuildDoomFeed(true);
+    refreshCodePreviewIfOpen();
+    showToast('Đã đặt lại tiến độ riêng Doomscroll');
+  });
+
+  // Code copy & import (Doomscroll Settings)
+  document.getElementById('dsCodeCopyBtn').addEventListener('click', async () => {
+    const code = buildSessionCode(dsSettings.syncScore ? 'shared' : 'doom');
+    document.getElementById('dsCodeOutput').value = code;
+    const ok = await copyTextSafe(code);
+    showToast(ok ? 'Đã copy mã phiên! 📋' : 'Hãy chọn và copy thủ công mã trong ô.');
+  });
+  document.getElementById('dsCodeRefreshBtn').addEventListener('click', () => {
+    document.getElementById('dsCodeOutput').value = buildSessionCode(dsSettings.syncScore ? 'shared' : 'doom');
+    showToast('Đã làm mới mã phiên');
+  });
+  document.getElementById('dsCodeImportBtn').addEventListener('click', async () => {
+    const val = document.getElementById('dsCodeInput').value;
+    const msgEl = document.getElementById('dsCodeMsg');
+    const res = await applySessionCode(val, 'doom');
+    msgEl.style.color = res.ok ? '#16a34a' : '#dc2626';
+    msgEl.textContent = res.msg;
+    if (res.ok) {
+      document.getElementById('dsCodeInput').value = '';
+      showToast('Khôi phục phiên thành công! 🎉');
+    }
+  });
+
+  // Code copy & import (Random Mode Modal)
+  document.getElementById('rcClose').addEventListener('click', closeRandomCodeModal);
+  document.getElementById('rcBackdrop').addEventListener('click', closeRandomCodeModal);
+  document.getElementById('rcCopyBtn').addEventListener('click', async () => {
+    const code = buildSessionCode('shared');
+    document.getElementById('rcOutput').value = code;
+    const ok = await copyTextSafe(code);
+    document.getElementById('rcMsg').style.color = '#16a34a';
+    document.getElementById('rcMsg').textContent = ok ? 'Đã copy mã phiên chung! 📋' : 'Hãy chọn và copy thủ công mã trong ô.';
+  });
+  document.getElementById('rcRefreshBtn').addEventListener('click', () => {
+    document.getElementById('rcOutput').value = buildSessionCode('shared');
+  });
+  document.getElementById('rcImportBtn').addEventListener('click', async () => {
+    const val = document.getElementById('rcInput').value;
+    const msgEl = document.getElementById('rcMsg');
+    const res = await applySessionCode(val, 'random');
+    msgEl.style.color = res.ok ? '#16a34a' : '#dc2626';
+    msgEl.textContent = res.msg;
+    if (res.ok) {
+      document.getElementById('rcInput').value = '';
+      document.getElementById('rcOutput').value = buildSessionCode('shared');
+    }
+  });
+
+  // Keyboard shortcuts inside Doomscroll
+  document.addEventListener('keydown', (e) => {
+    const rcOpen = !document.getElementById('randomCodeModal').classList.contains('hidden');
+    if (rcOpen) {
+      if (e.key === 'Escape') closeRandomCodeModal();
+      return;
+    }
+    if (!dsActive) return;
+    if (e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
+
+    const settingsOpen = !document.getElementById('dsSettingsModal').classList.contains('hidden');
+    const savedOpen = !document.getElementById('dsSavedModal').classList.contains('hidden');
+    if (e.key === 'Escape') {
+      if (settingsOpen) closeSettingsModal();
+      else if (savedOpen) closeSavedModal();
+      else closeDoomscroll();
+      return;
+    }
+    if (settingsOpen || savedOpen) return;
+
+    const tag = e.target && e.target.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+
+    const idx = getCurrentSlideIdx();
+    const slide = dsFeed.querySelector(`.ds-slide[data-ds-idx="${idx}"]`);
+    if (!slide) return;
+    const store = getActiveStore();
+    const entry = store.history[idx];
+    if (!entry) return;
+
+    const k = e.key.toLowerCase();
+    if (e.key === 'ArrowDown' || k === 'j') {
+      e.preventDefault();
+      cancelAutoScroll();
+      if (entry.answered) scrollToSlide(idx + 1);
+      else slide.querySelector('.ds-rail-btn.next-locked')?.click();
+      return;
+    }
+    if (e.key === 'ArrowUp' || k === 'k') {
+      e.preventDefault();
+      cancelAutoScroll();
+      if (idx > 0) scrollToSlide(idx - 1);
+      return;
+    }
+    if (k === 'h') { e.preventDefault(); slide.querySelector('[data-action="like"]')?.click(); return; }
+    if (k === 'b') { e.preventDefault(); slide.querySelector('[data-action="save"]')?.click(); return; }
+    if (k === 'm') { e.preventDefault(); slide.querySelector('.ds-mute-btn')?.click(); return; }
+
+    if (e.key === 'Enter') {
+      if (entry.answered) { e.preventDefault(); cancelAutoScroll(); scrollToSlide(idx + 1); return; }
+      const q = entry.question;
+      if (q.type === 'text') {
+        const inp = slide.querySelector('input.text-answer-input');
+        if (inp) { e.preventDefault(); inp.focus(); }
+      } else if (q.type === 'tf') {
+        const sub = slide.querySelector('.ds-submit-btn');
+        if (sub && !sub.disabled) { e.preventDefault(); sub.click(); }
+      }
+      return;
+    }
+
+    if (!entry.answered) {
+      if (entry.question.type === 'mcq' && /^[1-9]$/.test(e.key)) {
+        const b = slide.querySelector(`.ds-opt[data-oi="${parseInt(e.key, 10) - 1}"]`);
+        if (b) { e.preventDefault(); b.click(); }
+      } else if (entry.question.type === 'tf' && (k === 'd' || k === 'đ' || k === 's')) {
+        const isTrue = (k === 'd' || k === 'đ');
+        const cells = Array.from(slide.querySelectorAll('.tf-cell'));
+        const nextCell = cells.find(c => !c.classList.contains('tf-selected'));
+        if (nextCell) {
+          e.preventDefault();
+          nextCell.querySelectorAll('.tf-btn')[isTrue ? 0 : 1].click();
+        }
+      }
+    }
+  });
+
+  // Expose minimal debug hooks for automated verification
+  window.dsDebug = {
+    buildSessionCode,
+    applySessionCode,
+    getSettings: () => Object.assign({}, dsSettings),
+    openDoomscroll,
+    closeDoomscroll
+  };
 })();
 </script>
 
